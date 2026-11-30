@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Invitation and acceptance</title>
+  <desc id="d">What happens when you invite someone to a workspace: 1, they receive an email invitation if they are external or new to the tenant; 2, they accept it; 3, they are added to the workspace; 4, they see the workspace in their Power BI interface; 5, they can immediately access it according to their role. If someone does not receive an invitation: they may already be a member, their email may be misspelled, email filtering may block it, or they may be a guest user with restrictions; contact your administrator if issues persist.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Invitation and acceptance<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">What happens after you add someone to a workspace</text>
+
+  <rect x="60" y="150" width="200" height="230" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="96" cy="184" r="14" fill="#141421"/><text x="96" y="189" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <rect x="120" y="218" width="80" height="52" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="2.4"/><path d="M122 221 L160 248 L198 221" fill="none" stroke="#141421" stroke-width="2.4" stroke-linejoin="round"/><circle cx="200" cy="218" r="8" fill="#F39454"/>
+  <text x="80" y="316" class="r" font-size="15.5"><tspan class="h">Invitation email</tspan></text>
+  <text x="80" y="340" class="s" font-size="13">If external or new</text>
+  <text x="80" y="358" class="s" font-size="13">to the tenant</text>
+  <path d="M262 265 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="280" y="150" width="200" height="230" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="316" cy="184" r="14" fill="#141421"/><text x="316" y="189" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <rect x="330" y="224" width="100" height="36" rx="8" fill="#F39454"/><text x="380" y="247" font-size="14" class="h" text-anchor="middle">Accept</text>
+  <text x="300" y="316" class="r" font-size="15.5"><tspan class="h">Accept</tspan></text>
+  <text x="300" y="340" class="s" font-size="13">They select the link</text>
+  <text x="300" y="358" class="s" font-size="13">to accept</text>
+  <path d="M482 265 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="500" y="150" width="200" height="230" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="536" cy="184" r="14" fill="#141421"/><text x="536" y="189" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <path d="M564 220 H586 L593 227 H636 V266 H564 Z" fill="#141421"/>
+  <use href="#person-m" x="600" y="244"/>
+  <text x="520" y="316" class="r" font-size="15.5"><tspan class="h">Added</tspan></text>
+  <text x="520" y="340" class="s" font-size="13">They join the</text>
+  <text x="520" y="358" class="s" font-size="13">workspace</text>
+  <path d="M702 265 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="720" y="150" width="200" height="230" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="756" cy="184" r="14" fill="#141421"/><text x="756" y="189" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <rect x="768" y="216" width="104" height="54" rx="6" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><rect x="768" y="216" width="24" height="54" rx="6" fill="#141421"/><rect x="800" y="226" width="62" height="12" rx="3" fill="#F39454"/><rect x="800" y="244" width="48" height="8" rx="3" fill="#D7D8D8"/><rect x="800" y="256" width="56" height="8" rx="3" fill="#D7D8D8"/>
+  <text x="740" y="316" class="r" font-size="15.5"><tspan class="h">Workspace visible</tspan></text>
+  <text x="740" y="340" class="s" font-size="13">It appears in their</text>
+  <text x="740" y="358" class="s" font-size="13">Power BI interface</text>
+  <path d="M922 265 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="940" y="150" width="200" height="230" rx="14" fill="#C9DCE7"/>
+  <circle cx="976" cy="184" r="14" fill="#141421"/><text x="976" y="189" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <rect x="964" y="214" width="95" height="24" rx="12.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><text x="1011.5" y="230.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <rect x="964" y="246" width="62" height="24" rx="12.0" fill="#F39454"/><text x="995.0" y="262.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <text x="960" y="316" class="r" font-size="15.5"><tspan class="h">Access by role</tspan></text>
+  <text x="960" y="340" class="s" font-size="13">Immediately, per</text>
+  <text x="960" y="358" class="s" font-size="13">their assigned role</text>
+  <rect x="60" y="400" width="1080" height="166" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="420"/><text x="110" y="436" class="ct ">If someone doesn't receive an invitation</text>
+  <use href="#info" x="94" y="476"/>
+  <text x="112" y="481" class="r">They may <tspan class="h">already be a member</tspan> <tspan class="muted">(check the list first)</tspan></text>
+  <use href="#info" x="614" y="476"/>
+  <text x="632" y="481" class="r">Their <tspan class="h">email may be misspelled</tspan></text>
+  <use href="#info" x="94" y="510"/>
+  <text x="112" y="515" class="r"><tspan class="h">Email filtering</tspan> may block it</text>
+  <use href="#info" x="614" y="510"/>
+  <text x="632" y="515" class="r">They may be a <tspan class="h">guest with restrictions</tspan></text>
+  <use href="#warn" x="94" y="544"/>
+  <text x="112" y="549" class="r"><tspan class="h">Contact your administrator</tspan> if issues persist</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Invitations matter most for new and external users</text>
+  <text x="92" y="661" font-size="14" class="iron">Email invitations go to <tspan class="h mango">external or new</tspan> users.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">No email? Check <tspan class="h mango">membership, spelling and filters</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

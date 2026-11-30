@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Pinning and removing a workspace</title>
+  <desc id="d">Two workspace actions that are not part of the Advanced settings. Pin: open the workspace flyout and select Pin to top to keep a frequently used workspace at the top of your list. Remove: open the workspace settings (gear) and select Remove this workspace at the bottom of the Settings pane; only an Admin can do this, and it permanently removes the workspace and its content.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .num { font-size: 13px; font-weight: 700; }
+      .chip { font-size: 12.5px; font-weight: 700; }
+    </style>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="pin"><path d="M-5 -10 H5 L4 -3 L8 2 H-8 L-4 -3 Z" fill="#F39454"/><path d="M0 2 V11" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/></g>
+  </defs>
+
+  <rect width="1200" height="600" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Pinning and removing a workspace<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two actions that are not part of the Advanced settings</text>
+
+  <!-- ===== Pin ===== -->
+  <rect x="60" y="150" width="530" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="102" cy="188" r="20" fill="#141421"/>
+  <use href="#pin" x="102" y="188"/>
+  <text x="136" y="195" font-size="21" class="h">Pin</text>
+  <text x="84" y="242" class="r">Keep a frequently used workspace</text>
+  <text x="84" y="261" class="r">at the <tspan class="h">top of your list</tspan></text>
+
+  <text x="84" y="304" class="lbl">HOW</text>
+  <circle cx="96" cy="332" r="12" fill="#141421"/><text x="96" y="337" class="num mango" text-anchor="middle">1</text>
+  <text x="118" y="337" class="r">Open the workspace <tspan class="h">flyout</tspan></text>
+  <circle cx="96" cy="370" r="12" fill="#141421"/><text x="96" y="375" class="num mango" text-anchor="middle">2</text>
+  <text x="118" y="375" class="r">Select <tspan class="h">Pin to top</tspan></text>
+
+  <!-- mock list -->
+  <rect x="392" y="176" width="174" height="236" rx="10" fill="#F6F6F6"/>
+  <text x="408" y="202" class="lbl">WORKSPACES</text>
+  <rect x="404" y="214" width="150" height="40" rx="6" fill="#C9DCE7"/>
+  <rect x="404" y="214" width="4" height="40" rx="2" fill="#F39454"/>
+  <text x="418" y="239" font-size="14" class="h">Sales</text>
+  <g transform="translate(538 234) scale(0.8)"><path d="M-5 -10 H5 L4 -3 L8 2 H-8 L-4 -3 Z" fill="#141421"/><path d="M0 2 V11" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/></g>
+  <rect x="404" y="262" width="150" height="40" rx="6" fill="#FFFFFF"/><text x="418" y="287" font-size="14">Finance</text>
+  <rect x="404" y="310" width="150" height="40" rx="6" fill="#FFFFFF"/><text x="418" y="335" font-size="14">Marketing</text>
+  <rect x="404" y="358" width="150" height="40" rx="6" fill="#FFFFFF"/><text x="418" y="383" font-size="14">Operations</text>
+
+  <!-- ===== Remove ===== -->
+  <rect x="610" y="150" width="530" height="290" rx="14" fill="#141421"/>
+  <circle cx="652" cy="188" r="20" fill="#F39454"/>
+  <g fill="none" stroke="#141421" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M643 181 H661 M649 181 V177 H655 V181 M645 181 L647 198 H657 L659 181"/>
+  </g>
+  <text x="686" y="195" font-size="21" class="h white">Remove</text>
+  <rect x="770" y="178" width="86" height="24" rx="12" fill="#F39454"/><text x="813" y="195" class="chip" text-anchor="middle">Admin only</text>
+  <text x="634" y="242" class="r white">Permanently removes the workspace</text>
+  <text x="634" y="261" class="r white">and <tspan class="h mango">all its content</tspan></text>
+
+  <text x="634" y="304" class="lbl" style="fill:#D7D8D8">HOW</text>
+  <circle cx="646" cy="332" r="12" fill="#F6F6F6"/><text x="646" y="337" class="num" text-anchor="middle">1</text>
+  <text x="668" y="337" class="r white">Open workspace <tspan class="h">settings</tspan> (gear)</text>
+  <circle cx="646" cy="370" r="12" fill="#F6F6F6"/><text x="646" y="375" class="num" text-anchor="middle">2</text>
+  <text x="668" y="375" class="r white">Select <tspan class="h">Remove this workspace</tspan></text>
+  <text x="668" y="394" font-size="13" class="iron">at the bottom of the Settings pane</text>
+
+  <!-- mock settings pane -->
+  <rect x="972" y="176" width="144" height="236" rx="10" fill="#2A2A38"/>
+  <text x="986" y="202" class="lbl" style="fill:#D7D8D8">SETTINGS</text>
+  <rect x="986" y="216" width="116" height="10" rx="3" fill="#3F3F4A"/>
+  <rect x="986" y="236" width="92" height="10" rx="3" fill="#3F3F4A"/>
+  <rect x="986" y="256" width="106" height="10" rx="3" fill="#3F3F4A"/>
+  <rect x="986" y="276" width="80" height="10" rx="3" fill="#3F3F4A"/>
+  <rect x="986" y="296" width="100" height="10" rx="3" fill="#3F3F4A"/>
+  <rect x="978" y="366" width="132" height="34" rx="6" fill="none" stroke="#F39454" stroke-width="1.8"/>
+  <text x="1044" y="387" font-size="11.5" class="h mango" text-anchor="middle">Remove this workspace</text>
+
+  <!-- ===== Band ===== -->
+  <rect x="60" y="464" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="484"/>
+  <text x="120" y="500" font-size="17" class="h white">Not in Advanced settings</text>
+  <text x="92" y="531" font-size="14" class="iron"><tspan class="h mango">Pin</tspan> from the workspace flyout.</text>
+  <rect x="619" y="512" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="531" font-size="14" class="iron"><tspan class="h mango">Remove</tspan> is permanent: double-check before you confirm.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="578" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

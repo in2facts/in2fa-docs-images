@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Role comparison matrix</title>
+  <desc id="d">What each workspace role can do. View and interact with reports and dashboards: Admin yes, Member yes, Contributor yes, Viewer yes. Read data in workspace dataflows: Admin yes, Member yes, Contributor yes, Viewer yes. Analyze in Excel / export underlying data: Admin yes, Member yes, Contributor yes, Viewer with Build permission. Create reports: Admin yes, Member yes, Contributor yes, Viewer no. Edit existing reports (including others'): Admin yes, Member yes, Contributor yes, Viewer no. Delete content: Admin yes, Member yes, Contributor yes, Viewer no. Create dashboards: Admin yes, Member yes, Contributor yes, Viewer no. Publish / edit semantic models: Admin yes, Member yes, Contributor yes, Viewer no. Add users at lower permission levels: Admin yes, Member yes, Contributor no, Viewer no. Remove users / change roles: Admin yes, Member no, Contributor no, Viewer no. Change workspace settings: Admin yes, Member no, Contributor no, Viewer no. Delete the workspace: Admin yes, Member no, Contributor no, Viewer no.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14px; }
+      .chip { font-size: 13px; font-weight: 700; }
+    </style>
+    <g id="yes"><circle r="8.5" fill="#F39454"/><path d="M-3.8 0 l2.8 2.8 l4.8 -5.6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><rect x="-6" y="-1.5" width="12" height="3" rx="1.5" fill="#D7D8D8"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Role comparison matrix<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Each role adds a layer: consume, build content, manage access, govern the workspace</text>
+
+  <rect x="60" y="136" width="1080" height="442" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="1010" y="144" width="120" height="426" rx="10" fill="#F6F6F6"/>
+  <rect x="870" y="144" width="120" height="426" rx="10" fill="#F6F6F6"/>
+  <rect x="730" y="144" width="120" height="426" rx="10" fill="#F6F6F6"/>
+  <rect x="590" y="144" width="120" height="426" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="171" class="lbl">CAPABILITY</text>
+  <rect x="612.0" y="152" width="76" height="28" rx="14" fill="#141421"/><text x="650" y="171" class="chip white" text-anchor="middle">Admin</text>
+  <rect x="747.0" y="152" width="86" height="28" rx="14" fill="#141421"/><text x="790" y="171" class="chip white" text-anchor="middle">Member</text>
+  <rect x="876.0" y="152" width="108" height="28" rx="14" fill="#141421"/><text x="930" y="171" class="chip white" text-anchor="middle">Contributor</text>
+  <rect x="1032.0" y="152" width="76" height="28" rx="14" fill="#141421"/><text x="1070" y="171" class="chip white" text-anchor="middle">Viewer</text>
+  <text x="84" y="206" class="lbl" style="fill:#F39454">CONSUME</text>
+  <rect x="76" y="208" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="227" class="row">View and interact with reports and dashboards</text><use href="#yes" x="650" y="222"/><use href="#yes" x="790" y="222"/><use href="#yes" x="930" y="222"/><use href="#yes" x="1070" y="222"/>
+  <rect x="76" y="230" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="249" class="row">Read data in workspace dataflows</text><use href="#yes" x="650" y="244"/><use href="#yes" x="790" y="244"/><use href="#yes" x="930" y="244"/><use href="#yes" x="1070" y="244"/>
+  <rect x="76" y="252" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="271" class="row">Analyze in Excel / export underlying data</text><use href="#yes" x="650" y="266"/><use href="#yes" x="790" y="266"/><use href="#yes" x="930" y="266"/><rect x="1024" y="256" width="92" height="20" rx="10" fill="#FFFFFF" stroke="#F39454" stroke-width="1.5"/><text x="1070" y="270.5" font-size="11.5" class="h" text-anchor="middle">With Build</text>
+  <text x="84" y="296" class="lbl" style="fill:#F39454">CREATE AND EDIT CONTENT</text>
+  <rect x="76" y="298" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="317" class="row">Create reports</text><use href="#yes" x="650" y="312"/><use href="#yes" x="790" y="312"/><use href="#yes" x="930" y="312"/><use href="#no" x="1070" y="312"/>
+  <rect x="76" y="320" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="339" class="row">Edit existing reports (including others')</text><use href="#yes" x="650" y="334"/><use href="#yes" x="790" y="334"/><use href="#yes" x="930" y="334"/><use href="#no" x="1070" y="334"/>
+  <rect x="76" y="342" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="361" class="row">Delete content</text><use href="#yes" x="650" y="356"/><use href="#yes" x="790" y="356"/><use href="#yes" x="930" y="356"/><use href="#no" x="1070" y="356"/>
+  <rect x="76" y="364" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="383" class="row">Create dashboards</text><use href="#yes" x="650" y="378"/><use href="#yes" x="790" y="378"/><use href="#yes" x="930" y="378"/><use href="#no" x="1070" y="378"/>
+  <rect x="76" y="386" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="405" class="row">Publish / edit semantic models</text><use href="#yes" x="650" y="400"/><use href="#yes" x="790" y="400"/><use href="#yes" x="930" y="400"/><use href="#no" x="1070" y="400"/>
+  <text x="84" y="430" class="lbl" style="fill:#F39454">MANAGE ACCESS</text>
+  <rect x="76" y="432" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="451" class="row">Add users at lower permission levels</text><use href="#yes" x="650" y="446"/><use href="#yes" x="790" y="446"/><use href="#no" x="930" y="446"/><use href="#no" x="1070" y="446"/>
+  <rect x="76" y="454" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="473" class="row">Remove users / change roles</text><use href="#yes" x="650" y="468"/><use href="#no" x="790" y="468"/><use href="#no" x="930" y="468"/><use href="#no" x="1070" y="468"/>
+  <text x="84" y="498" class="lbl" style="fill:#F39454">MANAGE THE WORKSPACE</text>
+  <rect x="76" y="500" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="519" class="row">Change workspace settings</text><use href="#yes" x="650" y="514"/><use href="#no" x="790" y="514"/><use href="#no" x="930" y="514"/><use href="#no" x="1070" y="514"/>
+  <rect x="76" y="522" width="506" height="1" fill="#EDEDED"/>
+  <text x="84" y="541" class="row">Delete the workspace</text><use href="#yes" x="650" y="536"/><use href="#no" x="790" y="536"/><use href="#no" x="930" y="536"/><use href="#no" x="1070" y="536"/>
+  <!-- Band -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Where the roles differ</text>
+  <text x="92" y="661" font-size="14" class="iron">Contributors build like Members, but <tspan class="h mango">cannot add users</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Only Admins <tspan class="h mango">remove users, change roles and settings</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Three mechanisms, different settings</title>
+  <desc id="d">Three mechanisms for sharing semantic models externally, each gated by different tenant settings. In-place semantic model sharing with guest users (preview): Guest users can work with shared semantic models in their own tenants, Allow specific users to turn on external data sharing, the per-model External sharing toggle, plus prerequisite settings. Fabric external data sharing (OneLake): External data sharing and Users can accept external data shares, both still labelled preview. Legacy B2B guest-in-your-tenant sharing: the Microsoft Entra B2B gates in Export and sharing settings, such as Guest users can access Microsoft Fabric, Users can invite guest users to collaborate through item sharing and permissions, and Guest users can browse and access Fabric content. Allow specific users to turn on external data sharing is unrelated to the Fabric External data sharing setting.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Three mechanisms, different settings<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Each way of sharing a semantic model externally is gated by its own tenant settings</text>
+
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="84" y="168" width="73" height="24" rx="12.0" fill="#F39454"/><text x="120.5" y="184.32" font-size="12" class="h " text-anchor="middle">Preview</text>
+  <text x="84" y="222" class="r" font-size="17"><tspan class="h">In-place semantic model sharing</tspan></text>
+  <text x="84" y="256" class="lbl">GATED BY</text>
+  <use href="#ok" x="94" y="286"/><text x="112" y="291" class="r">Guest users can work with shared</text><text x="112" y="310" class="r">semantic models in their own tenants</text>
+  <use href="#ok" x="94" y="335"/><text x="112" y="340" class="r">Allow specific users to turn on</text><text x="112" y="359" class="r">external data sharing</text>
+  <use href="#ok" x="94" y="384"/><text x="112" y="389" class="r">The per-model <tspan class="h">External sharing</tspan></text><text x="112" y="408" class="r">toggle</text>
+  <use href="#ok" x="94" y="433"/><text x="112" y="438" class="r">Plus the prerequisite settings</text><text x="112" y="457" class="r">(cross-workspace use, guest access,</text><text x="112" y="476" class="r">XMLA, live connections)</text>
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#C9DCE7"/>
+  <rect x="454" y="168" width="73" height="24" rx="12.0" fill="#FFFFFF"/><text x="490.5" y="184.32" font-size="12" class="h " text-anchor="middle">OneLake</text>
+  <text x="454" y="222" class="r" font-size="17"><tspan class="h">Fabric external data sharing</tspan></text>
+  <text x="454" y="256" class="lbl">GATED BY</text>
+  <use href="#ok" x="464" y="286"/><text x="482" y="291" class="r">External data sharing</text>
+  <use href="#ok" x="464" y="316"/><text x="482" y="321" class="r">Users can accept external data shares</text>
+  <use href="#info-w" x="464" y="346"/><text x="482" y="351" class="r">Both still labelled <tspan class="h">preview</tspan> in</text><text x="482" y="370" class="r">the admin portal</text>
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="824" y="168" width="160" height="24" rx="12.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="904.0" y="184.32" font-size="12" class="h " text-anchor="middle">Guest in your tenant</text>
+  <text x="824" y="222" class="r" font-size="17"><tspan class="h">Legacy B2B guest sharing</tspan></text>
+  <text x="824" y="256" class="lbl">GATED BY</text>
+  <use href="#ok" x="834" y="286"/><text x="852" y="291" class="r">Guest users can access</text><text x="852" y="310" class="r">Microsoft Fabric</text>
+  <use href="#ok" x="834" y="335"/><text x="852" y="340" class="r">Users can invite guest users to</text><text x="852" y="359" class="r">collaborate through item sharing</text><text x="852" y="378" class="r">and permissions</text>
+  <use href="#ok" x="834" y="403"/><text x="852" y="408" class="r">Guest users can browse and</text><text x="852" y="427" class="r">access Fabric content</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Don't mix them up</text>
+  <text x="92" y="661" font-size="14" class="iron">Similar setting names, <tspan class="h mango">unrelated</tspan> mechanisms.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">In-place sharing is not Fabric <tspan class="h mango">External data sharing</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

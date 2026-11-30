@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Role assignment best practices</title>
+  <desc id="d">Role assignment best practices. Graduated access: start consumers as Viewers, move content creators to Contributor (full content rights, no access management), promote to Member when someone also needs to onboard other users, reserve Admin for those managing the workspace and its settings, and adjust as responsibilities change. Plan your role structure: define who creates versus consumes content, identify governance needs, plan for changes and transitions, and document your role strategy. Review regularly: review who has which roles, remove access when people leave or change roles, audit Admin assignments especially, and document assignments and reasons. Communicate clearly: explain why someone gets a role, set expectations, explain what their role cannot do, and make role changes easy to request.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Role assignment best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Plan the structure, grant access in steps, review it, and explain it</text>
+
+  <rect x="60" y="150" width="1080" height="186" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">Graduated access</text>
+  <text x="1116" y="186" class="s" text-anchor="end" font-size="13.5">Adjust as responsibilities change</text>
+  <rect x="84" y="238" width="246" height="24" rx="6" fill="#F39454"/><text x="98" y="255" font-size="14" font-weight="700" style="fill:#141421">Viewer</text>
+  <text x="84" y="288" class="s" font-size="13.5">Start consumers here</text>
+  
+  <rect x="346" y="222" width="246" height="40" rx="6" fill="#C9DCE7"/><text x="360" y="239" font-size="14" font-weight="700" style="fill:#141421">Contributor</text>
+  <text x="346" y="288" class="s" font-size="13.5">Content creators: full content</text>
+  <text x="346" y="307" class="s" font-size="13.5">rights, no access management</text>
+  
+  <rect x="608" y="206" width="246" height="56" rx="6" fill="#3F3F4A"/><text x="622" y="223" font-size="14" font-weight="700" style="fill:#F6F6F6">Member</text>
+  <text x="608" y="288" class="s" font-size="13.5">Also needs to onboard</text>
+  <text x="608" y="307" class="s" font-size="13.5">other users</text>
+  
+  <rect x="870" y="190" width="246" height="72" rx="6" fill="#141421"/><text x="884" y="207" font-size="14" font-weight="700" style="fill:#F6F6F6">Admin</text>
+  <text x="870" y="288" class="s" font-size="13.5">Manages the workspace</text>
+  <text x="870" y="307" class="s" font-size="13.5">and its settings</text>
+  <rect x="60" y="356" width="340" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="376"/><text x="110" y="392" class="ct ">Plan your role structure</text>
+  <use href="#ok" x="94" y="426"/><text x="112" y="431" class="r">Define who <tspan class="h">creates</tspan> vs. <tspan class="h">consumes</tspan></text>
+  <use href="#ok" x="94" y="457"/><text x="112" y="462" class="r">Identify governance needs</text>
+  <use href="#ok" x="94" y="488"/><text x="112" y="493" class="r">Plan for changes and transitions</text>
+  <use href="#ok" x="94" y="519"/><text x="112" y="524" class="r">Document your role strategy</text>
+  <rect x="430" y="356" width="340" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="454" y="376"/><text x="480" y="392" class="ct ">Review regularly</text>
+  <use href="#ok" x="464" y="426"/><text x="482" y="431" class="r">Review who has which roles</text>
+  <use href="#ok" x="464" y="457"/><text x="482" y="462" class="r">Remove access when people leave</text><text x="482" y="480" class="r">or change roles</text>
+  <use href="#ok" x="464" y="506"/><text x="482" y="511" class="r">Audit <tspan class="h">Admin</tspan> assignments especially</text>
+  <use href="#ok" x="464" y="537"/><text x="482" y="542" class="r">Document assignments and reasons</text>
+  <rect x="800" y="356" width="340" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="376"/><text x="850" y="392" class="ct ">Communicate clearly</text>
+  <use href="#ok" x="834" y="426"/><text x="852" y="431" class="r">Explain why someone gets a role</text>
+  <use href="#ok" x="834" y="457"/><text x="852" y="462" class="r">Set expectations on what they can do</text>
+  <use href="#ok" x="834" y="488"/><text x="852" y="493" class="r">Explain what their role can't do</text>
+  <use href="#ok" x="834" y="519"/><text x="852" y="524" class="r">Make role changes easy to request</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Grant access in steps, and revisit it</text>
+  <text x="92" y="661" font-size="14" class="iron">Start at <tspan class="h mango">Viewer</tspan> and move up as responsibilities grow.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Audit <tspan class="h mango">Admin</tspan> assignments especially.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

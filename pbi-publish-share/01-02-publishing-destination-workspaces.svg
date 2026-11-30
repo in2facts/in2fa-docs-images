@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d">
+  <title id="t">Publishing destination: workspaces</title>
+  <desc id="d">Power BI Desktop always publishes into a workspace in the Power BI service. The workspace holds reports, semantic models and dashboards together and is shared by a team. It provides structured permission management, shared responsibility for content, one place to organize content, and audit trails and governance. Apps are the recommended way to distribute workspace content to a broad audience; see Session 2.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .ic { fill: none; stroke: #141421; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <g id="person"><circle cx="0" cy="-6" r="6" fill="#141421"/><path d="M-11 12 a11 10 0 0 1 22 0 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cx="0" cy="-6" r="6" fill="#F39454"/><path d="M-11 12 a11 10 0 0 1 22 0 Z" fill="#F39454"/></g>
+    <g id="bars">
+      <rect x="0" y="14" width="8" height="14" fill="#141421"/>
+      <rect x="11" y="6" width="8" height="22" fill="#141421"/>
+      <rect x="22" y="0" width="8" height="28" fill="#F39454"/>
+      <rect x="33" y="10" width="8" height="18" fill="#141421"/>
+    </g>
+    <g id="model">
+      <rect x="0" y="0" width="42" height="30" rx="3" fill="none" stroke="#141421" stroke-width="2.2"/>
+      <rect x="0" y="0" width="42" height="10" rx="3" fill="#F39454"/>
+      <path d="M0 20 H42 M14 10 V30" stroke="#141421" stroke-width="1.8"/>
+    </g>
+    <g id="dash">
+      <rect x="0" y="0" width="18" height="13" rx="2" fill="#141421"/>
+      <rect x="22" y="0" width="20" height="13" rx="2" fill="#F39454"/>
+      <rect x="0" y="17" width="42" height="13" rx="2" fill="#141421"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Publishing destination: workspaces<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Every publish lands in a workspace in the Power BI service</text>
+
+  <!-- ===== Desktop ===== -->
+  <rect x="60" y="222" width="170" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M128 242 H150 L162 254 V290 H128 Z" fill="#F6F6F6" stroke="#141421" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M150 242 V254 H162" fill="none" stroke="#141421" stroke-width="2.2"/>
+  <rect x="122" y="268" width="36" height="14" fill="#F39454"/>
+  <text x="140" y="279" font-size="10" class="h" text-anchor="middle">.pbix</text>
+  <text x="145" y="320" font-size="14.5" class="h" text-anchor="middle">Power BI Desktop</text>
+
+  <!-- publish arrow -->
+  <text x="268" y="274" font-size="13" class="h" text-anchor="middle">Publish</text>
+  <rect x="236" y="282" width="56" height="8" fill="#F39454"/>
+  <path d="M290 274 L306 286 L290 298 Z" fill="#F39454"/>
+
+  <!-- ===== Workspace ===== -->
+  <rect x="312" y="150" width="540" height="270" rx="18" fill="#C9DCE7"/>
+  <text x="336" y="182" font-size="19" class="h">Workspace</text>
+  <text x="336" y="202" font-size="13" class="muted">Power BI service</text>
+
+  <rect x="336" y="218" width="152" height="104" rx="10" fill="#FFFFFF"/>
+  <use href="#bars" x="391" y="236"/>
+  <text x="412" y="300" font-size="15" class="h" text-anchor="middle">Reports</text>
+
+  <rect x="506" y="218" width="152" height="104" rx="10" fill="#FFFFFF"/>
+  <use href="#model" x="561" y="236"/>
+  <text x="582" y="300" font-size="15" class="h" text-anchor="middle">Semantic models</text>
+
+  <rect x="676" y="218" width="152" height="104" rx="10" fill="#FFFFFF"/>
+  <use href="#dash" x="731" y="236"/>
+  <text x="752" y="300" font-size="15" class="h" text-anchor="middle">Dashboards</text>
+
+  <!-- team -->
+  <use href="#person-m" x="356" y="373"/>
+  <use href="#person" x="384" y="373"/>
+  <use href="#person" x="412" y="373"/>
+  <use href="#person" x="440" y="373"/>
+  <text x="466" y="373" font-size="14.5" class="h">Shared by a team</text>
+  <text x="466" y="392" font-size="12.5" class="muted">Each member gets a role with its own permissions</text>
+
+  <!-- arrow to app -->
+  <rect x="852" y="282" width="34" height="8" fill="#141421"/>
+  <path d="M884 274 L900 286 L884 298 Z" fill="#141421"/>
+
+  <!-- ===== App ===== -->
+  <text x="906" y="190" class="lbl">DISTRIBUTE</text>
+  <rect x="906" y="202" width="234" height="168" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="928" y="222" width="13" height="13" rx="3" fill="#141421"/>
+  <rect x="944" y="222" width="13" height="13" rx="3" fill="#F39454"/>
+  <rect x="928" y="238" width="13" height="13" rx="3" fill="#141421"/>
+  <rect x="944" y="238" width="13" height="13" rx="3" fill="#141421"/>
+  <text x="972" y="242" font-size="17" class="h">App</text>
+  <text x="928" y="280" font-size="13" class="muted">Recommended way to reach</text>
+  <text x="928" y="298" font-size="13" class="muted">a broad audience</text>
+  <use href="#person" x="942" y="337"/>
+  <use href="#person" x="968" y="337"/>
+  <use href="#person" x="994" y="337"/>
+  <use href="#person" x="1020" y="337"/>
+  <use href="#person" x="1046" y="337"/>
+  <text x="1068" y="345" font-size="16" class="h mango">…</text>
+
+  <!-- ===== Benefits ===== -->
+  <text x="60" y="460" class="lbl">WHAT A WORKSPACE GIVES YOU</text>
+
+  <rect x="60" y="474" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="82" y="494" width="40" height="40" rx="10" fill="#C9DCE7"/>
+  <rect x="93" y="512" width="18" height="14" rx="2" fill="#141421"/>
+  <path class="ic" d="M96.5 512 V507 a5.5 5.5 0 0 1 11 0 V512"/>
+  <circle cx="102" cy="519" r="2" fill="#F39454"/>
+  <text x="82" y="560" font-size="16" class="h">Permissions</text>
+  <text x="82" y="580" font-size="13" class="muted">Structured, role-based access</text>
+
+  <rect x="335" y="474" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="357" y="494" width="40" height="40" rx="10" fill="#C9DCE7"/>
+  <use href="#person-m" x="371" y="514" transform="translate(110.1 152.2) scale(0.7)"/>
+  <use href="#person" x="383" y="514" transform="translate(114.9 152.2) scale(0.7)"/>
+  <text x="357" y="560" font-size="16" class="h">Shared responsibility</text>
+  <text x="357" y="580" font-size="13" class="muted">The team owns the content</text>
+
+  <rect x="610" y="474" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="632" y="494" width="40" height="40" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M641 504 H649 L652 508 H663 V525 H641 Z"/>
+  <path d="M645 515 H659" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="632" y="560" font-size="16" class="h">Organization</text>
+  <text x="632" y="580" font-size="13" class="muted">Related content in one place</text>
+
+  <rect x="885" y="474" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="907" y="494" width="40" height="40" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M927 502 L939 507 V517 C939 525 934 529 927 532 C920 529 915 525 915 517 V507 Z"/>
+  <path d="M922 517 l3.5 3.5 l6.5 -7" fill="none" stroke="#F39454" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="907" y="560" font-size="16" class="h">Governance</text>
+  <text x="907" y="580" font-size="13" class="muted">Audit trails and governance</text>
+
+  <!-- note -->
+  <text x="60" y="636" font-size="14" class="muted">Workspaces, roles and apps are covered in detail in <tspan class="h" fill="#141421">Session 2</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="688" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

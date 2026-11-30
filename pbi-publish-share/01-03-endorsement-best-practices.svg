@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Endorsement best practices</title>
+  <desc id="d">Before endorsing content: validate quality (accurate, well designed and performs well), check currency (data is up to date and refreshes on schedule), review permissions (appropriate access controls are in place) and document purpose (clear descriptions on the report or semantic model). Governance approach: define what certified means in your organization, designate who can grant certification, track endorsed content in a catalog, review certified content regularly to make sure it is still current, and communicate the endorsement program to users. Rule of thumb: certify the single source of truth and promote other content worth finding.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .it { font-size: 15.5px; font-weight: 700; }
+      .ds { font-size: 13.5px; fill: #70706F; }
+      .ds2 { font-size: 13.5px; fill: #3F3F4A; }
+      .num { font-size: 13px; font-weight: 700; fill: #F39454; }
+    </style>
+    <g id="box"><rect x="-11" y="-11" width="22" height="22" rx="4" fill="#141421"/><path d="M-5 0 l3.5 3.5 l6.5 -7.5" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Endorsement best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">A badge is a promise: check the content first, then govern the program</text>
+
+  <!-- ===== Before endorsing ===== -->
+  <rect x="60" y="150" width="530" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/>
+  <text x="110" y="188" font-size="19" class="h">Before endorsing content</text>
+  <text x="84" y="226" class="lbl">CHECK EACH ITEM</text>
+
+  <use href="#box" x="99" y="262"/>
+  <text x="124" y="260" class="it">Validate quality</text>
+  <text x="124" y="280" class="ds">Accurate, well designed and performs well</text>
+  <rect x="84" y="302" width="482" height="1" fill="#D7D8D8"/>
+
+  <use href="#box" x="99" y="340"/>
+  <text x="124" y="338" class="it">Check currency</text>
+  <text x="124" y="358" class="ds">Data is up to date and refreshes on schedule</text>
+  <rect x="84" y="380" width="482" height="1" fill="#D7D8D8"/>
+
+  <use href="#box" x="99" y="418"/>
+  <text x="124" y="416" class="it">Review permissions</text>
+  <text x="124" y="436" class="ds">Appropriate access controls are in place</text>
+  <rect x="84" y="458" width="482" height="1" fill="#D7D8D8"/>
+
+  <use href="#box" x="99" y="496"/>
+  <text x="124" y="494" class="it">Document purpose</text>
+  <text x="124" y="514" class="ds">Clear descriptions on the report or semantic model</text>
+
+  <!-- arrow between cards -->
+  <rect x="592" y="354" width="14" height="8" fill="#F39454"/>
+  <path d="M604 346 L616 358 L604 370 Z" fill="#F39454"/>
+
+  <!-- ===== Governance approach ===== -->
+  <rect x="618" y="150" width="522" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="642" y="172"/>
+  <text x="668" y="188" font-size="19" class="h">Governance approach</text>
+  <text x="642" y="226" class="lbl">RUN THE PROGRAM</text>
+
+  <circle cx="657" cy="258" r="13" fill="#141421"/><text x="657" y="263" class="num" text-anchor="middle">1</text>
+  <text x="682" y="256" class="it">Define criteria</text>
+  <text x="682" y="275" class="ds2">Document what “certified” means in your organization</text>
+
+  <circle cx="657" cy="320" r="13" fill="#141421"/><text x="657" y="325" class="num" text-anchor="middle">2</text>
+  <text x="682" y="318" class="it">Designate approvers</text>
+  <text x="682" y="337" class="ds2">Identify who can grant certification</text>
+
+  <circle cx="657" cy="382" r="13" fill="#141421"/><text x="657" y="387" class="num" text-anchor="middle">3</text>
+  <text x="682" y="380" class="it">Track endorsed content</text>
+  <text x="682" y="399" class="ds2">Maintain a catalog of endorsed items</text>
+
+  <circle cx="657" cy="444" r="13" fill="#141421"/><text x="657" y="449" class="num" text-anchor="middle">4</text>
+  <text x="682" y="442" class="it">Review regularly</text>
+  <text x="682" y="461" class="ds2">Check that certified content is still current</text>
+
+  <circle cx="657" cy="506" r="13" fill="#141421"/><text x="657" y="511" class="num" text-anchor="middle">5</text>
+  <text x="682" y="504" class="it">Communicate</text>
+  <text x="682" y="523" class="ds2">Help users understand the endorsement program</text>
+
+  <!-- ===== Rule of thumb ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Rule of thumb</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Certify</tspan> the single source of truth.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Promote</tspan> other content worth finding.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

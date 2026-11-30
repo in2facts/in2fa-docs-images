@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">External guest users get a standard role</title>
+  <desc id="d">Guest is an identity type, not a workspace role. An external person from outside your organization is invited into your Microsoft Entra tenant as a B2B guest, then added to the workspace with one of the four standard roles: Admin, Member, Contributor or Viewer; there is no Guest role. Typical assignments: an external partner who only reads reports is a Viewer; an external consultant who builds content is a Contributor; one who also needs to manage access is a Member. External access is subject to your organization's Entra B2B and Power BI tenant settings. Guest describes who they are; the role decides what they can do.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .ct { font-size: 18px; font-weight: 700; }
+      .chip { font-size: 13px; font-weight: 700; }
+    </style>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arrow"><rect x="0" y="-4" width="24" height="8" fill="#F39454"/><path d="M22 -12 L38 0 L22 12 Z" fill="#F39454"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">External guest users get a standard role<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Guest is an identity type, not a workspace role</text>
+
+  <!-- ===== 1 External person ===== -->
+  <rect x="60" y="150" width="330" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="182" class="lbl">1 · WHO THEY ARE</text>
+  <circle cx="104" cy="214" r="10" fill="#70706F"/>
+  <path d="M86 250 C86 232 122 232 122 250 Z" fill="#70706F"/>
+  <rect x="112" y="200" width="34" height="18" rx="9" fill="#F39454"/><text x="129" y="213" font-size="10.5" class="h" text-anchor="middle">EXT</text>
+  <text x="84" y="290" class="ct">External person</text>
+  <text x="84" y="314" class="r">From outside your organization,</text>
+  <text x="84" y="333" class="r">for example a partner or consultant</text>
+
+  <use href="#arrow" x="394" y="255"/>
+
+  <!-- ===== 2 Entra tenant ===== -->
+  <rect x="435" y="150" width="330" height="210" rx="14" fill="#C9DCE7"/>
+  <text x="459" y="182" class="lbl">2 · INVITED INTO YOUR TENANT</text>
+  <path d="M478 198 L500 206 V224 C500 238 490 246 478 250 C466 246 456 238 456 224 V206 Z" fill="#141421"/>
+  <path d="M469 224 l6 6 l11 -12" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="459" y="290" class="ct">Microsoft Entra B2B guest</text>
+  <text x="459" y="314" class="r">Their account is invited into your</text>
+  <text x="459" y="333" class="r">Entra tenant as a <tspan class="h">guest identity</tspan></text>
+
+  <use href="#arrow" x="769" y="255"/>
+
+  <!-- ===== 3 Workspace ===== -->
+  <rect x="810" y="150" width="330" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="834" y="182" class="lbl">3 · WHAT THEY CAN DO</text>
+  <path d="M834 200 H850 L856 206 H882 V236 H834 Z" fill="#141421"/>
+  <rect x="834" y="213" width="48" height="2.5" fill="#F39454"/>
+  <text x="834" y="270" class="ct">One of the four roles</text>
+  <rect x="834" y="284" width="66" height="26" rx="13" fill="#141421"/><text x="867" y="302" class="chip white" text-anchor="middle">Admin</text>
+  <rect x="906" y="284" width="76" height="26" rx="13" fill="#141421"/><text x="944" y="302" class="chip white" text-anchor="middle">Member</text>
+  <rect x="988" y="284" width="100" height="26" rx="13" fill="#141421"/><text x="1038" y="302" class="chip white" text-anchor="middle">Contributor</text>
+  <rect x="834" y="318" width="70" height="26" rx="13" fill="#141421"/><text x="869" y="336" class="chip white" text-anchor="middle">Viewer</text>
+  <rect x="912" y="318" width="64" height="26" rx="13" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="944" y="336" class="chip muted" text-anchor="middle">Guest</text>
+  <path d="M916 331 H972" stroke="#F39454" stroke-width="2"/>
+  <text x="986" y="336" font-size="13" class="muted">is not a role</text>
+
+  <!-- ===== Typical assignments ===== -->
+  <rect x="60" y="380" width="700" height="186" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="400"/>
+  <text x="110" y="416" font-size="17" class="h">Typical assignments</text>
+
+  <text x="84" y="460" class="r">External partner who only reads reports</text>
+  <path d="M500 455 H600" stroke="#D7D8D8" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="616" y="442" width="120" height="26" rx="13" fill="#141421"/><text x="676" y="460" class="chip white" text-anchor="middle">Viewer</text>
+
+  <text x="84" y="498" class="r">External consultant who builds content</text>
+  <path d="M500 493 H600" stroke="#D7D8D8" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="616" y="480" width="120" height="26" rx="13" fill="#141421"/><text x="676" y="498" class="chip white" text-anchor="middle">Contributor</text>
+
+  <text x="84" y="536" class="r">…who also needs to manage access</text>
+  <path d="M500 531 H600" stroke="#D7D8D8" stroke-width="2" stroke-dasharray="3 4"/>
+  <rect x="616" y="518" width="120" height="26" rx="13" fill="#141421"/><text x="676" y="536" class="chip white" text-anchor="middle">Member</text>
+
+  <!-- ===== Tenant settings note ===== -->
+  <rect x="780" y="380" width="360" height="186" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="813" y="414"/>
+  <text x="834" y="419" font-size="17" class="h">Settings still apply</text>
+  <text x="804" y="458" class="r">External access depends on your</text>
+  <text x="804" y="477" class="r">organization's <tspan class="h">Entra B2B</tspan> and</text>
+  <text x="804" y="496" class="r"><tspan class="h">Power BI tenant settings</tspan>, which</text>
+  <text x="804" y="515" class="r">control whether external sharing</text>
+  <text x="804" y="534" class="r">is allowed at all.</text>
+
+  <!-- ===== Band ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Identity and role are separate</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Guest</tspan> describes who they are: an external identity.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The <tspan class="h mango">role</tspan> you assign decides what they can do.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

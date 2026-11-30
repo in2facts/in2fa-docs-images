@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="t d">
+  <title id="t">What happens when you publish</title>
+  <desc id="d">A .pbix file in Power BI Desktop is published to a workspace in the Power BI service, where it becomes a report and a semantic model. Others open the report through the web and mobile apps; the semantic model keeps a connection to the data source for scheduled refresh. Publishing requires a Pro or PPU license and may show a sensitivity label dialog. Republishing replaces the semantic model and shows an impact analysis warning.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .light { fill: #D7D8D8; }
+      .white { fill: #F6F6F6; }
+      .mango { fill: #F39454; }
+    </style>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#141421"/>
+    </marker>
+    <marker id="ahm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#F39454"/>
+    </marker>
+    <!-- brand arrow element -->
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/>
+      <path d="M4 2 H11 V9"/>
+      <path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">What happens when you publish<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">From a .pbix on your desktop to a live report in the Power BI service</text>
+
+  <!-- ============ Power BI Desktop ============ -->
+  <rect x="60" y="170" width="240" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="206" font-size="17" class="h">Power BI Desktop</text>
+  <!-- file icon -->
+  <path d="M144 236 H196 L216 256 V340 H144 Z" fill="#F6F6F6" stroke="#141421" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M196 236 V256 H216" fill="none" stroke="#141421" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="134" y="300" width="64" height="24" fill="#F39454"/>
+  <text x="166" y="317" font-size="14" class="h" text-anchor="middle">.pbix</text>
+  <rect x="156" y="270" width="8" height="18" fill="#70706F"/>
+  <rect x="170" y="262" width="8" height="26" fill="#70706F"/>
+  <rect x="184" y="276" width="8" height="12" fill="#70706F"/>
+  <text x="180" y="384" font-size="15" class="h" text-anchor="middle">Sales.pbix</text>
+  <text x="180" y="406" font-size="13" class="muted" text-anchor="middle">Your local report file</text>
+
+  <!-- ============ Publish arrow ============ -->
+  <text x="380" y="270" font-size="19" class="h" text-anchor="middle">Publish</text>
+  <rect x="310" y="285" width="128" height="10" fill="#F39454"/>
+  <path d="M436 274 L460 290 L436 306 Z" fill="#F39454"/>
+  <!-- conditions -->
+  <rect x="312" y="322" width="138" height="30" rx="15" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="381" y="342" font-size="12.5" text-anchor="middle">Pro / PPU license</text>
+  <rect x="312" y="362" width="138" height="30" rx="15" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="381" y="382" font-size="12.5" text-anchor="middle">Sensitivity label</text>
+  <text x="381" y="414" font-size="11.5" class="muted" text-anchor="middle">dialog may appear</text>
+
+  <!-- ============ Workspace ============ -->
+  <rect x="470" y="150" width="390" height="300" rx="18" fill="#C9DCE7"/>
+  <text x="496" y="186" font-size="19" class="h">Workspace</text>
+  <text x="496" y="207" font-size="13" class="muted">Power BI service</text>
+  <!-- cloud icon -->
+  <path d="M790 196 H832 a14 14 0 0 0 0 -28 a20 20 0 0 0 -38 -6 a13 13 0 0 0 -4 34 Z" fill="#F6F6F6" stroke="#141421" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- folder (preview) -->
+  <rect x="488" y="222" width="354" height="212" rx="12" fill="none" stroke="#70706F" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="504" y="243" font-size="12" class="muted">Workspace folder (preview, optional)</text>
+
+  <!-- Report card -->
+  <rect x="504" y="256" width="322" height="74" rx="10" fill="#FFFFFF"/>
+  <rect x="522" y="300" width="8" height="14" fill="#141421"/>
+  <rect x="535" y="288" width="8" height="26" fill="#141421"/>
+  <rect x="548" y="278" width="8" height="36" fill="#F39454"/>
+  <rect x="561" y="294" width="8" height="20" fill="#141421"/>
+  <text x="588" y="288" font-size="16" class="h">Report</text>
+  <text x="588" y="309" font-size="12.5" class="muted">Pages and visuals from your .pbix</text>
+
+  <!-- connector report <-> model -->
+  <rect x="660" y="330" width="4" height="16" fill="#141421"/>
+
+  <!-- Semantic model card -->
+  <rect x="504" y="346" width="322" height="74" rx="10" fill="#FFFFFF"/>
+  <rect x="522" y="364" width="48" height="38" rx="3" fill="none" stroke="#141421" stroke-width="2.5"/>
+  <path d="M522 377 H570 M522 389 H570 M538 364 V402" stroke="#141421" stroke-width="2"/>
+  <rect x="522" y="364" width="48" height="13" rx="3" fill="#F39454"/>
+  <text x="588" y="378" font-size="16" class="h">Semantic model</text>
+  <text x="588" y="399" font-size="12.5" class="muted">Created in the service</text>
+
+  <!-- ============ Right column ============ -->
+  <!-- Web & mobile -->
+  <rect x="920" y="170" width="220" height="116" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="942" y="192" width="44" height="30" rx="3" fill="none" stroke="#141421" stroke-width="2.5"/>
+  <path d="M956 230 H972 M964 222 V230" stroke="#141421" stroke-width="2.5"/>
+  <rect x="996" y="194" width="20" height="34" rx="4" fill="none" stroke="#F39454" stroke-width="2.5"/>
+  <text x="942" y="256" font-size="15" class="h">Web &amp; mobile apps</text>
+  <text x="942" y="275" font-size="12.5" class="muted">Others open the report</text>
+  <path d="M826 293 H876 V228 H914" fill="none" stroke="#141421" stroke-width="2" marker-end="url(#ah)"/>
+
+  <!-- Data source -->
+  <rect x="920" y="326" width="220" height="116" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <ellipse cx="962" cy="352" rx="20" ry="7" fill="none" stroke="#141421" stroke-width="2.5"/>
+  <path d="M942 352 V380 a20 7 0 0 0 40 0 V352" fill="none" stroke="#141421" stroke-width="2.5"/>
+  <path d="M942 366 a20 7 0 0 0 40 0" fill="none" stroke="#141421" stroke-width="2"/>
+  <text x="942" y="412" font-size="15" class="h">Data source</text>
+  <text x="942" y="431" font-size="12.5" class="muted">Stays connected for refresh</text>
+  <path d="M832 383 H914" fill="none" stroke="#F39454" stroke-width="2.5" stroke-dasharray="6 4" marker-start="url(#ahm)" marker-end="url(#ahm)"/>
+  <text x="890" y="374" font-size="11.5" class="muted" text-anchor="middle">scheduled</text>
+  <text x="890" y="401" font-size="11.5" class="muted" text-anchor="middle">refresh</text>
+
+  <!-- ============ Bottom band ============ -->
+  <rect x="60" y="486" width="1080" height="140" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="518"/>
+  <text x="120" y="534" font-size="18" class="h white">Republishing</text>
+  <text x="92" y="566" font-size="14.5" class="light">Replaces the semantic model in the service.</text>
+  <text x="92" y="590" font-size="14.5" class="light">Shows an <tspan class="mango h">impact analysis</tspan> warning when other</text>
+  <text x="92" y="612" font-size="14.5" class="light">items depend on it.</text>
+
+  <rect x="599" y="514" width="1.5" height="88" fill="#70706F"/>
+
+  <use href="#brand-arrow" x="632" y="518"/>
+  <text x="660" y="534" font-size="18" class="h white">Publishing is not sharing</text>
+  <text x="632" y="566" font-size="14.5" class="light">Publishing puts content into a workspace.</text>
+  <text x="632" y="590" font-size="14.5" class="light">Sharing decides <tspan class="mango h">who can see it</tspan>, and you can</text>
+  <text x="632" y="612" font-size="14.5" class="light">change that at any time.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="660" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Organizational scenarios</title>
+  <desc id="d">Four organizational scenarios. 1, a new analyst joins the Sales Analytics team: add them to the Sales Analytics group and they automatically get access to every workspace the group is on. 2, an external consultant needs temporary access: invite them as a Microsoft Entra B2B guest, assign Contributor if they build content or Viewer if they only review, and remove access when the project ends. 3, a VP reviews reports: add them as Viewer, or Contributor if they edit, and consider a separate curated Executive Dashboard workspace. 4, a shared data workspace: the Finance team gets Admin, Member or Contributor; Sales, Marketing and Operations analysts get Viewer with Build permission through groups, enabling self-service analysis without changing the models.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Organizational scenarios<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four common situations and how to grant access for each</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="192" class="r" font-size="17"><tspan class="h">Adding a new team member</tspan></text>
+  <text x="84" y="228" class="s" font-size="13.5">A new analyst joins the Sales Analytics team</text>
+  <rect x="84" y="248" width="92" height="30" rx="15" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="106" cy="259" r="5" fill="#141421"/><path d="M98 272 C98 264 114 264 114 272 Z" fill="#141421"/>
+  <circle cx="130" cy="259" r="5" fill="#141421"/><path d="M122 272 C122 264 138 264 138 272 Z" fill="#141421"/>
+  <circle cx="154" cy="259" r="5" fill="#141421"/><path d="M146 272 C146 264 162 264 162 272 Z" fill="#141421"/>
+  <text x="188" y="268" class="r" font-size="14">Add them to the <tspan class="h">Sales Analytics</tspan> group</text>
+  <use href="#ok" x="94" y="326"/>
+  <text x="112" y="331" class="s" font-size="13.5">Access to every workspace the group is on, automatically</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="186" r="14" fill="#141421"/><text x="648" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="674" y="192" class="r" font-size="17"><tspan class="h">External consultant, temporary</tspan></text>
+  <text x="634" y="228" class="s" font-size="13.5">Someone outside your organization joins a project</text>
+  <use href="#person-g" x="650" y="262"/>
+  <rect x="666" y="248" width="34" height="14" rx="7" fill="#F39454"/><text x="683" y="258" font-size="9" class="h" text-anchor="middle">EXT</text>
+  <text x="710" y="268" class="r" font-size="14">Invited as a <tspan class="h">B2B guest</tspan></text>
+  <rect x="634" y="284" width="95" height="24" rx="12.0" fill="#C9DCE7"/><text x="681.5" y="300.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <text x="733" y="301" class="s" font-size="12">or</text>
+  <rect x="753" y="284" width="62" height="24" rx="12.0" fill="#F39454"/><text x="784.0" y="300.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <use href="#ok" x="644" y="326"/>
+  <text x="662" y="331" class="s" font-size="13.5">Set a reminder and remove access when the project ends</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="402" r="14" fill="#141421"/><text x="98" y="407" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="124" y="408" class="r" font-size="17"><tspan class="h">Executive sponsorship</tspan></text>
+  <text x="84" y="444" class="s" font-size="13.5">A VP reviews reports and gives feedback; Contributor only if they edit</text>
+  <rect x="84" y="464" width="62" height="24" rx="12.0" fill="#F39454"/><text x="115.0" y="480.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <text x="150" y="481" class="s" font-size="12">or</text>
+  <rect x="170" y="464" width="95" height="24" rx="12.0" fill="#C9DCE7"/><text x="217.5" y="480.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <use href="#ok" x="94" y="542"/>
+  <text x="112" y="547" class="s" font-size="13.5">Consider a separate, curated Executive Dashboard workspace</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <circle cx="648" cy="402" r="14" fill="#141421"/><text x="648" y="407" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="674" y="408" class="r" font-size="17"><tspan class="h">Shared data workspace</tspan></text>
+  <text x="634" y="444" class="s" font-size="13.5">Finance owns models used by Sales, Marketing and Ops</text>
+  <text x="634" y="481" class="s" font-size="13.5">Finance team</text>
+  <rect x="800" y="464" width="55" height="24" rx="12.0" fill="#141421"/><text x="827.5" y="480.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Admin</text>
+  <rect x="861" y="464" width="62" height="24" rx="12.0" fill="#3F3F4A"/><text x="892.0" y="480.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Member</text>
+  <rect x="929" y="464" width="95" height="24" rx="12.0" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5"/><text x="976.5" y="480.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <text x="634" y="513" class="s" font-size="13.5">Other teams (groups)</text>
+  <rect x="800" y="496" width="62" height="24" rx="12.0" fill="#F39454"/><text x="831.0" y="512.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <rect x="868" y="496" width="65" height="24" rx="12.0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="900.5" y="512" font-size="11.5" class="h" text-anchor="middle">+ Build</text>
+  <use href="#ok" x="644" y="542"/>
+  <text x="662" y="547" class="s" font-size="13.5">Self-service analysis without changing the models</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Match the access to the situation</text>
+  <text x="92" y="661" font-size="14" class="iron">Groups make <tspan class="h mango">onboarding</tspan> automatic.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Viewers with <tspan class="h mango">Build</tspan> analyze without changing the models.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

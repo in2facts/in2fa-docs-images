@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">RLS lives on the model, not in the share dialog</title>
+  <desc id="d">RLS is not assigned in the share dialog. 1, define RLS roles with DAX filters on the model in Power BI Desktop (Modeling, Manage roles), for example role West with [Region] = "West". 2, map identities (users and groups, including external guests) to those roles on the model's security settings. 3, at query time the service evaluates the recipient's identity against the role mapping and applies the filter automatically, so a guest mapped to West sees only West rows. The share dialog only has three checkboxes and no RLS role picker. Guests with a social identity can appear with a UPN like Live#...#EXT#... that differs from Microsoft Entra ID, so role mapping may need adjusting.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">RLS lives on the model, not in the share dialog<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Roles are defined and mapped on the model, then evaluated by identity at query time</text>
+
+  <rect x="60" y="150" width="340" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="192" class="r" font-size="17"><tspan class="h">Define roles</tspan></text>
+  <text x="84" y="226" class="s" font-size="13">Power BI Desktop › Modeling › Manage roles</text>
+  <use href="#arr" x="400" y="300"/>
+  <rect x="430" y="150" width="340" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="468" cy="186" r="14" fill="#141421"/><text x="468" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="494" y="192" class="r" font-size="17"><tspan class="h">Map identities</tspan></text>
+  <text x="454" y="226" class="s" font-size="13">On the model's security settings</text>
+  <use href="#arr" x="770" y="300"/>
+  <rect x="800" y="150" width="340" height="290" rx="14" fill="#C9DCE7"/>
+  <circle cx="838" cy="186" r="14" fill="#141421"/><text x="838" y="191" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="864" y="192" class="r" font-size="17"><tspan class="h">Evaluate at query time</tspan></text>
+  <text x="824" y="226" class="s" font-size="13">The service applies the filter automatically</text>
+  <rect x="84" y="248" width="292" height="40" rx="8" fill="#F6F6F6"/><text x="100" y="273" font-size="14" class="h">Role: West</text>
+  <rect x="84" y="296" width="292" height="40" rx="8" fill="#141421"/><text x="100" y="321" font-size="13.5" style="fill:#F6F6F6;font-family:Consolas,monospace">[Region] = "West"</text>
+  <text x="84" y="370" class="r">A <tspan class="h">DAX filter</tspan> per role</text>
+  <text x="84" y="392" class="s">restricts which rows it sees</text>
+  <use href="#person" x="470" y="266"/>
+  <text x="490" y="272" class="s" font-size="13">Sales West group</text>
+  <rect x="660" y="258" width="78" height="24" rx="12.0" fill="#141421"/><text x="699.0" y="274.32" font-size="12" class="h white" text-anchor="middle">West</text>
+  <use href="#person-g" x="470" y="312"/>
+  <text x="490" y="318" class="s" font-size="13">ana@partner.com</text>
+  <rect x="490" y="324" width="34" height="14" rx="7" fill="#F39454"/><text x="507" y="334" font-size="9" class="h" text-anchor="middle">EXT</text>
+  <rect x="660" y="304" width="78" height="24" rx="12.0" fill="#141421"/><text x="699.0" y="320.32" font-size="12" class="h white" text-anchor="middle">West</text>
+  <use href="#person" x="470" y="358"/>
+  <text x="490" y="364" class="s" font-size="13">Sales East group</text>
+  <rect x="660" y="350" width="78" height="24" rx="12.0" fill="#141421"/><text x="699.0" y="366.32" font-size="12" class="h white" text-anchor="middle">East</text>
+  <text x="454" y="410" class="s">Users and groups, including guests</text>
+  <use href="#person-g" x="850" y="266"/>
+  <rect x="870" y="252" width="34" height="14" rx="7" fill="#F39454"/><text x="887" y="262" font-size="9" class="h" text-anchor="middle">EXT</text>
+  <text x="870" y="284" class="s">Identity → role <tspan class="h">West</tspan></text>
+  <rect x="824" y="302" width="292" height="96" rx="8" fill="#FFFFFF"/>
+  <rect x="836" y="316" width="268" height="16" rx="3" fill="#F39454" opacity="1"/><text x="844" y="328" font-size="11" class="h">West</text>
+  <rect x="836" y="336" width="268" height="16" rx="3" fill="#EDEDED" opacity="0.8"/><text x="844" y="348" font-size="11" class="h muted">East</text>
+  <rect x="836" y="356" width="268" height="16" rx="3" fill="#F39454" opacity="1"/><text x="844" y="368" font-size="11" class="h">West</text>
+  <rect x="836" y="376" width="268" height="16" rx="3" fill="#EDEDED" opacity="0.8"/><text x="844" y="388" font-size="11" class="h muted">North</text>
+  <text x="824" y="422" class="s">Only the <tspan class="h">West</tspan> rows are returned</text>
+  <rect x="60" y="460" width="520" height="106" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="490" class="lbl">THE SHARE DIALOG</text>
+  <rect x="84" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="108" y="519" class="s">Edit</text>
+  <rect x="204" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="228" y="519" class="s">Reshare</text>
+  <rect x="324" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="348" y="519" class="s">Build</text>
+  <text x="84" y="552" class="s" font-size="13.5">Three checkboxes only: <tspan class="h">no RLS role picker</tspan></text>
+  <rect x="600" y="460" width="540" height="106" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="634" y="494"/>
+  <text x="654" y="499" class="r"><tspan class="h">Social identities</tspan> (such as a Microsoft account)</text>
+  <text x="654" y="520" class="s">can appear with a UPN like Live#…#EXT#… that differs</text>
+  <text x="654" y="539" class="s">from Microsoft Entra ID, so check your role mapping</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Plan RLS first, then share</text>
+  <text x="92" y="661" font-size="14" class="iron">Visibility follows the role the <tspan class="h mango">identity</tspan> is mapped to.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The Share dialog's <tspan class="h mango">checkboxes</tspan> don't set RLS.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

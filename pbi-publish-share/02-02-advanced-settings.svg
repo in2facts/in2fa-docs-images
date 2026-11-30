@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Workspace advanced settings</title>
+  <desc id="d">The advanced settings of a workspace. Contact list: who users contact about the workspace; by default the workspace admins, and you can add users or groups instead or as well. Workspace image: an optional logo or icon, a .png or .jpg file under 45 KB. Workspace OneDrive: optionally link a Microsoft 365 group's SharePoint document library for shared file storage; not required. License or Premium: choose the capacity behind the workspace (Pro, PPU, Fabric or Premium) and the default large semantic model storage format. Azure connections (ADLS Gen2), in preview: connect your own Azure Data Lake Storage Gen2 account for dataflow storage. Allow contributors to update the app: by default only Admins and Members can create or update the workspace app; the setting is under Power BI, General, Secure update. Find the settings under Workspace settings, Advanced.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .ct { font-size: 16.5px; font-weight: 700; }
+      .r { font-size: 14px; }
+      .rm { font-size: 13px; fill: #70706F; }
+      .chip { font-size: 12.5px; font-weight: 700; }
+    </style>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Advanced settings<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The options under Advanced in the workspace settings pane</text>
+
+  <!-- ===== 1 Contact list ===== -->
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#C9DCE7"/>
+  <rect x="84" y="172" width="34" height="26" rx="4" fill="#141421"/>
+  <circle cx="95" cy="182" r="4.5" fill="#F39454"/>
+  <path d="M88 194 C88 187 102 187 102 194 Z" fill="#F39454"/>
+  <path d="M106 181 h8 M106 188 h6" stroke="#F6F6F6" stroke-width="2" stroke-linecap="round"/>
+  <text x="84" y="234" class="ct">Contact list</text>
+  <text x="84" y="260" class="r">Who users contact about the workspace</text>
+  <rect x="84" y="274" width="226" height="28" rx="14" fill="#141421"/><text x="197" y="293" class="chip white" text-anchor="middle">Default: workspace admins</text>
+  <text x="84" y="328" class="rm">Add users or groups, instead or as well</text>
+
+  <!-- ===== 2 Workspace image ===== -->
+  <rect x="430" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="454" y="172" width="34" height="26" rx="4" fill="#141421"/>
+  <path d="M458 194 L467 183 L473 190 L477 186 L484 194 Z" fill="#F6F6F6"/>
+  <circle cx="479" cy="179" r="3" fill="#F39454"/>
+  <text x="454" y="234" class="ct">Workspace image</text>
+  <text x="454" y="260" class="r">Optional logo or icon for the workspace</text>
+  <rect x="454" y="274" width="98" height="28" rx="14" fill="#141421"/><text x="503" y="293" class="chip white" text-anchor="middle">.png or .jpg</text>
+  <rect x="560" y="274" width="98" height="28" rx="14" fill="#F39454"/><text x="609" y="293" class="chip" text-anchor="middle">under 45 KB</text>
+
+  <!-- ===== 3 Workspace OneDrive ===== -->
+  <rect x="800" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M832 198 H860 a8 8 0 0 0 0 -16 a11 11 0 0 0 -21 -3 a8 8 0 0 0 -7 19 Z" fill="#141421"/>
+  <path d="M842 190 h12" stroke="#F39454" stroke-width="2.4" stroke-linecap="round"/>
+  <text x="824" y="234" class="ct">Workspace OneDrive</text>
+  <text x="824" y="260" class="r">Link a Microsoft 365 group's SharePoint</text>
+  <text x="824" y="279" class="r">document library for shared files</text>
+  <rect x="824" y="296" width="168" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="908" y="315" class="chip muted" text-anchor="middle">Optional, not required</text>
+
+  <!-- ===== 4 License / Premium ===== -->
+  <rect x="60" y="366" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="84" y="388" width="10" height="26" fill="#141421"/><rect x="97" y="396" width="10" height="18" fill="#141421"/><rect x="110" y="384" width="10" height="30" fill="#F39454"/>
+  <text x="84" y="450" class="ct">License / Premium</text>
+  <text x="84" y="476" class="r">Choose the capacity behind the workspace</text>
+  <rect x="84" y="490" width="46" height="26" rx="13" fill="#141421"/><text x="107" y="508" class="chip white" text-anchor="middle">Pro</text>
+  <rect x="136" y="490" width="50" height="26" rx="13" fill="#141421"/><text x="161" y="508" class="chip white" text-anchor="middle">PPU</text>
+  <rect x="192" y="490" width="66" height="26" rx="13" fill="#141421"/><text x="225" y="508" class="chip white" text-anchor="middle">Fabric</text>
+  <rect x="264" y="490" width="84" height="26" rx="13" fill="#141421"/><text x="306" y="508" class="chip white" text-anchor="middle">Premium</text>
+  <text x="84" y="544" class="rm">Also: large semantic model storage format</text>
+
+  <!-- ===== 5 Azure connections ===== -->
+  <rect x="430" y="366" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M456 392 V410 C456 418 482 418 482 410 V392" fill="#141421"/>
+  <ellipse cx="469" cy="392" rx="13" ry="5" fill="#3F3F4A"/>
+  <path d="M456 401 C456 407 482 407 482 401" fill="none" stroke="#F39454" stroke-width="2"/>
+  <rect x="686" y="386" width="64" height="22" rx="11" fill="#F39454"/><text x="718" y="401" class="chip" text-anchor="middle">Preview</text>
+  <text x="454" y="450" class="ct">Azure connections (ADLS Gen2)</text>
+  <text x="454" y="476" class="r">Connect your own Azure Data Lake</text>
+  <text x="454" y="495" class="r">Storage Gen2 account</text>
+  <text x="454" y="544" class="rm">Used for dataflow storage</text>
+
+  <!-- ===== 6 Allow contributors to update the app ===== -->
+  <rect x="800" y="366" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="824" y="388" width="12" height="12" rx="2" fill="#141421"/><rect x="839" y="388" width="12" height="12" rx="2" fill="#141421"/>
+  <rect x="824" y="403" width="12" height="12" rx="2" fill="#141421"/><rect x="839" y="403" width="12" height="12" rx="2" fill="#141421"/>
+  <path d="M864 412 V390 M857 397 L864 390 L871 397" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="824" y="450" class="ct">Allow contributors to update the app</text>
+  <text x="824" y="476" class="r">By default, only <tspan class="h">Admins</tspan> and <tspan class="h">Members</tspan></text>
+  <text x="824" y="495" class="r">can create or update the workspace app</text>
+  <text x="824" y="544" class="rm">Power BI › General › Secure update</text>
+
+  <!-- ===== Band ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Where to find them</text>
+  <text x="92" y="661" font-size="14" class="iron">Workspace settings › <tspan class="h mango">Advanced</tspan></text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">App update: <tspan class="h mango">Power BI › General › Secure update</tspan></text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Getting around the Power BI app</title>
+  <desc id="d">The Power BI app in Teams has three tabs. Home: your Power BI Home with recent items, favorites and the workspaces you can access. In Teams: the 20 Power BI tabs you most recently used in Teams channels; it leaves out tabs in chats, group chats and meetings, and exists only in the Teams app, not in the browser. Learn: opens the Learning Center with guided samples and learning content.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Getting around the Power BI app<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three tabs across the top of the app in Teams</text>
+
+  <rect x="60" y="148" width="1080" height="52" rx="12" fill="#141421"/>
+  <text x="129" y="180" font-size="15" class="h white" text-anchor="middle">Home</text>
+  <rect x="202" y="158" width="114" height="32" rx="16" fill="#F39454"/>
+  <text x="259" y="180" font-size="15" class="h" text-anchor="middle">In Teams</text>
+  <text x="389" y="180" font-size="15" class="h white" text-anchor="middle">Learn</text>
+  <text x="1116" y="180" font-size="13" class="iron" text-anchor="end">Power BI app in Teams</text>
+  <rect x="60" y="220" width="340" height="346" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="242"/><text x="110" y="258" class="ct ">Home</text>
+  <text x="84" y="282" class="s" font-size="13.5">Your Power BI Home</text>
+  <rect x="84" y="300" width="292" height="1" fill="#D7D8D8" opacity="1"/>
+  <use href="#ok" x="94" y="332"/><text x="112" y="337" class="r">Recent items</text>
+  <use href="#ok" x="94" y="366"/><text x="112" y="371" class="r">Favorites</text>
+  <use href="#ok" x="94" y="400"/><text x="112" y="405" class="r">Workspaces you can access</text>
+  <use href="#info" x="94" y="434"/><text x="112" y="439" class="r">The same personalized home</text><text x="112" y="458" class="r">as in the Power BI service</text>
+  <rect x="430" y="220" width="340" height="346" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="454" y="242"/><text x="480" y="258" class="ct ">In Teams</text>
+  <text x="454" y="282" class="s" font-size="13.5">Back to your channel tabs</text>
+  <rect x="454" y="300" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#ok" x="464" y="332"/><text x="482" y="337" class="r">The <tspan class="h mango">20</tspan> Power BI tabs you most</text><text x="482" y="356" class="r">recently used in Teams <tspan class="h">channels</tspan></text>
+  <use href="#no" x="464" y="385"/><text x="482" y="390" class="r">Leaves out tabs in chats, group</text><text x="482" y="409" class="r">chats and meetings</text>
+  <use href="#info-w" x="464" y="438"/><text x="482" y="443" class="r">Only in the Teams app, not in</text><text x="482" y="462" class="r">the browser</text>
+  <rect x="800" y="220" width="340" height="346" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="242"/><text x="850" y="258" class="ct ">Learn</text>
+  <text x="824" y="282" class="s" font-size="13.5">The Learning Center</text>
+  <rect x="824" y="300" width="292" height="1" fill="#D7D8D8" opacity="1"/>
+  <use href="#ok" x="834" y="332"/><text x="852" y="337" class="r">Guided samples</text>
+  <use href="#ok" x="834" y="366"/><text x="852" y="371" class="r">Learning content to help you and</text><text x="852" y="390" class="r">your colleagues get started</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">In Teams gets you back to your channel tabs</text>
+  <text x="92" y="661" font-size="14" class="iron">Up to <tspan class="h mango">20</tspan> recent channel tabs in one place.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Learn</tspan> opens the Learning Center to get started.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

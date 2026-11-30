@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Endorsement scenarios</title>
+  <desc id="d">Three common scenarios. Scenario 1, multiple sales reports: of five sales reports, the one built by the Sales Analytics team is certified as the official version and the other four are promoted because they stay useful for specific purposes; new employees and executives go straight to the certified report. Scenario 2, financial data: Finance's accounting semantic model is certified because data accuracy is critical, it must comply with audit requirements and it is the single source of truth for financial reports; anyone building financial reports knows which semantic model to use. Scenario 3, ad hoc analysis: a team member promotes an exploratory analysis but it is not certified; it is discoverable to interested people without suggesting it is an official resource. Rule: certify the official version people decide on; promote content that is worth finding but not official.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14px; }
+      .chip { font-size: 13px; }
+      .ben { font-size: 14px; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <!-- badges -->
+    <g id="cert"><circle r="9" fill="#141421"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#F39454" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="prom"><circle r="8.5" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><path d="M0 4.5 V-4 M-3.5 -0.5 L0 -4 L3.5 -0.5" fill="none" stroke="#141421" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <!-- report tile -->
+    <g id="tile">
+      <rect width="40" height="50" rx="5" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+      <rect x="8" y="30" width="6" height="12" fill="#70706F"/><rect x="17" y="22" width="6" height="20" fill="#70706F"/><rect x="26" y="26" width="6" height="16" fill="#70706F"/>
+    </g>
+    <g id="tile-official">
+      <rect width="40" height="50" rx="5" fill="#141421"/>
+      <rect x="8" y="30" width="6" height="12" fill="#F6F6F6"/><rect x="17" y="18" width="6" height="24" fill="#F39454"/><rect x="26" y="24" width="6" height="18" fill="#F6F6F6"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Endorsement scenarios<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three common situations, and which badge each one gets</text>
+
+  <!-- ===== Scenario 1 ===== -->
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="182" class="lbl">SCENARIO 1</text>
+  <text x="84" y="208" font-size="18" class="h">Multiple sales reports</text>
+
+  <use href="#tile-official" x="84" y="228"/>
+  <use href="#tile" x="140" y="228"/>
+  <use href="#tile" x="196" y="228"/>
+  <use href="#tile" x="252" y="228"/>
+  <use href="#tile" x="308" y="228"/>
+  <use href="#cert" x="120" y="230"/>
+  <use href="#prom" x="176" y="230"/>
+  <use href="#prom" x="232" y="230"/>
+  <use href="#prom" x="288" y="230"/>
+  <use href="#prom" x="344" y="230"/>
+
+  <rect x="84" y="298" width="112" height="28" rx="14" fill="#141421"/><text x="140" y="317" class="chip h white" text-anchor="middle">1 Certified</text>
+  <rect x="204" y="298" width="116" height="28" rx="14" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/><text x="262" y="317" class="chip h" text-anchor="middle">4 Promoted</text>
+
+  <text x="84" y="362" class="lbl">WHY</text>
+  <use href="#ok" x="94" y="384"/><text x="112" y="389" class="row">Built by the Sales Analytics team</text>
+  <use href="#ok" x="94" y="412"/><text x="112" y="417" class="row">Named the official version</text>
+  <use href="#info" x="94" y="440"/><text x="112" y="445" class="row">Others stay useful for specific needs</text>
+
+  <rect x="84" y="474" width="292" height="1" fill="#D7D8D8"/>
+  <text x="84" y="500" class="lbl">BENEFIT</text>
+  <text x="84" y="524" class="ben">New employees and executives go</text>
+  <text x="84" y="544" class="ben">straight to the <tspan class="h">certified report</tspan>.</text>
+
+  <!-- ===== Scenario 2 ===== -->
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#C9DCE7"/>
+  <text x="454" y="182" class="lbl">SCENARIO 2</text>
+  <text x="454" y="208" font-size="18" class="h">Financial data</text>
+
+  <!-- semantic model cylinder -->
+  <path d="M458 240 V272 C458 282 506 282 506 272 V240" fill="#141421"/>
+  <ellipse cx="482" cy="240" rx="24" ry="8" fill="#3F3F4A"/>
+  <path d="M458 256 C458 266 506 266 506 256" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="522" y="252" font-size="14" class="h">Accounting</text>
+  <text x="522" y="271" font-size="13" class="muted">semantic model by Finance</text>
+  <use href="#cert" x="502" y="234"/>
+
+  <rect x="454" y="298" width="104" height="28" rx="14" fill="#141421"/><text x="506" y="317" class="chip h white" text-anchor="middle">Certified</text>
+
+  <text x="454" y="362" class="lbl">WHY</text>
+  <use href="#ok" x="464" y="384"/><text x="482" y="389" class="row">Data accuracy is critical</text>
+  <use href="#ok" x="464" y="412"/><text x="482" y="417" class="row">Must comply with audit requirements</text>
+  <use href="#ok" x="464" y="440"/><text x="482" y="445" class="row">Single source of truth for finance</text>
+
+  <rect x="454" y="474" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <text x="454" y="500" class="lbl">BENEFIT</text>
+  <text x="454" y="524" class="ben">Anyone building financial reports</text>
+  <text x="454" y="544" class="ben">knows <tspan class="h">which semantic model</tspan> to use.</text>
+
+  <!-- ===== Scenario 3 ===== -->
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="824" y="182" class="lbl">SCENARIO 3</text>
+  <text x="824" y="208" font-size="18" class="h">Ad hoc analysis</text>
+
+  <!-- magnifier over chart -->
+  <use href="#tile" x="824" y="228"/>
+  <circle cx="868" cy="262" r="15" fill="none" stroke="#F39454" stroke-width="3"/>
+  <path d="M879 273 L890 284" stroke="#F39454" stroke-width="4" stroke-linecap="round"/>
+  <text x="906" y="252" font-size="14" class="h">Exploratory analysis</text>
+  <text x="906" y="271" font-size="13" class="muted">by a team member</text>
+  <use href="#prom" x="860" y="230"/>
+
+  <rect x="824" y="298" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/><text x="876" y="317" class="chip h" text-anchor="middle">Promoted</text>
+  <rect x="936" y="298" width="112" height="28" rx="14" fill="#D7D8D8"/><text x="992" y="317" class="chip muted" text-anchor="middle">Not certified</text>
+
+  <text x="824" y="362" class="lbl">WHY</text>
+  <use href="#ok" x="834" y="384"/><text x="852" y="389" class="row">Useful for similar questions</text>
+  <use href="#ok" x="834" y="412"/><text x="852" y="417" class="row">Promoted by its own creator</text>
+  <use href="#no" x="834" y="440"/><text x="852" y="445" class="row muted">Exploratory, not an official source</text>
+
+  <rect x="824" y="474" width="292" height="1" fill="#D7D8D8"/>
+  <text x="824" y="500" class="lbl">BENEFIT</text>
+  <text x="824" y="524" class="ben">Discoverable to interested people,</text>
+  <text x="824" y="544" class="ben">without suggesting it's <tspan class="h">official</tspan>.</text>
+
+  <!-- ===== Rule ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Ask: is this the version people should decide on?</text>
+  <text x="92" y="661" font-size="14" class="iron">Yes: <tspan class="h mango">certify</tspan> it as the official version.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Worth finding, but not official: <tspan class="h mango">promote</tspan> it.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Workspace core characteristics</title>
+  <desc id="d">A workspace has three core characteristics. Shared ownership and responsibility: many people create and edit content, responsibilities are shared by the team, changes are visible to all members, and nobody's absence blocks the work. Centralized permission management through roles (Admin, Member, Contributor, Viewer): control who can view, edit or delete content, manage access per workspace rather than per file, change access without moving files, and meet organizational security requirements. Content organization: a workspace holds reports, dashboards, semantic models, dataflows (legacy), scorecards and apps. Limits: a workspace can hold up to 1,000 semantic models and reports, and a Pro user can be a member of up to 1,000 workspaces.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14.5px; }
+      .chip { font-size: 13px; }
+      .tl { font-size: 13.5px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Core characteristics<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">A workspace is a project folder in the cloud: shared, governed by roles, and organized</text>
+
+  <!-- ===== Shared ownership ===== -->
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/>
+  <text x="110" y="188" font-size="18" class="h">Shared ownership</text>
+  <text x="84" y="210" font-size="13" class="muted">Responsibility sits with a team, not one person</text>
+
+  <!-- illustration: people around shared content -->
+  <rect x="198" y="240" width="64" height="72" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="211" y="282" width="10" height="20" fill="#141421"/>
+  <rect x="225" y="266" width="10" height="36" fill="#F39454"/>
+  <rect x="239" y="276" width="10" height="26" fill="#141421"/>
+  <use href="#person-m" x="150" y="262"/>
+  <use href="#person" x="150" y="304"/>
+  <use href="#person" x="310" y="262"/>
+  <use href="#person" x="310" y="304"/>
+  <path d="M166 268 H192 M166 306 H192 M268 268 H294 M268 306 H294" stroke="#F39454" stroke-width="2" stroke-dasharray="3 4"/>
+
+  <rect x="84" y="336" width="292" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="94" y="368"/><text x="112" y="373" class="row">Many people create and edit</text>
+  <use href="#ok" x="94" y="404"/><text x="112" y="409" class="row">Responsibilities shared by the team</text>
+  <use href="#ok" x="94" y="440"/><text x="112" y="445" class="row">Changes visible to all members</text>
+  <use href="#ok" x="94" y="476"/><text x="112" y="481" class="row">Nobody's absence blocks the work</text>
+  <text x="84" y="536" font-size="13" class="muted">Unlike personal reports on OneDrive</text>
+
+  <!-- ===== Centralized permissions ===== -->
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="454" y="172"/>
+  <text x="480" y="188" font-size="18" class="h">Centralized permissions</text>
+  <text x="454" y="210" font-size="13" class="muted">Role-based access, set once for the workspace</text>
+
+  <!-- illustration: lock + roles -->
+  <path d="M478 262 V252 a14 14 0 0 1 28 0 V262" fill="none" stroke="#141421" stroke-width="4"/>
+  <rect x="470" y="262" width="44" height="40" rx="6" fill="#141421"/>
+  <circle cx="492" cy="279" r="4.5" fill="#F39454"/>
+  <rect x="490" y="281" width="4" height="10" fill="#F39454"/>
+  <rect x="534" y="240" width="76" height="28" rx="14" fill="#141421"/><text x="572" y="259" class="chip h white" text-anchor="middle">Admin</text>
+  <rect x="618" y="240" width="84" height="28" rx="14" fill="#FFFFFF"/><text x="660" y="259" class="chip h" text-anchor="middle">Member</text>
+  <rect x="534" y="276" width="104" height="28" rx="14" fill="#FFFFFF"/><text x="586" y="295" class="chip h" text-anchor="middle">Contributor</text>
+  <rect x="646" y="276" width="76" height="28" rx="14" fill="#FFFFFF"/><text x="684" y="295" class="chip h" text-anchor="middle">Viewer</text>
+
+  <rect x="454" y="336" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#ok" x="464" y="368"/><text x="482" y="373" class="row">Control who can view, edit, delete</text>
+  <use href="#ok" x="464" y="404"/><text x="482" y="409" class="row">Access per workspace, not per file</text>
+  <use href="#ok" x="464" y="440"/><text x="482" y="445" class="row">Change access without moving files</text>
+  <use href="#ok" x="464" y="476"/><text x="482" y="481" class="row">Meets security requirements</text>
+  <text x="454" y="536" font-size="13" class="muted">Roles and access are covered in Topics 3 and 4</text>
+
+  <!-- ===== Content organization ===== -->
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="172"/>
+  <text x="850" y="188" font-size="18" class="h">Content organization</text>
+  <text x="824" y="210" font-size="13" class="muted">Everything a team needs, in one place</text>
+
+  <text x="824" y="246" class="lbl">A WORKSPACE HOLDS</text>
+  <!-- tiles: 2 x 3 -->
+  <g>
+    <rect x="824" y="260" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <rect x="840" y="288" width="7" height="14" fill="#141421"/><rect x="850" y="278" width="7" height="24" fill="#F39454"/><rect x="860" y="284" width="7" height="18" fill="#141421"/>
+    <text x="840" y="319" class="tl">Reports</text>
+
+    <rect x="974" y="260" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <rect x="990" y="276" width="12" height="12" rx="2" fill="#141421"/><rect x="1005" y="276" width="18" height="12" rx="2" fill="#F39454"/><rect x="990" y="291" width="33" height="10" rx="2" fill="#141421"/>
+    <text x="990" y="319" class="tl">Dashboards</text>
+
+    <rect x="824" y="336" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <path d="M840 356 V372 C840 378 864 378 864 372 V356" fill="#141421"/>
+    <ellipse cx="852" cy="356" rx="12" ry="4.5" fill="#3F3F4A"/>
+    <path d="M840 364 C840 370 864 370 864 364" fill="none" stroke="#F39454" stroke-width="1.8"/>
+    <text x="840" y="395" class="tl">Semantic models</text>
+
+    <rect x="974" y="336" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <path d="M990 358 H1004 M1004 358 C1012 358 1010 370 1018 370 H1026" fill="none" stroke="#141421" stroke-width="2.4"/>
+    <path d="M1022 365 L1028 370 L1022 375" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linejoin="round"/>
+    <text x="990" y="395" class="tl">Dataflows <tspan font-weight="400" class="muted">(legacy)</tspan></text>
+
+    <rect x="824" y="412" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <circle cx="852" cy="440" r="11" fill="none" stroke="#141421" stroke-width="3"/>
+    <circle cx="852" cy="440" r="4" fill="#F39454"/>
+    <text x="840" y="471" class="tl">Scorecards</text>
+
+    <rect x="974" y="412" width="142" height="68" rx="10" fill="#F6F6F6"/>
+    <rect x="990" y="429" width="10" height="10" rx="2" fill="#141421"/><rect x="1003" y="429" width="10" height="10" rx="2" fill="#F39454"/>
+    <rect x="990" y="442" width="10" height="10" rx="2" fill="#141421"/><rect x="1003" y="442" width="10" height="10" rx="2" fill="#141421"/>
+    <text x="990" y="471" class="tl">Apps</text>
+  </g>
+  <text x="824" y="536" font-size="13" class="muted">Apps bundle workspace content for distribution</text>
+
+  <!-- ===== Limits ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Limits</text>
+  <text x="92" y="661" font-size="14" class="iron">A workspace holds up to <tspan class="h mango">1,000 semantic models and reports</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A Pro user can be a member of up to <tspan class="h mango">1,000 workspaces</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

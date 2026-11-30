@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Add the Power BI app to Teams</title>
+  <desc id="d">Installing the Power BI app in Microsoft Teams in four steps: open Teams in the desktop or web client and sign in with your organizational account; select Apps in the left rail; search for Power BI and pick the official Microsoft app; select Add, then right-click the app and choose Pin so it stays in the left rail. Prerequisites: a Teams account and a Power BI account in the same organization, and your organization allows the Power BI app in Teams.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Add the Power BI app to Teams<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Install the official Microsoft app once, then pin it to your left rail</text>
+
+  <rect x="60" y="150" width="255" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <rect x="84" y="216" width="207" height="92" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><rect x="84" y="216" width="34" height="92" rx="8" fill="#141421"/><rect x="128" y="232" width="120" height="9" rx="3" fill="#D7D8D8"/><rect x="128" y="250" width="90" height="9" rx="3" fill="#D7D8D8"/><rect x="128" y="268" width="140" height="9" rx="3" fill="#D7D8D8"/>
+  <text x="84" y="352" class="r" font-size="18"><tspan class="h">Open Teams</tspan></text>
+  <text x="84" y="380" class="r" font-size="14">Desktop or web client, signed</text>
+  <text x="84" y="400" class="r" font-size="14">in with your work account</text>
+  <path d="M319 186 l8 0" stroke="#F39454" stroke-width="3"/>
+  <rect x="335" y="150" width="255" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="373" cy="186" r="14" fill="#141421"/><text x="373" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <rect x="359" y="216" width="207" height="92" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><rect x="359" y="216" width="48" height="92" rx="8" fill="#141421"/><circle cx="383" cy="234" r="5" fill="#70706F"/><circle cx="383" cy="254" r="5" fill="#70706F"/><rect x="371" y="268" width="24" height="24" rx="5" fill="#F39454"/><rect x="377" y="274" width="5" height="5" fill="#141421"/><rect x="384" y="274" width="5" height="5" fill="#141421"/><rect x="377" y="281" width="5" height="5" fill="#141421"/><rect x="384" y="281" width="5" height="5" fill="#141421"/><text x="419" y="285" font-size="14" class="h">Apps</text>
+  <text x="359" y="352" class="r" font-size="18"><tspan class="h">Open Apps</tspan></text>
+  <text x="359" y="380" class="r" font-size="14">Select <tspan class="h">Apps</tspan> in the</text>
+  <text x="359" y="400" class="r" font-size="14">left rail</text>
+  <path d="M594 186 l8 0" stroke="#F39454" stroke-width="3"/>
+  <rect x="610" y="150" width="255" height="290" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="186" r="14" fill="#141421"/><text x="648" y="191" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <rect x="634" y="226" width="207" height="38" rx="19" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><circle cx="656" cy="244" r="7" fill="none" stroke="#141421" stroke-width="2"/><path d="M661 249 l5 5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><text x="674" y="250" font-size="14">Power BI</text><rect x="634" y="274" width="207" height="34" rx="8" fill="#F6F6F6"/><rect x="644" y="281" width="20" height="20" rx="4" fill="#F39454"/><text x="674" y="296" font-size="13" class="h">Power BI</text><text x="740" y="296" font-size="11.5" class="muted">Microsoft</text>
+  <text x="634" y="352" class="r" font-size="18"><tspan class="h">Find Power BI</tspan></text>
+  <text x="634" y="380" class="r" font-size="14">Search for “Power BI” and pick</text>
+  <text x="634" y="400" class="r" font-size="14">the <tspan class="h">official Microsoft</tspan> app</text>
+  <path d="M869 186 l8 0" stroke="#F39454" stroke-width="3"/>
+  <rect x="885" y="150" width="255" height="290" rx="14" fill="#C9DCE7"/>
+  <circle cx="923" cy="186" r="14" fill="#141421"/><text x="923" y="191" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <rect x="909" y="224" width="94" height="38" rx="8" fill="#F39454"/><text x="956" y="248" font-size="15" class="h" text-anchor="middle">Add</text><rect x="1017" y="224" width="99" height="84" rx="8" fill="#FFFFFF"/><rect x="1027" y="236" width="20" height="20" rx="4" fill="#141421"/><path d="M1063 238 h10 l-1 6 l4 4 h-16 l4 -4 z M1068 248 v8" fill="#F39454" stroke="#F39454" stroke-width="1.5"/><text x="1027" y="288" font-size="12.5" class="h">Pin</text>
+  <text x="909" y="352" class="r" font-size="18"><tspan class="h">Add it</tspan></text>
+  <text x="909" y="380" class="r" font-size="14">Select <tspan class="h">Add</tspan>, then right-click</text>
+  <text x="909" y="400" class="r" font-size="14">the icon and choose <tspan class="h">Pin</tspan></text>
+  <rect x="60" y="460" width="1080" height="106" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="492" class="lbl">PREREQUISITES</text>
+  <use href="#ok" x="94" y="526"/><text x="112" y="531" class="r">Teams and Power BI accounts in the <tspan class="h">same organization</tspan></text>
+  <use href="#info" x="630" y="526"/><text x="648" y="531" class="r">Your organization allows the Power BI app in</text><text x="648" y="550" class="r">Teams (most do; admins can control this)</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Find it once, keep it handy</text>
+  <text x="92" y="661" font-size="14" class="iron">Pick the <tspan class="h mango">official Microsoft</tspan> Power BI app.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Pin</tspan> it so it stays in your left rail.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

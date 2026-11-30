@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">By audience</title>
+  <desc id="d">Strategy 4: by audience. Organize by who uses the content. Example workspaces: Executive Workspace (Strategic dashboards and KPIs); Operations Team Workspace (Detailed operational metrics); Analyst Workspace (Data exploration and ad-hoc analysis); Public Reporting Workspace (External stakeholder reports). Advantages: Content tailored to user needs; Clear access patterns; Easier permission management; Aligns with consumption patterns. Disadvantages: Content may be duplicated across workspaces; Ownership responsibilities less clear.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14.5px; }
+      .chip { font-size: 12.5px; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <!-- axis icons, drawn in a 32x32 box -->
+    <g id="i-function"><rect x="2" y="8" width="13" height="22" fill="#141421"/><rect x="17" y="2" width="13" height="28" fill="#141421"/><rect x="5" y="12" width="3" height="3" fill="#F39454"/><rect x="9" y="12" width="3" height="3" fill="#F39454"/><rect x="5" y="18" width="3" height="3" fill="#F6F6F6"/><rect x="9" y="18" width="3" height="3" fill="#F6F6F6"/><rect x="20" y="6" width="3" height="3" fill="#F6F6F6"/><rect x="25" y="6" width="3" height="3" fill="#F39454"/><rect x="20" y="12" width="3" height="3" fill="#F6F6F6"/><rect x="25" y="12" width="3" height="3" fill="#F6F6F6"/><rect x="20" y="18" width="3" height="3" fill="#F6F6F6"/><rect x="25" y="18" width="3" height="3" fill="#F6F6F6"/></g>
+    <g id="i-project"><rect x="2" y="5" width="28" height="25" rx="4" fill="#141421"/><rect x="2" y="5" width="28" height="7" rx="3" fill="#F39454"/><rect x="8" y="1" width="3" height="8" rx="1.5" fill="#141421"/><rect x="21" y="1" width="3" height="8" rx="1.5" fill="#141421"/><path d="M9 21 l4 4 l9 -9" fill="none" stroke="#F6F6F6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="i-domain"><path d="M3 7 V25 C3 32 29 32 29 25 V7" fill="#141421"/><ellipse cx="16" cy="7" rx="13" ry="5" fill="#3F3F4A"/><path d="M3 16 C3 22 29 22 29 16" fill="none" stroke="#F39454" stroke-width="2.2"/></g>
+    <g id="i-audience"><circle cx="16" cy="9" r="7" fill="#141421"/><path d="M2 31 C2 18 30 18 30 31 Z" fill="#141421"/><circle cx="16" cy="9" r="2.5" fill="#F39454"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="66" class="lbl">STRATEGY 4</text>
+  <text x="60" y="102" font-size="34">By audience<tspan class="mango h">_</tspan></text>
+  <text x="60" y="132" font-size="16" class="muted">Organize by who uses the content</text>
+
+  <rect x="60" y="160" width="660" height="406" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="194" class="lbl">EXAMPLE WORKSPACES</text>
+  <text x="696" y="194" class="lbl" text-anchor="end">GROUPED BY AUDIENCE</text>
+  <rect x="84" y="210" width="612" height="80" rx="10" fill="#C9DCE7"/>
+  <use href="#i-audience" x="104" y="234"/>
+  <text x="156" y="244" font-size="16" class="h">Executive Workspace</text>
+  <text x="156" y="267" font-size="13.5" class="muted">Strategic dashboards and KPIs</text>
+  <rect x="84" y="298" width="612" height="80" rx="10" fill="#F6F6F6"/>
+  <use href="#i-audience" x="104" y="322"/>
+  <text x="156" y="332" font-size="16" class="h">Operations Team Workspace</text>
+  <text x="156" y="355" font-size="13.5" class="muted">Detailed operational metrics</text>
+  <rect x="84" y="386" width="612" height="80" rx="10" fill="#F6F6F6"/>
+  <use href="#i-audience" x="104" y="410"/>
+  <text x="156" y="420" font-size="16" class="h">Analyst Workspace</text>
+  <text x="156" y="443" font-size="13.5" class="muted">Data exploration and ad-hoc analysis</text>
+  <rect x="84" y="474" width="612" height="80" rx="10" fill="#F6F6F6"/>
+  <use href="#i-audience" x="104" y="498"/>
+  <text x="156" y="508" font-size="16" class="h">Public Reporting Workspace</text>
+  <text x="156" y="531" font-size="13.5" class="muted">External stakeholder reports</text>
+  <rect x="750" y="160" width="390" height="242" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="774" y="180"/>
+  <text x="800" y="196" font-size="17" class="h">Advantages</text>
+  <use href="#ok" x="784" y="236"/><text x="802" y="241" class="row">Content tailored to user needs</text>
+  <use href="#ok" x="784" y="274"/><text x="802" y="279" class="row">Clear access patterns</text>
+  <use href="#ok" x="784" y="312"/><text x="802" y="317" class="row">Easier permission management</text>
+  <use href="#ok" x="784" y="350"/><text x="802" y="355" class="row">Aligns with consumption patterns</text>
+  <rect x="750" y="418" width="390" height="148" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="774" y="438"/>
+  <text x="800" y="454" font-size="17" class="h">Disadvantages</text>
+  <use href="#warn" x="784" y="494"/><text x="802" y="499" class="row">Content may be duplicated across workspaces</text>
+  <use href="#warn" x="784" y="532"/><text x="802" y="537" class="row">Ownership responsibilities less clear</text>
+  <!-- Band -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Key question: who will consume this content?</text>
+  <text x="92" y="661" font-size="14" class="iron">Access follows the audience, so <tspan class="h mango">permissions stay simple</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Watch for <tspan class="h mango">duplicated content</tspan> and unclear ownership.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

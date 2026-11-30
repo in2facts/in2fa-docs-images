@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Managing workspace access</title>
+  <desc id="d">Managing workspace access means determining who can view and work with content in a workspace, and what permissions they have. It is a repeating cycle: identify who needs access, assign appropriate roles (Admin, Member, Contributor or Viewer), manage group memberships, and monitor and adjust access over time.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Managing workspace access<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Who can view and work with content in a workspace, and with which permissions</text>
+
+  <rect x="60" y="150" width="255" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <use href="#person-g" x="130" y="250"/>
+  <use href="#person-m" x="170" y="250"/>
+  <use href="#person-g" x="210" y="250"/>
+  <use href="#person-g" x="250" y="250"/>
+  <text x="84" y="330" class="r" font-size="20"><tspan class="h">Identify</tspan></text>
+  <text x="84" y="354" class="r" font-size="15">who needs access</text>
+  <text x="84" y="392" class="s" font-size="14">Who creates, who</text>
+  <text x="84" y="412" class="s" font-size="14">contributes, who views?</text>
+  <path d="M317 315 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="335" y="150" width="255" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="373" cy="186" r="14" fill="#141421"/><text x="373" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <rect x="359" y="222" width="55" height="24" rx="12.0" fill="#141421"/><text x="386.5" y="238.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Admin</text>
+  <rect x="469" y="222" width="62" height="24" rx="12.0" fill="#3F3F4A"/><text x="500.0" y="238.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Member</text>
+  <rect x="359" y="254" width="95" height="24" rx="12.0" fill="#C9DCE7"/><text x="406.5" y="270.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <rect x="469" y="254" width="62" height="24" rx="12.0" fill="#F39454"/><text x="500.0" y="270.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <text x="359" y="330" class="r" font-size="20"><tspan class="h">Assign</tspan></text>
+  <text x="359" y="354" class="r" font-size="15">appropriate roles</text>
+  <text x="359" y="392" class="s" font-size="14">Admin, Member,</text>
+  <text x="359" y="412" class="s" font-size="14">Contributor or Viewer</text>
+  <path d="M592 315 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="610" y="150" width="255" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="186" r="14" fill="#141421"/><text x="648" y="191" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <rect x="650" y="220" width="175" height="64" rx="32" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="690" y="250"/>
+  <use href="#person" x="720" y="250"/>
+  <use href="#person" x="750" y="250"/>
+  <use href="#person" x="780" y="250"/>
+  <text x="634" y="330" class="r" font-size="20"><tspan class="h">Manage</tspan></text>
+  <text x="634" y="354" class="r" font-size="15">group memberships</text>
+  <text x="634" y="392" class="s" font-size="14">Grant access through</text>
+  <text x="634" y="412" class="s" font-size="14">groups where you can</text>
+  <path d="M867 315 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="885" y="150" width="255" height="330" rx="14" fill="#C9DCE7"/>
+  <circle cx="923" cy="186" r="14" fill="#141421"/><text x="923" y="191" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <path d="M965 250 Q1012 212 1059 250 Q1012 288 965 250 Z" fill="#FFFFFF" stroke="#141421" stroke-width="3"/><circle cx="1012" cy="250" r="12" fill="#F39454"/><circle cx="1012" cy="250" r="5" fill="#141421"/>
+  <text x="909" y="330" class="r" font-size="20"><tspan class="h">Monitor</tspan></text>
+  <text x="909" y="354" class="r" font-size="15">and adjust over time</text>
+  <text x="909" y="392" class="s" font-size="14">Review, change roles,</text>
+  <text x="909" y="412" class="s" font-size="14">remove access promptly</text>
+  <path d="M1005 480 V528 H187 V490" fill="none" stroke="#F39454" stroke-width="2.4" stroke-dasharray="6 6"/><path d="M179 494 L187 480 L195 494 Z" fill="#F39454"/>
+  <rect x="520" y="514" width="160" height="28" rx="14" fill="#F6F6F6"/><text x="600" y="533" font-size="13" class="h" text-anchor="middle">Repeat over time</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Access is ongoing, not a one-off</text>
+  <text x="92" y="661" font-size="14" class="iron">Grant access through <tspan class="h mango">roles and groups</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Monitor and adjust</tspan> as people and needs change.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Fully blocking the add-in takes two levers</title>
+  <desc id="d">Fully blocking the Power BI add-in for PowerPoint takes two levers. First, the Power BI tenant setting Enable Power BI add-in for PowerPoint in the Fabric admin portal removes the Share and Export entry points in the Power BI service but leaves inserting the add-in from PowerPoint possible. Second, the Office Optional connected experiences policy, managed in the Microsoft 365 Apps admin center or via the Cloud Policy service or Group Policy: when off, the add-in cannot reach the service; it must be on for the add-in to work at all. Disabling both fully blocks the add-in.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Fully blocking the add-in takes two levers<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Power BI removes its entry points; Office stops the add-in reaching the service</text>
+
+  <rect x="60" y="150" width="520" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="188" r="14" fill="#141421"/><text x="100" y="193" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="194" class="r" font-size="18"><tspan class="h">Power BI tenant setting</tspan></text>
+  <text x="84" y="236" class="lbl">FABRIC ADMIN PORTAL</text>
+  <text x="84" y="262" class="r"><tspan class="h">Enable Power BI add-in for PowerPoint</tspan></text>
+  <use href="#no" x="94" y="314"/><text x="112" y="319" class="r">Removes <tspan class="h">Share</tspan> and <tspan class="h">Export</tspan> entry</text><text x="112" y="338" class="r">points in the Power BI service</text>
+  <use href="#warn" x="94" y="369"/><text x="112" y="374" class="r">Leaves inserting the add-in from</text><text x="112" y="393" class="r">PowerPoint possible</text>
+  <rect x="620" y="150" width="520" height="300" rx="14" fill="#C9DCE7"/>
+  <circle cx="660" cy="188" r="14" fill="#141421"/><text x="660" y="193" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="686" y="194" class="r" font-size="18"><tspan class="h">Optional connected experiences</tspan></text>
+  <text x="644" y="236" class="lbl">MICROSOFT 365 APPS ADMIN CENTER</text>
+  <text x="644" y="262" class="s">Or the Cloud Policy service / Group Policy</text>
+  <use href="#no" x="654" y="314"/><text x="672" y="319" class="r">When off, the add-in <tspan class="h">cannot reach</tspan></text><text x="672" y="338" class="r">the service, so it stops working in Office</text>
+  <use href="#info" x="654" y="369"/><text x="672" y="374" class="r">Also a <tspan class="h">prerequisite</tspan>: it must be on</text><text x="672" y="393" class="r">for the add-in to work at all</text>
+  <circle cx="600" cy="300" r="18" fill="#F39454"/><path d="M591 300 H609 M600 291 V309" stroke="#141421" stroke-width="3" stroke-linecap="round"/>
+  <rect x="60" y="470" width="1080" height="96" rx="14" fill="#141421"/>
+  <circle cx="104" cy="518" r="20" fill="#F39454"/><path d="M95 509 L113 527 M113 509 L95 527" stroke="#141421" stroke-width="3.2" stroke-linecap="round"/>
+  <text x="140" y="512" class="ct white">Both off together: the add-in is <tspan class="h mango">fully blocked</tspan></text>
+  <text x="140" y="540" class="s iron" font-size="14">The tenant setting alone is a partial control; the Office setting closes the gap</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One lever is not enough</text>
+  <text x="92" y="661" font-size="14" class="iron">The tenant setting alone leaves the <tspan class="h mango">PowerPoint side</tspan> open.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Restrict <tspan class="h mango">both</tspan> to fully block the add-in.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

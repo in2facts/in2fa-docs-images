@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d">
+  <title id="t">Before and after you publish</title>
+  <desc id="d">Before you publish: make sure the data source can refresh in the service (on-premises sources need a gateway), test performance with realistic data volumes, use clear names, and add descriptions. After you publish: monitor usage, grant access only to those who need it, schedule refreshes, and communicate significant changes. Security caveat: access to a report gives read access to the entire semantic model; hiding pages or columns is not security, so apply RLS or OLS on the model.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .it { font-size: 16px; font-weight: 700; }
+      .ds { font-size: 13.5px; fill: #70706F; }
+      .ic { fill: none; stroke: #141421; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Before and after you publish<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">A short checklist on either side of the Publish button</text>
+
+  <!-- ===== BEFORE ===== -->
+  <rect x="60" y="150" width="460" height="370" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="88" y="180" class="lbl">BEFORE</text>
+  <text x="88" y="204" font-size="20" class="h">Get ready to publish</text>
+
+  <!-- Data refresh -->
+  <rect x="88" y="226" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M101 245 a9 9 0 0 1 15.5 -5 M117 249 a9 9 0 0 1 -15.5 5"/>
+  <path class="ic" d="M117 235 v5.5 h-5.5 M101 259 v-5.5 h5.5"/>
+  <text x="146" y="243" class="it">Data refresh</text>
+  <text x="146" y="263" class="ds">Check the source can refresh; on-premises needs a gateway</text>
+
+  <!-- Performance -->
+  <rect x="88" y="298" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M98 327 a11 11 0 0 1 22 0"/>
+  <path class="ic" d="M109 327 L115 318" stroke="#F39454"/>
+  <circle cx="109" cy="327" r="2.2" fill="#141421"/>
+  <text x="146" y="315" class="it">Performance</text>
+  <text x="146" y="335" class="ds">Test the report with realistic data volumes</text>
+
+  <!-- Naming -->
+  <rect x="88" y="370" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M98 381 H110 L120 391 L110 401 H98 Z"/>
+  <circle cx="104" cy="391" r="2" fill="#F39454"/>
+  <text x="146" y="387" class="it">Naming</text>
+  <text x="146" y="407" class="ds">Clear, descriptive names for reports and models</text>
+
+  <!-- Documentation -->
+  <rect x="88" y="442" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M100 451 H114 L119 456 V475 H100 Z"/>
+  <path class="ic" d="M104 461 H114 M104 466 H114" stroke-width="1.8"/>
+  <path d="M104 471 H110" stroke="#F39454" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="146" y="459" class="it">Documentation</text>
+  <text x="146" y="479" class="ds">Add descriptions so users understand the content</text>
+
+  <!-- ===== PUBLISH ===== -->
+  <rect x="526" y="331" width="22" height="7" fill="#F39454"/>
+  <circle cx="600" cy="335" r="44" fill="#F39454"/>
+  <path d="M600 352 V318 M588 330 L600 318 L612 330" fill="none" stroke="#141421" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M584 346 V356 H616 V346" fill="none" stroke="#141421" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="600" y="404" font-size="17" class="h" text-anchor="middle">Publish</text>
+  <rect x="652" y="331" width="20" height="7" fill="#F39454"/>
+  <path d="M670 325 L682 334.5 L670 344 Z" fill="#F39454"/>
+
+  <!-- ===== AFTER ===== -->
+  <rect x="680" y="150" width="460" height="370" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="708" y="180" class="lbl">AFTER</text>
+  <text x="708" y="204" font-size="20" class="h">Keep it healthy</text>
+
+  <!-- Monitor usage -->
+  <rect x="708" y="226" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M717 247 q12 -12 24 0 q-12 12 -24 0 Z"/>
+  <circle cx="729" cy="247" r="3.6" fill="#F39454"/>
+  <text x="766" y="243" class="it">Monitor usage</text>
+  <text x="766" y="263" class="ds">See who opens the report and how often</text>
+
+  <!-- Manage permissions -->
+  <rect x="708" y="298" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <rect x="720" y="317" width="18" height="14" rx="2" fill="#141421"/>
+  <path class="ic" d="M723.5 317 V312 a5.5 5.5 0 0 1 11 0 V317"/>
+  <circle cx="729" cy="324" r="2" fill="#F39454"/>
+  <text x="766" y="315" class="it">Manage permissions</text>
+  <text x="766" y="335" class="ds">Grant access only to those who need it</text>
+
+  <!-- Schedule refreshes -->
+  <rect x="708" y="370" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <rect x="718" y="380" width="22" height="21" rx="2" class="ic"/>
+  <path class="ic" d="M718 386 H740 M723 377 V382 M735 377 V382"/>
+  <rect x="728" y="390" width="6" height="6" fill="#F39454"/>
+  <text x="766" y="387" class="it">Schedule refreshes</text>
+  <text x="766" y="407" class="ds">Keep the data current automatically</text>
+
+  <!-- Communicate changes -->
+  <rect x="708" y="442" width="42" height="42" rx="10" fill="#C9DCE7"/>
+  <path class="ic" d="M718 452 H740 V468 H728 L722 474 V468 H718 Z"/>
+  <path d="M723 459 H735 M723 463 H731" stroke="#F39454" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="766" y="459" class="it">Communicate changes</text>
+  <text x="766" y="479" class="ds">Tell stakeholders about significant updates</text>
+
+  <!-- ===== Security caveat ===== -->
+  <rect x="60" y="545" width="1080" height="115" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="566"/>
+  <text x="120" y="582" font-size="17" class="h white">Security caveat</text>
+  <text x="92" y="612" font-size="14.5" class="iron">Access to a report gives read access to the <tspan class="h white">entire semantic model</tspan>, not just the visible pages.</text>
+  <text x="92" y="636" font-size="14.5" class="iron">Hiding pages or columns is not security: apply <tspan class="h mango">RLS</tspan> or <tspan class="h mango">OLS</tspan> on the model.</text>
+  <path d="M1085 568 L1107 576 V596 C1107 612 1097 622 1085 628 C1073 622 1063 612 1063 596 V576 Z" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M1076 598 l6 6 l11 -12" fill="none" stroke="#F6F6F6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Footer -->
+  <text x="1140" y="688" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

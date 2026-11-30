@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Link settings</title>
+  <desc id="d">The Link settings panel. Choose who the link works for: People in your organization (anyone inside your organization with the link; does not work for external or guest users), Specific people (only the people or groups you name; the only option that works for Microsoft Entra B2B guests), or People with existing access (a direct link that grants no new access). Then choose what recipients can do: Allow recipients to share this report (Reshare), on by default; Allow recipients to build content with the data (Build), off by default, which lets recipients create their own reports and analyses such as Analyze in Excel.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Link settings<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Choose who the link works for, then what recipients can do</text>
+
+  <rect x="60" y="150" width="620" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="182" class="lbl">WHO THE LINK WORKS FOR</text>
+  <rect x="84" y="196" width="572" height="108" rx="10" fill="#F6F6F6"/>
+  <circle cx="112" cy="236" r="10" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <text x="136" y="242" class="r" font-size="16"><tspan class="h">People in your organization</tspan></text>
+  <text x="136" y="268" class="r">Anyone inside your organization who has the link</text>
+  <rect x="513" y="224" width="127" height="28" rx="14.0" fill="#D7D8D8"/><text x="576.5" y="242.68" font-size="13" class="h muted" text-anchor="middle">Not for guests</text>
+  <rect x="84" y="316" width="572" height="108" rx="10" fill="#C9DCE7"/>
+  <circle cx="112" cy="356" r="10" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <circle cx="112" cy="356" r="5" fill="#F39454"/>
+  <text x="136" y="362" class="r" font-size="16"><tspan class="h">Specific people</tspan></text>
+  <text x="136" y="388" class="r">Only the people or groups you name</text>
+  <rect x="469" y="344" width="171" height="28" rx="14.0" fill="#F39454"/><text x="554.5" y="362.68" font-size="13" class="h " text-anchor="middle">Works for B2B guests</text>
+  <rect x="84" y="436" width="572" height="108" rx="10" fill="#F6F6F6"/>
+  <circle cx="112" cy="476" r="10" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <text x="136" y="482" class="r" font-size="16"><tspan class="h">People with existing access</tspan></text>
+  <text x="136" y="508" class="r">A direct link that grants no new access</text>
+  <rect x="520" y="464" width="120" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="580.0" y="482.68" font-size="13" class="h " text-anchor="middle">No new access</text>
+  <rect x="700" y="150" width="440" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="724" y="182" class="lbl">WHAT RECIPIENTS CAN DO</text>
+  <rect x="724" y="206" width="44" height="24" rx="12" fill="#F39454"/><circle cx="756" cy="218" r="9" fill="#FFFFFF"/>
+  <text x="782" y="224" class="r" font-size="16"><tspan class="h">Reshare</tspan></text>
+  <text x="1116" y="224" class="s" text-anchor="end"><tspan class="muted">On by default</tspan></text>
+  <text x="724" y="262" class="r">Allow recipients to share this report</text>
+  <text x="724" y="284" class="s">Turn it off to stop recipients forwarding access</text>
+  <rect x="724" y="320" width="392" height="1" fill="#D7D8D8"/>
+  <rect x="724" y="346" width="44" height="24" rx="12" fill="#D7D8D8"/><circle cx="736" cy="358" r="9" fill="#FFFFFF"/>
+  <text x="782" y="364" class="r" font-size="16"><tspan class="h">Build</tspan></text>
+  <text x="1116" y="364" class="s" text-anchor="end"><tspan class="muted">Off by default</tspan></text>
+  <text x="724" y="402" class="r">Allow recipients to build content with the data</text>
+  <text x="724" y="424" class="s">Turn it on to let them create their own reports</text>
+  <text x="724" y="443" class="s">and analyses, for example Analyze in Excel</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Pick the audience first, then the permissions</text>
+  <text x="92" y="661" font-size="14" class="iron">Only <tspan class="h mango">Specific people</tspan> works for external guests.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Reshare</tspan> is on by default; <tspan class="h mango">Build</tspan> is off.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

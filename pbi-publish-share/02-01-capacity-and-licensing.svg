@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Workspace capacity and licensing</title>
+  <desc id="d">Who needs a paid license depends on where the workspace runs. Shared capacity uses pooled resources: everyone who creates or edits (Admin, Member, Contributor) and every Viewer needs Pro or PPU; there is no free collaboration, even for read-only viewers. Premium Per User is a per-user license with Premium-grade features: the people viewing PPU content also need PPU. Premium or Fabric capacity uses dedicated resources (Fabric F64 or larger, or an existing Premium P SKU, which is being retired): creators still need Pro or PPU, but Viewers can consume content for free; below F64, viewers still need Pro. Capacity also affects refresh frequency, report performance, advanced features, who needs a paid license, and cost structure. Organizations put broadly consumed content in Premium or Fabric capacity so large audiences can view reports without a Pro license each.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .role { font-size: 15px; font-weight: 700; }
+      .who { font-size: 13px; fill: #70706F; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .note { font-size: 13.5px; }
+    </style>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Capacity and licensing<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Who needs a paid license depends on where the workspace runs</text>
+
+  <!-- ===== Shared capacity ===== -->
+  <rect x="60" y="150" width="340" height="318" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="94" cy="180" r="10" fill="#70706F"/><circle cx="108" cy="180" r="10" fill="#141421" opacity="0.85"/><circle cx="101" cy="168" r="10" fill="#D7D8D8" opacity="0.9"/>
+  <text x="128" y="184" font-size="18" class="h">Shared capacity</text>
+  <text x="128" y="204" font-size="13" class="muted">Pooled resources</text>
+  <rect x="84" y="224" width="292" height="1" fill="#D7D8D8"/>
+
+  <text x="84" y="258" class="role">Create or edit</text>
+  <text x="84" y="278" class="who">Admin · Member · Contributor</text>
+  <rect x="276" y="246" width="100" height="28" rx="14" fill="#141421"/><text x="326" y="265" class="chip white" text-anchor="middle">Pro or PPU</text>
+
+  <text x="84" y="326" class="role">View</text>
+  <text x="84" y="346" class="who">Viewer</text>
+  <rect x="276" y="314" width="100" height="28" rx="14" fill="#141421"/><text x="326" y="333" class="chip white" text-anchor="middle">Pro or PPU</text>
+
+  <rect x="84" y="372" width="292" height="1" fill="#D7D8D8"/>
+  <use href="#warn" x="94" y="404"/><text x="112" y="409" class="note">No free collaboration, even for</text>
+  <text x="112" y="427" class="note">read-only Viewers</text>
+
+  <!-- ===== Premium Per User ===== -->
+  <rect x="430" y="150" width="340" height="318" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="465" cy="170" r="7" fill="#141421"/><path d="M452 192 C452 180 478 180 478 192 Z" fill="#141421"/>
+  <path d="M480 162 l2.2 4.6 l5 0.7 l-3.6 3.5 l0.9 5 l-4.5 -2.4 l-4.5 2.4 l0.9 -5 l-3.6 -3.5 l5 -0.7 Z" fill="#F39454"/>
+  <text x="498" y="184" font-size="18" class="h">Premium Per User</text>
+  <text x="498" y="204" font-size="13" class="muted">Per-user license, Premium-grade features</text>
+  <rect x="454" y="224" width="292" height="1" fill="#D7D8D8"/>
+
+  <text x="454" y="258" class="role">Create or edit</text>
+  <text x="454" y="278" class="who">Admin · Member · Contributor</text>
+  <rect x="690" y="246" width="56" height="28" rx="14" fill="#141421"/><text x="718" y="265" class="chip white" text-anchor="middle">PPU</text>
+
+  <text x="454" y="326" class="role">View</text>
+  <text x="454" y="346" class="who">Viewer</text>
+  <rect x="690" y="314" width="56" height="28" rx="14" fill="#141421"/><text x="718" y="333" class="chip white" text-anchor="middle">PPU</text>
+
+  <rect x="454" y="372" width="292" height="1" fill="#D7D8D8"/>
+  <use href="#info" x="464" y="404"/><text x="482" y="409" class="note">People viewing PPU content</text>
+  <text x="482" y="427" class="note">also need PPU</text>
+
+  <!-- ===== Premium / Fabric capacity ===== -->
+  <rect x="800" y="150" width="340" height="318" rx="14" fill="#C9DCE7"/>
+  <rect x="824" y="164" width="30" height="10" rx="2" fill="#141421"/><circle cx="848" cy="169" r="2" fill="#F39454"/>
+  <rect x="824" y="177" width="30" height="10" rx="2" fill="#141421"/><circle cx="848" cy="182" r="2" fill="#F39454"/>
+  <rect x="824" y="190" width="30" height="10" rx="2" fill="#141421"/><circle cx="848" cy="195" r="2" fill="#F39454"/>
+  <text x="868" y="184" font-size="18" class="h">Premium / Fabric capacity</text>
+  <text x="868" y="204" font-size="13" class="muted">Dedicated resources · F64+ or P SKU</text>
+  <rect x="824" y="224" width="292" height="1" fill="#141421" opacity="0.18"/>
+
+  <text x="824" y="258" class="role">Create or edit</text>
+  <text x="824" y="278" class="who">Admin · Member · Contributor</text>
+  <rect x="1016" y="246" width="100" height="28" rx="14" fill="#141421"/><text x="1066" y="265" class="chip white" text-anchor="middle">Pro or PPU</text>
+
+  <text x="824" y="326" class="role">View</text>
+  <text x="824" y="346" class="who">Viewer</text>
+  <rect x="1044" y="314" width="72" height="28" rx="14" fill="#F39454"/><text x="1080" y="333" class="chip" text-anchor="middle">Free</text>
+
+  <rect x="824" y="372" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#warn" x="834" y="404"/><text x="852" y="409" class="note">Below <tspan class="h">F64</tspan>, Viewers still need Pro</text>
+  <use href="#info-w" x="834" y="436"/><text x="852" y="441" class="note">P SKUs are being retired</text>
+
+  <!-- ===== Capacity also affects ===== -->
+  <rect x="60" y="490" width="1080" height="76" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="533" class="lbl">CAPACITY ALSO AFFECTS</text>
+  <g>
+    <rect x="270" y="514" width="146" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="343" y="533" class="chip" text-anchor="middle">Refresh frequency</text>
+    <rect x="426" y="514" width="160" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="506" y="533" class="chip" text-anchor="middle">Report performance</text>
+    <rect x="596" y="514" width="150" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="671" y="533" class="chip" text-anchor="middle">Advanced features</text>
+    <rect x="756" y="514" width="200" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="856" y="533" class="chip" text-anchor="middle">Who needs a paid license</text>
+    <rect x="966" y="514" width="150" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1041" y="533" class="chip" text-anchor="middle">Cost structure</text>
+  </g>
+
+  <!-- ===== Band ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Why put broadly consumed content in Premium / Fabric?</text>
+  <text x="92" y="661" font-size="14" class="iron">Large audiences view reports <tspan class="h mango">without a Pro license</tspan> each.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Creators still need <tspan class="h mango">Pro or PPU</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

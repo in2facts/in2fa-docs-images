@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Allow specific users to turn on external data sharing</title>
+  <desc id="d">The tenant setting Allow specific users to turn on external data sharing decides which users or groups can switch on external sharing for the semantic models they own or manage; it can be scoped to specific security groups, for example a trusted group of data owners. If disabled, nobody can turn on external sharing for a model. An allowed model owner turns on External sharing in the semantic model settings and selects Apply; a guest can then work with the model from their own tenant if Guest users can work with shared semantic models in their own tenants is also on. It is unrelated to the Fabric External data sharing setting.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Allow specific users to turn on external data sharing<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Decides who can switch on external sharing for the semantic models they own or manage</text>
+
+  <rect x="60" y="150" width="520" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="182" class="lbl">TENANT SETTINGS › EXPORT AND SHARING SETTINGS</text>
+  <text x="84" y="212" class="r" font-size="16"><tspan class="h">Allow specific users to turn on</tspan></text>
+  <text x="84" y="233" class="r" font-size="16"><tspan class="h">external data sharing</tspan></text>
+  <rect x="84" y="264" width="44" height="24" rx="12" fill="#F39454"/><circle cx="116" cy="276" r="9" fill="#FFFFFF"/>
+  <text x="138" y="281" class="r">Enabled</text>
+  <text x="84" y="312" class="s"><tspan class="h">Apply to:</tspan></text>
+  <circle cx="92" cy="336" r="7" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="108" y="341" class="s">The entire organization</text>
+  <circle cx="92" cy="362" r="7" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <circle cx="92" cy="362" r="3.5" fill="#F39454"/>
+  <text x="108" y="367" class="s">Specific security groups</text>
+  <rect x="108" y="376" width="153" height="24" rx="12.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="184.5" y="392.32" font-size="12" class="h " text-anchor="middle">Trusted data owners</text>
+  <rect x="85" y="411" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="108" y="423" class="s">Except specific security groups</text>
+  <rect x="60" y="466" width="520" height="100" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#no" x="94" y="500"/>
+  <text x="114" y="505" class="r"><tspan class="h">Disabled:</tspan> nobody can turn on external</text>
+  <text x="114" y="525" class="r">sharing for any semantic model</text>
+  <rect x="600" y="150" width="540" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="624" y="172"/><text x="650" y="188" class="ct ">What it unlocks</text>
+  <rect x="624" y="214" width="492" height="72" rx="10" fill="#FFFFFF"/>
+  <circle cx="654" cy="250" r="14" fill="#141421"/><text x="654" y="255" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="682" y="245" class="r" font-size="15"><tspan class="h">Model owner in the allowed group</tspan></text>
+  <text x="682" y="266" class="s">Owns or manages the semantic model</text>
+  <path d="M654 286 V306" stroke="#F39454" stroke-width="2.4"/>
+  <rect x="624" y="306" width="492" height="72" rx="10" fill="#FFFFFF"/>
+  <circle cx="654" cy="342" r="14" fill="#141421"/><text x="654" y="347" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="682" y="337" class="r" font-size="15"><tspan class="h">Model Settings › External sharing</tspan></text>
+  <text x="682" y="358" class="s">Turns the toggle on and selects <tspan class="h">Apply</tspan></text>
+  <path d="M654 378 V398" stroke="#F39454" stroke-width="2.4"/>
+  <rect x="624" y="398" width="492" height="72" rx="10" fill="#FFFFFF"/>
+  <circle cx="654" cy="434" r="14" fill="#141421"/><text x="654" y="439" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="682" y="429" class="r" font-size="15"><tspan class="h">Guest works with the model</tspan></text>
+  <text x="682" y="450" class="s">From their own tenant, if that setting is on too</text>
+  <text x="624" y="508" class="s" font-size="13.5">The guest-side setting is <tspan class="h">Guest users can work with</tspan></text>
+  <text x="624" y="528" class="s" font-size="13.5"><tspan class="h">shared semantic models in their own tenants</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Scope it to a trusted group</text>
+  <text x="92" y="661" font-size="14" class="iron">Scope it to a <tspan class="h mango">trusted group</tspan>, not the whole organization.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Not the same as Fabric's <tspan class="h mango">External data sharing</tspan> setting.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

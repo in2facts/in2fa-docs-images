@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">The three ways to distribute content</title>
+  <desc id="d">Your Power BI content reaches other people in three ways. Direct sharing with Send link suits a small or ad hoc audience: share a report quickly, with link types controlling who can open it; covered in Session 1. Workspaces suit team collaboration: you publish into a shared space where roles manage permissions; covered in Session 1 and Session 2. Apps suit broad distribution: they package workspace content for a large audience; covered in Session 2. The wider the audience, the more structure you need.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14.5px; }
+      .chip { font-size: 13px; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="person"><circle cy="-6" r="5" fill="#141421"/><path d="M-9 9 C-9 1 9 1 9 9 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="5" fill="#F39454"/><path d="M-9 9 C-9 1 9 1 9 9 Z" fill="#F39454"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">The three ways to distribute content<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Pick the route that matches the size of your audience</text>
+
+  <!-- ===== Source ===== -->
+  <rect x="460" y="140" width="280" height="52" rx="26" fill="#141421"/>
+  <rect x="490" y="160" width="7" height="16" fill="#F6F6F6"/>
+  <rect x="501" y="152" width="7" height="24" fill="#F39454"/>
+  <rect x="512" y="164" width="7" height="12" fill="#F6F6F6"/>
+  <text x="532" y="172" font-size="17" class="h white">Your Power BI content</text>
+
+  <!-- connectors -->
+  <path d="M600 192 V214 M230 214 H970 M230 214 V236 M600 214 V236 M970 214 V236" fill="none" stroke="#F39454" stroke-width="3"/>
+  <path d="M222 234 L230 246 L238 234 Z" fill="#F39454"/>
+  <path d="M592 234 L600 246 L608 234 Z" fill="#F39454"/>
+  <path d="M962 234 L970 246 L978 234 Z" fill="#F39454"/>
+
+  <!-- ===== Direct sharing ===== -->
+  <rect x="60" y="252" width="340" height="314" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <!-- link icon -->
+  <g fill="none" stroke-width="2.8" transform="rotate(-45 96 286)">
+    <rect x="78" y="279" width="22" height="14" rx="7" stroke="#141421"/>
+    <rect x="92" y="279" width="22" height="14" rx="7" stroke="#F39454"/>
+  </g>
+  <text x="124" y="286" font-size="19" class="h">Direct sharing</text>
+  <text x="124" y="306" font-size="13" class="muted">Send link</text>
+
+  <text x="84" y="346" class="lbl">AUDIENCE</text>
+  <use href="#person-m" x="94" y="378"/>
+  <text x="114" y="384" font-size="20" class="h">Small or ad hoc</text>
+  <rect x="84" y="404" width="292" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="94" y="432"/><text x="112" y="437" class="row">Share one report quickly</text>
+  <use href="#ok" x="94" y="462"/><text x="112" y="467" class="row">Link types control who can open it</text>
+  <rect x="84" y="502" width="94" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="131" y="521" class="chip h" text-anchor="middle">Session 1</text>
+
+  <!-- ===== Workspaces ===== -->
+  <rect x="430" y="252" width="340" height="314" rx="14" fill="#C9DCE7"/>
+  <!-- workspace icon: folder -->
+  <path d="M454 270 H468 L473 275 H496 V300 H454 Z" fill="#141421"/>
+  <rect x="454" y="281" width="42" height="2.5" fill="#F39454"/>
+  <text x="508" y="286" font-size="19" class="h">Workspaces</text>
+  <text x="508" y="306" font-size="13" class="muted">Publish into a shared space</text>
+
+  <text x="454" y="346" class="lbl">AUDIENCE</text>
+  <use href="#person-m" x="464" y="378"/><use href="#person" x="485" y="378"/><use href="#person" x="506" y="378"/>
+  <text x="528" y="384" font-size="20" class="h">Your team</text>
+  <rect x="454" y="404" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#ok" x="464" y="432"/><text x="482" y="437" class="row">Collaborate on content together</text>
+  <use href="#ok" x="464" y="462"/><text x="482" y="467" class="row">Roles manage permissions</text>
+  <rect x="454" y="502" width="94" height="28" rx="14" fill="#FFFFFF"/><text x="501" y="521" class="chip h" text-anchor="middle">Session 1</text>
+  <rect x="556" y="502" width="94" height="28" rx="14" fill="#FFFFFF"/><text x="603" y="521" class="chip h" text-anchor="middle">Session 2</text>
+
+  <!-- ===== Apps ===== -->
+  <rect x="800" y="252" width="340" height="314" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <!-- app icon: tile grid -->
+  <rect x="824" y="272" width="12" height="12" rx="2" fill="#141421"/>
+  <rect x="840" y="272" width="12" height="12" rx="2" fill="#F39454"/>
+  <rect x="824" y="288" width="12" height="12" rx="2" fill="#141421"/>
+  <rect x="840" y="288" width="12" height="12" rx="2" fill="#141421"/>
+  <text x="868" y="286" font-size="19" class="h">Apps</text>
+  <text x="868" y="306" font-size="13" class="muted">Package workspace content</text>
+
+  <text x="824" y="346" class="lbl">AUDIENCE</text>
+  <use href="#person-m" x="834" y="378"/><use href="#person" x="855" y="378"/><use href="#person" x="876" y="378"/><use href="#person" x="897" y="378"/><use href="#person" x="918" y="378"/>
+  <text x="940" y="384" font-size="20" class="h">Broad</text>
+  <rect x="824" y="404" width="292" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="834" y="432"/><text x="852" y="437" class="row">Distribute to a large audience</text>
+  <use href="#ok" x="834" y="462"/><text x="852" y="467" class="row">Built from a workspace</text>
+  <rect x="824" y="502" width="94" height="28" rx="14" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="871" y="521" class="chip h" text-anchor="middle">Session 2</text>
+
+  <!-- ===== Rule of thumb ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">The wider the audience, the more structure you need</text>
+  <text x="92" y="661" font-size="14" class="iron">A few people, ad hoc? <tspan class="h mango">Send a link.</tspan></text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A team or a whole audience? <tspan class="h mango">Workspace, then app.</tspan></text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

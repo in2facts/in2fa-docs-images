@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Access control best practices</title>
+  <desc id="d">Access control best practices. Planning: define who needs to create, contribute or view; use groups when possible; document why people have access; review access regularly. Scaling: use groups and teams extensively; define a governance policy for who can add members; automate provisioning and deprovisioning; monitor access changes and flag anomalies. Security: least privilege, separation of duties, minimum role for external guests (usually Viewer) controlled by Entra B2B and Power BI tenant settings, audit access changes, offboard promptly. Common problems: access creep (prevent with regular reviews and prompt removal), over-privileging (least privilege, document each role), access chaos (document decisions, use groups, name owners), orphaned workspaces (multiple Admins, clear ownership, a transition plan).</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Access control best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Plan access, scale it with groups and governance, and keep it secure</text>
+
+  <rect x="60" y="150" width="340" height="226" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">Planning access</text>
+  <use href="#ok" x="94" y="224"/><text x="112" y="229" class="r"><tspan class="h">Define needs:</tspan> create, contribute, view?</text>
+  <use href="#ok" x="94" y="255"/><text x="112" y="260" class="r"><tspan class="h">Use groups</tspan> when possible</text>
+  <use href="#ok" x="94" y="286"/><text x="112" y="291" class="r"><tspan class="h">Document</tspan> why people have access</text>
+  <use href="#ok" x="94" y="317"/><text x="112" y="322" class="r"><tspan class="h">Review</tspan> access regularly</text>
+  <rect x="430" y="150" width="340" height="226" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="454" y="170"/><text x="480" y="186" class="ct ">Scaling access</text>
+  <use href="#ok" x="464" y="224"/><text x="482" y="229" class="r"><tspan class="h">Groups and teams</tspan> extensively</text>
+  <use href="#ok" x="464" y="255"/><text x="482" y="260" class="r"><tspan class="h">Governance:</tspan> who adds members</text>
+  <use href="#ok" x="464" y="286"/><text x="482" y="291" class="r"><tspan class="h">Automate</tspan> provisioning</text>
+  <use href="#ok" x="464" y="317"/><text x="482" y="322" class="r"><tspan class="h">Monitor</tspan> changes, flag anomalies</text>
+  <rect x="800" y="150" width="340" height="226" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="824" y="170"/><text x="850" y="186" class="ct ">Security</text>
+  <use href="#ok" x="834" y="218"/><text x="852" y="223" class="r"><tspan class="h">Least privilege</tspan> by default</text>
+  <use href="#ok" x="834" y="246"/><text x="852" y="251" class="r"><tspan class="h">Separation of duties</tspan></text>
+  <use href="#ok" x="834" y="274"/><text x="852" y="279" class="r"><tspan class="h">External guests:</tspan> minimum role</text>
+  <use href="#ok" x="834" y="302"/><text x="852" y="307" class="r"><tspan class="h">Audit</tspan> access changes</text>
+  <use href="#ok" x="834" y="330"/><text x="852" y="335" class="r"><tspan class="h">Offboard</tspan> promptly</text>
+  <text x="60" y="404" class="lbl">COMMON PROBLEMS AND HOW TO PREVENT THEM</text>
+  <rect x="60" y="416" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="92" y="444"/>
+  <text x="110" y="449" class="r" font-size="15.5"><tspan class="h">Access creep</tspan></text>
+  <text x="84" y="476" class="s" font-size="12.5">Roles pile up; people keep</text>
+  <text x="84" y="494" class="s" font-size="12.5">access when they change teams</text>
+  <rect x="84" y="508" width="207" height="1" fill="#D7D8D8"/>
+  <text x="84" y="530" class="s" font-size="13">Regular reviews;</text>
+  <text x="84" y="548" class="s" font-size="13">prompt removal</text>
+  <rect x="335" y="416" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="367" y="444"/>
+  <text x="385" y="449" class="r" font-size="15.5"><tspan class="h">Over-privileging</tspan></text>
+  <text x="359" y="476" class="s" font-size="12.5">Too many Admins; Members</text>
+  <text x="359" y="494" class="s" font-size="12.5">where Viewers would do</text>
+  <rect x="359" y="508" width="207" height="1" fill="#D7D8D8"/>
+  <text x="359" y="530" class="s" font-size="13">Least privilege; document</text>
+  <text x="359" y="548" class="s" font-size="13">why each role is assigned</text>
+  <rect x="610" y="416" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="642" y="444"/>
+  <text x="660" y="449" class="r" font-size="15.5"><tspan class="h">Access chaos</tspan></text>
+  <text x="634" y="476" class="s" font-size="12.5">Nobody remembers why</text>
+  <text x="634" y="494" class="s" font-size="12.5">someone has access</text>
+  <rect x="634" y="508" width="207" height="1" fill="#D7D8D8"/>
+  <text x="634" y="530" class="s" font-size="13">Document decisions; use</text>
+  <text x="634" y="548" class="s" font-size="13">groups; name owners</text>
+  <rect x="885" y="416" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="917" y="444"/>
+  <text x="935" y="449" class="r" font-size="15.5"><tspan class="h">Orphaned workspaces</tspan></text>
+  <text x="909" y="476" class="s" font-size="12.5">The owner leaves and access</text>
+  <text x="909" y="494" class="s" font-size="12.5">management stops</text>
+  <rect x="909" y="508" width="207" height="1" fill="#D7D8D8"/>
+  <text x="909" y="530" class="s" font-size="13">Multiple Admins; clear</text>
+  <text x="909" y="548" class="s" font-size="13">ownership; transition plan</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Deliberate access stays manageable</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Least privilege</tspan> and <tspan class="h mango">groups</tspan> by default.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Several Admins</tspan> prevent orphaned workspaces.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

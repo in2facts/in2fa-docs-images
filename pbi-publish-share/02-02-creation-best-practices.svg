@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Workspace creation best practices</title>
+  <desc id="d">Four workspace creation best practices. 1, plan before creating: decide your organization strategy, establish organization-wide naming conventions, define who can create workspaces, and determine capacity requirements. 2, start small and grow deliberately: create workspaces as needed rather than all at once, test your strategy with a pilot, and learn from early workspaces before scaling. 3, document your workspaces: keep a registry of workspaces and their purpose, the business area each supports, owners and key contacts, and update it as workspaces evolve. 4, design for discoverability: clear, searchable names, descriptive descriptions, logical content organization, and consistent naming patterns across related workspaces.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .ct { font-size: 19px; font-weight: 700; }
+      .r { font-size: 14px; }
+      .rb { font-size: 14.5px; font-weight: 700; }
+      .rd { font-size: 13px; fill: #70706F; }
+      .num { font-size: 15px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Workspace creation best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Plan, pilot, document, and make every workspace easy to find</text>
+
+  <!-- step connector -->
+  <path d="M120 186 H1080" stroke="#F39454" stroke-width="2.4" stroke-dasharray="5 6"/>
+
+  <!-- ===== 1 Plan ===== -->
+  <rect x="60" y="150" width="255" height="416" rx="14" fill="#C9DCE7"/>
+  <circle cx="98" cy="186" r="18" fill="#141421"/><text x="98" y="191" class="num mango" text-anchor="middle">1</text>
+  <!-- clipboard icon -->
+  <rect x="263" y="172" width="26" height="32" rx="4" fill="#141421"/>
+  <rect x="270" y="168" width="12" height="7" rx="2" fill="#F39454"/>
+  <path d="M269 186 h14 M269 193 h10" stroke="#F6F6F6" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="84" y="240" class="ct">Plan before</text>
+  <text x="84" y="263" class="ct">creating</text>
+  <rect x="84" y="282" width="207" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#ok" x="93" y="312"/><text x="110" y="317" class="rb">Strategy</text><text x="110" y="336" class="rd">How you'll organize workspaces</text>
+  <use href="#ok" x="93" y="370"/><text x="110" y="375" class="rb">Naming</text><text x="110" y="394" class="rd">Organization-wide conventions</text>
+  <use href="#ok" x="93" y="428"/><text x="110" y="433" class="rb">Governance</text><text x="110" y="452" class="rd">Who can create workspaces</text>
+  <use href="#ok" x="93" y="486"/><text x="110" y="491" class="rb">Capacity</text><text x="110" y="510" class="rd">Capacity requirements</text>
+
+  <!-- ===== 2 Start small ===== -->
+  <rect x="335" y="150" width="255" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="373" cy="186" r="18" fill="#141421"/><text x="373" y="191" class="num mango" text-anchor="middle">2</text>
+  <!-- growth icon: small to large -->
+  <rect x="534" y="194" width="9" height="10" rx="2" fill="#D7D8D8"/>
+  <rect x="546" y="186" width="9" height="18" rx="2" fill="#70706F"/>
+  <rect x="558" y="174" width="9" height="30" rx="2" fill="#F39454"/>
+  <text x="359" y="240" class="ct">Start small, grow</text>
+  <text x="359" y="263" class="ct">deliberately</text>
+  <rect x="359" y="282" width="207" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="368" y="312"/><text x="385" y="317" class="r">Create workspaces as</text><text x="385" y="335" class="r">needed, not all at once</text>
+  <use href="#ok" x="368" y="370"/><text x="385" y="375" class="r">Test your strategy with</text><text x="385" y="393" class="r">a <tspan class="h">pilot</tspan></text>
+  <use href="#ok" x="368" y="428"/><text x="385" y="433" class="r">Learn from early</text><text x="385" y="451" class="r">workspaces before scaling</text>
+
+  <!-- ===== 3 Document ===== -->
+  <rect x="610" y="150" width="255" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="186" r="18" fill="#141421"/><text x="648" y="191" class="num mango" text-anchor="middle">3</text>
+  <!-- registry icon -->
+  <path d="M813 172 H833 L841 180 V204 H813 Z" fill="#141421"/>
+  <path d="M833 172 V180 H841" fill="#F39454"/>
+  <path d="M819 188 h16 M819 195 h12" stroke="#F6F6F6" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="634" y="240" class="ct">Document your</text>
+  <text x="634" y="263" class="ct">workspaces</text>
+  <rect x="634" y="282" width="207" height="1" fill="#D7D8D8"/>
+  <text x="634" y="306" class="lbl">KEEP A REGISTRY OF</text>
+  <use href="#ok" x="643" y="334"/><text x="660" y="339" class="r">Each workspace's <tspan class="h">purpose</tspan></text>
+  <use href="#ok" x="643" y="370"/><text x="660" y="375" class="r">The <tspan class="h">business area</tspan> it</text><text x="660" y="393" class="r">supports</text>
+  <use href="#ok" x="643" y="428"/><text x="660" y="433" class="r"><tspan class="h">Owners</tspan> and key contacts</text>
+  <use href="#ok" x="643" y="464"/><text x="660" y="469" class="r">Keep it <tspan class="h">current</tspan> as</text><text x="660" y="487" class="r">workspaces evolve</text>
+
+  <!-- ===== 4 Discoverability ===== -->
+  <rect x="885" y="150" width="255" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="923" cy="186" r="18" fill="#141421"/><text x="923" y="191" class="num mango" text-anchor="middle">4</text>
+  <!-- magnifier icon -->
+  <circle cx="1098" cy="184" r="11" fill="none" stroke="#141421" stroke-width="3.5"/>
+  <path d="M1106 192 L1115 201" stroke="#F39454" stroke-width="4.5" stroke-linecap="round"/>
+  <text x="909" y="240" class="ct">Design for</text>
+  <text x="909" y="263" class="ct">discoverability</text>
+  <rect x="909" y="282" width="207" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="918" y="312"/><text x="935" y="317" class="r">Clear, <tspan class="h">searchable</tspan> names</text>
+  <use href="#ok" x="918" y="348"/><text x="935" y="353" class="r">Descriptive <tspan class="h">descriptions</tspan></text>
+  <use href="#ok" x="918" y="384"/><text x="935" y="389" class="r">Logical organization of</text><text x="935" y="407" class="r">content inside</text>
+  <use href="#ok" x="918" y="442"/><text x="935" y="447" class="r"><tspan class="h">Consistent naming</tspan></text><text x="935" y="465" class="r">across related workspaces</text>
+
+  <!-- ===== Band ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Decide first, then create deliberately</text>
+  <text x="92" y="661" font-size="14" class="iron">Settle <tspan class="h mango">strategy, naming and governance</tspan> before creating many.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Clear <tspan class="h mango">names and descriptions</tspan> make workspaces easy to find.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

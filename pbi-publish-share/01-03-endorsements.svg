@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Endorsements</title>
+  <desc id="d">You can endorse semantic models, dataflows (legacy), reports and apps at two levels. Promoted means the content is worth a look but not formally validated: any owner or member with write permission on the workspace can promote, including their own work, for good-quality or exploratory content; the badge shows in search results, lists and the item's dropdown. Certified means the content is formally validated as the official version: it is applied by authorized reviewers designated by a Power BI administrator who have write permission on the workspace, for content that passes the organization's quality standards and serves as a single source of truth; the badge shows in search results, lists and the item's header, and certification is only available once an administrator enables and configures it. Endorsed content gets priority in search and is surfaced in Excel, and content distributed through an app should have the app endorsed as well.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14.5px; }
+      .chip { font-size: 13px; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Endorsements<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Mark trustworthy content so people can find the official version</text>
+
+  <!-- ===== What you can endorse ===== -->
+  <text x="60" y="164" class="lbl">YOU CAN ENDORSE</text>
+  <rect x="200" y="145" width="140" height="28" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="270" y="164" class="chip" text-anchor="middle">Semantic models</text>
+  <rect x="348" y="145" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="423" y="164" class="chip" text-anchor="middle">Dataflows (legacy)</text>
+  <rect x="506" y="145" width="84" height="28" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="548" y="164" class="chip" text-anchor="middle">Reports</text>
+  <rect x="598" y="145" width="64" height="28" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="630" y="164" class="chip" text-anchor="middle">Apps</text>
+
+  <!-- trust scale -->
+  <text x="1140" y="164" font-size="12.5" class="muted" text-anchor="end">Trust level</text>
+  <rect x="880" y="156" width="170" height="4" rx="2" fill="#D7D8D8"/>
+  <rect x="965" y="156" width="85" height="4" rx="2" fill="#F39454"/>
+  <path d="M1050 150 L1062 158 L1050 166 Z" fill="#F39454"/>
+
+  <!-- ===== Promoted ===== -->
+  <rect x="60" y="196" width="530" height="370" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="232" r="16" fill="#FFFFFF" stroke="#141421" stroke-width="2.2"/>
+  <path d="M98 241 V224 M91 230 L98 223 L105 230" fill="none" stroke="#141421" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="231" font-size="20" class="h">Promoted</text>
+  <text x="128" y="251" font-size="13" class="muted">Worth a look, but not formally validated</text>
+
+  <text x="84" y="292" class="lbl">WHO CAN APPLY IT</text>
+  <use href="#ok" x="94" y="314"/><text x="114" y="319" class="row">Any owner or member with <tspan class="h">write permission</tspan></text>
+  <use href="#ok" x="94" y="344"/><text x="114" y="349" class="row">Creators can promote their own work</text>
+
+  <text x="84" y="388" class="lbl">WHEN TO USE</text>
+  <use href="#ok" x="94" y="410"/><text x="114" y="415" class="row">Good-quality content you're confident about</text>
+  <use href="#ok" x="94" y="440"/><text x="114" y="445" class="row">Useful or exploratory, not certification-ready</text>
+
+  <text x="84" y="484" class="lbl">IN PRACTICE</text>
+  <use href="#info" x="94" y="506"/><text x="114" y="511" class="row">Search results, lists and the item's <tspan class="h">dropdown</tspan></text>
+  <use href="#info" x="94" y="536"/><text x="114" y="541" class="row">Lower barrier than certification, by design</text>
+
+  <!-- ===== Certified ===== -->
+  <rect x="610" y="196" width="530" height="370" rx="14" fill="#C9DCE7"/>
+  <path d="M640 240 L634 262 L642 258 L646 266 L650 246 Z" fill="#F39454"/>
+  <path d="M656 240 L662 262 L654 258 L650 266 L646 246 Z" fill="#F39454"/>
+  <circle cx="648" cy="232" r="16" fill="#141421"/>
+  <path d="M641 232 l5 5 l9 -10" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="678" y="231" font-size="20" class="h">Certified</text>
+  <text x="678" y="251" font-size="13" class="muted">Formally validated: the official version</text>
+
+  <text x="634" y="292" class="lbl">WHO CAN APPLY IT</text>
+  <use href="#ok" x="644" y="314"/><text x="664" y="319" class="row"><tspan class="h">Authorized reviewers</tspan>, designated by an admin</text>
+  <use href="#ok" x="644" y="344"/><text x="664" y="349" class="row">…with <tspan class="h">write permission</tspan> on the workspace</text>
+
+  <text x="634" y="388" class="lbl">WHEN TO USE</text>
+  <use href="#ok" x="644" y="410"/><text x="664" y="415" class="row">Passes your organization's quality standards</text>
+  <use href="#ok" x="644" y="440"/><text x="664" y="445" class="row">Single source of truth for decisions</text>
+
+  <text x="634" y="484" class="lbl">IN PRACTICE</text>
+  <use href="#info-w" x="644" y="506"/><text x="664" y="511" class="row">Search results, lists and the item's <tspan class="h">header</tspan></text>
+  <use href="#warn" x="644" y="536"/><text x="664" y="541" class="row">Only once an admin <tspan class="h">enables and configures</tspan> it</text>
+
+  <!-- ===== Good to know ===== -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Good to know</text>
+  <text x="92" y="661" font-size="14" class="iron">Endorsed content gets <tspan class="h mango">priority in search</tspan> and is surfaced in Excel.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Distributing through an app? <tspan class="h mango">Endorse the app</tspan> as well.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

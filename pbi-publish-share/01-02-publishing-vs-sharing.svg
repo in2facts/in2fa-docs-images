@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="t d">
+  <title id="t">Publishing vs. sharing</title>
+  <desc id="d">Publishing uploads a .pbix to a workspace in the Power BI service. It is done once, then again on significant updates, by the content creator, and makes content available in the service. Sharing grants access to content in the service. It can be adjusted at any time by anyone with the right permissions, and determines who can see the content.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 12px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .val { font-size: 16.5px; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Publishing vs. sharing<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Publishing puts content into the service. Sharing decides who can see it.</text>
+
+  <!-- ================= PUBLISHING ================= -->
+  <rect x="60" y="150" width="530" height="470" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M60 164 a14 14 0 0 1 14 -14 H576 a14 14 0 0 1 14 14 V300 H60 Z" fill="#141421"/>
+  <text x="88" y="192" font-size="24" class="h white">Publishing</text>
+  <text x="88" y="215" font-size="13.5" class="iron">Puts content into the service</text>
+
+  <!-- file -->
+  <path d="M100 238 H124 L136 250 V286 H100 Z" fill="#F6F6F6" stroke="#F6F6F6" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M124 238 V250 H136" fill="none" stroke="#141421" stroke-width="2"/>
+  <rect x="94" y="264" width="36" height="14" fill="#F39454"/>
+  <text x="112" y="275" font-size="10" class="h" text-anchor="middle">.pbix</text>
+  <!-- arrow -->
+  <text x="205" y="252" font-size="13" class="h white" text-anchor="middle">Publish</text>
+  <rect x="152" y="260" width="98" height="6" fill="#F39454"/>
+  <path d="M248 253 L264 263 L248 273 Z" fill="#F39454"/>
+  <!-- workspace -->
+  <rect x="276" y="240" width="140" height="46" rx="10" fill="#C9DCE7"/>
+  <text x="346" y="268" font-size="14" class="h" text-anchor="middle">Workspace</text>
+  <text x="430" y="268" font-size="12.5" class="iron">Power BI service</text>
+
+  <!-- rows -->
+  <text x="88" y="338" class="lbl">DEFINITION</text>
+  <text x="88" y="362" class="val">Uploading a .pbix to a workspace in the service</text>
+  <rect x="88" y="380" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="88" y="410" class="lbl">FREQUENCY</text>
+  <text x="88" y="434" class="val">Once, then again on significant updates</text>
+  <rect x="88" y="452" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="88" y="482" class="lbl">WHO DOES IT</text>
+  <text x="88" y="506" class="val">The content creator</text>
+  <rect x="88" y="524" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="88" y="554" class="lbl">IMPACT</text>
+  <text x="88" y="578" class="val">Makes content <tspan class="h">available</tspan> in the service</text>
+
+  <!-- ================= SHARING ================= -->
+  <rect x="610" y="150" width="530" height="470" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M610 164 a14 14 0 0 1 14 -14 H1126 a14 14 0 0 1 14 14 V300 H610 Z" fill="#C9DCE7"/>
+  <text x="648" y="192" font-size="24" class="h">Sharing</text>
+  <text x="648" y="215" font-size="13.5" class="muted">Decides who can see it</text>
+
+  <!-- report -->
+  <rect x="650" y="240" width="120" height="46" rx="10" fill="#FFFFFF"/>
+  <rect x="664" y="266" width="6" height="10" fill="#141421"/>
+  <rect x="674" y="258" width="6" height="18" fill="#F39454"/>
+  <rect x="684" y="262" width="6" height="14" fill="#141421"/>
+  <text x="700" y="272" font-size="14" class="h">Report</text>
+  <!-- connector -->
+  <path d="M770 263 H812" stroke="#141421" stroke-width="2"/>
+  <path d="M808 257 L818 263 L808 269 Z" fill="#141421"/>
+  <!-- people: two granted, one not -->
+  <g>
+    <circle cx="846" cy="252" r="8" fill="#141421"/>
+    <path d="M832 282 a14 13 0 0 1 28 0 Z" fill="#141421"/>
+    <circle cx="860" cy="279" r="7" fill="#F39454"/>
+    <path d="M856.5 279 l2.5 2.5 l4.5 -5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <circle cx="896" cy="252" r="8" fill="#141421"/>
+    <path d="M882 282 a14 13 0 0 1 28 0 Z" fill="#141421"/>
+    <circle cx="910" cy="279" r="7" fill="#F39454"/>
+    <path d="M906.5 279 l2.5 2.5 l4.5 -5" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g>
+    <circle cx="946" cy="252" r="8" fill="#70706F" opacity="0.5"/>
+    <path d="M932 282 a14 13 0 0 1 28 0 Z" fill="#70706F" opacity="0.5"/>
+    <circle cx="960" cy="279" r="7" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+    <path d="M957 276 l6 6 M963 276 l-6 6" stroke="#70706F" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="985" y="268" font-size="12.5" class="muted">Access you</text>
+  <text x="985" y="284" font-size="12.5" class="muted">can change</text>
+
+  <!-- rows -->
+  <text x="638" y="338" class="lbl">DEFINITION</text>
+  <text x="638" y="362" class="val">Granting access to content in the service</text>
+  <rect x="638" y="380" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="638" y="410" class="lbl">FREQUENCY</text>
+  <text x="638" y="434" class="val">Adjusted at any time</text>
+  <rect x="638" y="452" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="638" y="482" class="lbl">WHO DOES IT</text>
+  <text x="638" y="506" class="val">Anyone with the right permissions</text>
+  <rect x="638" y="524" width="474" height="1" fill="#D7D8D8"/>
+
+  <text x="638" y="554" class="lbl">IMPACT</text>
+  <text x="638" y="578" class="val">Determines <tspan class="h">who can see</tspan> the content</text>
+
+  <!-- vs badge -->
+  <circle cx="600" cy="225" r="24" fill="#F39454" stroke="#F6F6F6" stroke-width="4"/>
+  <text x="600" y="231" font-size="16" class="h" text-anchor="middle">vs</text>
+
+  <!-- Footer -->
+  <text x="1140" y="660" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

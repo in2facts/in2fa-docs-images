@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Admin workspace role</title>
+  <desc id="d">Workspace role 1 of 4: Admin. Intended for workspace owner and governance team members. Can: Manage workspace settings and member permissions; Add and remove members; Edit all content (reports, dashboards, models, dataflows); Delete the workspace; Configure capacity and advanced settings; Grant permissions to others; Publish, unpublish and manage the workspace app; Manage subscriptions created by others (only role). When to assign: The person who will manage the workspace; Backup administrators for continuity; Governance team members who oversee analytics; Usually limited to 2–3 people per workspace. Not recommended for: All regular analysts (unnecessary privilege); Users who shouldn't modify others' work; Large groups without clear governance.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .row { font-size: 14.5px; }
+      .chip { font-size: 13px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="dash"><rect x="-5" y="-1.5" width="10" height="3" rx="1.5" fill="#70706F"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="66" class="lbl">WORKSPACE ROLE 1 OF 4</text>
+  <text x="60" y="102" font-size="34">Admin<tspan class="mango h">_</tspan></text>
+  <text x="60" y="132" font-size="16" class="muted">Intended for: Workspace owner and governance team members</text>
+
+  <text x="1140" y="62" class="lbl" text-anchor="end">MOST → LEAST PRIVILEGED</text>
+  <rect x="764" y="78" width="76" height="30" rx="15" fill="#F39454"/><text x="802.0" y="98" class="chip" text-anchor="middle">Admin</text>
+  <rect x="848" y="78" width="88" height="30" rx="15" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="892.0" y="98" class="chip muted" text-anchor="middle">Member</text>
+  <rect x="944" y="78" width="112" height="30" rx="15" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="1000.0" y="98" class="chip muted" text-anchor="middle">Contributor</text>
+  <rect x="1064" y="78" width="76" height="30" rx="15" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="1102.0" y="98" class="chip muted" text-anchor="middle">Viewer</text>
+  <rect x="60" y="160" width="580" height="406" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="180"/>
+  <text x="110" y="196" font-size="17" class="h">Key permissions</text>
+  <text x="84" y="232" class="lbl">CAN</text>
+  <use href="#ok" x="94" y="258"/><text x="114" y="263" class="row">Manage workspace <tspan class="h">settings</tspan> and member permissions</text>
+  <use href="#ok" x="94" y="287"/><text x="114" y="292" class="row"><tspan class="h">Add and remove</tspan> members</text>
+  <use href="#ok" x="94" y="316"/><text x="114" y="321" class="row">Edit <tspan class="h">all content</tspan> (reports, dashboards, models, dataflows)</text>
+  <use href="#ok" x="94" y="345"/><text x="114" y="350" class="row"><tspan class="h">Delete</tspan> the workspace</text>
+  <use href="#ok" x="94" y="374"/><text x="114" y="379" class="row">Configure <tspan class="h">capacity</tspan> and advanced settings</text>
+  <use href="#ok" x="94" y="403"/><text x="114" y="408" class="row">Grant permissions to others</text>
+  <use href="#ok" x="94" y="432"/><text x="114" y="437" class="row">Publish, unpublish and manage the workspace <tspan class="h">app</tspan></text>
+  <use href="#ok" x="94" y="461"/><text x="114" y="466" class="row">Manage <tspan class="h">subscriptions created by others</tspan> (only role)</text>
+  <rect x="660" y="160" width="480" height="236" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="684" y="180"/>
+  <text x="710" y="196" font-size="17" class="h">When to assign</text>
+  <use href="#dot" x="696" y="231"/><text x="712" y="236" class="row">The person who will <tspan class="h">manage</tspan> the workspace</text>
+  <use href="#dot" x="696" y="261"/><text x="712" y="266" class="row"><tspan class="h">Backup</tspan> administrators for continuity</text>
+  <use href="#dot" x="696" y="291"/><text x="712" y="296" class="row">Governance team members who oversee analytics</text>
+  <use href="#dot" x="696" y="321"/><text x="712" y="326" class="row">Usually limited to <tspan class="h">2–3 people</tspan> per workspace</text>
+  <rect x="660" y="412" width="480" height="154" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="684" y="432"/>
+  <text x="710" y="448" font-size="17" class="h">Not recommended for</text>
+  <use href="#dash" x="696" y="481"/><text x="712" y="486" class="row">All regular analysts (unnecessary privilege)</text>
+  <use href="#dash" x="696" y="509"/><text x="712" y="514" class="row">Users who shouldn't modify others' work</text>
+  <use href="#dash" x="696" y="537"/><text x="712" y="542" class="row">Large groups without clear governance</text>
+  <!-- Band -->
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Full control, so keep the circle small</text>
+  <text x="92" y="661" font-size="14" class="iron">Usually <tspan class="h mango">2–3 people</tspan> per workspace, including a backup.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The only role that can <tspan class="h mango">remove people and change roles</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

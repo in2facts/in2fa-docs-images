@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Group-based access</title>
+  <desc id="d">Instead of adding individuals, you can assign a group to a workspace role. Power BI workspaces accept security groups (including mail-enabled security groups), Microsoft 365 groups and distribution lists. When a group is assigned a role, for example Viewer, every member of that group inherits that role.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Group-based access<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Assign a role to a group, and every member inherits it</text>
+
+  <rect x="60" y="150" width="360" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person-m" x="98" y="198"/>
+  <use href="#person" x="118" y="198"/>
+  <use href="#person" x="108" y="222"/>
+  <text x="146" y="206" class="r" font-size="17"><tspan class="h">Security groups</tspan></text>
+  <text x="146" y="230" class="s">Including mail-enabled security groups</text>
+  <use href="#arr" x="428" y="214"/>
+  <rect x="60" y="294" width="360" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="98" y="342"/>
+  <use href="#person" x="118" y="342"/>
+  <use href="#person" x="108" y="366"/>
+  <text x="146" y="350" class="r" font-size="17"><tspan class="h">Microsoft 365 groups</tspan></text>
+  <text x="146" y="374" class="s">Assigned as a single member</text>
+  <use href="#arr" x="428" y="358"/>
+  <rect x="60" y="438" width="360" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="98" y="486"/>
+  <use href="#person" x="118" y="486"/>
+  <use href="#person" x="108" y="510"/>
+  <text x="146" y="494" class="r" font-size="17"><tspan class="h">Distribution lists</tspan></text>
+  <text x="146" y="518" class="s">Assigned as a single member</text>
+  <use href="#arr" x="428" y="502"/>
+  <rect x="470" y="150" width="300" height="416" rx="14" fill="#C9DCE7"/>
+  <path d="M496 178 H516 L523 185 H556 V218 H496 Z" fill="#141421"/><rect x="496" y="193" width="60" height="3" fill="#F39454"/>
+  <text x="496" y="256" class="r" font-size="18"><tspan class="h">Workspace</tspan></text>
+  <text x="496" y="296" class="lbl">ROLE ASSIGNED TO THE GROUP</text>
+  <rect x="496" y="312" width="140" height="28" rx="14.0" fill="#FFFFFF"/><text x="566.0" y="330.68" font-size="13" class="h " text-anchor="middle">Admin</text>
+  <rect x="496" y="350" width="140" height="28" rx="14.0" fill="#FFFFFF"/><text x="566.0" y="368.68" font-size="13" class="h " text-anchor="middle">Member</text>
+  <rect x="496" y="388" width="140" height="28" rx="14.0" fill="#FFFFFF"/><text x="566.0" y="406.68" font-size="13" class="h " text-anchor="middle">Contributor</text>
+  <rect x="496" y="426" width="140" height="28" rx="14.0" fill="#F39454"/><text x="566.0" y="444.68" font-size="13" class="h " text-anchor="middle">Viewer</text>
+  <text x="496" y="486" class="r">One assignment covers</text>
+  <text x="496" y="506" class="r">everyone in the group</text>
+  <use href="#arr" x="778" y="358"/>
+  <rect x="820" y="150" width="320" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="844" y="170"/><text x="870" y="186" class="ct ">Members inherit the role</text>
+  <use href="#person" x="870" y="250"/>
+  <use href="#person" x="920" y="250"/>
+  <use href="#person" x="970" y="250"/>
+  <use href="#person" x="1020" y="250"/>
+  <use href="#person" x="1070" y="250"/>
+  <use href="#person" x="870" y="310"/>
+  <use href="#person" x="920" y="310"/>
+  <use href="#person" x="970" y="310"/>
+  <use href="#person" x="1020" y="310"/>
+  <use href="#person" x="1070" y="310"/>
+  <rect x="854" y="268" width="32" height="12" rx="6" fill="#F39454"/><text x="870" y="277" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="904" y="268" width="32" height="12" rx="6" fill="#F39454"/><text x="920" y="277" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="954" y="268" width="32" height="12" rx="6" fill="#F39454"/><text x="970" y="277" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="1004" y="268" width="32" height="12" rx="6" fill="#F39454"/><text x="1020" y="277" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="1054" y="268" width="32" height="12" rx="6" fill="#F39454"/><text x="1070" y="277" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="854" y="328" width="32" height="12" rx="6" fill="#F39454"/><text x="870" y="337" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="904" y="328" width="32" height="12" rx="6" fill="#F39454"/><text x="920" y="337" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="954" y="328" width="32" height="12" rx="6" fill="#F39454"/><text x="970" y="337" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="1004" y="328" width="32" height="12" rx="6" fill="#F39454"/><text x="1020" y="337" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="1054" y="328" width="32" height="12" rx="6" fill="#F39454"/><text x="1070" y="337" font-size="8.5" class="h" text-anchor="middle">Viewer</text>
+  <rect x="844" y="372" width="272" height="1" fill="#D7D8D8"/>
+  <use href="#ok" x="854" y="404"/><text x="872" y="409" class="r">Every member gets the group's role</text>
+  <use href="#ok" x="854" y="436"/><text x="872" y="441" class="r">People added to the group get it</text><text x="872" y="460" class="r">too, without touching the workspace</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Manage access through groups, not individuals</text>
+  <text x="92" y="661" font-size="14" class="iron">Every member of the group <tspan class="h mango">inherits</tspan> the role.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Three group types are accepted as workspace members.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

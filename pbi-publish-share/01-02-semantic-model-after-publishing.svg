@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" role="img" aria-labelledby="t d">
+  <title id="t">Semantic model after publishing</title>
+  <desc id="d">When you publish, the semantic model is created in your workspace. It is the data source for your report and is refreshed on a schedule from the data source. With Build permission, other reports in other workspaces can reuse it as a shared semantic model. Decide whether the model stays private to one report or is shared. Users need appropriate licensing to access it.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+    </style>
+    <g id="model">
+      <rect x="0" y="0" width="40" height="32" rx="3" fill="none" stroke="#141421" stroke-width="2.2"/>
+      <rect x="0" y="0" width="40" height="10" rx="3" fill="#F39454"/>
+      <path d="M0 21 H40 M13 10 V32" stroke="#141421" stroke-width="1.8"/>
+    </g>
+    <g id="bars">
+      <rect x="0" y="14" width="7" height="12" fill="#141421"/>
+      <rect x="10" y="6" width="7" height="20" fill="#141421"/>
+      <rect x="20" y="0" width="7" height="26" fill="#F39454"/>
+      <rect x="30" y="10" width="7" height="16" fill="#141421"/>
+    </g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#141421"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="82" font-size="36">Semantic model after publishing<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">One model in the service: refreshed on a schedule and reusable by other reports</text>
+
+  <!-- ===== Data source ===== -->
+  <rect x="60" y="226" width="200" height="132" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <ellipse cx="102" cy="258" rx="20" ry="7" fill="none" stroke="#141421" stroke-width="2.4"/>
+  <path d="M82 258 V284 a20 7 0 0 0 40 0 V258" fill="none" stroke="#141421" stroke-width="2.4"/>
+  <path d="M82 271 a20 7 0 0 0 40 0" fill="none" stroke="#141421" stroke-width="2"/>
+  <text x="82" y="322" font-size="16" class="h">Data source</text>
+  <text x="82" y="341" font-size="12.5" class="muted">Gateway if on-premises</text>
+
+  <!-- refresh connector -->
+  <path d="M266 300 H404" fill="none" stroke="#F39454" stroke-width="2.6" stroke-dasharray="7 5" marker-end="url(#ah)"/>
+  <circle cx="335" cy="300" r="15" fill="#F6F6F6" stroke="#F39454" stroke-width="2.4"/>
+  <path d="M328 297 a7.5 7.5 0 0 1 13 -2.5 M342 303 a7.5 7.5 0 0 1 -13 2.5" fill="none" stroke="#141421" stroke-width="2" stroke-linecap="round"/>
+  <path d="M341 290 v5 h-5 M329 310 v-5 h5" fill="none" stroke="#141421" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="335" y="270" font-size="13" class="h" text-anchor="middle">Scheduled</text>
+  <text x="335" y="336" font-size="13" class="h" text-anchor="middle">refresh</text>
+
+  <!-- ===== Your workspace ===== -->
+  <rect x="410" y="150" width="330" height="270" rx="18" fill="#C9DCE7"/>
+  <text x="434" y="182" font-size="17" class="h">Your workspace</text>
+  <text x="434" y="201" font-size="12.5" class="muted">Power BI service</text>
+
+  <rect x="434" y="216" width="282" height="60" rx="10" fill="#FFFFFF"/>
+  <use href="#bars" x="452" y="233"/>
+  <text x="506" y="242" font-size="15" class="h">Your report</text>
+  <text x="506" y="261" font-size="12.5" class="muted">Uses the model as its data source</text>
+
+  <rect x="573" y="276" width="4" height="18" fill="#141421"/>
+
+  <rect x="434" y="294" width="282" height="100" rx="10" fill="#FFFFFF" stroke="#F39454" stroke-width="2.5"/>
+  <use href="#model" x="452" y="314"/>
+  <text x="506" y="330" font-size="16" class="h">Semantic model</text>
+  <text x="506" y="350" font-size="12.5" class="muted">Created when you publish</text>
+  <text x="506" y="369" font-size="12.5" class="muted">Refreshed on a schedule</text>
+
+  <!-- ===== Other reports ===== -->
+  <text x="860" y="168" class="lbl">SHARED SEMANTIC MODEL</text>
+  <rect x="860" y="182" width="280" height="72" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <use href="#bars" x="880" y="205"/>
+  <text x="932" y="214" font-size="15" class="h">Another report</text>
+  <text x="932" y="233" font-size="12.5" class="muted">Workspace B</text>
+
+  <rect x="860" y="270" width="280" height="72" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <use href="#bars" x="880" y="293"/>
+  <text x="932" y="302" font-size="15" class="h">Another report</text>
+  <text x="932" y="321" font-size="12.5" class="muted">Workspace C</text>
+
+  <path d="M716 330 C790 330 790 218 852 218" fill="none" stroke="#141421" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+  <path d="M716 344 C790 344 790 306 852 306" fill="none" stroke="#141421" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ah)"/>
+
+  <!-- Build permission pill -->
+  <rect x="860" y="358" width="280" height="36" rx="18" fill="#F39454"/>
+  <circle cx="884" cy="376" r="6" fill="none" stroke="#141421" stroke-width="2.2"/>
+  <path d="M890 376 H904 M900 376 V381 M904 376 V381" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="916" y="381" font-size="14" class="h">Requires Build permission</text>
+
+  <!-- ===== Decide ===== -->
+  <text x="60" y="462" class="lbl">DECIDE: PRIVATE OR SHARED?</text>
+
+  <rect x="60" y="476" width="530" height="104" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#model" x="86" y="500"/>
+  <path d="M130 516 H150" stroke="#141421" stroke-width="2"/>
+  <use href="#bars" x="156" y="503"/>
+  <text x="222" y="516" font-size="17" class="h">Private</text>
+  <text x="222" y="540" font-size="14.5">Serves a single report</text>
+  <text x="222" y="560" font-size="12.5" class="muted">Only the report you published uses it</text>
+
+  <rect x="610" y="476" width="530" height="104" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#model" x="636" y="500"/>
+  <path d="M680 508 L700 498 M680 516 H700 M680 524 L700 534" stroke="#141421" stroke-width="2"/>
+  <rect x="706" y="488" width="8" height="12" fill="#141421"/><rect x="716" y="484" width="8" height="16" fill="#F39454"/>
+  <rect x="706" y="510" width="8" height="12" fill="#141421"/><rect x="716" y="506" width="8" height="16" fill="#141421"/>
+  <rect x="706" y="532" width="8" height="12" fill="#141421"/><rect x="716" y="528" width="8" height="16" fill="#141421"/>
+  <text x="772" y="516" font-size="17" class="h">Shared</text>
+  <text x="772" y="540" font-size="14.5">Reused by other reports across workspaces</text>
+  <text x="772" y="560" font-size="12.5" class="muted">Grant Build permission to the report authors</text>
+
+  <!-- ===== Licensing band ===== -->
+  <rect x="60" y="600" width="1080" height="60" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="622"/>
+  <text x="120" y="636" font-size="16" class="h white">Licensing</text>
+  <text x="220" y="636" font-size="14.5" class="iron">Users need the appropriate license to access content built on the model.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="688" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
