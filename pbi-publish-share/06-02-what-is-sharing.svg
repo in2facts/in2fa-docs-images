@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What is semantic model sharing</title>
+  <desc id="d">Semantic model sharing gives another person access to a Power BI semantic model so they can build their own content on top of your data rather than only view a finished report. Across organizations it works in place: the consumer reaches the model live from their own tenant, while storage and computation stay in the provider tenant. In-place cross-organization sharing is in preview.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What is semantic model sharing?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Give people the model to build on, not just a finished report to look at</text>
+
+  <rect x="60" y="150" width="440" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="80" y="168" width="34" height="26" rx="5" fill="#141421"/><rect x="86" y="174" width="22" height="3" fill="#F39454"/><rect x="86" y="181" width="16" height="3" fill="#F6F6F6"/>
+  <text x="126" y="187" class="r" style="font-size:16px"><tspan class="h">Your tenant (provider)</tspan></text>
+  <rect x="90.0" y="232.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="90.0" y="232.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><rect x="142.0" y="232.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="142.0" y="232.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><rect x="116.0" y="271.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="116.0" y="271.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><path d="M123.80000000000001 245.0 H142.0 M106.9 258.0 L123.80000000000001 271.0 M158.9 258.0 L142.0 271.0" stroke="#F39454" stroke-width="2.6"/>
+  <text x="200" y="244" class="r" style="font-size:15.5px"><tspan class="h">Semantic model</tspan></text>
+  <text x="200" y="266" class="s" style="font-size:13.5px">Tables, measures, relationships</text>
+  <text x="90" y="330" class="lbl">STAYS HERE</text>
+  <text x="90" y="356" class="r" style="font-size:14.5px">Storage and computation</text>
+  <text x="90" y="378" class="r" style="font-size:14.5px">remain in your tenant</text>
+  <path d="M700 275 H515" stroke="#F39454" stroke-width="3"/><path d="M527 267 L513 275 L527 283 Z" fill="#F39454"/>
+  <rect x="540" y="240" width="140" height="26" rx="13.0" fill="#F39454"/><text x="610.0" y="257.5" font-size="12.5" class="h " text-anchor="middle">Live access, in place</text>
+  <text x="610" y="306" class="s" text-anchor="middle" style="font-size:12.5px">From their own tenant</text>
+  <rect x="700" y="150" width="440" height="250" rx="14" fill="#C9DCE7"/>
+  <rect x="720" y="168" width="34" height="26" rx="5" fill="#141421"/><rect x="726" y="174" width="22" height="3" fill="#F39454"/><rect x="726" y="181" width="16" height="3" fill="#F6F6F6"/>
+  <text x="766" y="187" class="r" style="font-size:16px"><tspan class="h">Other organization (consumer)</tspan></text>
+  <use href="#person" x="742" y="246"/>
+  <rect x="780" y="222" width="56.0" height="44.0" rx="5.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="789.0" y="246.0" width="7.0" height="14.0" fill="#141421"/><rect x="799.0" y="236.0" width="7.0" height="24.0" fill="#141421"/><rect x="809.0" y="242.0" width="7.0" height="18.0" fill="#141421"/><rect x="819.0" y="230.0" width="7.0" height="30.0" fill="#F39454"/>
+  <rect x="850" y="222" width="56.0" height="44.0" rx="5.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="859.0" y="246.0" width="7.0" height="14.0" fill="#141421"/><rect x="869.0" y="236.0" width="7.0" height="24.0" fill="#141421"/><rect x="879.0" y="242.0" width="7.0" height="18.0" fill="#141421"/><rect x="889.0" y="230.0" width="7.0" height="30.0" fill="#F39454"/>
+  <rect x="920" y="222" width="56.0" height="44.0" rx="5.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="929.0" y="246.0" width="7.0" height="14.0" fill="#141421"/><rect x="939.0" y="236.0" width="7.0" height="24.0" fill="#141421"/><rect x="949.0" y="242.0" width="7.0" height="18.0" fill="#141421"/><rect x="959.0" y="230.0" width="7.0" height="30.0" fill="#F39454"/>
+  <text x="730" y="300" class="r" style="font-size:15px"><tspan class="h">Builds their own content</tspan></text>
+  <text x="730" y="322" class="s" style="font-size:13.5px">Reports, calculations and composite</text>
+  <text x="730" y="342" class="s" style="font-size:13.5px">models on top of your data</text>
+  <rect x="60" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="94" y="456"/>
+  <text x="114" y="461" class="r" style="font-size:15.5px"><tspan class="h">Share the model</tspan></text>
+  <text x="84" y="500" class="r" style="font-size:14px">Not a finished report: the</text>
+  <text x="84" y="522" class="r" style="font-size:14px">recipient builds on your data</text>
+  <rect x="426" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="460" y="456"/>
+  <text x="480" y="461" class="r" style="font-size:15.5px"><tspan class="h">Across organizations</tspan></text>
+  <text x="450" y="500" class="r" style="font-size:14px">Another tenant reaches your</text>
+  <text x="450" y="522" class="r" style="font-size:14px">model without a copy</text>
+  <rect x="792" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="826" y="456"/>
+  <text x="846" y="461" class="r" style="font-size:15.5px"><tspan class="h">In preview</tspan></text>
+  <text x="816" y="500" class="r" style="font-size:14px">In-place cross-organization</text>
+  <text x="816" y="522" class="r" style="font-size:14px">sharing is still a preview feature</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Hand over the foundation</text>
+  <text x="92" y="661" font-size="14" class="iron">Builders get the <tspan class="h mango">model</tspan>, and make their own reports.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Across organizations, it works <tspan class="h mango">in place</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

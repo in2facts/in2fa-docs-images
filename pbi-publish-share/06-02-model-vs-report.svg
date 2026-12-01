@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Semantic models vs reports</title>
+  <desc id="d">A semantic model is the ingredients: tables, columns, measures, hierarchies, relationships and business logic, the foundation other content is built on. A report is the finished cake: a visualization layer with specific visuals, filters and layout for one audience. One semantic model feeds many reports. Sharing the model lets recipients with Build permission create their own reports and add their own calculations.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Semantic models vs. reports<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Share the ingredients, and builders bake their own cakes</text>
+
+  <rect x="60" y="150" width="340" height="420" rx="14" fill="#141421"/>
+  <rect x="90.0" y="180.0" width="28.6" height="22.0" rx="3.3000000000000003" fill="#FFFFFF"/><rect x="90.0" y="180.0" width="28.6" height="6.6000000000000005" rx="2.2" fill="#F39454"/><rect x="134.0" y="180.0" width="28.6" height="22.0" rx="3.3000000000000003" fill="#FFFFFF"/><rect x="134.0" y="180.0" width="28.6" height="6.6000000000000005" rx="2.2" fill="#F39454"/><rect x="112.0" y="213.0" width="28.6" height="22.0" rx="3.3000000000000003" fill="#FFFFFF"/><rect x="112.0" y="213.0" width="28.6" height="6.6000000000000005" rx="2.2" fill="#F39454"/><path d="M118.6 191.0 H134.0 M104.3 202.0 L118.6 213.0 M148.3 202.0 L134.0 213.0" stroke="#F39454" stroke-width="2.2"/>
+  <text x="170" y="200" class="white" style="font-size:17px"><tspan class="h">Semantic model</tspan></text>
+  <text x="170" y="222" class="iron" style="font-size:13.5px">The ingredients</text>
+  <use href="#ok" x="94" y="276"/><text x="112" y="281" class="r white">Tables, columns, measures</text><text x="112" y="300" class="r white">and hierarchies</text>
+  <use href="#ok" x="94" y="333"/><text x="112" y="338" class="r white">Relationships between tables</text>
+  <use href="#ok" x="94" y="371"/><text x="112" y="376" class="r white">Business logic and calculations</text>
+  <use href="#ok" x="94" y="409"/><text x="112" y="414" class="r white">The foundation for other content</text>
+  <path d="M400 360 C460 360 460 230 520 230 M400 360 H520 M400 360 C460 360 460 490 520 490" fill="none" stroke="#F39454" stroke-width="3"/>
+  <rect x="520" y="190" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="540" y="208" width="44.800000000000004" height="35.2" rx="4.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="547.2" y="227.2" width="5.6000000000000005" height="11.200000000000001" fill="#141421"/><rect x="555.2" y="219.2" width="5.6000000000000005" height="19.200000000000003" fill="#141421"/><rect x="563.2" y="224.0" width="5.6000000000000005" height="14.4" fill="#141421"/><rect x="571.2" y="214.4" width="5.6000000000000005" height="24.0" fill="#F39454"/>
+  <text x="600" y="228" class="r" style="font-size:15px"><tspan class="h">Report A</tspan></text>
+  <text x="600" y="248" class="s" style="font-size:12.5px">Built on the same model</text>
+  <rect x="520" y="320" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="540" y="338" width="44.800000000000004" height="35.2" rx="4.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="547.2" y="357.2" width="5.6000000000000005" height="11.200000000000001" fill="#141421"/><rect x="555.2" y="349.2" width="5.6000000000000005" height="19.200000000000003" fill="#141421"/><rect x="563.2" y="354.0" width="5.6000000000000005" height="14.4" fill="#141421"/><rect x="571.2" y="344.4" width="5.6000000000000005" height="24.0" fill="#F39454"/>
+  <text x="600" y="358" class="r" style="font-size:15px"><tspan class="h">Report B</tspan></text>
+  <text x="600" y="378" class="s" style="font-size:12.5px">Built on the same model</text>
+  <rect x="520" y="450" width="230" height="80" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="540" y="468" width="44.800000000000004" height="35.2" rx="4.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="547.2" y="487.2" width="5.6000000000000005" height="11.200000000000001" fill="#141421"/><rect x="555.2" y="479.2" width="5.6000000000000005" height="19.200000000000003" fill="#141421"/><rect x="563.2" y="484.0" width="5.6000000000000005" height="14.4" fill="#141421"/><rect x="571.2" y="474.4" width="5.6000000000000005" height="24.0" fill="#F39454"/>
+  <text x="600" y="488" class="r" style="font-size:15px"><tspan class="h">Report C</tspan></text>
+  <text x="600" y="508" class="s" style="font-size:12.5px">Built on the same model</text>
+  <rect x="780" y="150" width="360" height="420" rx="14" fill="#C9DCE7"/>
+  <rect x="806" y="178" width="56.0" height="44.0" rx="5.0" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/><rect x="815.0" y="202.0" width="7.0" height="14.0" fill="#141421"/><rect x="825.0" y="192.0" width="7.0" height="24.0" fill="#141421"/><rect x="835.0" y="198.0" width="7.0" height="18.0" fill="#141421"/><rect x="845.0" y="186.0" width="7.0" height="30.0" fill="#F39454"/>
+  <text x="880" y="200" class="r" style="font-size:17px"><tspan class="h">Report</tspan></text>
+  <text x="880" y="222" class="s" style="font-size:13.5px">The finished cake</text>
+  <use href="#ok" x="814" y="276"/><text x="832" y="281" class="r">A visualization layer on a model</text>
+  <use href="#ok" x="814" y="314"/><text x="832" y="319" class="r">Specific visuals, filters, layout</text>
+  <use href="#ok" x="814" y="352"/><text x="832" y="357" class="r">Made for one audience</text>
+  <text x="804" y="430" class="lbl">WHAT A SHARED MODEL ADDS</text>
+  <use href="#ok" x="814" y="462"/><text x="832" y="467" class="s">Build their own reports (Build)</text>
+  <use href="#ok" x="814" y="496"/><text x="832" y="501" class="s">Add their own calculations</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One model, many reports</text>
+  <text x="92" y="661" font-size="14" class="iron">A report gives the audience a <tspan class="h mango">fixed</tspan> view.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A shared model lets analysts <tspan class="h mango">build their own</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
