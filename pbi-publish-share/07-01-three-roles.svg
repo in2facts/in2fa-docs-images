@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">The three roles that administer Power BI</title>
+  <desc id="d">Three Microsoft Entra roles can manage Power BI tenant settings. Fabric Administrator, formerly Power BI Administrator or Power BI Service Administrator, has full control over Fabric and Power BI only and cannot manage other Power Platform apps. Power Platform Administrator is implicitly a Fabric administrator and can also manage the other Power Platform apps. Global Administrator is the Microsoft 365 and Entra tenant-wide role and is implicitly a Fabric administrator. Best practice: assign the Fabric Administrator role to only 2 to 4 people, use Privileged Identity Management for occasional admins, and audit role membership regularly.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">The three roles that administer Power BI<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Holding at least one of these Microsoft Entra roles lets you manage tenant settings</text>
+
+  <rect x="60" y="150" width="1080" height="316" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="184" class="lbl">ENTRA ROLE</text>
+  <text x="560" y="184" class="lbl">FABRIC / POWER BI SETTINGS</text>
+  <text x="850" y="184" class="lbl">OTHER POWER PLATFORM APPS</text>
+  <rect x="76" y="200" width="1048" height="74" rx="10" fill="#C9DCE7"/>
+  <text x="96" y="232" class="r" style="font-size:16px"><tspan class="h">Fabric Administrator</tspan></text>
+  <text x="96" y="256" class="s" style="font-size:13.5px">Formerly Power BI (Service) Administrator</text>
+  <use href="#ok" x="572" y="237"/>
+  <text x="592" y="242" class="r" style="font-size:14.5px">Full control</text>
+  <use href="#no" x="862" y="237"/>
+  <text x="882" y="242" class="r" style="font-size:14.5px">Cannot manage them</text>
+  <rect x="76" y="286" width="1048" height="74" rx="10" fill="#F6F6F6"/>
+  <text x="96" y="318" class="r" style="font-size:16px"><tspan class="h">Power Platform Administrator</tspan></text>
+  <text x="96" y="342" class="s" style="font-size:13.5px">Implicitly a Fabric administrator</text>
+  <use href="#ok" x="572" y="323"/>
+  <text x="592" y="328" class="r" style="font-size:14.5px">Full control</text>
+  <use href="#ok" x="862" y="323"/>
+  <text x="882" y="328" class="r" style="font-size:14.5px">Can also manage them</text>
+  <rect x="76" y="372" width="1048" height="74" rx="10" fill="#F6F6F6"/>
+  <text x="96" y="404" class="r" style="font-size:16px"><tspan class="h">Global Administrator</tspan></text>
+  <text x="96" y="428" class="s" style="font-size:13.5px">Microsoft 365 / Entra tenant-wide role</text>
+  <use href="#ok" x="572" y="409"/>
+  <text x="592" y="414" class="r" style="font-size:14.5px">Full control</text>
+  <use href="#info" x="862" y="409"/>
+  <text x="882" y="414" class="r" style="font-size:14.5px">Tenant-wide role</text>
+  <text x="60" y="498" class="lbl">BEST PRACTICE: KEEP THE NUMBERS SMALL</text>
+  <rect x="60" y="512" width="348" height="58" rx="12" fill="#F39454"/>
+  <use href="#dot" x="90" y="541"/>
+  <text x="110" y="546" class="r" style="font-size:15px"><tspan class="h">2–4</tspan> Fabric administrators</text>
+  <rect x="426" y="512" width="348" height="58" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="456" y="541"/>
+  <text x="476" y="546" class="r" style="font-size:15px"><tspan class="h">PIM</tspan> for occasional admins</text>
+  <rect x="792" y="512" width="348" height="58" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="822" y="541"/>
+  <text x="842" y="546" class="r" style="font-size:15px"><tspan class="h">Audit</tspan> role membership</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">All three manage Power BI; two reach further</text>
+  <text x="92" y="661" font-size="14" class="iron">Power Platform and Global admins <tspan class="h mango">go beyond</tspan> Power BI.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A Fabric admin <tspan class="h mango">cannot</tspan> manage other Power Platform apps.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator checklist</title>
+  <desc id="d">Administrator checklist for Export and sharing settings: decide organization-wide versus security-group scope for Publish to web and review existing embed codes; set Export to Excel and Export to .csv to match your data-export policy; enable the guest-user gates only as far as external collaboration requires, see Session 6 for Entra B2B coordination; restrict Allow specific users to turn on external data sharing to a trusted group and understand that the OneLake External data sharing path bypasses provider-side governance.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator checklist<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four decisions for the Export and sharing settings group</text>
+
+  <rect x="60" y="150" width="531" height="200" rx="14" fill="#141421"/>
+  <rect x="90" y="180" width="20" height="20" rx="4" fill="#F39454"/><path d="M95 190 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="197" class="white" style="font-size:18px"><tspan class="h">Publish to web</tspan></text>
+  <circle cx="550" cy="190" r="14" fill="#F39454"/><text x="550" y="195" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="90" y="254" class="r white" style="font-size:15.5px">Decide <tspan class="h">org-wide</tspan> vs. <tspan class="h">security-group</tspan></text>
+  <text x="90" y="282" class="r white" style="font-size:15.5px">scope; review existing <tspan class="h">embed codes</tspan></text>
+  <rect x="609" y="150" width="531" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="639" y="180" width="20" height="20" rx="4" fill="#F39454"/><path d="M644 190 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="673" y="197" class="r" style="font-size:18px"><tspan class="h">Excel and .csv export</tspan></text>
+  <circle cx="1099" cy="190" r="14" fill="#141421"/><text x="1099" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="639" y="254" class="r" style="font-size:15.5px">Set <tspan class="h">Export to Excel</tspan> and <tspan class="h">Export to</tspan></text>
+  <text x="639" y="282" class="r" style="font-size:15.5px"><tspan class="h">.csv</tspan> to match your export policy</text>
+  <rect x="60" y="366" width="531" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="90" y="396" width="20" height="20" rx="4" fill="#F39454"/><path d="M95 406 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="413" class="r" style="font-size:18px"><tspan class="h">Guest-user gates</tspan></text>
+  <circle cx="550" cy="406" r="14" fill="#141421"/><text x="550" y="411" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="90" y="470" class="r" style="font-size:15.5px">Enable only as far as external</text>
+  <text x="90" y="498" class="r" style="font-size:15.5px">collaboration requires (<tspan class="h">Session 6</tspan>)</text>
+  <rect x="609" y="366" width="531" height="200" rx="14" fill="#C9DCE7"/>
+  <rect x="639" y="396" width="20" height="20" rx="4" fill="#F39454"/><path d="M644 406 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="673" y="413" class="r" style="font-size:18px"><tspan class="h">External data sharing</tspan></text>
+  <circle cx="1099" cy="406" r="14" fill="#141421"/><text x="1099" y="411" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="639" y="470" class="r" style="font-size:15.5px">Restrict to a <tspan class="h">trusted group</tspan>; OneLake</text>
+  <text x="639" y="498" class="r" style="font-size:15.5px">sharing bypasses provider governance</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Open only what collaboration needs</text>
+  <text x="92" y="661" font-size="14" class="iron">Review <tspan class="h mango">embed codes</tspan> and export switches.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Keep guest and external sharing <tspan class="h mango">narrow</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
