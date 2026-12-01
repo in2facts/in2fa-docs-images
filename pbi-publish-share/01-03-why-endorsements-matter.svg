@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Why endorsements matter</title>
+  <desc id="d">In organizations with many Power BI reports and semantic models, users struggle to know which content is trustworthy and current. Endorsements solve this by providing visual indicators of content quality and validation, building trust in analytics across the organization, helping users find the official version of data or reports, reducing confusion when multiple similar reports exist, and supporting governance and compliance requirements.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Why endorsements matter<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Which content is trustworthy and current?</text>
+
+  <rect x="60" y="150" width="480" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="188" class="lbl">WITHOUT ENDORSEMENTS</text>
+  <rect x="92" y="212" width="280" height="46" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="106" y="226.0" width="22" height="18" rx="3" fill="#141421"/><rect x="110" y="234.0" width="4" height="6" fill="#F39454"/><rect x="116" y="230.0" width="4" height="10" fill="#F39454"/><rect x="122" y="236.0" width="2" height="4" fill="#F39454"/>
+  <text x="140" y="240.0" class="r" style="font-size:14px">Sales report</text>
+  <rect x="92" y="274" width="280" height="46" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="106" y="288.0" width="22" height="18" rx="3" fill="#141421"/><rect x="110" y="296.0" width="4" height="6" fill="#F39454"/><rect x="116" y="292.0" width="4" height="10" fill="#F39454"/><rect x="122" y="298.0" width="2" height="4" fill="#F39454"/>
+  <text x="140" y="302.0" class="r" style="font-size:14px">Sales report</text>
+  <rect x="92" y="336" width="280" height="46" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="106" y="350.0" width="22" height="18" rx="3" fill="#141421"/><rect x="110" y="358.0" width="4" height="6" fill="#F39454"/><rect x="116" y="354.0" width="4" height="10" fill="#F39454"/><rect x="122" y="360.0" width="2" height="4" fill="#F39454"/>
+  <text x="140" y="364.0" class="r" style="font-size:14px">Sales report</text>
+  <rect x="92" y="398" width="280" height="46" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="106" y="412.0" width="22" height="18" rx="3" fill="#141421"/><rect x="110" y="420.0" width="4" height="6" fill="#F39454"/><rect x="116" y="416.0" width="4" height="10" fill="#F39454"/><rect x="122" y="422.0" width="2" height="4" fill="#F39454"/>
+  <text x="140" y="426.0" class="r" style="font-size:14px">Sales report</text>
+  <use href="#person-g" x="452" y="300"/>
+  <rect x="476" y="246" width="40" height="34" rx="8" fill="#D7D8D8"/><path d="M484 280 L480 292 L494 280 Z" fill="#D7D8D8"/>
+  <text x="496" y="270" class="muted" text-anchor="middle" style="font-size:20px"><tspan class="h">?</tspan></text>
+  <text x="92" y="494" class="r" style="font-size:15.5px"><tspan class="h">Many similar reports</tspan></text>
+  <text x="92" y="520" class="s" style="font-size:13.5px">Which one is the official, current version?</text>
+  <path d="M546 360 H578" stroke="#F39454" stroke-width="3"/><path d="M576 352 L590 360 L576 368 Z" fill="#F39454"/>
+  <rect x="596" y="150" width="544" height="420" rx="14" fill="#C9DCE7"/>
+  <text x="628" y="188" class="lbl">WITH ENDORSEMENTS</text>
+  <rect x="628" y="204" width="330" height="46" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="642" y="218.0" width="22" height="18" rx="3" fill="#141421"/><rect x="646" y="226.0" width="4" height="6" fill="#F39454"/><rect x="652" y="222.0" width="4" height="10" fill="#F39454"/><rect x="658" y="228.0" width="2" height="4" fill="#F39454"/>
+  <text x="676" y="232.0" class="r" style="font-size:14px"><tspan class="h">Sales report</tspan></text>
+  <rect x="968" y="213" width="84" height="28" rx="14.0" fill="#F39454"/><text x="1010.0" y="231.68" font-size="13" class="h " text-anchor="middle">Endorsed</text>
+  <use href="#ok" x="632" y="292"/><text x="650" y="297" class="r">Visual indicators of <tspan class="h">quality and validation</tspan></text>
+  <use href="#ok" x="632" y="344"/><text x="650" y="349" class="r"><tspan class="h">Trust</tspan> in analytics across the organization</text>
+  <use href="#ok" x="632" y="396"/><text x="650" y="401" class="r">Users find the <tspan class="h">“official” version</tspan> of data or reports</text>
+  <use href="#ok" x="632" y="448"/><text x="650" y="453" class="r">Less <tspan class="h">confusion</tspan> when similar reports exist</text>
+  <use href="#ok" x="632" y="500"/><text x="650" y="505" class="r">Support for <tspan class="h">governance and compliance</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Endorsements answer “can I trust this?”</text>
+  <text x="92" y="661" font-size="14" class="iron">A <tspan class="h mango">badge</tspan> points to the official version.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Less confusion, more <tspan class="h mango">trust</tspan> in analytics.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

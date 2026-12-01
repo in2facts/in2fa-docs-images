@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Endorsement benefits</title>
+  <desc id="d">Benefits of endorsements. For users searching for content: quick identification through clear badges in searches and lists, confidence that they are using reliable information, efficiency in finding good content faster instead of trying multiple reports, and trust in the data for business decisions. For organizations: governance by formalizing which content is approved for business use, consistency by identifying single sources of truth, quality by encouraging creators to maintain high standards, and compliance by supporting regulatory and audit requirements.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Endorsement benefits<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Value for people searching for content and for the organization</text>
+
+  <rect x="60" y="150" width="530" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="92" y="180"/><text x="118" y="196" class="ct ">For users searching for content</text>
+  <rect x="92" y="218" width="466" height="34" rx="17" fill="#FFFFFF"/>
+  <circle cx="116" cy="233" r="6" fill="none" stroke="#70706F" stroke-width="2"/><path d="M120 237 L126 243" stroke="#70706F" stroke-width="2"/>
+  <text x="136" y="240" class="s muted" style="font-size:13.5px">Search</text>
+  <rect x="92" y="262" width="300" height="40" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="106" y="273.0" width="22" height="18" rx="3" fill="#141421"/><rect x="110" y="281.0" width="4" height="6" fill="#F39454"/><rect x="116" y="277.0" width="4" height="10" fill="#F39454"/><rect x="122" y="283.0" width="2" height="4" fill="#F39454"/>
+  <text x="140" y="287.0" class="r" style="font-size:14px">Sales report</text>
+  <rect x="404" y="268" width="89" height="28" rx="14.0" fill="#F39454"/><text x="448.5" y="286.5" font-size="12.5" class="h " text-anchor="middle">Certified</text>
+  <use href="#ok" x="96" y="344"/><text x="114" y="349" class="r"><tspan class="h">Quick identification</tspan>: clear badges in searches and lists</text>
+  <use href="#ok" x="96" y="396"/><text x="114" y="401" class="r"><tspan class="h">Confidence</tspan>: users rely on the information</text>
+  <use href="#ok" x="96" y="448"/><text x="114" y="453" class="r"><tspan class="h">Efficiency</tspan>: find good content faster</text>
+  <use href="#ok" x="96" y="500"/><text x="114" y="505" class="r"><tspan class="h">Trust</tspan> in the data for business decisions</text>
+  <rect x="610" y="150" width="530" height="420" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="642" y="180"/><text x="668" y="196" class="ct white">For organizations</text>
+  <rect x="642" y="222" width="150" height="40" rx="8" fill="#70706F" stroke="#141421" stroke-width="1.5"/>
+  <rect x="656" y="232" width="150" height="40" rx="8" fill="#70706F" stroke="#141421" stroke-width="1.5"/>
+  <rect x="670" y="242" width="150" height="40" rx="8" fill="#70706F" stroke="#141421" stroke-width="1.5"/>
+  <path d="M840 252 H888" stroke="#F39454" stroke-width="3"/><path d="M886 244 L900 252 L886 260 Z" fill="#F39454"/>
+  <rect x="912" y="230" width="196" height="44" rx="8" fill="#FFFFFF"/>
+  <use href="#ok" x="936" y="252"/>
+  <text x="954" y="257" class="r" style="font-size:14px"><tspan class="h">Single source</tspan></text>
+  <use href="#ok" x="646" y="344"/><text x="664" y="349" class="r white"><tspan class="h">Governance</tspan>: formalize approved content</text>
+  <use href="#ok" x="646" y="396"/><text x="664" y="401" class="r white"><tspan class="h">Consistency</tspan>: single sources of truth</text>
+  <use href="#ok" x="646" y="448"/><text x="664" y="453" class="r white"><tspan class="h">Quality</tspan>: creators keep high standards</text>
+  <use href="#ok" x="646" y="500"/><text x="664" y="505" class="r white"><tspan class="h">Compliance</tspan>: regulatory and audit support</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Endorsements pay off on both sides</text>
+  <text x="92" y="661" font-size="14" class="iron">Users: <tspan class="h mango">find and trust</tspan> content faster.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Organizations: <tspan class="h mango">govern</tspan> the official sources.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

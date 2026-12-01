@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Troubleshooting common issues</title>
+  <desc id="d">Troubleshooting workspace creation. Can't create workspaces: your organization restricts creation to admins, your license type doesn't permit it, or you've reached a quota of personal workspaces; contact your Power BI administrator. Workspace not appearing: refresh the page, check you're in the right tenant, or recent changes haven't synced; refresh, sign out and back in, or check the tenant. Can't assign capacity: the capacity is full or unavailable, you lack permission to assign capacity, or you're on a Free license; check capacity status or contact your administrator.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Troubleshooting common issues<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three common problems, their likely reasons and the fix</text>
+
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="94" y="182"/>
+  <text x="112" y="188" class="r" style="font-size:17px"><tspan class="h">Can't create workspaces</tspan></text>
+  <text x="84" y="226" class="lbl">POSSIBLE REASONS</text>
+  <use href="#dot" x="94" y="262"/><text x="112" y="267" class="r">Your organization restricts</text><text x="112" y="286" class="r">creation to admins</text>
+  <use href="#dot" x="94" y="327"/><text x="112" y="332" class="r">License type does not permit it</text>
+  <use href="#dot" x="94" y="373"/><text x="112" y="378" class="r">You have reached a quota of</text><text x="112" y="397" class="r">personal workspaces</text>
+  <rect x="76" y="448" width="308" height="102" rx="14" fill="#141421"/>
+  <text x="100" y="478" class="lbl" style="fill:#F39454">SOLUTION</text>
+  <text x="100" y="506" class="r white">Contact your Power BI</text>
+  <text x="100" y="528" class="r white">administrator</text>
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="464" y="182"/>
+  <text x="482" y="188" class="r" style="font-size:17px"><tspan class="h">Workspace not appearing</tspan></text>
+  <text x="454" y="226" class="lbl">POSSIBLE REASONS</text>
+  <use href="#dot" x="464" y="262"/><text x="482" y="267" class="r">You need to refresh the page</text>
+  <use href="#dot" x="464" y="308"/><text x="482" y="313" class="r">You're looking in the wrong tenant</text>
+  <use href="#dot" x="464" y="354"/><text x="482" y="359" class="r">Recent workspace changes</text><text x="482" y="378" class="r">haven't synced</text>
+  <rect x="446" y="448" width="308" height="102" rx="14" fill="#141421"/>
+  <text x="470" y="478" class="lbl" style="fill:#F39454">SOLUTION</text>
+  <text x="470" y="506" class="r white">Refresh, sign out and back in,</text>
+  <text x="470" y="528" class="r white">or check the tenant</text>
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="834" y="182"/>
+  <text x="852" y="188" class="r" style="font-size:17px"><tspan class="h">Can't assign capacity</tspan></text>
+  <text x="824" y="226" class="lbl">POSSIBLE REASONS</text>
+  <use href="#dot" x="834" y="262"/><text x="852" y="267" class="r">The capacity is full or unavailable</text>
+  <use href="#dot" x="834" y="308"/><text x="852" y="313" class="r">You don't have permission to</text><text x="852" y="332" class="r">assign capacity</text>
+  <use href="#dot" x="834" y="373"/><text x="852" y="378" class="r">You're on a Free license</text>
+  <rect x="816" y="448" width="308" height="102" rx="14" fill="#141421"/>
+  <text x="840" y="478" class="lbl" style="fill:#F39454">SOLUTION</text>
+  <text x="840" y="506" class="r white">Check capacity status or</text>
+  <text x="840" y="528" class="r white">contact your administrator</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Most issues are settings, sync or capacity</text>
+  <text x="92" y="661" font-size="14" class="iron">Refresh and check the tenant before escalating.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Restrictions and capacity go to your <tspan class="h mango">Power BI administrator</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

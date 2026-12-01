@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Role-based access in a workspace</title>
+  <desc id="d">Power BI workspaces use role-based access control: each person or group added to a workspace gets one of four roles (Admin, Member, Contributor, Viewer), which determines what they can and cannot do. Roles balance security with usability, spread responsibility sensibly, control who can publish and edit content, and keep governance from becoming a bottleneck.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Role-based access in a workspace<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Each member gets a role, and the role decides what they can do</text>
+
+  <rect x="60" y="150" width="1080" height="200" rx="14" fill="#EDEDED"/>
+  <rect x="84" y="178" width="280" height="146" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="120" y="222"/>
+  <use href="#person-g" x="150" y="222"/>
+  <use href="#person-m" x="180" y="222"/>
+  <text x="108" y="270" class="r" style="font-size:16px"><tspan class="h">Person or group</tspan></text>
+  <text x="108" y="294" class="s" style="font-size:13.5px">added to the workspace</text>
+  <use href="#arr" x="378" y="251"/>
+  <rect x="424" y="178" width="330" height="146" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="448" y="210" class="r" style="font-size:16px"><tspan class="h">Gets one role</tspan></text>
+  <rect x="448" y="226" width="61" height="26" rx="13.0" fill="#141421"/><text x="478.5" y="243.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Admin</text>
+  <rect x="517" y="226" width="68" height="26" rx="13.0" fill="#3F3F4A"/><text x="551.0" y="243.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Member</text>
+  <rect x="448" y="262" width="103" height="26" rx="13.0" fill="#C9DCE7"/><text x="499.5" y="279.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <rect x="559" y="262" width="68" height="26" rx="13.0" fill="#F39454"/><text x="593.0" y="279.5" font-size="12.5" font-weight="700" text-anchor="middle" style="fill:#141421">Viewer</text>
+  <text x="448" y="310" class="s muted" style="font-size:13px">Exactly one of four</text>
+  <use href="#arr" x="768" y="251"/>
+  <rect x="814" y="178" width="302" height="146" rx="14" fill="#C9DCE7"/>
+  <text x="838" y="210" class="r" style="font-size:16px"><tspan class="h">Which determines</tspan></text>
+  <use href="#ok" x="848" y="240"/><text x="866" y="245" class="r">What they <tspan class="h">can</tspan> do</text>
+  <use href="#no" x="848" y="272"/><text x="866" y="277" class="r">What they <tspan class="h">cannot</tspan> do</text>
+  <text x="838" y="310" class="s" style="font-size:13px">in this workspace</text>
+  <text x="60" y="384" class="lbl">WHY ROLES MATTER</text>
+  <rect x="60" y="400" width="255" height="166" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="82" y="422"/><text x="108" y="438" class="ct ">Security and usability</text>
+  <text x="82" y="476" class="r">Balance protection with</text>
+  <text x="82" y="498" class="r">getting work done</text>
+  <rect x="335" y="400" width="255" height="166" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="357" y="422"/><text x="383" y="438" class="ct ">Shared responsibility</text>
+  <text x="357" y="476" class="r">Spread responsibility</text>
+  <text x="357" y="498" class="r">sensibly across people</text>
+  <rect x="610" y="400" width="255" height="166" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="632" y="422"/><text x="658" y="438" class="ct ">Publishing control</text>
+  <text x="632" y="476" class="r">Control who can publish</text>
+  <text x="632" y="498" class="r">and edit content</text>
+  <rect x="885" y="400" width="255" height="166" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="907" y="422"/><text x="933" y="438" class="ct ">No bottleneck</text>
+  <text x="907" y="476" class="r">Governance doesn't slow</text>
+  <text x="907" y="498" class="r">the team down</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Roles turn access into a clear set of permissions</text>
+  <text x="92" y="661" font-size="14" class="iron">One role per member decides what they can do.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Security and usability, without a governance <tspan class="h mango">bottleneck</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
