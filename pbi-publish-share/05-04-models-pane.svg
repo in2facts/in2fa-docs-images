@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">The semantic models pane</title>
+  <desc id="d">The Power BI semantic models pane in Excel is a catalog of models you can reach: search finds models, and the most used ones are preloaded; it lists models on which you have Build or Edit permission. For each model you see its last refresh time, its owner and workspace, and related reports, so you can confirm it is the right model. Insert PivotTable adds a connected PivotTable whose field list comes live from the model with its measures and relationships; Insert Table adds a refreshable connected table. The In this workbook tab lists connected tables already in the file; editing a table on a sheet with other content can remove that content. Data, Refresh All updates the connected objects from Power BI, never the reverse.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">The semantic models pane<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Your in-Excel catalog of the models you can reach</text>
+
+  <rect x="60" y="150" width="420" height="416" rx="14" fill="#141421"/>
+  <rect x="84" y="172" width="372" height="34" rx="17" fill="#2A2A38"/><circle cx="104" cy="189" r="7" fill="none" stroke="#D7D8D8" stroke-width="2"/><path d="M109 194 l5 5" stroke="#D7D8D8" stroke-width="2"/><text x="122" y="194" font-size="13" class="iron">Search semantic models</text>
+  <text x="84" y="234" class="lbl" style="fill:#D7D8D8">MOST USED</text>
+  <rect x="84" y="246" width="372" height="136" rx="10" fill="#FFFFFF"/>
+  <path d="M103 268 V292 C103 301 137 301 137 292 V268" fill="#141421"/><ellipse cx="120" cy="268" rx="17" ry="6" fill="#3F3F4A"/><path d="M103 280 C103 288 137 288 137 280" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="152" y="278" class="r" style="font-size:14.5px"><tspan class="h">Sales semantic model</tspan></text>
+  <text x="152" y="298" class="s" style="font-size:12px">Sales Analytics · refreshed Today 06:00</text>
+  <text x="100" y="328" class="s" style="font-size:12.5px">3 related reports</text>
+  <rect x="100" y="342" width="150" height="28" rx="14.0" fill="#F39454"/><text x="175.0" y="360.32" font-size="12" class="h " text-anchor="middle">Insert PivotTable</text>
+  <rect x="258" y="342" width="120" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="318.0" y="360.32" font-size="12" class="h " text-anchor="middle">Insert Table</text>
+  <rect x="84" y="396" width="372" height="136" rx="10" fill="#FFFFFF"/>
+  <path d="M103 418 V442 C103 451 137 451 137 442 V418" fill="#141421"/><ellipse cx="120" cy="418" rx="17" ry="6" fill="#3F3F4A"/><path d="M103 430 C103 438 137 438 137 430" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="152" y="428" class="r" style="font-size:14.5px"><tspan class="h">Finance model</tspan></text>
+  <text x="152" y="448" class="s" style="font-size:12px">Finance · refreshed Yesterday</text>
+  <text x="100" y="478" class="s" style="font-size:12.5px">3 related reports</text>
+  <rect x="100" y="492" width="150" height="28" rx="14.0" fill="#F39454"/><text x="175.0" y="510.32" font-size="12" class="h " text-anchor="middle">Insert PivotTable</text>
+  <rect x="258" y="492" width="120" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="318.0" y="510.32" font-size="12" class="h " text-anchor="middle">Insert Table</text>
+  <rect x="500" y="150" width="640" height="190" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="524" y="170"/><text x="550" y="186" class="ct ">For each model you see</text>
+  <use href="#ok" x="534" y="224"/><text x="552" y="229" class="r"><tspan class="h">Last refresh</tspan> time</text>
+  <use href="#ok" x="534" y="256"/><text x="552" y="261" class="r"><tspan class="h">Owner and workspace</tspan></text>
+  <use href="#ok" x="534" y="288"/><text x="552" y="293" class="r"><tspan class="h">Related reports</tspan> built on it</text>
+  <text x="844" y="228" class="s" style="font-size:13.5px">So you can confirm it's the</text>
+  <text x="844" y="248" class="s" style="font-size:13.5px">right model before connecting</text>
+  <text x="844" y="290" class="s" style="font-size:13.5px">Lists models where you have</text>
+  <text x="844" y="310" class="s" style="font-size:13.5px"><tspan class="h">Build</tspan> or <tspan class="h">Edit</tspan> permission</text>
+  <rect x="500" y="356" width="310" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="524" y="376"/><text x="550" y="392" class="ct ">Connected PivotTable</text>
+  <text x="524" y="426" class="s" style="font-size:13.5px">A normal PivotTable whose field</text>
+  <text x="524" y="446" class="s" style="font-size:13.5px">list comes live from the model,</text>
+  <text x="524" y="466" class="s" style="font-size:13.5px">with its measures and relationships</text>
+  <rect x="830" y="356" width="310" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="854" y="376"/><text x="880" y="392" class="ct ">Connected table</text>
+  <text x="854" y="426" class="s" style="font-size:13.5px">The data as a refreshable</text>
+  <text x="854" y="446" class="s" style="font-size:13.5px">Excel table</text>
+  <use href="#warn" x="864" y="488"/>
+  <text x="882" y="493" class="s" style="font-size:13px"><tspan class="h">Edit table</tspan> on a busy sheet</text>
+  <text x="882" y="511" class="s" style="font-size:13px">can remove other content</text>
+  <text x="524" y="524" class="s" style="font-size:13px">Refresh with <tspan class="h">Data › Refresh All</tspan>;</text>
+  <text x="524" y="542" class="s" style="font-size:13px">read-only: Excel never writes back</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Check the model, then insert</text>
+  <text x="92" y="661" font-size="14" class="iron">Use <tspan class="h mango">last refresh</tspan> and <tspan class="h mango">owner</tspan> to pick the right model.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">In this workbook</tspan> lists the connected tables already there.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

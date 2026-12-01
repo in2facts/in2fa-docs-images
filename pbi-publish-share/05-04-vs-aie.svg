@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">From Power BI versus Analyze in Excel</title>
+  <desc id="d">Choose by where you are starting. Use Analyze in Excel (Topic 3) when starting fresh and you want Power BI to build the workbook. Use Get data From Power BI (this topic) when you are already in a workbook and want to add Power BI data, or when you want a connected table rather than a PivotTable. Both give the same live, read-only connection to the same semantic models.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">From Power BI vs. Analyze in Excel<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Choose by where you're starting</text>
+
+  <path d="M600 150 L790 206 L600 262 L410 206 Z" fill="#141421"/>
+  <text x="600" y="200" class="white" text-anchor="middle" style="font-size:16px">Where are you</text>
+  <text x="600" y="222" class="white" text-anchor="middle" style="font-size:16px">starting?</text>
+  <path d="M410 206 H230 V280" fill="none" stroke="#141421" stroke-width="2.6"/><path d="M222 276 L230 290 L238 276 Z" fill="#141421"/>
+  <path d="M790 206 H970 V280" fill="none" stroke="#F39454" stroke-width="2.6"/><path d="M962 276 L970 290 L978 276 Z" fill="#F39454"/>
+  <rect x="60" y="296" width="520" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="332" class="r" style="font-size:18px"><tspan class="h">Analyze in Excel</tspan></text>
+  <text x="84" y="354" class="s" style="font-size:13px">Topic 3</text>
+  <use href="#ok" x="94" y="392"/><text x="112" y="397" class="r">Starting fresh</text>
+  <use href="#ok" x="94" y="426"/><text x="112" y="431" class="r">Want Power BI to <tspan class="h">build the workbook</tspan></text>
+  <rect x="620" y="296" width="520" height="200" rx="14" fill="#C9DCE7"/>
+  <text x="644" y="332" class="r" style="font-size:18px"><tspan class="h">Get data / From Power BI</tspan></text>
+  <text x="644" y="354" class="s" style="font-size:13px">This topic</text>
+  <use href="#ok" x="654" y="392"/><text x="672" y="397" class="r">Already in a workbook, adding Power BI data</text>
+  <use href="#ok" x="654" y="426"/><text x="672" y="431" class="r">Want a connected <tspan class="h">table</tspan>, not a PivotTable</text>
+  <rect x="60" y="512" width="1080" height="54" rx="14" fill="#EDEDED"/>
+  <text x="600" y="545" class="r" text-anchor="middle" style="font-size:14.5px">Both give the <tspan class="h">same live, read-only connection</tspan> to the same semantic models</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Same connection, different doors</text>
+  <text x="92" y="661" font-size="14" class="iron">New analysis: let the service <tspan class="h mango">build the workbook</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Existing workbook or a table: use <tspan class="h mango">From Power BI</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

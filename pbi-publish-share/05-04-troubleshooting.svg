@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Troubleshooting connecting from Excel</title>
+  <desc id="d">Troubleshooting Get data From Power BI. If the pane does not list your model, confirm you have Build permission or Contributor and above, check the live connection tenant setting and your license; guests and external users cannot use it. New or just-shared models can take up to 24 hours to appear; in the meantime use OneLake catalog, Analyze in Excel. If you cannot refresh, re-authenticate to Power BI, confirm the model still exists and you still have access, and check your network connection to the service.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Troubleshooting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two common problems when connecting from Excel</text>
+
+  <rect x="60" y="150" width="620" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#warn" x="94" y="186"/>
+  <text x="114" y="192" class="r" style="font-size:17px"><tspan class="h">"From Power BI" doesn't list my model</tspan></text>
+  <use href="#ok" x="94" y="236"/><text x="112" y="241" class="r">Confirm you have <tspan class="h">Build</tspan> (or Contributor+)</text>
+  <use href="#ok" x="94" y="272"/><text x="112" y="277" class="r">Check the <tspan class="h">live connection</tspan> tenant setting</text>
+  <use href="#ok" x="94" y="308"/><text x="112" y="313" class="r">Verify your <tspan class="h">license</tspan> covers the content</text>
+  <use href="#no" x="94" y="344"/><text x="112" y="349" class="r">Guest or external user: not available</text>
+  <rect x="84" y="396" width="572" height="146" rx="10" fill="#FFFFFF"/>
+  <text x="104" y="432" class="r" style="font-size:22px"><tspan class="h mango">Up to 24 hours</tspan></text>
+  <text x="104" y="460" class="r" style="font-size:14px">for new or just-shared models to appear in the pane</text>
+  <text x="104" y="498" class="r" style="font-size:14px"><tspan class="h">Workaround:</tspan> use <tspan class="h">OneLake catalog › Analyze in Excel</tspan></text>
+  <text x="104" y="522" class="s" style="font-size:13px">in the meantime</text>
+  <rect x="700" y="150" width="440" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="734" y="186"/>
+  <text x="754" y="192" class="r" style="font-size:17px"><tspan class="h">Can't refresh</tspan></text>
+  <use href="#ok" x="734" y="236"/><text x="752" y="241" class="r"><tspan class="h">Re-authenticate</tspan> to Power BI</text>
+  <use href="#ok" x="734" y="276"/><text x="752" y="281" class="r">Confirm the model <tspan class="h">still exists</tspan></text><text x="752" y="300" class="r">and you <tspan class="h">still have access</tspan></text>
+  <use href="#ok" x="734" y="335"/><text x="752" y="340" class="r">Check your <tspan class="h">network</tspan> connection</text><text x="752" y="359" class="r">to the Power BI service</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Permissions, settings, then patience</text>
+  <text x="92" y="661" font-size="14" class="iron">A missing model usually means missing <tspan class="h mango">Build</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Just shared? Allow <tspan class="h mango">up to 24 hours</tspan>, or use the catalog.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
