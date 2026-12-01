@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">After publishing</title>
-  <desc id="d">Four habits after publishing a report: monitor usage by checking who accesses the report and how often, covered in Session 2; manage permissions by granting access only to those who need it; schedule refreshes by setting up automatic data refresh to keep information current; and communicate changes by notifying stakeholders of significant updates.</desc>
+  <desc id="d">After publishing, the report lives in the service and needs ongoing care in a loop: monitor usage by checking who opens the report and how often, covered in Session 2; manage permissions by granting access only to those who need it, since sharing can change at any time; schedule automatic refreshes to keep the data current, with a data gateway for on-premises sources; and communicate significant updates to stakeholders, for example with subscriptions that email them on a schedule. On significant updates you republish, which replaces the semantic model and shows an impact analysis warning when other items depend on it.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -34,46 +34,67 @@
   <rect width="1200" height="720" fill="#F6F6F6"/>
 
   <text x="60" y="82" font-size="36">After publishing<tspan class="mango h">_</tspan></text>
-  <text x="60" y="114" font-size="16" class="muted">Four habits that keep a published report useful and safe</text>
+  <text x="60" y="114" font-size="16" class="muted">Ongoing work once the report is live in the service</text>
 
-  <rect x="60" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
-  <rect x="88" y="178" width="64" height="64" rx="12" fill="#C9DCE7"/>
-  <path d="M102 210 Q120 194 138 210 Q120 226 102 210 Z" fill="none" stroke="#141421" stroke-width="2.4"/><circle cx="120" cy="210" r="5.5" fill="#F39454"/>
-  <text x="88" y="282" class="lbl">USAGE</text>
-  <text x="88" y="310" class="r" style="font-size:17px"><tspan class="h">Monitor usage</tspan></text>
-  <text x="88" y="350" class="r" style="font-size:14.5px">Check <tspan class="h">who</tspan> accesses your</text>
-  <text x="88" y="374" class="r" style="font-size:14.5px">report and <tspan class="h">how often</tspan></text>
-  <rect x="336" y="150" width="252" height="300" rx="14" fill="#C9DCE7"/>
-  <rect x="364" y="178" width="64" height="64" rx="12" fill="#FFFFFF"/>
-  <path d="M388 208 V201 A8 8 0 0 1 404 201 V208" fill="none" stroke="#141421" stroke-width="2.6"/><rect x="383" y="207" width="26" height="20" rx="3" fill="#141421"/><circle cx="396" cy="217" r="3" fill="#F39454"/>
-  <text x="364" y="282" class="lbl">ACCESS</text>
-  <text x="364" y="310" class="r" style="font-size:17px"><tspan class="h">Manage permissions</tspan></text>
-  <text x="364" y="350" class="r" style="font-size:14.5px">Grant access <tspan class="h">only</tspan> to</text>
-  <text x="364" y="374" class="r" style="font-size:14.5px">those who need it</text>
-  <rect x="612" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
-  <rect x="640" y="178" width="64" height="64" rx="12" fill="#C9DCE7"/>
-  <rect x="657" y="197" width="30" height="28" rx="3" fill="none" stroke="#141421" stroke-width="2.4"/><rect x="657" y="197" width="30" height="8" fill="#141421"/><rect x="674" y="212" width="7" height="7" fill="#F39454"/><path d="M664 193 V201 M680 193 V201" stroke="#141421" stroke-width="2.4"/>
-  <text x="640" y="282" class="lbl">DATA</text>
-  <text x="640" y="310" class="r" style="font-size:17px"><tspan class="h">Schedule refreshes</tspan></text>
-  <text x="640" y="350" class="r" style="font-size:14.5px">Set up <tspan class="h">automatic</tspan> data</text>
-  <text x="640" y="374" class="r" style="font-size:14.5px">refresh to stay current</text>
-  <rect x="888" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
-  <rect x="916" y="178" width="64" height="64" rx="12" fill="#C9DCE7"/>
-  <path d="M932 197 H964 V219 H944 L937 226 V219 H932 Z" fill="none" stroke="#141421" stroke-width="2.4" stroke-linejoin="round"/><path d="M939 206 H957 M939 212 H952" stroke="#F39454" stroke-width="2.4"/>
-  <text x="916" y="282" class="lbl">PEOPLE</text>
-  <text x="916" y="310" class="r" style="font-size:17px"><tspan class="h">Communicate changes</tspan></text>
-  <text x="916" y="350" class="r" style="font-size:14.5px">Notify <tspan class="h">stakeholders</tspan> of</text>
-  <text x="916" y="374" class="r" style="font-size:14.5px">significant updates</text>
-  <rect x="60" y="470" width="1080" height="100" rx="14" fill="#EDEDED"/>
-  <use href="#info" x="96" y="510"/>
-  <text x="118" y="515" class="r" style="font-size:15px">Usage monitoring, from who opens a report to how often, is covered in <tspan class="h">Session 2</tspan></text>
-  <text x="118" y="545" class="s muted" style="font-size:13.5px">Publishing puts the report in front of people; these habits keep it current and access tight</text>
+  <rect x="60" y="150" width="234" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="84" y="174" width="56" height="56" rx="12" fill="#C9DCE7"/>
+  <path d="M94 202 Q112 186 130 202 Q112 218 94 202 Z" fill="none" stroke="#141421" stroke-width="2.4"/><circle cx="112" cy="202" r="5.5" fill="#F39454"/>
+  <circle cx="264" cy="190" r="14" fill="#141421"/><text x="264" y="195" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="84" y="262" class="lbl">USAGE</text>
+  <text x="84" y="288" class="r" style="font-size:16.5px"><tspan class="h">Monitor usage</tspan></text>
+  <text x="84" y="318" class="r" style="font-size:14px">Check <tspan class="h">who</tspan> opens the</text>
+  <text x="84" y="340" class="r" style="font-size:14px">report and <tspan class="h">how often</tspan></text>
+  <rect x="84" y="364" width="186" height="1.2" fill="#D7D8D8"/>
+  <text x="84" y="390" class="s" style="font-size:13px">Covered in detail in</text>
+  <text x="84" y="410" class="s" style="font-size:13px"><tspan class="h">Session 2</tspan></text>
+  <path d="M300 290 H324" stroke="#F39454" stroke-width="3"/><path d="M322 282 L336 290 L322 298 Z" fill="#F39454"/>
+  <rect x="342" y="150" width="234" height="280" rx="14" fill="#C9DCE7"/>
+  <rect x="366" y="174" width="56" height="56" rx="12" fill="#FFFFFF"/>
+  <path d="M386 200 V193 A8 8 0 0 1 402 193 V200" fill="none" stroke="#141421" stroke-width="2.6"/><rect x="381" y="199" width="26" height="20" rx="3" fill="#141421"/><circle cx="394" cy="209" r="3" fill="#F39454"/>
+  <circle cx="546" cy="190" r="14" fill="#141421"/><text x="546" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="366" y="262" class="lbl">ACCESS</text>
+  <text x="366" y="288" class="r" style="font-size:16.5px"><tspan class="h">Manage permissions</tspan></text>
+  <text x="366" y="318" class="r" style="font-size:14px">Grant access <tspan class="h">only</tspan> to</text>
+  <text x="366" y="340" class="r" style="font-size:14px">those who need it</text>
+  <rect x="366" y="364" width="186" height="1.2" fill="#FFFFFF"/>
+  <text x="366" y="390" class="s" style="font-size:13px">Unlike publishing, sharing</text>
+  <text x="366" y="410" class="s" style="font-size:13px">can <tspan class="h">change at any time</tspan></text>
+  <path d="M582 290 H606" stroke="#F39454" stroke-width="3"/><path d="M604 282 L618 290 L604 298 Z" fill="#F39454"/>
+  <rect x="624" y="150" width="234" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="648" y="174" width="56" height="56" rx="12" fill="#C9DCE7"/>
+  <rect x="661" y="189" width="30" height="28" rx="3" fill="none" stroke="#141421" stroke-width="2.4"/><rect x="661" y="189" width="30" height="8" fill="#141421"/><rect x="678" y="204" width="7" height="7" fill="#F39454"/><path d="M668 185 V193 M684 185 V193" stroke="#141421" stroke-width="2.4"/>
+  <circle cx="828" cy="190" r="14" fill="#141421"/><text x="828" y="195" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="648" y="262" class="lbl">DATA</text>
+  <text x="648" y="288" class="r" style="font-size:16.5px"><tspan class="h">Schedule refreshes</tspan></text>
+  <text x="648" y="318" class="r" style="font-size:14px"><tspan class="h">Automatic</tspan> refresh keeps</text>
+  <text x="648" y="340" class="r" style="font-size:14px">the data current</text>
+  <rect x="648" y="364" width="186" height="1.2" fill="#D7D8D8"/>
+  <text x="648" y="390" class="s" style="font-size:13px">On-premises sources need</text>
+  <text x="648" y="410" class="s" style="font-size:13px">a <tspan class="h">data gateway</tspan></text>
+  <path d="M864 290 H888" stroke="#F39454" stroke-width="3"/><path d="M886 282 L900 290 L886 298 Z" fill="#F39454"/>
+  <rect x="906" y="150" width="234" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="930" y="174" width="56" height="56" rx="12" fill="#C9DCE7"/>
+  <path d="M942 189 H974 V211 H954 L947 218 V211 H942 Z" fill="none" stroke="#141421" stroke-width="2.4" stroke-linejoin="round"/><path d="M949 198 H967 M949 204 H962" stroke="#F39454" stroke-width="2.4"/>
+  <circle cx="1110" cy="190" r="14" fill="#141421"/><text x="1110" y="195" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="930" y="262" class="lbl">PEOPLE</text>
+  <text x="930" y="288" class="r" style="font-size:16.5px"><tspan class="h">Communicate changes</tspan></text>
+  <text x="930" y="318" class="r" style="font-size:14px">Notify <tspan class="h">stakeholders</tspan> of</text>
+  <text x="930" y="340" class="r" style="font-size:14px">significant updates</text>
+  <rect x="930" y="364" width="186" height="1.2" fill="#D7D8D8"/>
+  <text x="930" y="390" class="s" style="font-size:13px"><tspan class="h">Subscriptions</tspan> can email</text>
+  <text x="930" y="410" class="s" style="font-size:13px">them on a schedule</text>
+  <path d="M1023 436 V510 H884" fill="none" stroke="#F39454" stroke-width="3"/><path d="M886 502 L872 510 L886 518 Z" fill="#F39454"/>
+  <path d="M330 510 H177 V450" fill="none" stroke="#F39454" stroke-width="3"/><path d="M169 452 L177 438 L185 452 Z" fill="#F39454"/>
+  <rect x="340" y="458" width="520" height="104" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="372" y="478"/><text x="398" y="494" class="ct white">Republish on significant updates</text>
+  <text x="372" y="524" class="white" style="font-size:14px">Replaces the <tspan class="h">semantic model</tspan>, with an <tspan class="h">impact analysis</tspan></text>
+  <text x="372" y="546" class="iron" style="font-size:14px">warning when other items depend on it</text>
   <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
   <use href="#brand-arrow" x="92" y="614"/>
-  <text x="120" y="630" font-size="17" class="h white">Publishing starts the report’s life in the service</text>
-  <text x="92" y="661" font-size="14" class="iron">Watch <tspan class="h mango">usage</tspan> and keep <tspan class="h mango">access</tspan> tight.</text>
+  <text x="120" y="630" font-size="17" class="h white">Publishing is a loop, not a finish line</text>
+  <text x="92" y="661" font-size="14" class="iron">Watch <tspan class="h mango">usage</tspan>, keep <tspan class="h mango">access</tspan> tight, <tspan class="h mango">data</tspan> fresh.</text>
   <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
-  <text x="640" y="661" font-size="14" class="iron">Keep <tspan class="h mango">data</tspan> fresh and <tspan class="h mango">people</tspan> informed.</text>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Republish</tspan> on significant updates.</text>
 
   <!-- Footer -->
   <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>

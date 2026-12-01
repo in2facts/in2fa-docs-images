@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Common app scenarios</title>
-  <desc id="d">Three common app scenarios. Company-wide dashboard rollout: a few Contributors build in a workspace, then publish an app and push it automatically so the whole organization gets it without touching the workspace. One app, many views: a finance app with an Executives audience that sees summary dashboards only and an Analysts audience that sees detailed reports with Build permission. External partner reporting: enable external distribution so B2B guests can open the app while authors keep working privately in the workspace.</desc>
+  <desc id="d">Three common app scenarios. Company-wide dashboard rollout: a few Contributors build in a workspace, then publish an app with the Entire organization audience so everyone gets it without touching the workspace (automatic installation cannot target the entire organization). One app, many views: a finance app with an Executives audience that sees summary dashboards only and an Analysts audience that sees detailed reports with Build permission. External partner reporting: enable external distribution so B2B guests can open the app while authors keep working privately in the workspace.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -45,15 +45,15 @@
   <rect x="380" y="214" width="14" height="14" rx="3" fill="#141421"/><rect x="397" y="214" width="14" height="14" rx="3" fill="#F39454"/><rect x="380" y="231" width="14" height="14" rx="3" fill="#141421"/><rect x="397" y="231" width="14" height="14" rx="3" fill="#141421"/>
   <text x="420" y="236" class="s" style="font-size:13.5px">Publish the app</text>
   <use href="#arr" x="560" y="230"/>
-  <rect x="606" y="216" width="130" height="30" rx="15" fill="#F39454"/><text x="671" y="236" font-size="12.5" class="h" text-anchor="middle">Push (auto-install)</text>
-  <use href="#arr" x="752" y="230"/>
-  <use href="#person-g" x="806" y="232"/>
-  <use href="#person-g" x="838" y="232"/>
-  <use href="#person-g" x="870" y="232"/>
-  <use href="#person-g" x="902" y="232"/>
-  <use href="#person-g" x="934" y="232"/>
-  <use href="#person-g" x="966" y="232"/>
-  <text x="806" y="268" class="s" style="font-size:13px">The whole organization gets it</text>
+  <rect x="606" y="216" width="150" height="30" rx="15" fill="#F39454"/><text x="681" y="236" font-size="12.5" class="h" text-anchor="middle">Entire organization</text>
+  <use href="#arr" x="770" y="230"/>
+  <use href="#person-g" x="824" y="232"/>
+  <use href="#person-g" x="856" y="232"/>
+  <use href="#person-g" x="888" y="232"/>
+  <use href="#person-g" x="920" y="232"/>
+  <use href="#person-g" x="952" y="232"/>
+  <use href="#person-g" x="984" y="232"/>
+  <text x="824" y="268" class="s" style="font-size:13px">Everyone in the organization</text>
   <text x="150" y="268" class="s" style="font-size:13px">Consumers never touch the workspace</text>
   <rect x="60" y="296" width="1080" height="130" rx="14" fill="#C9DCE7"/>
   <circle cx="98" cy="332" r="14" fill="#141421"/><text x="98" y="337" font-size="14" class="h mango" text-anchor="middle">2</text>

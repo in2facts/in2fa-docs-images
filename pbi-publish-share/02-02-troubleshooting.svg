@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Troubleshooting common issues</title>
-  <desc id="d">Troubleshooting workspace creation. Can't create workspaces: your organization restricts creation to admins, your license type doesn't permit it, or you've reached a quota of personal workspaces; contact your Power BI administrator. Workspace not appearing: refresh the page, check you're in the right tenant, or recent changes haven't synced; refresh, sign out and back in, or check the tenant. Can't assign capacity: the capacity is full or unavailable, you lack permission to assign capacity, or you're on a Free license; check capacity status or contact your administrator.</desc>
+  <desc id="d">Troubleshooting workspace creation. Can't create workspaces: your organization restricts creation to admins or your license type doesn't permit it; contact your Power BI administrator. Workspace not appearing: refresh the page, check you're in the right tenant, or recent changes haven't synced; refresh, sign out and back in, or check the tenant. Can't assign capacity: the capacity is full or unavailable, you lack permission to assign capacity, or you're on a Free license; check capacity status or contact your administrator.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -42,7 +42,6 @@
   <text x="84" y="226" class="lbl">POSSIBLE REASONS</text>
   <use href="#dot" x="94" y="262"/><text x="112" y="267" class="r">Your organization restricts</text><text x="112" y="286" class="r">creation to admins</text>
   <use href="#dot" x="94" y="327"/><text x="112" y="332" class="r">License type does not permit it</text>
-  <use href="#dot" x="94" y="373"/><text x="112" y="378" class="r">You have reached a quota of</text><text x="112" y="397" class="r">personal workspaces</text>
   <rect x="76" y="448" width="308" height="102" rx="14" fill="#141421"/>
   <text x="100" y="478" class="lbl" style="fill:#F39454">SOLUTION</text>
   <text x="100" y="506" class="r white">Contact your Power BI</text>
