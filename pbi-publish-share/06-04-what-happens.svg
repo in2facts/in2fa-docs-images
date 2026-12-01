@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What happens when a model is shared with you</title>
+  <desc id="d">When an organization shares a semantic model with you in place: you receive a Microsoft Entra B2B guest invitation by email; you redeem it and reach the model from your own tenant while the data stays in the provider tenant and is read live over DirectQuery; and you see only the rows the provider RLS role mapping allows for your identity. The in-place capability is in preview.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What happens when a model is shared with you<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The receiving side of in-place semantic model sharing</text>
+
+  <rect x="60" y="150" width="330" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="190" r="14" fill="#141421"/><text x="100" y="195" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="196" class="r" style="font-size:18px"><tspan class="h">Invitation</tspan></text>
+  <rect x="100" y="236" width="48" height="34" rx="4" fill="#141421"/><path d="M103 240 L124 256 L145 240" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <text x="90" y="340" class="r" style="font-size:14.5px">You receive a Microsoft</text>
+  <text x="90" y="364" class="r" style="font-size:14.5px">Entra <tspan class="h">B2B guest</tspan></text>
+  <text x="90" y="388" class="r" style="font-size:14.5px">invitation by email</text>
+  <path d="M396 315 H418" stroke="#F39454" stroke-width="3"/><path d="M416 307 L430 315 L416 323 Z" fill="#F39454"/>
+  <rect x="435" y="150" width="330" height="330" rx="14" fill="#C9DCE7"/>
+  <circle cx="475" cy="190" r="14" fill="#141421"/><text x="475" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="501" y="196" class="r" style="font-size:18px"><tspan class="h">Live access</tspan></text>
+  <use href="#person" x="489" y="256"/>
+  <path d="M511 252 H573" stroke="#F39454" stroke-width="3"/><path d="M571 244 L585 252 L571 260 Z" fill="#F39454"/>
+  <rect x="595.0" y="230.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="595.0" y="230.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="631.0" y="230.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="631.0" y="230.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="613.0" y="257.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="613.0" y="257.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><path d="M618.4 239.0 H631.0 M606.7 248.0 L618.4 257.0 M642.7 248.0 L631.0 257.0" stroke="#F39454" stroke-width="1.8"/>
+  <text x="465" y="340" class="r" style="font-size:14.5px">You redeem it and reach</text>
+  <text x="465" y="364" class="r" style="font-size:14.5px">the model <tspan class="h">from your own</tspan></text>
+  <text x="465" y="388" class="r" style="font-size:14.5px"><tspan class="h">tenant</tspan>, live over DirectQuery</text>
+  <path d="M771 315 H793" stroke="#F39454" stroke-width="3"/><path d="M791 307 L805 315 L791 323 Z" fill="#F39454"/>
+  <rect x="810" y="150" width="330" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="850" cy="190" r="14" fill="#141421"/><text x="850" y="195" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="876" y="196" class="r" style="font-size:18px"><tspan class="h">Your rows</tspan></text>
+  <rect x="850.0" y="230.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="850.0" y="230.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="886.0" y="230.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="886.0" y="230.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="868.0" y="257.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="868.0" y="257.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><path d="M873.4 239.0 H886.0 M861.7 248.0 L873.4 257.0 M897.7 248.0 L886.0 257.0" stroke="#F39454" stroke-width="1.8"/>
+  <rect x="930" y="238" width="130" height="28" rx="14.0" fill="#F39454"/><text x="995.0" y="256.5" font-size="12.5" class="h " text-anchor="middle">RLS: your rows</text>
+  <text x="840" y="340" class="r" style="font-size:14.5px">You see only the rows the</text>
+  <text x="840" y="364" class="r" style="font-size:14.5px">provider’s <tspan class="h">RLS role mapping</tspan></text>
+  <text x="840" y="388" class="r" style="font-size:14.5px">allows for your identity</text>
+  <rect x="60" y="500" width="1080" height="70" rx="14" fill="#EDEDED"/>
+  <use href="#warn" x="92" y="535"/>
+  <text x="112" y="540" class="r" style="font-size:14.5px">In-place cross-organization access is in <tspan class="h">preview</tspan>; the data stays in the provider’s tenant</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Invitation first, data second</text>
+  <text x="92" y="661" font-size="14" class="iron">Redeem the <tspan class="h mango">B2B invitation</tspan> before anything appears.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The provider’s <tspan class="h mango">RLS</tspan> decides your rows.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
