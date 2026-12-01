@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Session 7 at a glance</title>
+  <desc id="d">Session 7 starts with who can manage tenant settings (Topic 1), then covers three groups: export and sharing settings (Topic 2), mapped to Sessions 1, 5 and 6; Microsoft 365 integration settings (Topic 3), mapped to Sessions 3, 4 and 5; and workspace and content settings (Topic 4), mapped to Sessions 1 and 2.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Session 7 at a glance<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Who can manage the settings, and which settings govern the features you learned</text>
+
+  <rect x="60" y="150" width="300" height="420" rx="14" fill="#141421"/>
+  <circle cx="100" cy="196" r="14" fill="#F39454"/><text x="100" y="201" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="128" y="202" class="white" style="font-size:17px"><tspan class="h">Who can manage</tspan></text>
+  <text x="90" y="250" class="iron" style="font-size:14.5px">The Microsoft Entra roles</text>
+  <text x="90" y="272" class="iron" style="font-size:14.5px">that administer Power BI,</text>
+  <text x="90" y="294" class="iron" style="font-size:14.5px">how to reach the settings,</text>
+  <text x="90" y="316" class="iron" style="font-size:14.5px">and how each one is scoped</text>
+  <text x="90" y="520" class="lbl" style="fill:#D7D8D8">TOPIC 1</text>
+  <path d="M362 214 H406" stroke="#F39454" stroke-width="3"/><path d="M404 206 L418 214 L404 222 Z" fill="#F39454"/>
+  <rect x="420" y="150" width="480" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="458" cy="190" r="14" fill="#141421"/><text x="458" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="484" y="196" class="r" style="font-size:16.5px"><tspan class="h">Export and sharing</tspan></text>
+  <text x="450" y="234" class="s" style="font-size:13.5px">Publish to web, export, guests, external data sharing</text>
+  <path d="M904 214 H948" stroke="#D7D8D8" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <rect x="950" y="174" width="190" height="80" rx="14" fill="#C9DCE7"/>
+  <text x="970" y="204" class="lbl">TAUGHT IN</text>
+  <text x="970" y="230" class="r" style="font-size:15px"><tspan class="h">Sessions 1, 5, 6</tspan></text>
+  <path d="M362 358 H406" stroke="#F39454" stroke-width="3"/><path d="M404 350 L418 358 L404 366 Z" fill="#F39454"/>
+  <rect x="420" y="294" width="480" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="458" cy="334" r="14" fill="#141421"/><text x="458" y="339" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="484" y="340" class="r" style="font-size:16.5px"><tspan class="h">Microsoft 365 integration</tspan></text>
+  <text x="450" y="378" class="s" style="font-size:13.5px">Teams, PowerPoint add-in, Excel live connections, XMLA, MCP</text>
+  <path d="M904 358 H948" stroke="#D7D8D8" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <rect x="950" y="318" width="190" height="80" rx="14" fill="#C9DCE7"/>
+  <text x="970" y="348" class="lbl">TAUGHT IN</text>
+  <text x="970" y="374" class="r" style="font-size:15px"><tspan class="h">Sessions 3, 4, 5</tspan></text>
+  <path d="M362 502 H406" stroke="#F39454" stroke-width="3"/><path d="M404 494 L418 502 L404 510 Z" fill="#F39454"/>
+  <rect x="420" y="438" width="480" height="128" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="458" cy="478" r="14" fill="#141421"/><text x="458" y="483" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="484" y="484" class="r" style="font-size:16.5px"><tspan class="h">Workspace and content</tspan></text>
+  <text x="450" y="522" class="s" style="font-size:13.5px">Create workspaces, push apps, certify content</text>
+  <path d="M904 502 H948" stroke="#D7D8D8" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <rect x="950" y="462" width="190" height="80" rx="14" fill="#C9DCE7"/>
+  <text x="970" y="492" class="lbl">TAUGHT IN</text>
+  <text x="970" y="518" class="r" style="font-size:15px"><tspan class="h">Sessions 1, 2</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One place for the switches behind the course</text>
+  <text x="92" y="661" font-size="14" class="iron">Not every setting: only those for <tspan class="h mango">sharing</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Each maps back to the <tspan class="h mango">session</tspan> that used it.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
