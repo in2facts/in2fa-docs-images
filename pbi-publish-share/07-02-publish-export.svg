@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Publishing and export</title>
-  <desc id="d">Four export and sharing settings. Publish to web lets users create public embed codes with no authentication: only administrators can authorize new embed codes, admins can set Choose how embed codes work to Allow only existing embed codes so users must contact an admin to allow each one, and existing embed codes should be reviewed regularly. Export to Excel exports visual data to an xlsx file with its sensitivity label applied. Export to .csv is a separate setting. Download reports controls downloading pbix files and paginated reports from the service. PowerPoint, PDF and paginated export settings are out of scope.</desc>
+  <desc id="d">Four export and sharing settings. Publish to web lets users create public embed codes with no authentication: only administrators can authorize new embed codes, admins can set Choose how embed codes work to Allow only existing embed codes so existing codes keep working and a user creating a new one is asked to contact an admin, and existing embed codes should be reviewed regularly. Export to Excel exports visual data to an xlsx file with its sensitivity label applied. Export to .csv is a separate setting. Download reports controls downloading pbix files and paginated reports from the service. PowerPoint, PDF and paginated export settings are out of scope.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -46,8 +46,8 @@
   <rect x="84" y="400" width="472" height="118" rx="10" fill="#FFFFFF"/>
   <text x="104" y="428" class="lbl">CHOOSE HOW EMBED CODES WORK</text>
   <rect x="104" y="440" width="251" height="30" rx="15.0" fill="#F39454"/><text x="229.5" y="459.68" font-size="13" class="h " text-anchor="middle">Allow only existing embed codes</text>
-  <text x="104" y="492" class="s" style="font-size:13.5px">Users can still create codes, but must contact</text>
-  <text x="104" y="510" class="s" style="font-size:13.5px">an admin to allow each one</text>
+  <text x="104" y="492" class="s" style="font-size:13.5px">Existing codes keep working; new ones need</text>
+  <text x="104" y="510" class="s" style="font-size:13.5px">an admin to allow them</text>
   <text x="92" y="546" class="iron" style="font-size:13px">Behind the public-sharing warning in Session 1, Topic 1</text>
   <rect x="600" y="150" width="540" height="132" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
   <text x="632" y="190" class="r" style="font-size:16.5px"><tspan class="h">Export to Excel</tspan></text>
