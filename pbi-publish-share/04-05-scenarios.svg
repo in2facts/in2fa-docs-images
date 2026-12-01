@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Governance scenarios</title>
-  <desc id="d">Three governance scenarios. Open adoption: Power BI tenant setting enabled for the whole organization or a broad group, optional connected experiences allowed, and optionally Centralized Deployment to pre-provision the add-in. Phased rollout: tenant setting enabled only for a pilot security group, Centralized Deployment pushing the add-in to that same group, and group membership expanded as confidence grows. Fully blocked: tenant setting disabled to remove Power BI entry points and Office add-in or connected-experiences settings restricted so the add-in cannot run inside PowerPoint; both halves are required.</desc>
+  <desc id="d">Three governance scenarios. Open adoption: Power BI tenant setting enabled for the whole organization or a broad group, optional connected experiences enabled, and optionally Centralized Deployment to pre-provision the add-in. Phased rollout: tenant setting enabled only for a pilot security group, Centralized Deployment pushing the add-in to that same group, and group membership expanded as confidence grows. Fully blocked: tenant setting disabled to remove Power BI entry points and Office add-in or connected-experiences settings restricted so the add-in cannot run inside PowerPoint; both halves are required.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -46,7 +46,7 @@
   <rect x="90" y="334" width="280" height="1" fill="#141421" opacity="0.15"/>
   <text x="90" y="358" class="lbl">CONNECTED EXPERIENCES</text>
   <rect x="90" y="374" width="44" height="24" rx="12" fill="#F39454"/><circle cx="122" cy="386" r="9" fill="#FFFFFF"/>
-  <text x="148" y="385" class="r"><tspan class="h">Allowed</tspan></text>
+  <text x="148" y="385" class="r"><tspan class="h">Enabled</tspan></text>
   <text x="148" y="408" class="s">Optional connected experiences</text>
   <rect x="90" y="442" width="280" height="1" fill="#141421" opacity="0.15"/>
   <text x="90" y="466" class="lbl">CENTRALIZED DEPLOYMENT</text>

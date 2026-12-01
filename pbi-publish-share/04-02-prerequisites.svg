@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Prerequisites to add live content</title>
-  <desc id="d">Before adding live Power BI content to PowerPoint you need Office version 2312 (Build 17126) or later, or PowerPoint on the web; the WebView2 runtime on desktop clients; a Fabric (Power BI) Free license for content in Premium or Fabric F64+ capacity, or a Pro license when the content is in shared capacity, PPU not being the gating factor; access to the report and semantic model; and PowerPoint and Power BI signed in with the same work account.</desc>
+  <desc id="d">Before adding live Power BI content to PowerPoint you need Office version 2312 (Build 17126) or later for PowerPoint desktop; the WebView2 runtime on desktop clients; a Fabric (Power BI) Free license for content in Premium or Fabric F64+ capacity, or a Pro license when the content is in shared capacity, PPU not being the gating factor; access to the report and semantic model; and PowerPoint and Power BI signed in with the same work account.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -40,8 +40,8 @@
   <text x="92" y="188" class="lbl">PRE-FLIGHT CHECKLIST</text>
   <rect x="92" y="216" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 226 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="128" y="232" class="r" style="font-size:15px"><tspan class="h">Office</tspan></text>
-  <text x="240" y="232" class="r" style="font-size:14.5px"><tspan class="h">Version 2312</tspan> (Build 17126) or later,</text>
-  <text x="240" y="253" class="r" style="font-size:14.5px">or PowerPoint on the web</text>
+  <text x="240" y="232" class="r" style="font-size:14.5px"><tspan class="h">Version 2312</tspan> (Build 17126) or later</text>
+  <text x="240" y="253" class="r" style="font-size:14.5px">for PowerPoint desktop</text>
   <rect x="92" y="270" width="536" height="1" fill="#D7D8D8"/>
   <rect x="92" y="286" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 296 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="128" y="302" class="r" style="font-size:15px"><tspan class="h">WebView2</tspan></text>
