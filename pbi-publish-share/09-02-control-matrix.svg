@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Which control applies to which server</title>
+  <desc id="d">Matrix of controls by server. The MCP tenant setting does not apply to Fabric IQ MCP and is required for the hosted Authoring server and the earlier consumption endpoint. Service principals can call Fabric public APIs is not relevant to Fabric IQ, which does not support service principals, and is needed for the other two if a client uses a service principal. Item permission: Fabric IQ uses existing Fabric permissions with no workspace role or Build; Authoring needs Write to change a model and Build only allows DAX queries; the earlier endpoint needs at least Build. RLS: enforced with OLS on Fabric IQ, depends on the identity for Authoring, enforced for user sign-in but not for service principals on the earlier endpoint. Consent: Fabric IQ uses Item.Read.All and Item.Execute.All with no admin consent by default; scopes for the others are listed in Topic 3.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Which control applies to which server<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Five controls, three servers</text>
+
+  <rect x="404" y="150" width="238" height="52" rx="14" fill="#141421"/>
+  <text x="523.0" y="182" class="white" text-anchor="middle" style="font-size:15px"><tspan class="h">Fabric IQ MCP</tspan></text>
+  <rect x="650" y="150" width="238" height="52" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="769.0" y="182" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Authoring MCP (hosted)</tspan></text>
+  <rect x="896" y="150" width="238" height="52" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="1015.0" y="182" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Earlier consumption</tspan></text>
+  <rect x="60" y="212" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="404" y="216" width="238" height="56" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="249.0" class="r" style="font-size:14.5px"><tspan class="h">MCP tenant setting</tspan></text>
+  <use href="#no" x="426" y="244"/>
+  <text x="444" y="249.0" class="s" style="font-size:13px"><tspan class="h">Does not apply</tspan></text>
+  <use href="#ok" x="672" y="244"/>
+  <text x="690" y="249.0" class="s" style="font-size:13px">Required</text>
+  <use href="#ok" x="918" y="244"/>
+  <text x="936" y="249.0" class="s" style="font-size:13px">Required</text>
+  <rect x="60" y="284" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="404" y="288" width="238" height="56" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="311.5" class="r" style="font-size:14.5px"><tspan class="h">Service principals can</tspan></text>
+  <text x="84" y="330.5" class="r" style="font-size:14.5px"><tspan class="h">call Fabric public APIs</tspan></text>
+  <use href="#info-w" x="426" y="316"/>
+  <text x="444" y="312.0" class="s" style="font-size:13px">Not relevant: service</text>
+  <text x="444" y="330.0" class="s" style="font-size:13px">principals unsupported</text>
+  <use href="#info" x="672" y="316"/>
+  <text x="690" y="312.0" class="s" style="font-size:13px">Needed if a client uses</text>
+  <text x="690" y="330.0" class="s" style="font-size:13px">a service principal</text>
+  <use href="#info" x="918" y="316"/>
+  <text x="936" y="312.0" class="s" style="font-size:13px">Needed if a client uses</text>
+  <text x="936" y="330.0" class="s" style="font-size:13px">a service principal</text>
+  <rect x="60" y="356" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="404" y="360" width="238" height="56" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="393.0" class="r" style="font-size:14.5px"><tspan class="h">Permission on the item</tspan></text>
+  <use href="#ok" x="426" y="388"/>
+  <text x="444" y="384.0" class="s" style="font-size:13px">Existing Fabric permissions;</text>
+  <text x="444" y="402.0" class="s" style="font-size:13px">no role or Build needed</text>
+  <use href="#info" x="672" y="388"/>
+  <text x="690" y="384.0" class="s" style="font-size:13px"><tspan class="h">Write</tspan> to change a model;</text>
+  <text x="690" y="402.0" class="s" style="font-size:13px">Build: DAX queries only</text>
+  <use href="#info" x="918" y="388"/>
+  <text x="936" y="393.0" class="s" style="font-size:13px">At least <tspan class="h">Build</tspan></text>
+  <rect x="60" y="428" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="404" y="432" width="238" height="56" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="465.0" class="r" style="font-size:14.5px"><tspan class="h">Row-level security</tspan></text>
+  <use href="#ok" x="426" y="460"/>
+  <text x="444" y="465.0" class="s" style="font-size:13px">Enforced (RLS and OLS)</text>
+  <use href="#info" x="672" y="460"/>
+  <text x="690" y="456.0" class="s" style="font-size:13px">Depends on the</text>
+  <text x="690" y="474.0" class="s" style="font-size:13px">identity used</text>
+  <use href="#warn" x="918" y="460"/>
+  <text x="936" y="456.0" class="s" style="font-size:13px">User sign-in: enforced;</text>
+  <text x="936" y="474.0" class="s" style="font-size:13px">service principal: <tspan class="h">not</tspan></text>
+  <rect x="60" y="500" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="404" y="504" width="238" height="56" rx="10" fill="#C9DCE7"/>
+  <text x="84" y="537.0" class="r" style="font-size:14.5px"><tspan class="h">Consent for the Entra app</tspan></text>
+  <use href="#info-w" x="426" y="532"/>
+  <text x="444" y="528.0" class="s" style="font-size:13px">Item.Read.All, Item.Execute.All;</text>
+  <text x="444" y="546.0" class="s" style="font-size:13px">no admin consent by default</text>
+  <use href="#info" x="672" y="532"/>
+  <text x="690" y="528.0" class="s" style="font-size:13px">Scopes listed</text>
+  <text x="690" y="546.0" class="s" style="font-size:13px">in Topic 3</text>
+  <use href="#info" x="918" y="532"/>
+  <text x="936" y="528.0" class="s" style="font-size:13px">Scopes listed</text>
+  <text x="936" y="546.0" class="s" style="font-size:13px">in Topic 3</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Fabric IQ sits outside the tenant setting</text>
+  <text x="92" y="661" font-size="14" class="iron">It relies on <tspan class="h mango">permissions, RLS/OLS and consent</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The older endpoints need the <tspan class="h mango">setting</tspan> and <tspan class="h mango">Build</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

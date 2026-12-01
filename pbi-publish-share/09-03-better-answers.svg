@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Get better answers</title>
+  <desc id="d">Query quality improves dramatically when the model author prepares the model for AI with clear table and column names, descriptions, verified answers and AI instructions. A well-described model is to an agent what a well-designed report is to a person.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Get better answers<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Prepare the model for AI and query quality improves dramatically</text>
+
+  <rect x="60" y="150" width="310" height="144" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="98" y="192"/>
+  <text x="118" y="198" class="r" style="font-size:17px"><tspan class="h">Clear names</tspan></text>
+  <text x="90" y="240" class="r" style="font-size:14.5px">Clear table and</text>
+  <text x="90" y="262" class="r" style="font-size:14.5px">column names</text>
+  <rect x="390" y="150" width="310" height="144" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="428" y="192"/>
+  <text x="448" y="198" class="r" style="font-size:17px"><tspan class="h">Descriptions</tspan></text>
+  <text x="420" y="240" class="r" style="font-size:14.5px">Describe what the</text>
+  <text x="420" y="262" class="r" style="font-size:14.5px">model contains</text>
+  <rect x="60" y="310" width="310" height="144" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="98" y="352"/>
+  <text x="118" y="358" class="r" style="font-size:17px"><tspan class="h">Verified answers</tspan></text>
+  <text x="90" y="400" class="r" style="font-size:14.5px">Added by the</text>
+  <text x="90" y="422" class="r" style="font-size:14.5px">model author</text>
+  <rect x="390" y="310" width="310" height="144" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="428" y="352"/>
+  <text x="448" y="358" class="r" style="font-size:17px"><tspan class="h">AI instructions</tspan></text>
+  <text x="420" y="400" class="r" style="font-size:14.5px">Added by the</text>
+  <text x="420" y="422" class="r" style="font-size:14.5px">model author</text>
+  <rect x="60" y="470" width="640" height="100" rx="14" fill="#C9DCE7"/>
+  <text x="92" y="508" class="r" style="font-size:16px"><tspan class="h">Prepared for AI</tspan></text>
+  <text x="92" y="538" class="s" style="font-size:14px">Work done by the model author that improves query quality dramatically</text>
+  <rect x="720" y="150" width="420" height="420" rx="14" fill="#141421"/>
+  <text x="752" y="188" class="lbl" style="fill:#D7D8D8">THE ANALOGY</text>
+  <use href="#person-m" x="790" y="262"/>
+  <rect x="840" y="232" width="60.0" height="44.0" rx="4.0" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><rect x="848.0" y="256.0" width="8.0" height="14.0" fill="#141421"/><rect x="860.0" y="246.0" width="8.0" height="24.0" fill="#141421"/><rect x="872.0" y="252.0" width="8.0" height="18.0" fill="#141421"/><rect x="884.0" y="240.0" width="8.0" height="30.0" fill="#F39454"/>
+  <text x="752" y="320" class="white" style="font-size:16px">A well-designed <tspan class="h">report</tspan></text>
+  <text x="752" y="344" class="iron" style="font-size:14.5px">is what a <tspan class="h">person</tspan> needs</text>
+  <rect x="752" y="370" width="356" height="1.5" fill="#70706F"/>
+  <rect x="774" y="408" width="32" height="24" rx="7" fill="#F6F6F6"/><circle cx="784" cy="420" r="3.2" fill="#F39454"/><circle cx="796" cy="420" r="3.2" fill="#F39454"/><path d="M790 408 V401" stroke="#F6F6F6" stroke-width="2.4"/><circle cx="790" cy="399" r="3" fill="#F39454"/>
+  <rect x="840.0" y="400.0" width="26.0" height="20.0" rx="3.0" fill="#FFFFFF"/><rect x="840.0" y="400.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><rect x="880.0" y="400.0" width="26.0" height="20.0" rx="3.0" fill="#FFFFFF"/><rect x="880.0" y="400.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><rect x="860.0" y="430.0" width="26.0" height="20.0" rx="3.0" fill="#FFFFFF"/><rect x="860.0" y="430.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><path d="M866.0 410.0 H880.0 M853.0 420.0 L866.0 430.0 M893.0 420.0 L880.0 430.0" stroke="#F39454" stroke-width="2.0"/>
+  <text x="752" y="486" class="white" style="font-size:16px">A well-described <tspan class="h">model</tspan></text>
+  <text x="752" y="510" class="iron" style="font-size:14.5px">is what an <tspan class="h">agent</tspan> needs</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Describe the model for its new reader</text>
+  <text x="92" y="661" font-size="14" class="iron">Names, descriptions and <tspan class="h mango">verified answers</tspan> help.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Describe it as carefully as you <tspan class="h mango">design a report</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What this means for users and admins</title>
+  <desc id="d">In embed for your organization, permissions carry over: each viewer sees exactly the content and data they would see in the Power BI service, including RLS and sensitivity labels. Every viewer needs a Power BI Pro or Premium Per User license, or an individual trial, unless the content is hosted on a Fabric F64+ capacity or an existing Premium P capacity, in which case Free users can view it. R and Python visuals are supported, with region restrictions.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What this means for users and admins<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Permissions carry over, and every viewer needs the right license</text>
+
+  <rect x="60" y="150" width="520" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="92" y="176"/><text x="118" y="192" class="ct ">Permissions carry over</text>
+  <use href="#ok" x="96" y="232"/><text x="114" y="237" class="r">Same content and data as in the service</text>
+  <use href="#ok" x="96" y="264"/><text x="114" y="269" class="r"><tspan class="h">RLS</tspan> applies to each viewer</text>
+  <use href="#ok" x="96" y="296"/><text x="114" y="301" class="r"><tspan class="h">Sensitivity labels</tspan> apply too</text>
+  <rect x="60" y="370" width="520" height="200" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="396"/><text x="118" y="412" class="ct white">R and Python visuals</text>
+  <use href="#ok" x="96" y="452"/><text x="114" y="457" class="r white">Supported in this scenario</text>
+  <use href="#info-w" x="96" y="484"/><text x="114" y="489" class="r white">Region restrictions still apply</text>
+  <rect x="600" y="150" width="540" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="632" y="176"/><text x="658" y="192" class="ct ">Every viewer needs a license</text>
+  <text x="632" y="232" class="lbl">DEFAULT: EACH VIEWER HOLDS ONE OF</text>
+  <rect x="632" y="248" width="47" height="30" rx="15.0" fill="#141421"/><text x="655.5" y="267.68" font-size="13" class="h white" text-anchor="middle">Pro</text>
+  <rect x="689" y="248" width="142" height="30" rx="15.0" fill="#141421"/><text x="760.0" y="267.68" font-size="13" class="h white" text-anchor="middle">Premium Per User</text>
+  <rect x="841" y="248" width="142" height="30" rx="15.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="912.0" y="267.68" font-size="13" class="h " text-anchor="middle">Individual trial</text>
+  <rect x="632" y="304" width="476" height="1.5" fill="#D7D8D8"/>
+  <text x="632" y="336" class="lbl">UNLESS THE CONTENT IS HOSTED ON</text>
+  <rect x="632" y="352" width="106" height="30" rx="15.0" fill="#F39454"/><text x="685.0" y="371.68" font-size="13" class="h " text-anchor="middle">Fabric F64+</text>
+  <rect x="748" y="352" width="157" height="30" rx="15.0" fill="#F39454"/><text x="826.5" y="371.68" font-size="13" class="h " text-anchor="middle">Existing Premium P</text>
+  <path d="M632 420 H678" stroke="#F39454" stroke-width="3"/><path d="M676 412 L690 420 L676 428 Z" fill="#F39454"/>
+  <use href="#person-g" x="716" y="418"/>
+  <text x="742" y="424" class="r" style="font-size:15px"><tspan class="h">Free</tspan> users can view it</text>
+  <rect x="632" y="462" width="476" height="84" rx="14" fill="#EDEDED"/>
+  <use href="#info" x="660" y="504"/>
+  <text x="680" y="509" class="r" style="font-size:14.5px">Capacity and licensing detail: <tspan class="h">Topic 4</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Same rules as the Power BI service</text>
+  <text x="92" y="661" font-size="14" class="iron">Viewers see exactly what they’d see in <tspan class="h mango">the service</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">License per viewer unless on <tspan class="h mango">F64+ or P</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

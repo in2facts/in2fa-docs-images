@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator considerations for embed for your organization</title>
+  <desc id="d">Administrator considerations for user owns data: confirm viewers have the right license for the hosting capacity, as covered in Topic 4; configure RLS on the semantic model if different users should see different rows; and note that the developer app registration is a standard delegated-permission Microsoft Entra app acting on behalf of the signed-in user, lighter than the service-principal setup needed for app owns data.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator considerations<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three things to check for user owns data</text>
+
+  <rect x="60" y="150" width="348" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="190" r="14" fill="#141421"/><text x="100" y="195" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="196" class="r" style="font-size:18px"><tspan class="h">License</tspan></text>
+  <rect x="90" y="232" width="47" height="28" rx="14.0" fill="#141421"/><text x="113.5" y="250.5" font-size="12.5" class="h white" text-anchor="middle">Pro</text>
+  <rect x="145" y="232" width="47" height="28" rx="14.0" fill="#141421"/><text x="168.5" y="250.5" font-size="12.5" class="h white" text-anchor="middle">PPU</text>
+  <rect x="200" y="232" width="110" height="28" rx="14.0" fill="#F39454"/><text x="255.0" y="250.5" font-size="12.5" class="h " text-anchor="middle">Free on F64+</text>
+  <text x="90" y="330" class="r" style="font-size:14.5px">Confirm viewers hold the</text>
+  <text x="90" y="354" class="r" style="font-size:14.5px">right <tspan class="h">license</tspan> for the</text>
+  <text x="90" y="378" class="r" style="font-size:14.5px">hosting capacity (Topic 4)</text>
+  <rect x="426" y="150" width="348" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="466" cy="190" r="14" fill="#141421"/><text x="466" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="492" y="196" class="r" style="font-size:18px"><tspan class="h">Row-Level Security</tspan></text>
+  <rect x="456.0" y="226.0" width="20.8" height="16.0" rx="2.4000000000000004" fill="#141421"/><rect x="456.0" y="226.0" width="20.8" height="4.800000000000001" rx="1.6" fill="#F39454"/><rect x="488.0" y="226.0" width="20.8" height="16.0" rx="2.4000000000000004" fill="#141421"/><rect x="488.0" y="226.0" width="20.8" height="4.800000000000001" rx="1.6" fill="#F39454"/><rect x="472.0" y="250.0" width="20.8" height="16.0" rx="2.4000000000000004" fill="#141421"/><rect x="472.0" y="250.0" width="20.8" height="4.800000000000001" rx="1.6" fill="#F39454"/><path d="M476.8 234.0 H488.0 M466.4 242.0 L476.8 250.0 M498.4 242.0 L488.0 250.0" stroke="#F39454" stroke-width="1.6"/>
+  <rect x="536" y="236" width="100" height="28" rx="14.0" fill="#F39454"/><text x="586.0" y="254.5" font-size="12.5" class="h " text-anchor="middle">RLS roles</text>
+  <text x="456" y="330" class="r" style="font-size:14.5px">Configure <tspan class="h">RLS</tspan> on the</text>
+  <text x="456" y="354" class="r" style="font-size:14.5px">semantic model if users</text>
+  <text x="456" y="378" class="r" style="font-size:14.5px">should see different rows</text>
+  <rect x="792" y="150" width="348" height="270" rx="14" fill="#C9DCE7"/>
+  <circle cx="832" cy="190" r="14" fill="#141421"/><text x="832" y="195" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="858" y="196" class="r" style="font-size:18px"><tspan class="h">App registration</tspan></text>
+  <rect x="822" y="222" width="96" height="60" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><rect x="822" y="222" width="96" height="16" rx="6" fill="#141421"/><rect x="822" y="232" width="96" height="6" fill="#141421"/><circle cx="832" cy="230" r="2.6" fill="#F39454"/><circle cx="842" cy="230" r="2.6" fill="#D7D8D8"/><circle cx="852" cy="230" r="2.6" fill="#D7D8D8"/>
+  <use href="#person" x="952" y="256"/>
+  <text x="822" y="330" class="r" style="font-size:14.5px">A standard <tspan class="h">delegated-</tspan></text>
+  <text x="822" y="354" class="r" style="font-size:14.5px"><tspan class="h">permission</tspan> Entra app that</text>
+  <text x="822" y="378" class="r" style="font-size:14.5px">acts for the signed-in user</text>
+  <rect x="60" y="440" width="530" height="130" rx="14" fill="#C9DCE7"/>
+  <text x="92" y="474" class="lbl">USER OWNS DATA</text>
+  <text x="92" y="506" class="r" style="font-size:16px"><tspan class="h">Delegated-permission app</tspan></text>
+  <text x="92" y="534" class="s muted" style="font-size:13.5px">Acts on behalf of the signed-in user</text>
+  <text x="612" y="500" class="s" text-anchor="middle" style="font-size:13px"><tspan class="h">lighter</tspan></text>
+  <text x="612" y="518" class="s muted" text-anchor="middle" style="font-size:13px">than</text>
+  <rect x="634" y="440" width="506" height="130" rx="14" fill="#EDEDED"/>
+  <text x="666" y="474" class="lbl">APP OWNS DATA (TOPIC 3)</text>
+  <text x="666" y="506" class="r" style="font-size:16px"><tspan class="h">Service-principal setup</tspan></text>
+  <text x="666" y="534" class="s muted" style="font-size:13.5px">A separate embed identity to create and govern</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Less setup than app owns data</text>
+  <text x="92" y="661" font-size="14" class="iron">Check <tspan class="h mango">licenses</tspan> and <tspan class="h mango">RLS</tspan> before go-live.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The app acts as the <tspan class="h mango">signed-in user</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

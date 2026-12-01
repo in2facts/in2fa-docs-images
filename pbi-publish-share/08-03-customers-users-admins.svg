@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What this means for users and admins</title>
+  <desc id="d">In embed for your customers, end users need no Power BI license and no Power BI account, the major commercial advantage of the model. The app identity needs a Pro or PPU license to publish content, unless a service principal publishes through the Post Import In Group REST API, and production embedding requires a capacity; free trial tokens are for development only. RLS is the app’s responsibility: it must pass the correct effective identity, and getting this wrong is the principal security risk. R and Python visuals are not supported; support ended in May 2026 and they render blank. For multitenancy, ISVs can use service principal profiles to keep each customer’s data isolated.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What this means for users and admins<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">No license for viewers, but the app carries the responsibility</text>
+
+  <rect x="60" y="150" width="531" height="180" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="92" y="176"/><text x="118" y="192" class="ct ">End users need no license</text>
+  <use href="#ok" x="96" y="232"/><text x="114" y="237" class="r">No Power BI license and no Power BI account</text>
+  <use href="#ok" x="96" y="264"/><text x="114" y="269" class="r">The major <tspan class="h">commercial advantage</tspan> of the model</text>
+  <rect x="609" y="150" width="531" height="180" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="641" y="176"/><text x="667" y="192" class="ct white">RLS is the app’s responsibility</text>
+  <use href="#ok" x="645" y="232"/><text x="663" y="237" class="r white">The app passes the correct <tspan class="h">effective identity</tspan></text>
+  <use href="#warn" x="645" y="264"/><text x="663" y="269" class="r white">Getting it wrong is the <tspan class="h">principal security risk</tspan></text>
+  <rect x="60" y="350" width="348" height="220" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="88" y="374"/><text x="114" y="390" class="ct ">App identity: license + capacity</text>
+  <use href="#ok" x="92" y="428"/><text x="110" y="433" class="r">Pro or PPU to publish content</text>
+  <use href="#info" x="92" y="459"/><text x="110" y="464" class="r">Unless a service principal uses</text><text x="110" y="483" class="r"><tspan class="h">Post Import In Group</tspan></text>
+  <use href="#ok" x="92" y="509"/><text x="110" y="514" class="r">Production requires a <tspan class="h">capacity</tspan></text>
+  <use href="#warn" x="92" y="540"/><text x="110" y="545" class="r">Trial tokens: development only</text>
+  <rect x="426" y="350" width="348" height="220" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="454" y="374"/><text x="480" y="390" class="ct ">R and Python visuals</text>
+  <use href="#no" x="458" y="428"/><text x="476" y="433" class="r"><tspan class="h">Not supported</tspan> here</text>
+  <use href="#info" x="458" y="459"/><text x="476" y="464" class="r">Support ended in May 2026</text>
+  <use href="#no" x="458" y="490"/><text x="476" y="495" class="r">They render blank</text>
+  <rect x="792" y="350" width="348" height="220" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="820" y="374"/><text x="846" y="390" class="ct ">Multitenancy</text>
+  <use href="#ok" x="824" y="428"/><text x="842" y="433" class="r"><tspan class="h">Service principal profiles</tspan></text>
+  <use href="#ok" x="824" y="459"/><text x="842" y="464" class="r">Keep each customer’s data</text><text x="842" y="483" class="r">isolated</text>
+  <use href="#info" x="824" y="509"/><text x="842" y="514" class="r">For ISVs with many customers</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Free for viewers, work for the builder</text>
+  <text x="92" y="661" font-size="14" class="iron">Viewers need <tspan class="h mango">no license</tspan> at all.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The app owns <tspan class="h mango">capacity</tspan> and <tspan class="h mango">RLS</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

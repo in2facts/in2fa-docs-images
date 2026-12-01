@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">How app owns data works</title>
+  <desc id="d">In the app owns data model: 1, the external customer, who has no Power BI account, signs in to your app with your own authentication; 2, your app and backend authenticate to the Power BI service as a service principal or master user; 3, the app requests an embed token with an effective identity for RLS; 4, Power BI returns the embed token and embed URL; 5, the app renders the report. Building blocks: a service principal (a Microsoft Entra app registration) or a master user as the embed identity, the REST API GenerateToken call that issues the embed token, the JavaScript client library that renders the report, and the effective identity passed in the token to apply RLS per customer. Two identities are at play: the customer authenticates to your app, and your app authenticates to Power BI.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">How app owns data works<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The app authenticates on the user’s behalf and requests an embed token</text>
+
+  <rect x="60" y="150" width="180" height="240" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person-g" x="150" y="216"/>
+  <text x="150" y="316" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">External</tspan></text>
+  <text x="150" y="336" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">customer</tspan></text>
+  <text x="150" y="362" class="s muted" text-anchor="middle" style="font-size:12px">No Power BI account</text>
+  <rect x="380" y="150" width="280" height="240" rx="14" fill="#C9DCE7"/>
+  <rect x="450" y="172" width="140" height="90" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><rect x="450" y="172" width="140" height="16" rx="6" fill="#141421"/><rect x="450" y="182" width="140" height="6" fill="#141421"/><circle cx="460" cy="180" r="2.6" fill="#F39454"/><circle cx="470" cy="180" r="2.6" fill="#D7D8D8"/><circle cx="480" cy="180" r="2.6" fill="#D7D8D8"/><rect x="466.0" y="232.5" width="22.0" height="17.5" fill="#C9DCE7"/><rect x="494.0" y="220.0" width="22.0" height="30.0" fill="#C9DCE7"/><rect x="522.0" y="227.5" width="22.0" height="22.5" fill="#C9DCE7"/><rect x="550.0" y="210.0" width="22.0" height="40.0" fill="#F39454"/>
+  <text x="520" y="316" class="r" text-anchor="middle" style="font-size:15.5px"><tspan class="h">Your app + backend</tspan></text>
+  <circle cx="486" cy="350" r="9" fill="none" stroke="#141421" stroke-width="3"/><path d="M495 350 H516 M508 350 V358 M514 350 V356" stroke="#141421" stroke-width="3"/>
+  <text x="526" y="356" class="s" style="font-size:13px">Embed identity</text>
+  <rect x="910" y="150" width="230" height="240" rx="14" fill="#141421"/>
+  <rect x="991.0" y="180.0" width="68.0" height="68.0" rx="14.0" fill="#F6F6F6"/><rect x="997" y="186" width="56.0" height="56.0" rx="10.0" fill="#141421"/><rect x="1009.0" y="214.0" width="8.0" height="18.0" rx="2.0" fill="#F39454"/><rect x="1021.0" y="204.0" width="8.0" height="28.0" rx="2.0" fill="#F39454"/><rect x="1033.0" y="194.0" width="8.0" height="38.0" rx="2.0" fill="#F39454"/>
+  <text x="1025" y="316" class="white" text-anchor="middle" style="font-size:15.5px"><tspan class="h">Power BI service</tspan></text>
+  <text x="1025" y="342" class="iron" text-anchor="middle" style="font-size:13px">Issues the embed token</text>
+  <path d="M248 210 H362" stroke="#F39454" stroke-width="3"/><path d="M360 202 L374 210 L360 218 Z" fill="#F39454"/>
+  <circle cx="311" cy="210" r="14" fill="#F39454"/><text x="311" y="215" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="311" y="244" class="s" text-anchor="middle" style="font-size:12.5px">Signs in to your</text>
+  <text x="311" y="260" class="s" text-anchor="middle" style="font-size:12.5px">app (own auth)</text>
+  <path d="M374 300 H260" stroke="#141421" stroke-width="3"/><path d="M262 292 L248 300 L262 308 Z" fill="#141421"/>
+  <circle cx="311" cy="300" r="14" fill="#141421"/><text x="311" y="305" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <text x="311" y="334" class="s" text-anchor="middle" style="font-size:12.5px">Renders</text>
+  <text x="311" y="350" class="s" text-anchor="middle" style="font-size:12.5px">the report</text>
+  <path d="M668 196 H892" stroke="#F39454" stroke-width="3"/><path d="M890 188 L904 196 L890 204 Z" fill="#F39454"/>
+  <circle cx="786" cy="196" r="14" fill="#F39454"/><text x="786" y="201" font-size="14" class="h" text-anchor="middle">2</text>
+  <text x="786" y="222" class="s" text-anchor="middle" style="font-size:12.5px">Authenticates as a service</text>
+  <text x="786" y="238" class="s" text-anchor="middle" style="font-size:12.5px">principal / master user</text>
+  <path d="M668 270 H892" stroke="#F39454" stroke-width="3"/><path d="M890 262 L904 270 L890 278 Z" fill="#F39454"/>
+  <circle cx="786" cy="270" r="14" fill="#F39454"/><text x="786" y="275" font-size="14" class="h" text-anchor="middle">3</text>
+  <text x="786" y="296" class="s" text-anchor="middle" style="font-size:12.5px">Requests an embed token</text>
+  <text x="786" y="312" class="s" text-anchor="middle" style="font-size:12.5px">with effective identity for RLS</text>
+  <path d="M904 346 H680" stroke="#141421" stroke-width="3"/><path d="M682 338 L668 346 L682 354 Z" fill="#141421"/>
+  <circle cx="786" cy="346" r="14" fill="#141421"/><text x="786" y="351" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="786" y="374" class="s" text-anchor="middle" style="font-size:12.5px">Embed token + embed URL</text>
+  <text x="60" y="424" class="lbl">BUILDING BLOCKS</text>
+  <rect x="60" y="438" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="460"/><text x="110" y="476" class="ct ">Service principal</text>
+  <text x="84" y="508" class="r" style="font-size:14px">Entra app registration;</text>
+  <text x="84" y="530" class="r" style="font-size:14px">or a master user</text>
+  <rect x="336" y="438" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="360" y="460"/><text x="386" y="476" class="ct ">GenerateToken</text>
+  <text x="360" y="508" class="r" style="font-size:14px">REST API call that</text>
+  <text x="360" y="530" class="r" style="font-size:14px">issues the embed token</text>
+  <rect x="612" y="438" width="258" height="132" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="636" y="460"/><text x="662" y="476" class="ct ">Client library</text>
+  <text x="636" y="508" class="r" style="font-size:14px">JavaScript library</text>
+  <text x="636" y="530" class="r" style="font-size:14px">renders the report</text>
+  <rect x="888" y="438" width="258" height="132" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="912" y="460"/><text x="938" y="476" class="ct white">Effective identity</text>
+  <text x="912" y="508" class="iron" style="font-size:14px">Passed in the token</text>
+  <text x="912" y="530" class="iron" style="font-size:14px">to apply RLS per customer</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Two identities at play</text>
+  <text x="92" y="661" font-size="14" class="iron">The customer signs in to <tspan class="h mango">your app</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Your app signs in to <tspan class="h mango">Power BI</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

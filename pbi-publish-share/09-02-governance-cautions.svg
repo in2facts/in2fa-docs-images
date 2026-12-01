@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Governance cautions</title>
+  <desc id="d">Because an MCP client and its model provider sit outside Power BI: data leaves the compliance boundary, as metadata, schemas and query results flow to the MCP client and may reach the LLM provider under its terms and data-handling policies rather than Fabric, and you remain responsible for meeting organizational, regulatory and contractual requirements; apply least privilege, granting Fabric roles and enabling the setting only for users who need them, since a misconfigured client can do more than a careful human and not every client blocks destructive operations; and review the whole chain, server, client and model provider, before broad rollout.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Governance cautions<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The MCP client and its model provider sit outside Power BI</text>
+
+  <rect x="60" y="150" width="1080" height="130" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="100.0" y="186.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="100.0" y="186.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="136.0" y="186.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="136.0" y="186.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="118.0" y="213.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="118.0" y="213.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><path d="M123.4 195.0 H136.0 M111.7 204.0 L123.4 213.0 M147.7 204.0 L136.0 213.0" stroke="#F39454" stroke-width="1.8"/>
+  <text x="170" y="210" class="r" style="font-size:16px"><tspan class="h">Power BI</tspan></text>
+  <text x="170" y="232" class="s" style="font-size:13px">Fabric terms</text>
+  <path d="M420 166 V264" stroke="#F39454" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="432" y="184" class="lbl" style="fill:#F39454">COMPLIANCE BOUNDARY</text>
+  <path d="M300 215 H508" stroke="#F39454" stroke-width="3"/><path d="M506 207 L520 215 L506 223 Z" fill="#F39454"/>
+  <rect x="544" y="204" width="32" height="24" rx="7" fill="#141421"/><circle cx="554" cy="216" r="3.2" fill="#F39454"/><circle cx="566" cy="216" r="3.2" fill="#F39454"/><path d="M560 204 V197" stroke="#141421" stroke-width="2.4"/><circle cx="560" cy="195" r="3" fill="#F39454"/>
+  <text x="590" y="210" class="r" style="font-size:16px"><tspan class="h">MCP client</tspan></text>
+  <text x="590" y="232" class="s" style="font-size:13px">outside Power BI</text>
+  <path d="M740 215 H828" stroke="#F39454" stroke-width="3"/><path d="M826 207 L840 215 L826 223 Z" fill="#F39454"/>
+  <path d="M860 222 a12 12 0 0 1 4 -23 a16 16 0 0 1 30 -4 a12 12 0 0 1 16 27 Z" fill="#141421"/>
+  <text x="926" y="210" class="r" style="font-size:16px"><tspan class="h">LLM provider</tspan></text>
+  <text x="926" y="232" class="s" style="font-size:13px">under <tspan class="h">their</tspan> terms</text>
+  <rect x="60" y="300" width="348" height="270" rx="14" fill="#141421"/>
+  <circle cx="98" cy="336" r="14" fill="#F39454"/><text x="98" y="341" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="122" y="342" class="white" style="font-size:16.5px"><tspan class="h">Data leaves the boundary</tspan></text>
+  <text x="88" y="380" class="iron" style="font-size:13.5px">Metadata, schemas and results</text>
+  <text x="88" y="401" class="iron" style="font-size:13.5px">flow to the client and may reach</text>
+  <text x="88" y="422" class="iron" style="font-size:13.5px">the LLM provider, under its</text>
+  <text x="88" y="443" class="iron" style="font-size:13.5px">terms, not Fabric’s.</text>
+  <text x="88" y="485" class="iron" style="font-size:13.5px"><tspan class="h">You</tspan> remain responsible for</text>
+  <text x="88" y="506" class="iron" style="font-size:13.5px">meeting your requirements</text>
+  <rect x="426" y="300" width="348" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="464" cy="336" r="14" fill="#141421"/><text x="464" y="341" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="488" y="342" class="r" style="font-size:16.5px"><tspan class="h">Apply least privilege</tspan></text>
+  <text x="454" y="380" class="s" style="font-size:13.5px">Grant Fabric roles and enable</text>
+  <text x="454" y="401" class="s" style="font-size:13.5px">the setting only for users who</text>
+  <text x="454" y="422" class="s" style="font-size:13.5px">need them.</text>
+  <text x="454" y="464" class="s" style="font-size:13.5px">A misconfigured client can do</text>
+  <text x="454" y="485" class="s" style="font-size:13.5px">more than a careful human; not</text>
+  <text x="454" y="506" class="s" style="font-size:13.5px">every client blocks destructive</text>
+  <text x="454" y="527" class="s" style="font-size:13.5px">operations</text>
+  <rect x="792" y="300" width="348" height="270" rx="14" fill="#C9DCE7"/>
+  <circle cx="830" cy="336" r="14" fill="#141421"/><text x="830" y="341" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="854" y="342" class="r" style="font-size:16.5px"><tspan class="h">Review before you scale</tspan></text>
+  <text x="820" y="380" class="s" style="font-size:13.5px">The standard is new: review the</text>
+  <text x="820" y="401" class="s" style="font-size:13.5px"><tspan class="h">whole chain</tspan> before broad</text>
+  <text x="820" y="422" class="s" style="font-size:13.5px">rollout</text>
+  <rect x="820" y="456" width="68" height="28" rx="14.0" fill="#FFFFFF"/><text x="854.0" y="474.5" font-size="12.5" class="h " text-anchor="middle">Server</text>
+  <rect x="820" y="492" width="68" height="28" rx="14.0" fill="#FFFFFF"/><text x="854.0" y="510.5" font-size="12.5" class="h " text-anchor="middle">Client</text>
+  <rect x="820" y="528" width="124" height="28" rx="14.0" fill="#FFFFFF"/><text x="882.0" y="546.5" font-size="12.5" class="h " text-anchor="middle">Model provider</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Govern the whole chain, not just Power BI</text>
+  <text x="92" y="661" font-size="14" class="iron">Data handling follows the <tspan class="h mango">provider’s</tspan> terms.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Start small, <tspan class="h mango">review</tspan>, then scale.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

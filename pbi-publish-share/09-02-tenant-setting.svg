@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">The tenant setting</title>
+  <desc id="d">An administrator manages the setting Users can use the Power BI Model Context Protocol server endpoint (preview) in the Fabric admin portal tenant settings, Integration settings group. When enabled it lets users connect MCP clients to Power BI and use MCP tools on items they already have permission to access. Check its current state rather than assuming the default, and scope it to a pilot security group first. To let service principals connect, an administrator must also enable Service principals can call Fabric public APIs in Developer settings, the same setting used for embedding in Session 8. On the earlier consumption endpoint RLS is not enforced for service principals, so treat that access as full-data access and scope it to a dedicated security group.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">The tenant setting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Managed in the Fabric admin portal, Integration settings group</text>
+
+  <rect x="60" y="150" width="640" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="186" class="lbl">FABRIC ADMIN PORTAL · TENANT SETTINGS</text>
+  <text x="92" y="212" class="s" style="font-size:13px">OneLake catalog › Govern › Configurations › Tenant settings</text>
+  <rect x="92" y="230" width="576" height="1.5" fill="#D7D8D8"/>
+  <text x="92" y="262" class="r" style="font-size:16.5px"><tspan class="h">Integration settings</tspan></text>
+  <rect x="92" y="280" width="576" height="196" rx="10" fill="#F6F6F6"/>
+  <rect x="116" y="298" width="44" height="24" rx="12" fill="#F39454"/><circle cx="148" cy="310" r="9" fill="#FFFFFF"/>
+  <text x="176" y="316" class="r" style="font-size:14.5px"><tspan class="h">Users can use the Power BI Model Context</tspan></text>
+  <text x="176" y="336" class="r" style="font-size:14.5px"><tspan class="h">Protocol server endpoint (preview)</tspan></text>
+  <text x="176" y="364" class="s" style="font-size:13px">Lets users connect MCP clients and use MCP tools on</text>
+  <text x="176" y="382" class="s" style="font-size:13px">Power BI items they already have permission to access</text>
+  <circle cx="186" cy="414" r="7" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <text x="202" y="419" class="s" style="font-size:13.5px">The entire organization</text>
+  <circle cx="186" cy="446" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="1.5"/><circle cx="186" cy="446" r="3.5" fill="#F39454"/>
+  <text x="202" y="451" class="r" style="font-size:13.5px">Specific security groups</text>
+  <rect x="380" y="433" width="140" height="26" rx="13.0" fill="#F39454"/><text x="450.0" y="450.32" font-size="12" class="h " text-anchor="middle">Pilot group first</text>
+  <use href="#info" x="106" y="512"/>
+  <text x="126" y="517" class="r" style="font-size:14px">Check the <tspan class="h">current state</tspan> in your tenant rather than</text>
+  <text x="126" y="538" class="r" style="font-size:14px">assuming its default</text>
+  <rect x="720" y="150" width="420" height="230" rx="14" fill="#141421"/>
+  <text x="752" y="186" class="lbl" style="fill:#D7D8D8">DEVELOPER SETTINGS · SERVICE PRINCIPALS</text>
+  <rect x="752" y="204" width="44" height="24" rx="12" fill="#F39454"/><circle cx="784" cy="216" r="9" fill="#FFFFFF"/>
+  <text x="808" y="222" class="white" style="font-size:14.5px"><tspan class="h">Service principals can call</tspan></text>
+  <text x="808" y="242" class="white" style="font-size:14.5px"><tspan class="h">Fabric public APIs</tspan></text>
+  <use href="#info-w" x="756" y="284"/><text x="774" y="289" class="r white">Needed so service principals can</text><text x="774" y="308" class="r white">connect to the MCP server</text>
+  <use href="#info-w" x="756" y="335"/><text x="774" y="340" class="r white">Same setting as embedding (Session 8)</text>
+  <rect x="720" y="396" width="420" height="174" rx="14" fill="#C9DCE7"/>
+  <use href="#warn" x="756" y="432"/>
+  <text x="776" y="437" class="r" style="font-size:15.5px"><tspan class="h">Earlier endpoint: RLS not enforced</tspan></text>
+  <text x="752" y="470" class="s" style="font-size:13.5px">With a service principal instead of a</text>
+  <text x="752" y="490" class="s" style="font-size:13.5px">signed-in user. Treat it as <tspan class="h">full-data</tspan></text>
+  <text x="752" y="510" class="s" style="font-size:13.5px"><tspan class="h">access</tspan> and scope it to a dedicated</text>
+  <text x="752" y="530" class="s" style="font-size:13.5px">security group</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Scope it to a security group first</text>
+  <text x="92" y="661" font-size="14" class="iron">Enable for a <tspan class="h mango">pilot group</tspan>, widen access later.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Service principals need a <tspan class="h mango">second setting</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

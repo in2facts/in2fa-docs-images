@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Before you start</title>
+  <desc id="d">Before connecting to Fabric IQ MCP you need access to at least one Power BI report or semantic model, with no workspace role, no Build permission and no IDs, only the item name or its URL from the browser address bar and not a share link; a tenant whose home region supports all Fabric workloads and a Microsoft Entra work or school account; and an MCP-capable client that supports Streamable HTTP and OAuth 2.0, such as GitHub Copilot CLI, which Learn documents. The endpoint is https://fabriciq.svc.cloud.microsoft/v1/mcp/fabriciq, or https://api.fabric.microsoft.com/v1/mcp/fabriciq with private links.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Before you start<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three things you need, and the endpoint to use</text>
+
+  <rect x="60" y="150" width="348" height="262" rx="14" fill="#141421"/>
+  <circle cx="98" cy="188" r="14" fill="#F39454"/><text x="98" y="193" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="122" y="194" class="white" style="font-size:17px"><tspan class="h">Access</tspan></text>
+  <text x="90" y="240" class="white" style="font-size:14.5px">To at least one Power BI</text>
+  <text x="90" y="264" class="white" style="font-size:14.5px">report or semantic model</text>
+  <text x="90" y="312" class="white" style="font-size:14.5px">No workspace role, no Build,</text>
+  <text x="90" y="336" class="white" style="font-size:14.5px">no IDs: just the <tspan class="h">item name</tspan></text>
+  <text x="90" y="360" class="white" style="font-size:14.5px">or its <tspan class="h">URL</tspan> from the address</text>
+  <text x="90" y="384" class="white" style="font-size:14.5px">bar (not a share link)</text>
+  <rect x="426" y="150" width="348" height="262" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="464" cy="188" r="14" fill="#141421"/><text x="464" y="193" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="488" y="194" class="r" style="font-size:17px"><tspan class="h">Tenant and account</tspan></text>
+  <text x="456" y="240" class="r" style="font-size:14.5px">A tenant whose <tspan class="h">home region</tspan></text>
+  <text x="456" y="264" class="r" style="font-size:14.5px">supports all Fabric workloads</text>
+  <text x="456" y="312" class="r" style="font-size:14.5px">A Microsoft Entra <tspan class="h">work or</tspan></text>
+  <text x="456" y="336" class="r" style="font-size:14.5px"><tspan class="h">school</tspan> account</text>
+  <rect x="792" y="150" width="348" height="262" rx="14" fill="#C9DCE7"/>
+  <circle cx="830" cy="188" r="14" fill="#141421"/><text x="830" y="193" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="854" y="194" class="r" style="font-size:17px"><tspan class="h">An MCP-capable client</tspan></text>
+  <text x="822" y="240" class="r" style="font-size:14.5px">Supports <tspan class="h">Streamable HTTP</tspan></text>
+  <text x="822" y="264" class="r" style="font-size:14.5px">and <tspan class="h">OAuth 2.0</tspan></text>
+  <text x="822" y="312" class="r" style="font-size:14.5px">Learn documents <tspan class="h">GitHub</tspan></text>
+  <text x="822" y="336" class="r" style="font-size:14.5px"><tspan class="h">Copilot CLI</tspan> for Fabric IQ</text>
+  <rect x="60" y="432" width="1080" height="138" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="478" class="lbl">FABRIC IQ ENDPOINT</text>
+  <text xml:space="preserve" x="92" y="522" style="font-family:Consolas,&quot;Courier New&quot;,monospace;font-size:15px;fill:#141421">https://fabriciq.svc.cloud.microsoft/v1/mcp/fabriciq</text>
+  <rect x="610" y="456" width="1.5" height="90" fill="#D7D8D8"/>
+  <text x="636" y="478" class="lbl">WITH PRIVATE LINKS</text>
+  <text xml:space="preserve" x="636" y="522" style="font-family:Consolas,&quot;Courier New&quot;,monospace;font-size:14px;fill:#70706F">https://api.fabric.microsoft.com/v1/mcp/fabriciq</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">No IDs and no Build needed for Fabric IQ</text>
+  <text x="92" y="661" font-size="14" class="iron">The <tspan class="h mango">item name</tspan> or its browser URL is enough.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Check the <tspan class="h mango">home region</tspan> and the <tspan class="h mango">client</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
