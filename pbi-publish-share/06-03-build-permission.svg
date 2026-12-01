@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What Build permission does</title>
+  <desc id="d">Without Build, access is read-only: the recipient can consume content that already exists on the model but cannot create their own reports or pull the data out. With Build, a recipient can create new reports on the semantic model, use Analyze in Excel, export the underlying data, and connect via the XMLA endpoint and other tools. Even with Build, Analyze in Excel stays unavailable to external guests.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What Build permission actually does<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Build turns read-only access into productive access</text>
+
+  <rect x="60" y="150" width="300" height="420" rx="14" fill="#EDEDED"/>
+  <text x="88" y="188" class="lbl">WITHOUT BUILD</text>
+  <text x="88" y="218" class="r" style="font-size:20px"><tspan class="h">Read-only</tspan></text>
+  <use href="#ok" x="92" y="270"/><text x="110" y="275" class="r">Consume content that</text><text x="110" y="294" class="r">already exists on the model</text>
+  <use href="#no" x="92" y="337"/><text x="110" y="342" class="r">Cannot create their</text><text x="110" y="361" class="r">own reports</text>
+  <use href="#no" x="92" y="404"/><text x="110" y="409" class="r">Cannot pull the</text><text x="110" y="428" class="r">data out</text>
+  <path d="M372 360 H440" stroke="#F39454" stroke-width="3"/><path d="M438 352 L452 360 L438 368 Z" fill="#F39454"/>
+  <rect x="460" y="150" width="680" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="492.0" y="178.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="492.0" y="178.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="528.0" y="178.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="528.0" y="178.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><rect x="510.0" y="205.0" width="23.400000000000002" height="18.0" rx="2.7" fill="#141421"/><rect x="510.0" y="205.0" width="23.400000000000002" height="5.4" rx="1.8" fill="#F39454"/><path d="M515.4 187.0 H528.0 M503.7 196.0 L515.4 205.0 M539.7 196.0 L528.0 205.0" stroke="#F39454" stroke-width="1.8"/>
+  <rect x="560" y="186" width="170" height="30" rx="15.0" fill="#F39454"/><text x="645.0" y="206.04" font-size="14" class="h " text-anchor="middle">Build permission</text>
+  <rect x="484" y="250" width="308" height="136" rx="14" fill="#C9DCE7"/>
+  <use href="#ok" x="514" y="284"/>
+  <text x="534" y="289" class="r" style="font-size:15.5px"><tspan class="h">Create new reports</tspan></text>
+  <text x="506" y="328" class="r" style="font-size:14px">Reports and dashboards</text>
+  <text x="506" y="350" class="r" style="font-size:14px">built on the semantic model</text>
+  <rect x="808" y="250" width="308" height="136" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="838" y="284"/>
+  <text x="858" y="289" class="r" style="font-size:15.5px"><tspan class="h">Analyze in Excel</tspan></text>
+  <text x="830" y="328" class="r" style="font-size:14px">Still unavailable to</text>
+  <text x="830" y="350" class="r" style="font-size:14px">external guests (Topic 4)</text>
+  <rect x="484" y="402" width="308" height="136" rx="14" fill="#C9DCE7"/>
+  <use href="#ok" x="514" y="436"/>
+  <text x="534" y="441" class="r" style="font-size:15.5px"><tspan class="h">Export the data</tspan></text>
+  <text x="506" y="480" class="r" style="font-size:14px">Export the underlying</text>
+  <text x="506" y="502" class="r" style="font-size:14px">data behind the model</text>
+  <rect x="808" y="402" width="308" height="136" rx="14" fill="#C9DCE7"/>
+  <use href="#ok" x="838" y="436"/>
+  <text x="858" y="441" class="r" style="font-size:15.5px"><tspan class="h">XMLA endpoint</tspan></text>
+  <text x="830" y="480" class="r" style="font-size:14px">Connect through XMLA</text>
+  <text x="830" y="502" class="r" style="font-size:14px">and other tools</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Grant Build for partners who analyze</text>
+  <text x="92" y="661" font-size="14" class="iron">Build is the permission for <tspan class="h mango">their own</tspan> analysis.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Guests: <tspan class="h mango">no</tspan> Analyze in Excel, even with Build.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
