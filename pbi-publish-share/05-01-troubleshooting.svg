@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Troubleshooting admin settings</title>
+  <desc id="d">Troubleshooting Power BI and Excel admin settings. Users cannot export: the export setting may be off, the license or security group may be wrong, or the model or RLS may restrict data; check the setting, license, group membership, model and RLS rules. Cannot Analyze in Excel: the live-connection setting may be off, the user may lack Build permission, be a guest, or lack a suitable license; enable the setting, grant Build or Contributor and above, and confirm Pro, PPU or Free on F64+. Add-in not available: Excel build too old, connectors blocked by policy, or the Mac desktop client; update Excel, use Excel for the web on Mac, and check the setting and Build. Slow exports: large datasets, many simultaneous exports or overloaded capacity; filter first, export off-peak with smaller ranges, and ask for a capacity review.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Troubleshooting admin settings<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four common problems, their likely causes and what to check</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="94" y="184"/>
+  <text x="114" y="190" class="r" style="font-size:17px"><tspan class="h">Users can't export</tspan></text>
+  <text x="84" y="226" class="lbl">LIKELY CAUSES</text>
+  <text x="336" y="226" class="lbl">CHECK</text>
+  <use href="#dot" x="90" y="249"/>
+  <text x="102" y="254" class="s" style="font-size:13.5px">Export setting not enabled</text>
+  <use href="#ok" x="346" y="249"/>
+  <text x="364" y="254" class="s" style="font-size:13.5px">Check the export tenant setting</text>
+  <use href="#dot" x="90" y="279"/>
+  <text x="102" y="284" class="s" style="font-size:13.5px">License or security group</text>
+  <use href="#ok" x="346" y="279"/>
+  <text x="364" y="284" class="s" style="font-size:13.5px">Verify license and group membership</text>
+  <use href="#dot" x="90" y="309"/>
+  <text x="102" y="314" class="s" style="font-size:13.5px">Model restricts export, or RLS</text>
+  <use href="#ok" x="346" y="309"/>
+  <text x="364" y="314" class="s" style="font-size:13.5px">Review the model and RLS rules</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#warn" x="644" y="184"/>
+  <text x="664" y="190" class="r" style="font-size:17px"><tspan class="h">"Can't Analyze in Excel"</tspan></text>
+  <text x="634" y="226" class="lbl">LIKELY CAUSES</text>
+  <text x="886" y="226" class="lbl">CHECK</text>
+  <use href="#dot" x="640" y="249"/>
+  <text x="652" y="254" class="s" style="font-size:13.5px">Live-connection setting off</text>
+  <use href="#ok" x="896" y="249"/>
+  <text x="914" y="254" class="s" style="font-size:13.5px">Enable the live-connection setting</text>
+  <use href="#dot" x="640" y="279"/>
+  <text x="652" y="284" class="s" style="font-size:13.5px">No Build permission</text>
+  <use href="#ok" x="896" y="279"/>
+  <text x="914" y="284" class="s" style="font-size:13.5px">Grant Build (or Contributor+)</text>
+  <use href="#dot" x="640" y="309"/>
+  <text x="652" y="314" class="s" style="font-size:13.5px">Guest account, or license</text>
+  <use href="#ok" x="896" y="309"/>
+  <text x="914" y="314" class="s" style="font-size:13.5px">Pro, PPU, or Free on F64+</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="94" y="400"/>
+  <text x="114" y="406" class="r" style="font-size:17px"><tspan class="h">Add-in not available</tspan></text>
+  <text x="84" y="442" class="lbl">LIKELY CAUSES</text>
+  <text x="336" y="442" class="lbl">CHECK</text>
+  <use href="#dot" x="90" y="465"/>
+  <text x="102" y="470" class="s" style="font-size:13.5px">Excel build too old</text>
+  <use href="#ok" x="346" y="465"/>
+  <text x="364" y="470" class="s" style="font-size:13.5px">Update to a current M365 build</text>
+  <use href="#dot" x="90" y="495"/>
+  <text x="102" y="500" class="s" style="font-size:13.5px">Connectors blocked by policy</text>
+  <use href="#ok" x="346" y="495"/>
+  <text x="364" y="500" class="s" style="font-size:13.5px">Mac: use Excel for the web</text>
+  <use href="#dot" x="90" y="525"/>
+  <text x="102" y="530" class="s" style="font-size:13.5px">Mac desktop client</text>
+  <use href="#ok" x="346" y="525"/>
+  <text x="364" y="530" class="s" style="font-size:13.5px">Check setting and Build permission</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="644" y="400"/>
+  <text x="664" y="406" class="r" style="font-size:17px"><tspan class="h">Slow exports</tspan></text>
+  <text x="634" y="442" class="lbl">LIKELY CAUSES</text>
+  <text x="886" y="442" class="lbl">CHECK</text>
+  <use href="#dot" x="640" y="465"/>
+  <text x="652" y="470" class="s" style="font-size:13.5px">Dataset too large</text>
+  <use href="#ok" x="896" y="465"/>
+  <text x="914" y="470" class="s" style="font-size:13.5px">Filter before exporting</text>
+  <use href="#dot" x="640" y="495"/>
+  <text x="652" y="500" class="s" style="font-size:13.5px">Too many exports at once</text>
+  <use href="#ok" x="896" y="495"/>
+  <text x="914" y="500" class="s" style="font-size:13.5px">Export off-peak, smaller ranges</text>
+  <use href="#dot" x="640" y="525"/>
+  <text x="652" y="530" class="s" style="font-size:13.5px">Capacity overwhelmed</text>
+  <use href="#ok" x="896" y="525"/>
+  <text x="914" y="530" class="s" style="font-size:13.5px">Ask the admin to review capacity</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Check settings, then permissions, then the client</text>
+  <text x="92" y="661" font-size="14" class="iron">Most live-connection issues come down to <tspan class="h mango">Build</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Large exports: <tspan class="h mango">filter first</tspan>, or use a live connection.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Common admin configurations</title>
+  <desc id="d">Four common admin configurations for Power BI and Excel. Open export (default): export to Excel, .csv and live connections enabled for all users, Build granted broadly; best for mature data cultures with low-sensitivity content. Restricted export (high security): Excel export for a security group only, .csv off, live connection restricted to an analysts group, Build for analysts only; best for regulated industries. Analyze only (no export): Excel and .csv export off, live connection on, Build for consumers who need analysis; best to avoid data sprawl and keep data live. Power users only: export and live connection for an analysts group, Build for analysts only, business users view only; best with a clear analyst role and centralized analysis. RLS is applied throughout.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Common admin configurations<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four ways to combine the settings, from open to tightly controlled</text>
+
+  <rect x="60" y="150" width="1080" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="76" y="238" width="1048" height="1" fill="#EDEDED"/>
+  <text x="84" y="268" class="r" style="font-size:14.5px"><tspan class="h">Export to Excel</tspan></text>
+  <rect x="76" y="290" width="1048" height="1" fill="#EDEDED"/>
+  <text x="84" y="320" class="r" style="font-size:14.5px"><tspan class="h">Export to .csv</tspan></text>
+  <rect x="76" y="342" width="1048" height="1" fill="#EDEDED"/>
+  <text x="84" y="372" class="r" style="font-size:14.5px"><tspan class="h">Live connection</tspan></text>
+  <rect x="76" y="394" width="1048" height="1" fill="#EDEDED"/>
+  <text x="84" y="424" class="r" style="font-size:14.5px"><tspan class="h">Build permission</tspan></text>
+  <rect x="300" y="160" width="196" height="396" rx="10" fill="#F6F6F6"/>
+  <text x="398" y="192" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Open export</tspan></text>
+  <text x="398" y="212" class="s" text-anchor="middle" style="font-size:12.5px">Default</text>
+  <rect x="355.0" y="251" width="86" height="24" rx="12.0" fill="#F39454"/><text x="398.0" y="267.32" font-size="12" class="h " text-anchor="middle">All users</text>
+  <rect x="355.0" y="303" width="86" height="24" rx="12.0" fill="#F39454"/><text x="398.0" y="319.32" font-size="12" class="h " text-anchor="middle">All users</text>
+  <rect x="355.0" y="355" width="86" height="24" rx="12.0" fill="#F39454"/><text x="398.0" y="371.32" font-size="12" class="h " text-anchor="middle">All users</text>
+  <rect x="368.5" y="407" width="59" height="24" rx="12.0" fill="#F39454"/><text x="398.0" y="423.32" font-size="12" class="h " text-anchor="middle">Broad</text>
+  <rect x="312" y="470" width="172" height="1" fill="#D7D8D8"/>
+  <text x="316" y="496" class="s" style="font-size:12.5px"><tspan class="h">Best for</tspan></text>
+  <text x="316" y="516" class="s" style="font-size:12.5px">Mature data culture</text>
+  <text x="316" y="534" class="s" style="font-size:12.5px">low sensitivity</text>
+  <rect x="510" y="160" width="196" height="396" rx="10" fill="#F6F6F6"/>
+  <text x="608" y="192" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Restricted export</tspan></text>
+  <text x="608" y="212" class="s" text-anchor="middle" style="font-size:12.5px">High security</text>
+  <rect x="548.0" y="251" width="120" height="24" rx="12.0" fill="#141421"/><text x="608.0" y="267.32" font-size="12" class="h white" text-anchor="middle">Security group</text>
+  <rect x="585.0" y="303" width="46" height="24" rx="12.0" fill="#D7D8D8"/><text x="608.0" y="319.32" font-size="12" class="h muted" text-anchor="middle">Off</text>
+  <rect x="548.0" y="355" width="120" height="24" rx="12.0" fill="#141421"/><text x="608.0" y="371.32" font-size="12" class="h white" text-anchor="middle">Analysts group</text>
+  <rect x="551.5" y="407" width="113" height="24" rx="12.0" fill="#141421"/><text x="608.0" y="423.32" font-size="12" class="h white" text-anchor="middle">Analysts only</text>
+  <rect x="522" y="470" width="172" height="1" fill="#D7D8D8"/>
+  <text x="526" y="496" class="s" style="font-size:12.5px"><tspan class="h">Best for</tspan></text>
+  <text x="526" y="516" class="s" style="font-size:12.5px">Regulated industries</text>
+  <text x="526" y="534" class="s" style="font-size:12.5px">sensitive data</text>
+  <rect x="720" y="160" width="196" height="396" rx="10" fill="#C9DCE7"/>
+  <text x="818" y="192" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Analyze only</tspan></text>
+  <text x="818" y="212" class="s" text-anchor="middle" style="font-size:12.5px">No export</text>
+  <rect x="795.0" y="251" width="46" height="24" rx="12.0" fill="#D7D8D8"/><text x="818.0" y="267.32" font-size="12" class="h muted" text-anchor="middle">Off</text>
+  <rect x="795.0" y="303" width="46" height="24" rx="12.0" fill="#D7D8D8"/><text x="818.0" y="319.32" font-size="12" class="h muted" text-anchor="middle">Off</text>
+  <rect x="798.5" y="355" width="39" height="24" rx="12.0" fill="#F39454"/><text x="818.0" y="371.32" font-size="12" class="h " text-anchor="middle">On</text>
+  <rect x="765.0" y="407" width="106" height="24" rx="12.0" fill="#141421"/><text x="818.0" y="423.32" font-size="12" class="h white" text-anchor="middle">Who needs it</text>
+  <rect x="732" y="470" width="172" height="1" fill="#D7D8D8"/>
+  <text x="736" y="496" class="s" style="font-size:12.5px"><tspan class="h">Best for</tspan></text>
+  <text x="736" y="516" class="s" style="font-size:12.5px">Avoid data sprawl</text>
+  <text x="736" y="534" class="s" style="font-size:12.5px">live data only</text>
+  <rect x="930" y="160" width="196" height="396" rx="10" fill="#F6F6F6"/>
+  <text x="1028" y="192" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">Power users only</tspan></text>
+  <text x="1028" y="212" class="s" text-anchor="middle" style="font-size:12.5px">Analysts</text>
+  <rect x="968.0" y="251" width="120" height="24" rx="12.0" fill="#141421"/><text x="1028.0" y="267.32" font-size="12" class="h white" text-anchor="middle">Analysts group</text>
+  <text x="1028" y="320" class="s" text-anchor="middle" style="font-size:14px">—</text>
+  <rect x="968.0" y="355" width="120" height="24" rx="12.0" fill="#141421"/><text x="1028.0" y="371.32" font-size="12" class="h white" text-anchor="middle">Analysts group</text>
+  <rect x="971.5" y="407" width="113" height="24" rx="12.0" fill="#141421"/><text x="1028.0" y="423.32" font-size="12" class="h white" text-anchor="middle">Analysts only</text>
+  <rect x="942" y="470" width="172" height="1" fill="#D7D8D8"/>
+  <text x="946" y="496" class="s" style="font-size:12.5px"><tspan class="h">Best for</tspan></text>
+  <text x="946" y="516" class="s" style="font-size:12.5px">Clear analyst role</text>
+  <text x="946" y="534" class="s" style="font-size:12.5px">central analysis</text>
+  <text x="84" y="496" class="s" style="font-size:12.5px">RLS is applied</text>
+  <text x="84" y="514" class="s" style="font-size:12.5px">in every configuration</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Match the settings to your risk profile</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Analyze only</tspan> keeps data live and out of files.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Restricted setups pair group scoping with <tspan class="h mango">audit logs</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

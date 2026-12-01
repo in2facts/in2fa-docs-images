@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator checklist</title>
+  <desc id="d">Administrator checklist for Power BI and Excel. Before enabling: planning (define the export policy, assess compliance and security, decide who gets access, plan capacity, identify restricted datasets); technical setup (enable export to Excel and Analyze in Excel, configure add-in deployment, set limits, test with pilot users); security and governance (RLS on sensitive data, OLS if needed, audit logging, documented export policies, exception approvals); user communication (document what is available, explain each feature, clarify data protection, provide troubleshooting help, share best practices). Ongoing: monitoring (track usage, watch performance, review audit logs, spot over-exporters, plan for growth) and updates (keep Excel and Power BI current, update and communicate policies, train users, ask for feedback).</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator checklist<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Before you enable Excel integration, and once it is running</text>
+
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="184" class="r" style="font-size:16px"><tspan class="h">Planning</tspan></text>
+  <rect x="314" y="166" width="62" height="22" rx="11.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="345.0" y="180.96" font-size="11" class="h " text-anchor="middle">BEFORE</text>
+  <rect x="84" y="212" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="225" class="s" style="font-size:13.5px">Define the export policy</text>
+  <rect x="84" y="238" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="251" class="s" style="font-size:13.5px">Assess compliance and security</text>
+  <rect x="84" y="264" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="277" class="s" style="font-size:13.5px">Decide who gets access</text>
+  <rect x="84" y="290" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="303" class="s" style="font-size:13.5px">Plan capacity and performance</text>
+  <rect x="84" y="316" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="329" class="s" style="font-size:13.5px">Identify restricted datasets</text>
+  <rect x="430" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="454" y="184" class="r" style="font-size:16px"><tspan class="h">Technical setup</tspan></text>
+  <rect x="684" y="166" width="62" height="22" rx="11.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="715.0" y="180.96" font-size="11" class="h " text-anchor="middle">BEFORE</text>
+  <rect x="454" y="212" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="225" class="s" style="font-size:13.5px">Enable export to Excel</text>
+  <rect x="454" y="238" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="251" class="s" style="font-size:13.5px">Enable Analyze in Excel</text>
+  <rect x="454" y="264" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="277" class="s" style="font-size:13.5px">Configure add-in deployment</text>
+  <rect x="454" y="290" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="303" class="s" style="font-size:13.5px">Set limits and restrictions</text>
+  <rect x="454" y="316" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="329" class="s" style="font-size:13.5px">Test with pilot users</text>
+  <rect x="800" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="824" y="184" class="r" style="font-size:16px"><tspan class="h">Security and governance</tspan></text>
+  <rect x="1054" y="166" width="62" height="22" rx="11.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1085.0" y="180.96" font-size="11" class="h " text-anchor="middle">BEFORE</text>
+  <rect x="824" y="212" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="225" class="s" style="font-size:13.5px">Configure RLS on sensitive data</text>
+  <rect x="824" y="238" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="251" class="s" style="font-size:13.5px">Implement OLS if needed</text>
+  <rect x="824" y="264" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="277" class="s" style="font-size:13.5px">Configure audit logging</text>
+  <rect x="824" y="290" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="303" class="s" style="font-size:13.5px">Document export policies</text>
+  <rect x="824" y="316" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="329" class="s" style="font-size:13.5px">Set up exception approvals</text>
+  <rect x="60" y="366" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="400" class="r" style="font-size:16px"><tspan class="h">User communication</tspan></text>
+  <rect x="314" y="382" width="62" height="22" rx="11.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="345.0" y="396.96" font-size="11" class="h " text-anchor="middle">BEFORE</text>
+  <rect x="84" y="428" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="441" class="s" style="font-size:13.5px">Document what's available</text>
+  <rect x="84" y="454" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="467" class="s" style="font-size:13.5px">Explain each feature</text>
+  <rect x="84" y="480" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="493" class="s" style="font-size:13.5px">Clarify data protection</text>
+  <rect x="84" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="519" class="s" style="font-size:13.5px">Provide troubleshooting help</text>
+  <rect x="84" y="532" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="545" class="s" style="font-size:13.5px">Share best practices</text>
+  <rect x="430" y="366" width="340" height="200" rx="14" fill="#C9DCE7"/>
+  <text x="454" y="400" class="r" style="font-size:16px"><tspan class="h">Monitoring</tspan></text>
+  <rect x="677" y="382" width="69" height="22" rx="11.0" fill="#F39454"/><text x="711.5" y="396.96" font-size="11" class="h " text-anchor="middle">ONGOING</text>
+  <rect x="454" y="428" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="441" class="s" style="font-size:13.5px">Track export and Excel usage</text>
+  <rect x="454" y="454" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="467" class="s" style="font-size:13.5px">Watch for performance issues</text>
+  <rect x="454" y="480" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="493" class="s" style="font-size:13.5px">Review audit logs</text>
+  <rect x="454" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="519" class="s" style="font-size:13.5px">Spot over-exporters</text>
+  <rect x="454" y="532" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="480" y="545" class="s" style="font-size:13.5px">Plan for growth</text>
+  <rect x="800" y="366" width="340" height="200" rx="14" fill="#C9DCE7"/>
+  <text x="824" y="400" class="r" style="font-size:16px"><tspan class="h">Updates</tspan></text>
+  <rect x="1047" y="382" width="69" height="22" rx="11.0" fill="#F39454"/><text x="1081.5" y="396.96" font-size="11" class="h " text-anchor="middle">ONGOING</text>
+  <rect x="824" y="428" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="441" class="s" style="font-size:13.5px">Keep Excel and Power BI current</text>
+  <rect x="824" y="454" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="467" class="s" style="font-size:13.5px">Update policies as needs change</text>
+  <rect x="824" y="480" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="493" class="s" style="font-size:13.5px">Communicate policy changes</text>
+  <rect x="824" y="506" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="519" class="s" style="font-size:13.5px">Train users on new features</text>
+  <rect x="824" y="532" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="850" y="545" class="s" style="font-size:13.5px">Ask for feedback</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Plan, set up, secure, communicate, then keep watching</text>
+  <text x="92" y="661" font-size="14" class="iron">Test with <tspan class="h mango">pilot users</tspan> before a wide rollout.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Review <tspan class="h mango">audit logs</tspan> and usage as part of the routine.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

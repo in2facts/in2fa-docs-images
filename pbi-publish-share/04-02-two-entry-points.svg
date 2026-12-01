@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Two ways to insert live content</title>
+  <desc id="d">Two ways to add live Power BI data to a slide, both ending with the same live add-in. 1, start in the Power BI service (recommended): from an open report, select Share, Embed live data in PowerPoint, Open in PowerPoint, or Export, PowerPoint, Embed live data, Open in PowerPoint; options such as Include my changes and Embed report with the data filters you selected carry your view along; not available in national and regional clouds. 2, start in PowerPoint with a URL: Insert, Add-ins, Power BI; sign in with the same work account; paste a report or visual URL or pick a suggestion based on the slide title; the Give people automatic access to this data checkbox makes a shareable link and needs reshare rights. Reports in an org app can only be added by pasting their URL.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Two ways to insert live content<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Both routes end with the same live Power BI add-in on your slide</text>
+
+  <rect x="60" y="150" width="520" height="330" rx="14" fill="#C9DCE7"/>
+  <text x="84" y="186" class="r" style="font-size:17px"><tspan class="h">1 · Start in the Power BI service</tspan></text>
+  <rect x="470" y="168" width="96" height="24" rx="12.0" fill="#F39454"/><text x="518.0" y="184.14" font-size="11.5" class="h " text-anchor="middle">Recommended</text>
+  <text x="84" y="212" class="s" style="font-size:13.5px">From an open report</text>
+  <circle cx="96" cy="246" r="12" fill="#FFFFFF"/><text x="96" y="250.5" font-size="12.5" class="h" text-anchor="middle">A</text>
+  <text x="118" y="251" class="r" style="font-size:14px"><tspan class="h">Share › Embed live data in PowerPoint</tspan></text>
+  <text x="118" y="268" class="r" style="font-size:14px">› <tspan class="h">Open in PowerPoint</tspan></text>
+  <text x="84" y="298" class="s" style="font-size:13px">or</text>
+  <circle cx="96" cy="322" r="12" fill="#FFFFFF"/><text x="96" y="326.5" font-size="12.5" class="h" text-anchor="middle">B</text>
+  <text x="118" y="327" class="r" style="font-size:14px"><tspan class="h">Export › PowerPoint › Embed live data</tspan></text>
+  <text x="118" y="344" class="r" style="font-size:14px">› <tspan class="h">Open in PowerPoint</tspan></text>
+  <rect x="84" y="366" width="472" height="58" rx="8" fill="#FFFFFF"/>
+  <use href="#ok" x="102" y="386"/>
+  <text x="120" y="391" class="s" style="font-size:13.5px">Carry your view along: <tspan class="h">Include my changes</tspan>,</text>
+  <text x="120" y="410" class="s" style="font-size:13.5px"><tspan class="h">Embed report with the data filters you selected</tspan></text>
+  <use href="#info-w" x="94" y="452"/>
+  <text x="112" y="457" class="s" style="font-size:13.5px">Not available in national and regional clouds</text>
+  <rect x="620" y="150" width="520" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="644" y="186" class="r" style="font-size:17px"><tspan class="h">2 · Start in PowerPoint with a URL</tspan></text>
+  <text x="644" y="212" class="s" style="font-size:13.5px">From within PowerPoint</text>
+  <circle cx="656" cy="246" r="12" fill="#141421"/><text x="656" y="250.5" font-size="12.5" class="h mango" text-anchor="middle">1</text>
+  <text x="678" y="251" class="r" style="font-size:14px"><tspan class="h">Insert › Add-ins › Power BI</tspan></text>
+  <circle cx="656" cy="282" r="12" fill="#141421"/><text x="656" y="286.5" font-size="12.5" class="h mango" text-anchor="middle">2</text>
+  <text x="678" y="287" class="r" style="font-size:14px">Sign in with the <tspan class="h">same work account</tspan></text>
+  <circle cx="656" cy="318" r="12" fill="#141421"/><text x="656" y="322.5" font-size="12.5" class="h mango" text-anchor="middle">3</text>
+  <text x="678" y="323" class="r" style="font-size:14px"><tspan class="h">Paste a report or visual URL</tspan>, or pick</text>
+  <text x="678" y="340" class="r" style="font-size:14px">a suggestion based on the <tspan class="h">slide title</tspan></text>
+  <rect x="644" y="362" width="472" height="62" rx="8" fill="#F6F6F6"/>
+  <rect x="660" y="376" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <text x="686" y="389" class="s" style="font-size:13.5px"><tspan class="h">Give people automatic access to this data</tspan></text>
+  <text x="686" y="410" class="s" style="font-size:12.5px">Makes a shareable link; needs reshare rights</text>
+  <use href="#info" x="654" y="452"/>
+  <text x="672" y="457" class="s" style="font-size:13.5px">Org app reports: <tspan class="h">paste the URL</tspan> only</text>
+  <path d="M320 480 V500 H880 V480" fill="none" stroke="#F39454" stroke-width="3"/><path d="M600 500 V516" stroke="#F39454" stroke-width="3"/><path d="M592 512 L600 526 L608 512 Z" fill="#F39454"/>
+  <rect x="360" y="528" width="480" height="50" rx="25" fill="#141421"/>
+  <rect x="384" y="540" width="32" height="26" rx="4" fill="#F6F6F6"/><rect x="390" y="552" width="5" height="9" fill="#141421"/><rect x="397" y="546" width="5" height="15" fill="#F39454"/><rect x="404" y="550" width="5" height="11" fill="#141421"/>
+  <text x="430" y="559" class="white" style="font-size:15.5px">The same live Power BI add-in on the slide</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Service first, URL when you're already in PowerPoint</text>
+  <text x="92" y="661" font-size="14" class="iron">From the service, your <tspan class="h mango">filters</tspan> come along.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Single visual? Use <tspan class="h mango">Share › Link to this visual</tspan> for its URL.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
