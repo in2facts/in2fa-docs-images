@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Limitations of Chat in Teams</title>
-  <desc id="d">Limitations of Chat in Teams: the button is not available on visuals where the report author set More options to Off; it does not work with strict browser privacy settings; it is unavailable in US GCC; and people without the right license or permission see Content isn’t available when they open the link.</desc>
+  <desc id="d">Limitations of Chat in Teams: the button is not available on visuals where the report author set More options to Off; it does not work with strict browser privacy settings; it is unavailable in US GCC and 21Vianet; and people without the right license or permission see Content isn’t available when they open the link.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -54,12 +54,12 @@
   <text x="364" y="374" class="r" style="font-size:14.5px">browser privacy settings</text>
   <rect x="612" y="150" width="252" height="320" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
   <use href="#no" x="648" y="190"/>
-  <text x="668" y="196" class="r" style="font-size:16.5px"><tspan class="h">US GCC</tspan></text>
+  <text x="668" y="196" class="r" style="font-size:16.5px"><tspan class="h">US GCC, 21Vianet</tspan></text>
   <path d="M702 296 H782 a22 22 0 0 0 0 -44 a30 30 0 0 0 -56 -8 a24 24 0 0 0 -24 52 Z" fill="#C9DCE7"/>
   <text x="744" y="284" class="r" text-anchor="middle" style="font-size:13px"><tspan class="h">GCC</tspan></text>
-  <text x="640" y="350" class="r" style="font-size:14.5px">Unavailable in the US</text>
-  <text x="640" y="374" class="r" style="font-size:14.5px">Government Community</text>
-  <text x="640" y="398" class="r" style="font-size:14.5px">Cloud (<tspan class="h">US GCC</tspan>)</text>
+  <text x="640" y="350" class="r" style="font-size:14.5px">Unavailable in the</text>
+  <text x="640" y="374" class="r" style="font-size:14.5px"><tspan class="h">US GCC</tspan> and <tspan class="h">21Vianet</tspan></text>
+  <text x="640" y="398" class="r" style="font-size:14.5px">clouds</text>
   <rect x="888" y="150" width="252" height="320" rx="14" fill="#141421"/>
   <use href="#warn" x="924" y="190"/>
   <text x="944" y="196" class="white" style="font-size:16.5px"><tspan class="h">No license or access</tspan></text>

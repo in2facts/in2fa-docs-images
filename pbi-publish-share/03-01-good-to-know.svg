@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Good to know about the Power BI app in Teams</title>
-  <desc id="d">Seven facts: the Power BI app must be enabled in the Teams admin center; you sign in once to activate your license; the app remembers your location for 1 hour; the globe icon opens the current item in the browser; notifications, downloads, settings and the admin portal are available only in the Power BI service; Fabric items open in the browser; in US GCC, link previews, notifications and Chat in Teams are unavailable.</desc>
+  <desc id="d">Seven facts: the Power BI app must be enabled in the Teams admin center; you sign in once to activate your license; the app remembers your location for 1 hour; the globe icon opens the current item in the browser; the notifications pane, downloads, settings and the admin portal are available only in the Power BI service, not inside the app, although Power BI notifications still reach the Teams activity feed; Fabric items open in the browser; in US GCC, link previews, notifications and Chat in Teams are unavailable.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -59,9 +59,10 @@
   <rect x="60" y="350" width="344" height="220" rx="14" fill="#141421"/>
   <use href="#warn" x="96" y="390"/>
   <text x="116" y="396" class="white" style="font-size:16.5px"><tspan class="h">Service only</tspan></text>
-  <text x="88" y="450" class="r white" style="font-size:14.5px">Notifications, downloads, settings</text>
-  <text x="88" y="474" class="r white" style="font-size:14.5px">and the admin portal stay in the</text>
-  <text x="88" y="498" class="r white" style="font-size:14.5px"><tspan class="h">Power BI service</tspan></text>
+  <text x="88" y="450" class="r white" style="font-size:14.5px">Notifications pane, downloads,</text>
+  <text x="88" y="474" class="r white" style="font-size:14.5px">settings and admin portal stay</text>
+  <text x="88" y="498" class="r white" style="font-size:14.5px">in the <tspan class="h">Power BI service</tspan></text>
+  <text x="88" y="522" class="r white" style="font-size:14.5px">Notifications still reach the <tspan class="h">Teams feed</tspan></text>
   <rect x="428" y="350" width="344" height="220" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
   <use href="#info" x="464" y="390"/>
   <text x="484" y="396" class="r" style="font-size:16.5px"><tspan class="h">Fabric items</tspan></text>
