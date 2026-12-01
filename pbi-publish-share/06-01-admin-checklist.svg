@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator checklist for external sharing</title>
+  <desc id="d">Administrator checklist before enabling in-place semantic model sharing: decide org-wide or group scope; turn on Guest users can work with shared semantic models in their own tenants; turn on Allow specific users to turn on external data sharing scoped to a trusted group; confirm the prerequisite settings (semantic models across workspaces, Entra guest access, XMLA endpoints and Analyze in Excel with on-premises models, live connections); confirm the B2B gates; coordinate Entra external collaboration settings; review Conditional Access; configure MFA trust with an MFA-enabled consumer tenant; confirm Pro or PPU licensing, not Pro trial; and check EU Data Boundary implications with your DPO. For Fabric external data sharing, a separate decision: restrict both settings to trusted groups and make sure data owners know RLS, labels, Purview and DLP are not enforced across the boundary.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator checklist<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Before enabling in-place sharing, and for Fabric external data sharing</text>
+
+  <rect x="60" y="150" width="700" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">In-place semantic model sharing</text>
+  <rect x="84" y="214" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="227" class="s" style="font-size:13px">Decide: org-wide or scoped to groups</text>
+  <rect x="424" y="214" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="450" y="227" class="s" style="font-size:13px">Turn on <tspan class="h">guest use of shared models</tspan> (off)</text>
+  <rect x="84" y="248" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="261" class="s" style="font-size:13px"><tspan class="h">Allow specific users…</tspan> scoped to a trusted group</text>
+  <rect x="424" y="248" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="450" y="261" class="s" style="font-size:13px">Confirm the four <tspan class="h">prerequisite</tspan> settings</text>
+  <rect x="84" y="282" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="295" class="s" style="font-size:13px">Confirm the <tspan class="h">B2B gates</tspan> in Export and sharing</text>
+  <rect x="424" y="282" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="450" y="295" class="s" style="font-size:13px">Coordinate <tspan class="h">Entra</tspan> external collaboration settings</text>
+  <rect x="84" y="316" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="329" class="s" style="font-size:13px">Review <tspan class="h">Conditional Access</tspan> impact</text>
+  <rect x="424" y="316" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="450" y="329" class="s" style="font-size:13px">Configure <tspan class="h">MFA trust</tspan>; consumer MFA-enabled</text>
+  <rect x="84" y="350" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="110" y="363" class="s" style="font-size:13px">Confirm <tspan class="h">licensing</tspan>: Pro or PPU, not Pro trial</text>
+  <rect x="424" y="350" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="450" y="363" class="s" style="font-size:13px">Check <tspan class="h">EU Data Boundary</tspan> with your DPO</text>
+  <rect x="84" y="400" width="652" height="1" fill="#D7D8D8"/>
+  <text x="84" y="430" class="lbl">PREREQUISITE SETTINGS</text>
+  <use href="#dot" x="90" y="456"/>
+  <text x="104" y="460" class="s" style="font-size:13px">Semantic models across workspaces</text>
+  <use href="#dot" x="430" y="456"/>
+  <text x="444" y="460" class="s" style="font-size:13px">Entra guest access</text>
+  <use href="#dot" x="90" y="488"/>
+  <text x="104" y="492" class="s" style="font-size:13px">XMLA endpoints and Analyze in Excel</text>
+  <use href="#dot" x="430" y="488"/>
+  <text x="444" y="492" class="s" style="font-size:13px">Live connections</text>
+  <rect x="780" y="150" width="360" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="804" y="170"/><text x="830" y="186" class="ct ">Fabric external data sharing</text>
+  <text x="804" y="212" class="s" style="font-size:13px">A separate decision</text>
+  <rect x="804" y="244" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="830" y="257" class="s" style="font-size:13.5px">Restrict <tspan class="h">External data sharing</tspan></text>
+  <text x="830" y="277" class="s" style="font-size:13.5px">and <tspan class="h">Users can accept external</tspan></text>
+  <text x="830" y="297" class="s" style="font-size:13.5px"><tspan class="h">data shares</tspan> to trusted groups</text>
+  <rect x="804" y="328" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <text x="830" y="341" class="s" style="font-size:13.5px">Make sure data owners know</text>
+  <text x="830" y="361" class="s" style="font-size:13.5px">what isn't enforced:</text>
+  <rect x="830" y="376" width="46" height="24" rx="12.0" fill="#FFFFFF"/><text x="853.0" y="392.32" font-size="12" class="h " text-anchor="middle">RLS</text>
+  <rect x="882" y="376" width="66" height="24" rx="12.0" fill="#FFFFFF"/><text x="915.0" y="392.32" font-size="12" class="h " text-anchor="middle">Labels</text>
+  <rect x="830" y="408" width="73" height="24" rx="12.0" fill="#FFFFFF"/><text x="866.5" y="424.32" font-size="12" class="h " text-anchor="middle">Purview</text>
+  <rect x="909" y="408" width="46" height="24" rx="12.0" fill="#FFFFFF"/><text x="932.0" y="424.32" font-size="12" class="h " text-anchor="middle">DLP</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Settings, identity, licensing, data location</text>
+  <text x="92" y="661" font-size="14" class="iron">In-place sharing needs <tspan class="h mango">ten checks</tspan> before go-live.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Fabric data sharing is a <tspan class="h mango">separate</tspan>, more sensitive decision.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

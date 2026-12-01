@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Licensing for external sharing</title>
+  <desc id="d">Licensing for external semantic model sharing. Only Pro and Premium Per User users can share semantic models externally; Pro-trial users cannot use in-place sharing, and Free users cannot share externally. Inviting guests needs a Pro or PPU license, the invite tenant setting and the Entra Guest Inviter role. What a guest can reach when shared by a licensed provider: a Free guest only content in workspaces on Premium or Fabric capacity; a Pro guest content in Pro workspaces and Premium or Fabric capacity; a PPU guest also PPU workspaces when the provider holds a PPU license.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Licensing for external sharing<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Who can share, and what a guest can reach</text>
+
+  <rect x="60" y="150" width="420" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Who can share</text>
+  <rect x="84" y="216" width="372" height="46" rx="8" fill="#FFFFFF"/>
+  <use href="#ok" x="106" y="239"/>
+  <text x="126" y="244" class="r" style="font-size:15px"><tspan class="h">Pro</tspan></text>
+  <rect x="84" y="272" width="372" height="46" rx="8" fill="#FFFFFF"/>
+  <use href="#ok" x="106" y="295"/>
+  <text x="126" y="300" class="r" style="font-size:15px"><tspan class="h">PPU</tspan></text>
+  <rect x="84" y="328" width="372" height="46" rx="8" fill="#FFFFFF"/>
+  <use href="#no" x="106" y="351"/>
+  <text x="126" y="356" class="r" style="font-size:15px"><tspan class="h">Pro trial</tspan></text>
+  <text x="440" y="356" class="s" text-anchor="end" style="font-size:12.5px">No in-place sharing</text>
+  <rect x="84" y="384" width="372" height="46" rx="8" fill="#FFFFFF"/>
+  <use href="#no" x="106" y="407"/>
+  <text x="126" y="412" class="r" style="font-size:15px"><tspan class="h">Free</tspan></text>
+  <text x="440" y="412" class="s" text-anchor="end" style="font-size:12.5px">Can't share externally</text>
+  <text x="84" y="460" class="lbl">TO INVITE GUESTS</text>
+  <text x="84" y="486" class="s" style="font-size:13.5px">Pro or PPU + the <tspan class="h">invite</tspan> tenant setting</text>
+  <text x="84" y="506" class="s" style="font-size:13.5px">+ the Entra <tspan class="h">Guest Inviter</tspan> role</text>
+  <rect x="500" y="150" width="640" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="524" y="172"/><text x="550" y="188" class="ct ">What a guest can reach</text>
+  <text x="524" y="212" class="s" style="font-size:13px">When shared by a licensed provider</text>
+  <text x="724" y="252" class="r" text-anchor="middle" style="font-size:12.5px"><tspan class="h">Premium / Fabric</tspan></text>
+  <text x="856" y="252" class="r" text-anchor="middle" style="font-size:12.5px"><tspan class="h">Pro workspace</tspan></text>
+  <text x="988" y="252" class="r" text-anchor="middle" style="font-size:12.5px"><tspan class="h">PPU workspace</tspan></text>
+  <rect x="524" y="270" width="592" height="64" rx="8" fill="#C9DCE7"/>
+  <rect x="540" y="288" width="70" height="28" rx="14.0" fill="#141421"/><text x="575.0" y="306.68" font-size="13" class="h white" text-anchor="middle">Free</text>
+  <use href="#ok" x="724" y="302"/>
+  <use href="#no" x="856" y="302"/>
+  <use href="#no" x="988" y="302"/>
+  <rect x="524" y="346" width="592" height="64" rx="8" fill="#F6F6F6"/>
+  <rect x="540" y="364" width="70" height="28" rx="14.0" fill="#141421"/><text x="575.0" y="382.68" font-size="13" class="h white" text-anchor="middle">Pro</text>
+  <use href="#ok" x="724" y="378"/>
+  <use href="#ok" x="856" y="378"/>
+  <use href="#no" x="988" y="378"/>
+  <rect x="524" y="422" width="592" height="64" rx="8" fill="#F6F6F6"/>
+  <rect x="540" y="440" width="70" height="28" rx="14.0" fill="#141421"/><text x="575.0" y="458.68" font-size="13" class="h white" text-anchor="middle">PPU</text>
+  <use href="#ok" x="724" y="454"/>
+  <use href="#ok" x="856" y="454"/>
+  <use href="#ok" x="988" y="454"/>
+  <text x="988" y="478" class="s" text-anchor="middle" style="font-size:11.5px">If the provider has PPU</text>
+  <text x="524" y="520" class="r" style="font-size:14px">A <tspan class="h">Free</tspan> guest reaches only content on <tspan class="h">Premium or Fabric</tspan> capacity</text>
+  <text x="524" y="544" class="s" style="font-size:13px">A provider with a <tspan class="h">Free</tspan> license can't share anything externally</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Licensed providers, capacity-aware guests</text>
+  <text x="92" y="661" font-size="14" class="iron">Only <tspan class="h mango">Pro and PPU</tspan> users can share externally.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Free guests need content on <tspan class="h mango">Premium or Fabric</tspan> capacity.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
