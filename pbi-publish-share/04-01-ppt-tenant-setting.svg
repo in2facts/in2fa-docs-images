@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">The Power BI tenant setting</title>
+  <desc id="d">In the Fabric admin portal, under OneLake catalog, Govern, Configurations, Tenant settings, the Export and sharing setting Enable Power BI add-in for PowerPoint controls whether Power BI exposes its add-in entry points: Share then PowerPoint, and Export then PowerPoint then Embed live data. When enabled, the entry points appear for in-scope users; the setting applies to the entire organization or to specific security groups. It governs only the Power BI entry points; Office-side settings are covered in Topic 5, and who can change the setting is covered in Session 7, Topic 3.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">The Power BI tenant setting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Enable Power BI add-in for PowerPoint, under Export and sharing settings</text>
+
+  <rect x="60" y="150" width="640" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="60" y="150" width="640" height="48" rx="14" fill="#141421"/><rect x="60" y="180" width="640" height="18" fill="#141421"/>
+  <text x="88" y="180" class="white" style="font-size:15px"><tspan class="h">Fabric admin portal</tspan></text>
+  <text x="88" y="228" class="s" style="font-size:13.5px">OneLake catalog › Govern › Configurations › <tspan class="h">Tenant settings</tspan></text>
+  <text x="88" y="266" class="lbl">EXPORT AND SHARING SETTINGS</text>
+  <rect x="88" y="282" width="584" height="64" rx="10" fill="#F6F6F6"/>
+  <text x="110" y="320" class="r" style="font-size:15.5px"><tspan class="h">Enable Power BI add-in for PowerPoint</tspan></text>
+  <rect x="606" y="302" width="44" height="24" rx="12" fill="#F39454"/><circle cx="638" cy="314" r="9" fill="#FFFFFF"/>
+  <text x="88" y="384" class="r" style="font-size:15px"><tspan class="h">Apply to</tspan></text>
+  <circle cx="100" cy="414" r="9" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><circle cx="100" cy="414" r="4.5" fill="#F39454"/>
+  <text x="120" y="419" class="r" style="font-size:14.5px">The entire organization</text>
+  <circle cx="100" cy="448" r="9" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <text x="120" y="453" class="r" style="font-size:14.5px">Specific security groups</text>
+  <rect x="88" y="482" width="584" height="1.5" fill="#D7D8D8"/>
+  <use href="#info" x="98" y="520"/>
+  <text x="118" y="525" class="s" style="font-size:13.5px">Who can change it and how scoping works:</text>
+  <text x="118" y="546" class="s" style="font-size:13.5px"><tspan class="h">Session 7, Topic 3</tspan> (Integration Settings)</text>
+  <path d="M710 300 H738" stroke="#F39454" stroke-width="3"/><path d="M736 292 L750 300 L736 308 Z" fill="#F39454"/>
+  <rect x="760" y="150" width="380" height="260" rx="14" fill="#C9DCE7"/>
+  <text x="788" y="190" class="r" style="font-size:17px"><tspan class="h">Entry points it exposes</tspan></text>
+  <rect x="788" y="214" width="324" height="66" rx="10" fill="#FFFFFF"/>
+  <text x="808" y="242" class="r" style="font-size:15px"><tspan class="h">Share</tspan></text>
+  <text x="808" y="266" class="r" style="font-size:14.5px">› PowerPoint</text>
+  <rect x="788" y="294" width="324" height="66" rx="10" fill="#FFFFFF"/>
+  <text x="808" y="322" class="r" style="font-size:15px"><tspan class="h">Export</tspan></text>
+  <text x="808" y="346" class="r" style="font-size:14.5px">› PowerPoint › Embed live data</text>
+  <text x="788" y="390" class="s" style="font-size:13.5px">Shown to the in-scope users when enabled</text>
+  <rect x="760" y="426" width="380" height="144" rx="14" fill="#141421"/>
+  <use href="#warn" x="792" y="462"/>
+  <text x="812" y="467" class="white" style="font-size:15.5px"><tspan class="h">Not the whole story</tspan></text>
+  <text x="788" y="498" class="iron" style="font-size:13.5px">This setting governs Power BI’s</text>
+  <text x="788" y="520" class="iron" style="font-size:13.5px">entry points; Office-side settings</text>
+  <text x="788" y="542" class="iron" style="font-size:13.5px">also apply (Topic 5)</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One switch on the Power BI side</text>
+  <text x="92" y="661" font-size="14" class="iron">It exposes the <tspan class="h mango">Share and Export</tspan> entry points.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Full control also needs <tspan class="h mango">Office-side</tspan> settings.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

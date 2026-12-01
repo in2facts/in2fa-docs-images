@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Multiple objects per slide</title>
+  <desc id="d">You can place more than one Power BI add-in on a slide to compare related views. Best practices: limit to 2 or 3 objects per slide, keep the total under 25 add-ins per presentation for performance, choose views that complement each other, and leave whitespace and arrange them logically. Live rendering does not bloat the file, but each object is a live view that must load.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Multiple objects per slide<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Compare related views side by side, within sensible limits</text>
+
+  <rect x="60" y="150" width="560" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="192" class="r" style="font-size:17px"><tspan class="h">One slide, complementary views</tspan></text>
+  <rect x="92" y="214" width="496" height="280" rx="6" fill="#F6F6F6" stroke="#141421" stroke-width="2"/>
+  <rect x="112" y="232" width="220" height="12" rx="3" fill="#141421"/>
+  <rect x="112" y="266" width="210" height="200" rx="4" fill="#F6F6F6" stroke="#F39454" stroke-width="2"/><rect x="112" y="266" width="210" height="12" rx="3" fill="#141421"/><circle cx="120" cy="272" r="2.5" fill="#F39454"/>
+  <rect x="124.0" y="379.5" width="23.2" height="76.5" fill="#141421"/><rect x="161.2" y="337.0" width="23.2" height="119.0" fill="#141421"/><rect x="198.4" y="362.5" width="23.2" height="93.5" fill="#141421"/><rect x="235.6" y="303.0" width="23.2" height="153.0" fill="#F39454"/><rect x="272.8" y="345.5" width="23.2" height="110.5" fill="#141421"/>
+  <rect x="352" y="266" width="216" height="92" rx="4" fill="#F6F6F6" stroke="#F39454" stroke-width="2"/><rect x="352" y="266" width="216" height="12" rx="3" fill="#141421"/><circle cx="360" cy="272" r="2.5" fill="#F39454"/>
+  <rect x="364.0" y="320.1" width="24.0" height="27.9" fill="#141421"/><rect x="402.4" y="304.6" width="24.0" height="43.4" fill="#141421"/><rect x="440.8" y="313.9" width="24.0" height="34.1" fill="#141421"/><rect x="479.2" y="292.2" width="24.0" height="55.8" fill="#F39454"/><rect x="517.6" y="307.7" width="24.0" height="40.3" fill="#141421"/>
+  <rect x="352" y="374" width="216" height="92" rx="4" fill="#F6F6F6" stroke="#F39454" stroke-width="2"/><rect x="352" y="374" width="216" height="12" rx="3" fill="#141421"/><circle cx="360" cy="380" r="2.5" fill="#F39454"/>
+  <rect x="364.0" y="428.1" width="24.0" height="27.9" fill="#141421"/><rect x="402.4" y="412.6" width="24.0" height="43.4" fill="#141421"/><rect x="440.8" y="421.9" width="24.0" height="34.1" fill="#141421"/><rect x="479.2" y="400.2" width="24.0" height="55.8" fill="#F39454"/><rect x="517.6" y="415.7" width="24.0" height="40.3" fill="#141421"/>
+  <text x="92" y="530" class="r" style="font-size:14.5px">Leave <tspan class="h">whitespace</tspan> and arrange the views logically</text>
+  <rect x="650" y="150" width="230" height="200" rx="14" fill="#141421"/>
+  <text x="765" y="240" class="mango h" text-anchor="middle" style="font-size:54px">2-3</text>
+  <text x="765" y="280" class="white" text-anchor="middle" style="font-size:14.5px">objects per slide</text>
+  <text x="765" y="304" class="iron" text-anchor="middle" style="font-size:13.5px">for readability</text>
+  <rect x="910" y="150" width="230" height="200" rx="14" fill="#C9DCE7"/>
+  <text x="1025" y="240" class="h" text-anchor="middle" style="font-size:54px">&lt; 25</text>
+  <text x="1025" y="280" class="r" text-anchor="middle" style="font-size:14.5px">add-ins per</text>
+  <text x="1025" y="304" class="r" text-anchor="middle" style="font-size:14.5px">presentation</text>
+  <rect x="650" y="370" width="490" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="682" y="404" class="lbl">WHY</text>
+  <use href="#ok" x="686" y="432"/><text x="704" y="437" class="r">Live rendering from the service does</text><text x="704" y="456" class="r"><tspan class="h">not bloat</tspan> the file</text>
+  <use href="#warn" x="686" y="485"/><text x="704" y="490" class="r">Each object is a <tspan class="h">live view that must</tspan></text><text x="704" y="509" class="r"><tspan class="h">load</tspan>: keep performance in mind</text>
+  <use href="#ok" x="686" y="538"/><text x="704" y="543" class="r">Choose views that <tspan class="h">complement</tspan> each other</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Fewer, complementary views load better</text>
+  <text x="92" y="661" font-size="14" class="iron">Keep to <tspan class="h mango">2-3 per slide</tspan> for readability.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Stay under <tspan class="h mango">25 per presentation</tspan> for performance.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

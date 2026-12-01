@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Troubleshooting the Power BI app in Teams</title>
+  <desc id="d">Three problems: the app is not in the catalog because your organization may restrict it, so contact your Teams administrator; permission or sign-in errors when opening the app, so make sure you signed in with the correct organizational account, completed any MFA prompt, and sign out and back in if needed; you can open the app but cannot see a report, which is an access issue rather than an install issue, so you need permission to the content in Power BI.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Troubleshooting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three common problems and what to check</text>
+
+  <rect x="60" y="150" width="344" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="88" y="190" class="lbl">SYMPTOM</text>
+  <text x="88" y="222" class="r" style="font-size:16px"><tspan class="h">“The app isn’t in the catalog”</tspan></text>
+  <rect x="88" y="250" width="288" height="1.5" fill="#D7D8D8"/>
+  <text x="88" y="290" class="lbl">LIKELY CAUSE</text>
+  <text x="88" y="320" class="r" style="font-size:14.5px">Your organization may</text>
+  <text x="88" y="342" class="r" style="font-size:14.5px">restrict it</text>
+  <text x="88" y="400" class="lbl">WHAT TO DO</text>
+  <use href="#ok" x="92" y="432"/><text x="110" y="437" class="r">Contact your Teams</text><text x="110" y="456" class="r">administrator</text>
+  <rect x="88" y="516" width="157" height="28" rx="14.0" fill="#141421"/><text x="166.5" y="534.68" font-size="13" class="h white" text-anchor="middle">Availability issue</text>
+  <rect x="428" y="150" width="344" height="420" rx="14" fill="#C9DCE7"/>
+  <text x="456" y="190" class="lbl">SYMPTOM</text>
+  <text x="456" y="222" class="r" style="font-size:16px"><tspan class="h">“Permission or sign-in errors”</tspan></text>
+  <rect x="456" y="250" width="288" height="1.5" fill="#D7D8D8"/>
+  <text x="456" y="290" class="lbl">LIKELY CAUSE</text>
+  <text x="456" y="320" class="r" style="font-size:14.5px">Wrong account or an</text>
+  <text x="456" y="342" class="r" style="font-size:14.5px">unfinished MFA prompt</text>
+  <text x="456" y="400" class="lbl">WHAT TO DO</text>
+  <use href="#ok" x="460" y="432"/><text x="478" y="437" class="r">Use the right work account,</text><text x="478" y="456" class="r">complete MFA, sign out</text><text x="478" y="475" class="r">and back in if needed</text>
+  <rect x="456" y="516" width="120" height="28" rx="14.0" fill="#FFFFFF"/><text x="516.0" y="534.68" font-size="13" class="h " text-anchor="middle">Sign-in issue</text>
+  <rect x="796" y="150" width="344" height="420" rx="14" fill="#141421"/>
+  <text x="824" y="190" class="lbl" style="fill:#D7D8D8">SYMPTOM</text>
+  <text x="824" y="222" class="white" style="font-size:16px"><tspan class="h">“App opens, report doesn’t”</tspan></text>
+  <rect x="824" y="250" width="288" height="1.5" fill="#70706F"/>
+  <text x="824" y="290" class="lbl" style="fill:#D7D8D8">LIKELY CAUSE</text>
+  <text x="824" y="320" class="white" style="font-size:14.5px">An <tspan class="h">access</tspan> issue, not</text>
+  <text x="824" y="342" class="white" style="font-size:14.5px">an install issue</text>
+  <text x="824" y="400" class="lbl" style="fill:#D7D8D8">WHAT TO DO</text>
+  <use href="#ok" x="828" y="432"/><text x="846" y="437" class="r white">Get permission to the</text><text x="846" y="456" class="r white">content <tspan class="h">in Power BI</tspan></text>
+  <rect x="824" y="516" width="113" height="28" rx="14.0" fill="#F39454"/><text x="880.5" y="534.68" font-size="13" class="h " text-anchor="middle">Access issue</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Install problem or access problem?</text>
+  <text x="92" y="661" font-size="14" class="iron">Catalog and sign-in: <tspan class="h mango">Teams admin</tspan> and your account.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Missing report: <tspan class="h mango">permission in Power BI</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

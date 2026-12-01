@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What this means for users</title>
+  <desc id="d">Because the data stays in Power BI and honors permissions and RLS, users only ever see content they are already entitled to see in Power BI, and there is no embedding confidential data into a file risk to manage at the add-in level. The main user-facing reminder is to apply a sensitivity label manually when they use Export to create a PowerPoint file, because the exported file does not inherit the label.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What this means for users<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Data stays in Power BI and honors permissions and RLS</text>
+
+  <rect x="60" y="150" width="340" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="100" y="192"/>
+  <text x="120" y="198" class="r" style="font-size:17px"><tspan class="h">Only entitled content</tspan></text>
+  <use href="#person" x="140" y="280"/>
+  <rect x="112" y="304" width="56" height="40" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <rect x="120.0" y="325.2" width="5.5" height="10.8" fill="#F39454"/><rect x="128.6" y="318.0" width="5.5" height="18.0" fill="#141421"/><rect x="137.2" y="321.6" width="5.5" height="14.4" fill="#141421"/><rect x="145.9" y="313.2" width="5.5" height="22.8" fill="#141421"/><rect x="154.5" y="322.8" width="5.5" height="13.2" fill="#141421"/>
+  <use href="#person-m" x="230" y="280"/>
+  <rect x="202" y="304" width="56" height="40" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <rect x="210.0" y="325.2" width="5.5" height="10.8" fill="#141421"/><rect x="218.6" y="318.0" width="5.5" height="18.0" fill="#F39454"/><rect x="227.2" y="321.6" width="5.5" height="14.4" fill="#141421"/><rect x="235.9" y="313.2" width="5.5" height="22.8" fill="#141421"/><rect x="244.5" y="322.8" width="5.5" height="13.2" fill="#141421"/>
+  <use href="#person" x="320" y="280"/>
+  <rect x="292" y="304" width="56" height="40" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <rect x="300.0" y="325.2" width="5.5" height="10.8" fill="#141421"/><rect x="308.6" y="318.0" width="5.5" height="18.0" fill="#141421"/><rect x="317.2" y="321.6" width="5.5" height="14.4" fill="#F39454"/><rect x="325.9" y="313.2" width="5.5" height="22.8" fill="#141421"/><rect x="334.5" y="322.8" width="5.5" height="13.2" fill="#141421"/>
+  <text x="90" y="400" class="r">Users only ever see content</text>
+  <text x="90" y="426" class="r">they are already entitled to</text>
+  <text x="90" y="452" class="r">see in Power BI</text>
+  <rect x="420" y="150" width="340" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#ok" x="460" y="192"/>
+  <text x="480" y="198" class="r" style="font-size:17px"><tspan class="h">No embedding risk</tspan></text>
+  <rect x="510" y="240" width="150" height="104" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/>
+  <rect x="532.0" y="295.0" width="14.6" height="27.0" fill="#141421"/><rect x="554.8" y="277.0" width="14.6" height="45.0" fill="#141421"/><rect x="577.7" y="286.0" width="14.6" height="36.0" fill="#141421"/><rect x="600.5" y="265.0" width="14.6" height="57.0" fill="#141421"/><rect x="623.4" y="289.0" width="14.6" height="33.0" fill="#141421"/>
+  <use href="#no" x="660" y="244"/>
+  <text x="450" y="400" class="r">No “confidential data in a</text>
+  <text x="450" y="426" class="r">file” risk to manage at the</text>
+  <text x="450" y="452" class="r">add-in level</text>
+  <rect x="780" y="150" width="360" height="420" rx="14" fill="#141421"/>
+  <text x="812" y="186" class="lbl" style="fill:#C9DCE7">THE MAIN REMINDER</text>
+  <text x="812" y="222" class="white" style="font-size:18px"><tspan class="h">Export › PowerPoint?</tspan></text>
+  <rect x="812" y="246" width="92" height="116" rx="6" fill="#FFFFFF"/><path d="M880 246 V270 H904" fill="#D7D8D8"/><rect x="826" y="296" width="64" height="8" rx="4" fill="#D7D8D8"/><rect x="826" y="314" width="48" height="8" rx="4" fill="#D7D8D8"/>
+  <text x="830" y="282" class="s" style="font-size:13px"><tspan class="h">.pptx</tspan></text>
+  <rect x="924" y="282" width="140" height="34" rx="17" fill="#F39454"/>
+  <text x="994" y="304" class="s" text-anchor="middle" style="font-size:13px"><tspan class="h">Apply label</tspan></text>
+  <path d="M908 299 H920" stroke="#F39454" stroke-width="3"/>
+  <use href="#warn" x="822" y="410"/><text x="840" y="415" class="r white">The exported file does <tspan class="h">not</tspan></text><text x="840" y="434" class="r white">inherit a sensitivity label</text>
+  <use href="#warn" x="822" y="471"/><text x="840" y="476" class="r white">Apply the label <tspan class="h">manually</tspan></text><text x="840" y="495" class="r white">to the presentation</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Little to manage for users, with one exception</text>
+  <text x="92" y="661" font-size="14" class="iron">Live content follows <tspan class="h mango">Power BI permissions</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Label exported files <tspan class="h mango">manually</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

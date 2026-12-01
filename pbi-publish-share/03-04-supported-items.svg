@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Supported item types</title>
+  <desc id="d">Link preview cards work for links to four Power BI item types: reports, organizational apps, dashboards and workspaces. Paste the link to any of these into Teams and it unfurls into a preview card.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Supported item types<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Preview cards work for links to four kinds of Power BI items</text>
+
+  <rect x="60" y="150" width="252" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="80" y="170" width="212" height="130" rx="10" fill="#F6F6F6"/>
+  <rect x="141" y="200" width="90" height="66" rx="5" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><rect x="141" y="200" width="90" height="8" rx="3" fill="#141421"/><rect x="151.0" y="242.6" width="13.5" height="15.4" fill="#141421"/><rect x="168.5" y="231.6" width="13.5" height="26.4" fill="#141421"/><rect x="186.0" y="238.2" width="13.5" height="19.8" fill="#141421"/><rect x="203.5" y="222.8" width="13.5" height="35.2" fill="#F39454"/>
+  <text x="186" y="342" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Reports</tspan></text>
+  <use href="#ok" x="186" y="374"/>
+  <rect x="336" y="150" width="252" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="356" y="170" width="212" height="130" rx="10" fill="#F6F6F6"/>
+  <rect x="432.0" y="205.0" width="27.0" height="27.0" rx="4" fill="#141421"/><rect x="465.0" y="205.0" width="27.0" height="27.0" rx="4" fill="#141421"/><rect x="432.0" y="238.0" width="27.0" height="27.0" rx="4" fill="#141421"/><rect x="465.0" y="238.0" width="27.0" height="27.0" rx="4" fill="#F39454"/>
+  <text x="462" y="342" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Organizational apps</tspan></text>
+  <use href="#ok" x="462" y="374"/>
+  <rect x="612" y="150" width="252" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="632" y="170" width="212" height="130" rx="10" fill="#F6F6F6"/>
+  <rect x="693" y="200" width="90" height="66" rx="5" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><rect x="699" y="206" width="36.0" height="24.0" rx="2" fill="#141421"/><rect x="741.0" y="206" width="36.0" height="24.0" rx="2" fill="#F39454"/><rect x="699" y="236.0" width="78" height="24.0" rx="2" fill="#C9DCE7"/>
+  <text x="738" y="342" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Dashboards</tspan></text>
+  <use href="#ok" x="738" y="374"/>
+  <rect x="888" y="150" width="252" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="908" y="170" width="212" height="130" rx="10" fill="#F6F6F6"/>
+  <path d="M969 208 a5 5 0 0 1 5 -5 H993 L999 210 H1054 a5 5 0 0 1 5 5 V261 a5 5 0 0 1 -5 5 H974 a5 5 0 0 1 -5 -5 Z" fill="#141421"/><rect x="981" y="222" width="66" height="5" fill="#F39454"/><rect x="981" y="232" width="54" height="5" fill="#F6F6F6"/>
+  <text x="1014" y="342" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Workspaces</tspan></text>
+  <use href="#ok" x="1014" y="374"/>
+  <rect x="60" y="420" width="1080" height="150" rx="14" fill="#C9DCE7"/>
+  <text x="92" y="456" class="lbl">FOR ANY OF THESE</text>
+  <rect x="92" y="478" width="380" height="44" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="106" y="505.0" class="s" style="font-size:13px">Paste the item’s link into Teams</text>
+  <path d="M486 500 H548" stroke="#F39454" stroke-width="3"/><path d="M546 492 L560 500 L546 508 Z" fill="#F39454"/>
+  <rect x="572" y="466" width="300" height="72" rx="10" fill="#FFFFFF"/><rect x="584" y="476" width="80" height="52" rx="6" fill="#C9DCE7"/>
+  <rect x="678" y="484" width="150" height="8" rx="3" fill="#141421"/>
+  <rect x="678" y="506" width="50" height="18" rx="9" fill="#141421"/><rect x="734" y="506" width="70" height="18" rx="9" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="900" y="498" class="r" style="font-size:15.5px"><tspan class="h">Teams unfurls it</tspan></text>
+  <text x="900" y="522" class="s" style="font-size:14px">into a preview card</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Four item types unfurl into cards</text>
+  <text x="92" y="661" font-size="14" class="iron">Reports, <tspan class="h mango">org apps</tspan>, dashboards and workspaces.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Paste the link and Teams builds the <tspan class="h mango">card</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

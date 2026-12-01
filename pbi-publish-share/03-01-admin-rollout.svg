@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">How admins roll the Power BI app out</title>
+  <desc id="d">Two ways admins roll out the Power BI app: a Fabric admin can turn on the tenant setting Install Power BI app for Microsoft Teams automatically so the app simply appears for users; a Teams admin can use an app setup policy to pin the Power BI app to the left rail for a group of users or for everyone, so it is always one click away. If the app is not available to you, check with your Teams administrator, because app availability is controlled at the organization level.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">How admins roll the app out<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">In many organizations you will not need to install the app yourself</text>
+
+  <rect x="60" y="150" width="530" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="100" y="196"/>
+  <text x="124" y="200" class="r" style="font-size:17px"><tspan class="h">Fabric admin</tspan></text>
+  <text x="92" y="244" class="lbl">TENANT SETTING</text>
+  <rect x="92" y="258" width="466" height="76" rx="10" fill="#F6F6F6" stroke="#D7D8D8"/>
+  <text x="112" y="290" class="r" style="font-size:14.5px"><tspan class="h">Install Power BI app for</tspan></text>
+  <text x="112" y="312" class="r" style="font-size:14.5px"><tspan class="h">Microsoft Teams automatically</tspan></text>
+  <rect x="494" y="284" width="44" height="24" rx="12" fill="#F39454"/><circle cx="526" cy="296" r="9" fill="#FFFFFF"/>
+  <path d="M325 344 V368" stroke="#F39454" stroke-width="3"/><path d="M317 366 L325 380 L333 366 Z" fill="#F39454"/>
+  <rect x="92" y="388" width="466" height="64" rx="10" fill="#C9DCE7"/>
+  <rect x="112" y="405" width="30.0" height="30.0" rx="6.0" fill="#141421"/><rect x="117.0" y="421.0" width="5.0" height="10.0" rx="1.0" fill="#F39454"/><rect x="124.5" y="415.0" width="5.0" height="16.0" rx="1.0" fill="#F39454"/><rect x="132.0" y="409.0" width="5.0" height="22.0" rx="1.0" fill="#F39454"/>
+  <text x="156" y="426" class="r" style="font-size:14.5px">Installed for users: it <tspan class="h">simply appears</tspan></text>
+  <rect x="610" y="150" width="530" height="330" rx="14" fill="#C9DCE7"/>
+  <use href="#person" x="650" y="196"/>
+  <text x="674" y="200" class="r" style="font-size:17px"><tspan class="h">Teams admin</tspan></text>
+  <text x="642" y="244" class="lbl">APP SETUP POLICY</text>
+  <rect x="642" y="258" width="466" height="76" rx="10" fill="#FFFFFF"/>
+  <text x="662" y="290" class="r" style="font-size:14.5px"><tspan class="h">Pin the Power BI app to the left rail</tspan></text>
+  <rect x="662" y="302" width="133" height="24" rx="12.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="728.5" y="318.32" font-size="12" class="h " text-anchor="middle">A group of users</text>
+  <rect x="803" y="302" width="79" height="24" rx="12.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="842.5" y="318.32" font-size="12" class="h " text-anchor="middle">Everyone</text>
+  <path d="M875 344 V368" stroke="#F39454" stroke-width="3"/><path d="M867 366 L875 380 L883 366 Z" fill="#F39454"/>
+  <rect x="642" y="388" width="466" height="64" rx="10" fill="#FFFFFF"/>
+  <rect x="662" y="400" width="30" height="40" rx="5" fill="#141421"/><rect x="666" y="405" width="22" height="22" rx="5" fill="#F39454"/>
+  <text x="708" y="426" class="r" style="font-size:14.5px">Always <tspan class="h">one click away</tspan> in the left rail</text>
+  <rect x="60" y="498" width="1080" height="72" rx="14" fill="#EDEDED"/>
+  <use href="#info" x="92" y="534"/>
+  <text x="112" y="539" class="r" style="font-size:14.5px">App not available and you cannot add it? Check with your <tspan class="h">Teams administrator</tspan>: availability is controlled at the organization level</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Two admins, two levers</text>
+  <text x="92" y="661" font-size="14" class="iron">Fabric admin: <tspan class="h mango">install automatically</tspan> for users.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Teams admin: <tspan class="h mango">pin</tspan> it with an app setup policy.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

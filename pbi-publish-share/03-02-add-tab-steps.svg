@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Add a Power BI tab, step by step</title>
+  <desc id="d">Four steps to add a Power BI tab: open the channel, where you need permission to add tabs; select the plus next to the existing tabs and choose Power BI; choose how to find your content by pasting a Power BI link to a report, paginated report, scorecard or org app, browsing workspaces you can access, or creating a new report from a published semantic model; finish setup with a clear tab name, leave Show tab conversation on if offered, and save. To point the tab at different content later, open the tab settings and use Reset tab, without removing and re-adding the tab.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Add a Power BI tab, step by step<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four steps in the channel, plus Reset tab to change content later</text>
+
+  <rect x="60" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="188" r="14" fill="#141421"/><text x="98" y="193" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="122" y="194" class="r" style="font-size:16.5px"><tspan class="h">Open the channel</tspan></text>
+  <rect x="86" y="222" width="200" height="54" rx="8" fill="#F6F6F6"/>
+  <text x="102" y="255" class="r" style="font-size:14.5px"><tspan class="h"># Sales team</tspan></text>
+  <text x="88" y="316" class="r" style="font-size:14.5px">Go to the channel for</text>
+  <text x="88" y="340" class="r" style="font-size:14.5px">the content; you need</text>
+  <text x="88" y="364" class="r" style="font-size:14.5px">permission to add tabs</text>
+  <path d="M316 300 H322" stroke="#F39454" stroke-width="3"/><path d="M320 292 L334 300 L320 308 Z" fill="#F39454"/>
+  <rect x="336" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="374" cy="188" r="14" fill="#141421"/><text x="374" y="193" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="398" y="194" class="r" style="font-size:16.5px"><tspan class="h">Add a new tab</tspan></text>
+  <rect x="362" y="222" width="200" height="54" rx="8" fill="#F6F6F6"/><circle cx="388" cy="249" r="13" fill="#FFFFFF" stroke="#D7D8D8"/><path d="M382 249 H394 M388 243 V255" stroke="#141421" stroke-width="2"/>
+  <path d="M408 249 H428" stroke="#F39454" stroke-width="3"/><path d="M426 241 L440 249 L426 257 Z" fill="#F39454"/>
+  <rect x="450" y="234" width="30.0" height="30.0" rx="6.0" fill="#141421"/><rect x="455.0" y="250.0" width="5.0" height="10.0" rx="1.0" fill="#F39454"/><rect x="462.5" y="244.0" width="5.0" height="16.0" rx="1.0" fill="#F39454"/><rect x="470.0" y="238.0" width="5.0" height="22.0" rx="1.0" fill="#F39454"/>
+  <text x="488" y="255" class="s" style="font-size:13px">Power BI</text>
+  <text x="364" y="316" class="r" style="font-size:14.5px">Select <tspan class="h">+</tspan> next to the</text>
+  <text x="364" y="340" class="r" style="font-size:14.5px">tabs, then choose</text>
+  <text x="364" y="364" class="r" style="font-size:14.5px"><tspan class="h">Power BI</tspan></text>
+  <path d="M592 300 H598" stroke="#F39454" stroke-width="3"/><path d="M596 292 L610 300 L596 308 Z" fill="#F39454"/>
+  <rect x="612" y="150" width="252" height="300" rx="14" fill="#C9DCE7"/>
+  <circle cx="650" cy="188" r="14" fill="#141421"/><text x="650" y="193" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="674" y="194" class="r" style="font-size:16.5px"><tspan class="h">Choose content</tspan></text>
+  <rect x="632" y="220" width="212" height="64" rx="8" fill="#FFFFFF"/>
+  <text x="646" y="246" class="r" style="font-size:14px"><tspan class="h">Paste a Power BI link</tspan></text>
+  <text x="646" y="268" class="s" style="font-size:12px">Report, paginated, scorecard, app</text>
+  <rect x="632" y="294" width="212" height="64" rx="8" fill="#FFFFFF"/>
+  <text x="646" y="320" class="r" style="font-size:14px"><tspan class="h">Browse workspaces</tspan></text>
+  <text x="646" y="342" class="s" style="font-size:12px">Pick an item you can access</text>
+  <rect x="632" y="368" width="212" height="64" rx="8" fill="#FFFFFF"/>
+  <text x="646" y="394" class="r" style="font-size:14px"><tspan class="h">Create new</tspan></text>
+  <text x="646" y="416" class="s" style="font-size:12px">From a published semantic model</text>
+  <path d="M868 300 H874" stroke="#F39454" stroke-width="3"/><path d="M872 292 L886 300 L872 308 Z" fill="#F39454"/>
+  <rect x="888" y="150" width="252" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="926" cy="188" r="14" fill="#141421"/><text x="926" y="193" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="950" y="194" class="r" style="font-size:16.5px"><tspan class="h">Finish setup</tspan></text>
+  <rect x="914" y="222" width="200" height="54" rx="8" fill="#F6F6F6"/>
+  <text x="930" y="255" class="s" style="font-size:12px">Show tab conversation</text>
+  <rect x="1064" y="237" width="44" height="24" rx="12" fill="#F39454"/><circle cx="1096" cy="249" r="9" fill="#FFFFFF"/>
+  <text x="916" y="316" class="r" style="font-size:14.5px">Give a <tspan class="h">clear name</tspan>,</text>
+  <text x="916" y="340" class="r" style="font-size:14.5px">keep <tspan class="h">Show tab</tspan></text>
+  <text x="916" y="364" class="r" style="font-size:14.5px"><tspan class="h">conversation</tspan> on, <tspan class="h">Save</tspan></text>
+  <rect x="60" y="470" width="1080" height="100" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M108 506 a14 14 0 1 1 -4 -10" fill="none" stroke="#F39454" stroke-width="3"/><path d="M98 490 L106 497 L97 502" fill="none" stroke="#F39454" stroke-width="3"/>
+  <text x="140" y="508" class="r" style="font-size:16px"><tspan class="h">Resetting a tab</tspan></text>
+  <text x="140" y="536" class="r" style="font-size:14px">Open the tab settings and use <tspan class="h">Reset tab</tspan> to clear the selection and choose a new item, without removing and re-adding the tab</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Four steps, and a reset when content changes</text>
+  <text x="92" y="661" font-size="14" class="iron">Find content by <tspan class="h mango">link</tspan>, <tspan class="h mango">browse</tspan> or <tspan class="h mango">create new</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Keep <tspan class="h mango">Show tab conversation</tspan> on when offered.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Live data, Snapshot and Public snapshot</title>
+  <desc id="d">The add-in View menu offers three ways to show content. Live data, the default, is the interactive live view that requires access and honors RLS at view time (Ctrl+Shift+7). Snapshot is a static image of the current view shown only to people who have permission to view the report, while others can request access (Ctrl+Shift+8). Public snapshot is a static image shown to anyone who can view the presentation regardless of Power BI access, so treat it as shared data (Ctrl+Shift+9). Switching between Live and Snapshot and the Delete/Reload side pane work in PowerPoint desktop only; PowerPoint for the web respects the view chosen on desktop. Use the View menu instead of Save as image.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Live data, Snapshot and Public snapshot<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Choose from the add-in’s View menu how the content is shown</text>
+
+  <rect x="60" y="150" width="340" height="320" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="90" y="174"/><text x="116" y="190" class="ct ">Live data</text>
+  <text x="90" y="218" class="lbl">DEFAULT</text>
+  <rect x="90" y="236" width="150" height="92" rx="8" fill="#141421"/><rect x="102" y="248" width="126" height="68" rx="4" fill="#FFFFFF"/>
+  <rect x="120.0" y="288.0" width="12.4" height="18.0" fill="#141421"/><rect x="139.4" y="276.0" width="12.4" height="30.0" fill="#141421"/><rect x="158.8" y="282.0" width="12.4" height="24.0" fill="#141421"/><rect x="178.2" y="268.0" width="12.4" height="38.0" fill="#F39454"/><rect x="197.6" y="284.0" width="12.4" height="22.0" fill="#141421"/>
+  <path d="M208 296 l0 18 l5 -5 l4 8 l3 -1.5 l-4 -8 l7 0 z" fill="#FFFFFF" stroke="#141421" stroke-width="1.4"/>
+  <text x="90" y="370" class="r">Interactive <tspan class="h">live view</tspan></text>
+  <text x="90" y="394" class="r">Requires access</text>
+  <text x="90" y="418" class="r"><tspan class="h">RLS</tspan> applied at view time</text>
+  <rect x="90" y="432" width="110" height="28" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/><rect x="90" y="456" width="110" height="4" rx="2" fill="#141421"/>
+  <text x="145.0" y="450" class="s" text-anchor="middle"><tspan class="h">Ctrl+Shift+7</tspan></text>
+  <rect x="430" y="150" width="340" height="320" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="460" y="174"/><text x="486" y="190" class="ct ">Snapshot</text>
+  <text x="460" y="218" class="lbl">STATIC IMAGE</text>
+  <rect x="460" y="236" width="150" height="92" rx="8" fill="#141421"/><rect x="472" y="248" width="126" height="68" rx="4" fill="#FFFFFF"/>
+  <rect x="490.0" y="288.0" width="12.4" height="18.0" fill="#141421"/><rect x="509.4" y="276.0" width="12.4" height="30.0" fill="#141421"/><rect x="528.8" y="282.0" width="12.4" height="24.0" fill="#141421"/><rect x="548.2" y="268.0" width="12.4" height="38.0" fill="#141421"/><rect x="567.6" y="284.0" width="12.4" height="22.0" fill="#141421"/>
+  <use href="#person" x="660" y="270"/>
+  <use href="#ok" x="686" y="284"/>
+  <use href="#person-g" x="720" y="270"/>
+  <use href="#no" x="746" y="284"/>
+  <text x="460" y="370" class="r">Shown <tspan class="h">only</tspan> to people who</text>
+  <text x="460" y="394" class="r">can view the report</text>
+  <text x="460" y="418" class="r">Others can request access</text>
+  <rect x="460" y="432" width="110" height="28" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/><rect x="460" y="456" width="110" height="4" rx="2" fill="#141421"/>
+  <text x="515.0" y="450" class="s" text-anchor="middle"><tspan class="h">Ctrl+Shift+8</tspan></text>
+  <rect x="800" y="150" width="340" height="320" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="830" y="174"/><text x="856" y="190" class="ct white">Public snapshot</text>
+  <text x="830" y="218" class="lbl" style="fill:#C9DCE7">STATIC IMAGE</text>
+  <rect x="830" y="236" width="150" height="92" rx="8" fill="#F39454"/><rect x="842" y="248" width="126" height="68" rx="4" fill="#FFFFFF"/>
+  <rect x="860.0" y="288.0" width="12.4" height="18.0" fill="#141421"/><rect x="879.4" y="276.0" width="12.4" height="30.0" fill="#141421"/><rect x="898.8" y="282.0" width="12.4" height="24.0" fill="#141421"/><rect x="918.2" y="268.0" width="12.4" height="38.0" fill="#141421"/><rect x="937.6" y="284.0" width="12.4" height="22.0" fill="#141421"/>
+  <use href="#person-m" x="1020" y="270"/>
+  <use href="#person-m" x="1060" y="270"/>
+  <use href="#person-m" x="1100" y="270"/>
+  <text x="830" y="370" class="r white">Shown to <tspan class="h">anyone</tspan> who can</text>
+  <text x="830" y="394" class="r white">view the presentation</text>
+  <text x="830" y="418" class="r white">Treat it as <tspan class="h">shared data</tspan></text>
+  <rect x="830" y="432" width="110" height="28" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="1.5"/><rect x="830" y="456" width="110" height="4" rx="2" fill="#141421"/>
+  <text x="885.0" y="450" class="s" text-anchor="middle"><tspan class="h">Ctrl+Shift+9</tspan></text>
+  <rect x="60" y="490" width="1080" height="80" rx="14" fill="#EDEDED"/>
+  <use href="#warn" x="92" y="520"/>
+  <text x="112" y="525" class="r">Switching <tspan class="h">Live/Snapshot</tspan> and the <tspan class="h">Delete/Reload side pane</tspan> work in <tspan class="h">PowerPoint desktop only</tspan>, not on the web</text>
+  <text x="112" y="550" class="s">PowerPoint for the web respects the view chosen on desktop. Use the View menu instead of PowerPoint’s “Save as image”.</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Pick the view that matches your audience</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Snapshot</tspan> still checks report permission.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Public snapshot</tspan> only for broadly shareable content.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

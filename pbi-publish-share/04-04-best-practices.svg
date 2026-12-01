@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Annotation best practices</title>
+  <desc id="d">Prefer data point annotations with live values for anything that quotes a number so it cannot go stale; keep annotations brief and focused, one idea per annotation; use generic shapes and text for slide-level narrative, not for quoting specific figures; remember annotations are saved per add-in instance, so duplicating the slide carries them along with that object.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Annotation best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Keep every quoted number live and every note short</text>
+
+  <rect x="60" y="150" width="530" height="195" rx="14" fill="#C9DCE7"/>
+  <circle cx="100" cy="192" r="14" fill="#141421"/><text x="100" y="197" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="198" class="r" style="font-size:17px"><tspan class="h">Quote numbers live</tspan></text>
+  <text x="126" y="246" class="r" style="font-size:15px">Prefer <tspan class="h">data point annotations</tspan></text>
+  <text x="126" y="272" class="r" style="font-size:15px">with <tspan class="h">live values</tspan> for anything</text>
+  <text x="126" y="298" class="r" style="font-size:15px">that quotes a number</text>
+  <rect x="400" y="230" width="150" height="90" rx="6" fill="#141421"/><rect x="408" y="238" width="134" height="74" rx="3" fill="#FFFFFF"/>
+  <rect x="422.0" y="281.5" width="14.6" height="22.5" fill="#141421"/><rect x="444.8" y="266.5" width="14.6" height="37.5" fill="#141421"/><rect x="467.7" y="274.0" width="14.6" height="30.0" fill="#141421"/><rect x="490.5" y="256.5" width="14.6" height="47.5" fill="#F39454"/><rect x="513.4" y="276.5" width="14.6" height="27.5" fill="#141421"/>
+  <path d="M484 218 L500 260 L510 218 Z" fill="#141421"/><rect x="460" y="180" width="120" height="38" rx="8" fill="#141421"/>
+  <text x="474" y="204" class="s white" style="font-size:13px"><tspan class="h">Live value</tspan></text>
+  <rect x="610" y="150" width="530" height="195" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="650" cy="192" r="14" fill="#141421"/><text x="650" y="197" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="676" y="198" class="r" style="font-size:17px"><tspan class="h">One idea each</tspan></text>
+  <text x="676" y="246" class="r" style="font-size:15px">Keep annotations <tspan class="h">brief and</tspan></text>
+  <text x="676" y="272" class="r" style="font-size:15px"><tspan class="h">focused</tspan>: one idea per</text>
+  <text x="676" y="298" class="r" style="font-size:15px">annotation</text>
+  <path d="M984 278 L990 310 L1010 278 Z" fill="#FFFFFF"/><rect x="960" y="220" width="170" height="58" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="974" y="244" class="s" style="font-size:13px"><tspan class="h">One idea</tspan></text>
+  <text x="974" y="264" class="s" style="font-size:13px"><tspan class="muted">brief and focused</tspan></text>
+  <rect x="60" y="365" width="530" height="195" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="407" r="14" fill="#141421"/><text x="100" y="412" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="126" y="413" class="r" style="font-size:17px"><tspan class="h">Shapes for narrative</tspan></text>
+  <text x="126" y="461" class="r" style="font-size:15px">Use generic shapes and text</text>
+  <text x="126" y="487" class="r" style="font-size:15px">for <tspan class="h">slide-level</tspan> narrative,</text>
+  <text x="126" y="513" class="r" style="font-size:15px">not for quoting figures</text>
+  <path d="M410 525 L480 475" stroke="#141421" stroke-width="4"/><path d="M476 465 L494 467 L484 483 Z" fill="#141421"/><rect x="500" y="435" width="80" height="54" rx="4" fill="none" stroke="#F39454" stroke-width="3"/>
+  <rect x="610" y="365" width="530" height="195" rx="14" fill="#141421"/>
+  <circle cx="650" cy="407" r="14" fill="#F39454"/><text x="650" y="412" font-size="14" class="h" text-anchor="middle">4</text>
+  <text x="676" y="413" class="white" style="font-size:17px"><tspan class="h">Saved with the object</tspan></text>
+  <text x="676" y="461" class="r white" style="font-size:15px">Annotations are saved <tspan class="h">per</tspan></text>
+  <text x="676" y="487" class="r white" style="font-size:15px"><tspan class="h">add-in instance</tspan>: duplicating</text>
+  <text x="676" y="513" class="r white" style="font-size:15px">the slide carries them along</text>
+  <rect x="960" y="435" width="120" height="74" rx="6" fill="#70706F"/>
+  <rect x="980.0" y="475.2" width="11.0" height="19.8" fill="#141421"/><rect x="997.2" y="462.0" width="11.0" height="33.0" fill="#141421"/><rect x="1014.5" y="468.6" width="11.0" height="26.4" fill="#141421"/><rect x="1031.7" y="453.2" width="11.0" height="41.8" fill="#F39454"/><rect x="1049.0" y="470.8" width="11.0" height="24.2" fill="#141421"/>
+  <rect x="1000" y="459" width="120" height="74" rx="6" fill="#F6F6F6"/>
+  <rect x="1020.0" y="499.2" width="11.0" height="19.8" fill="#141421"/><rect x="1037.2" y="486.0" width="11.0" height="33.0" fill="#141421"/><rect x="1054.5" y="492.6" width="11.0" height="26.4" fill="#141421"/><rect x="1071.7" y="477.2" width="11.0" height="41.8" fill="#F39454"/><rect x="1089.0" y="494.8" width="11.0" height="24.2" fill="#141421"/>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Live values keep the message honest</text>
+  <text x="92" y="661" font-size="14" class="iron">A live annotation <tspan class="h mango">can’t go stale</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">One <tspan class="h mango">idea</tspan> per annotation.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

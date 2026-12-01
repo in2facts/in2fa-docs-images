@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What live data means</title>
+  <desc id="d">A live Power BI view in PowerPoint reflects current data from the Power BI service, responds to filters and interactions on the slide, and stays connected to the report rather than being a screenshot. No data is exported into the file: the add-in respects your permissions and any row-level security, and the PowerPoint file size is not meaningfully affected. A static image, by contrast, is frozen at the moment it was captured.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What “live data” means<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">An interactive view connected to the report, not a picture of it</text>
+
+  <rect x="60" y="150" width="640" height="420" rx="14" fill="#C9DCE7"/>
+  <text x="92" y="192" class="r" style="font-size:19px"><tspan class="h">Live add-in view</tspan></text>
+  <rect x="92" y="214" width="250" height="160" rx="6" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+  <rect x="108" y="232" width="218" height="126" rx="4" fill="#F6F6F6" stroke="#F39454" stroke-width="2"/><rect x="108" y="232" width="218" height="12" rx="3" fill="#141421"/><circle cx="116" cy="238" r="2.5" fill="#F39454"/>
+  <rect x="120.0" y="304.8" width="24.2" height="43.2" fill="#141421"/><rect x="158.8" y="280.8" width="24.2" height="67.2" fill="#141421"/><rect x="197.6" y="295.2" width="24.2" height="52.8" fill="#141421"/><rect x="236.4" y="261.6" width="24.2" height="86.4" fill="#F39454"/><rect x="275.2" y="285.6" width="24.2" height="62.4" fill="#141421"/>
+  <rect x="252" y="214" width="90" height="18" rx="4" fill="#141421"/>
+  <text x="297" y="227" class="white" text-anchor="middle" style="font-size:11px">LIVE</text>
+  <use href="#ok" x="380" y="236"/><text x="398" y="241" class="r">Reflects <tspan class="h">current data</tspan></text><text x="398" y="260" class="r">from the Power BI service</text>
+  <use href="#ok" x="380" y="291"/><text x="398" y="296" class="r">Responds to <tspan class="h">filters and</tspan></text><text x="398" y="315" class="r"><tspan class="h">interactions</tspan> on the slide</text>
+  <use href="#ok" x="380" y="346"/><text x="398" y="351" class="r">Stays <tspan class="h">connected</tspan> to the</text><text x="398" y="370" class="r">report, not a screenshot</text>
+  <rect x="92" y="396" width="576" height="150" rx="10" fill="#FFFFFF"/>
+  <text x="116" y="430" class="r" style="font-size:16px"><tspan class="h">No data is exported into the file</tspan></text>
+  <use href="#ok" x="120" y="466"/><text x="138" y="471" class="r">Respects your <tspan class="h">permissions</tspan> and any <tspan class="h">RLS</tspan></text>
+  <use href="#ok" x="120" y="500"/><text x="138" y="505" class="r">The PowerPoint <tspan class="h">file size</tspan> is not</text><text x="138" y="524" class="r">meaningfully affected</text>
+  <rect x="730" y="150" width="410" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="762" y="192" class="r" style="font-size:19px"><tspan class="h">Static image</tspan></text>
+  <rect x="762" y="214" width="250" height="160" rx="6" fill="#F6F6F6" stroke="#141421" stroke-width="2"/>
+  <rect x="778" y="232" width="218" height="126" rx="4" fill="#D7D8D8"/>
+  <rect x="796.0" y="302.8" width="22.8" height="43.2" fill="#70706F"/><rect x="832.4" y="278.8" width="22.8" height="67.2" fill="#70706F"/><rect x="868.8" y="293.2" width="22.8" height="52.8" fill="#70706F"/><rect x="905.2" y="259.6" width="22.8" height="86.4" fill="#F39454"/><rect x="941.6" y="283.6" width="22.8" height="62.4" fill="#70706F"/>
+  <circle cx="1060" cy="294" r="30" fill="#FFFFFF" stroke="#70706F" stroke-width="2.5"/><path d="M1060 276 V294 L1072 302" fill="none" stroke="#70706F" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="762" y="490" width="346" height="56" rx="10" fill="#F6F6F6"/>
+  <text x="784" y="524" class="s" style="font-size:13.5px">Unlike the add-in, it is a <tspan class="h">picture</tspan></text>
+  <use href="#no" x="766" y="430"/><text x="784" y="435" class="r"><tspan class="h">Frozen</tspan> at the moment it</text><text x="784" y="454" class="r">was captured</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Live, interactive, and still in the service</text>
+  <text x="92" y="661" font-size="14" class="iron">Current data and <tspan class="h mango">interactive filters</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A static image is <tspan class="h mango">frozen</tspan> at capture.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

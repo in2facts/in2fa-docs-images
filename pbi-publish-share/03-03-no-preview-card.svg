@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Chat in Teams does not add a preview card</title>
+  <desc id="d">Two distinct paths into Teams. Share to Teams or Chat in Teams is fast and built in: it posts a link with your message but no rich link preview card. Pasting a Power BI link into the Teams message box yourself makes Teams unfurl the URL into a rich preview card, covered in Topic 4. If you want the card, paste the link manually instead of using the Chat in Teams button.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Chat in Teams does not add a preview card<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two distinct paths into Teams, two different results</text>
+
+  <rect x="60" y="150" width="520" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="92" y="178"/><text x="118" y="194" class="ct ">Share to Teams / Chat in Teams</text>
+  <rect x="92" y="214" width="54" height="26" rx="13.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="119.0" y="231.5" font-size="12.5" class="h " text-anchor="middle">Fast</text>
+  <rect x="154" y="214" width="82" height="26" rx="13.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="195.0" y="231.5" font-size="12.5" class="h " text-anchor="middle">Built-in</text>
+  <path d="M104 270 H536 a12 12 0 0 1 12 12 V378 a12 12 0 0 1 -12 12 H122 L106 402 L110 390 H104 a12 12 0 0 1 -12 -12 V282 a12 12 0 0 1 12 -12 Z" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="112" y="306" class="s" style="font-size:13.5px">Here is the report we discussed</text>
+  <text x="112" y="340" font-size="14" class="h">Sales report</text><rect x="112" y="344" width="76" height="1.6" fill="#141421"/>
+  <text x="112" y="370" class="s" style="font-size:12.5px"><tspan class="muted">plain link, no card</tspan></text>
+  <use href="#ok" x="96" y="462"/><text x="114" y="467" class="r">Posts a <tspan class="h">link</tspan> with your message</text>
+  <use href="#no" x="96" y="502"/><text x="114" y="507" class="r"><tspan class="h">No</tspan> rich preview card</text>
+  <circle cx="600" cy="360" r="20" fill="#141421"/>
+  <text x="600" y="365" class="white" text-anchor="middle" style="font-size:13px"><tspan class="h">vs</tspan></text>
+  <rect x="620" y="150" width="520" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="652" y="178"/><text x="678" y="194" class="ct ">Paste a link into Teams</text>
+  <rect x="652" y="214" width="75" height="26" rx="13.0" fill="#FFFFFF"/><text x="689.5" y="231.5" font-size="12.5" class="h " text-anchor="middle">Topic 4</text>
+  <rect x="652" y="258" width="456" height="36" rx="8" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="666" y="281.0" class="s" style="font-size:13px">https://app.powerbi.com/groups/…/reports/…</text>
+  <path d="M880 300 V314" stroke="#F39454" stroke-width="3"/><path d="M872 312 L880 326 L888 312 Z" fill="#F39454"/>
+  <rect x="652" y="330" width="456" height="160" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="666" y="344" width="428" height="58" rx="6" fill="#C9DCE7"/>
+  <rect x="686.0" y="378.8" width="56.7" height="11.2" fill="#141421"/>
+  <rect x="750.7" y="371.8" width="56.7" height="18.2" fill="#141421"/>
+  <rect x="815.3" y="376.0" width="56.7" height="14.0" fill="#141421"/>
+  <rect x="880.0" y="367.6" width="56.7" height="22.4" fill="#141421"/>
+  <rect x="944.7" y="374.6" width="56.7" height="15.4" fill="#141421"/>
+  <rect x="1009.3" y="364.8" width="56.7" height="25.2" fill="#F39454"/>
+  <text x="668" y="430" class="r" style="font-size:15px"><tspan class="h">Sales report</tspan></text>
+  <rect x="668" y="446" width="54" height="28" rx="14.0" fill="#141421"/><text x="695.0" y="464.5" font-size="12.5" class="h white" text-anchor="middle">Open</text>
+  <rect x="730" y="446" width="89" height="28" rx="14.0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><text x="774.5" y="464.5" font-size="12.5" class="h " text-anchor="middle">Subscribe</text>
+  <use href="#ok" x="656" y="530"/><text x="674" y="535" class="r">Teams unfurls the URL into a rich <tspan class="h">preview card</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Want the rich card? Paste the link yourself</text>
+  <text x="92" y="661" font-size="14" class="iron">The button posts a <tspan class="h mango">plain link</tspan> with your message.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Pasting a link gives the <tspan class="h mango">preview card</tspan> (Topic 4).</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

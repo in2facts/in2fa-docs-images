@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Data point annotations</title>
+  <desc id="d">Instead of drawing a generic shape over a chart with a number typed by hand that drifts out of date, the Power BI add-in data point annotations feature attaches an annotation directly to a specific data point in the live visual and pulls the visual own live values into the annotation text, so it stays accurate as the data changes. The feature is in preview.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Data point annotations<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Attach a note to a specific data point and quote its live values</text>
+
+  <rect x="60" y="150" width="520" height="420" rx="14" fill="#EDEDED"/>
+  <use href="#brand-arrow" x="92" y="174"/><text x="118" y="190" class="ct ">Generic shape over a chart</text>
+  <rect x="110" y="214" width="300" height="180" rx="8" fill="#141421"/><rect x="122" y="226" width="276" height="156" rx="4" fill="#FFFFFF"/>
+  <rect x="140.0" y="314.4" width="33.1" height="57.6" fill="#141421"/><rect x="191.7" y="276.0" width="33.1" height="96.0" fill="#141421"/><rect x="243.4" y="295.2" width="33.1" height="76.8" fill="#141421"/><rect x="295.2" y="250.4" width="33.1" height="121.6" fill="#141421"/><rect x="346.9" y="301.6" width="33.1" height="70.4" fill="#141421"/>
+  <rect x="300" y="226" width="150" height="44" rx="6" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <text x="316" y="254" class="s" style="font-size:13px">Sales: 1.2M</text>
+  <path d="M330 270 L290 318" stroke="#70706F" stroke-width="2"/>
+  <use href="#no" x="102" y="440"/><text x="120" y="445" class="r">Number <tspan class="h">typed by hand</tspan></text>
+  <use href="#no" x="102" y="476"/><text x="120" y="481" class="r">Not tied to any data point</text>
+  <use href="#no" x="102" y="512"/><text x="120" y="517" class="r">Drifts out of date when data changes</text>
+  <rect x="620" y="150" width="520" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="652" y="174"/><text x="678" y="190" class="ct ">Data point annotation</text>
+  <rect x="1010" y="172" width="71" height="24" rx="12.0" fill="#F39454"/><text x="1045.5" y="188.14" font-size="11.5" class="h " text-anchor="middle">PREVIEW</text>
+  <rect x="670" y="214" width="300" height="180" rx="8" fill="#141421"/><rect x="682" y="226" width="276" height="156" rx="4" fill="#FFFFFF"/>
+  <rect x="700.0" y="314.4" width="33.1" height="57.6" fill="#141421"/><rect x="751.7" y="276.0" width="33.1" height="96.0" fill="#141421"/><rect x="803.4" y="295.2" width="33.1" height="76.8" fill="#141421"/><rect x="855.2" y="250.4" width="33.1" height="121.6" fill="#F39454"/><rect x="906.9" y="301.6" width="33.1" height="70.4" fill="#141421"/>
+  <path d="M924 280 L873 300 L950 280 Z" fill="#141421"/><rect x="900" y="222" width="200" height="58" rx="8" fill="#141421"/>
+  <text x="914" y="246" class="s white" style="font-size:13px"><tspan class="h">Sales:</tspan> live value</text>
+  <text x="914" y="266" class="s white" style="font-size:13px"><tspan class="muted">from the data point</tspan></text>
+  <use href="#ok" x="662" y="440"/><text x="680" y="445" class="r">Attached to <tspan class="h">one data point</tspan> in the live visual</text>
+  <use href="#ok" x="662" y="476"/><text x="680" y="481" class="r">Pulls in the visual’s <tspan class="h">live values</tspan></text>
+  <use href="#ok" x="662" y="512"/><text x="680" y="517" class="r">Stays accurate as the data changes</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Annotate the data, not the picture</text>
+  <text x="92" y="661" font-size="14" class="iron">Built into the <tspan class="h mango">Power BI add-in</tspan> for PowerPoint.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">A <tspan class="h mango">preview</tspan> feature: behavior may change.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

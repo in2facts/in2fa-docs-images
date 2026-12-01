@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Presentation best practices</title>
+  <desc id="d">Before you present: test connectivity and sign-in at the venue with the same work account, decide whether you need Automatic refresh in slide show on, consider Public snapshot for audiences without Power BI access but only for broadly shareable content (a plain Snapshot is visible only to people who can view the report), and know which filters you will demonstrate. During the presentation: set expectations about data freshness, use interactivity purposefully, and if a live view will not load, switch to a snapshot or backup slide and move on.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Presentation best practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Prepare before you present, then use live data with intent</text>
+
+  <rect x="60" y="150" width="620" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="186" class="lbl">BEFORE YOU PRESENT</text>
+  <rect x="92" y="212" width="18" height="18" rx="4" fill="#F39454"/><path d="M96 221 l4 4 l6 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="226" class="r">Test <tspan class="h">connectivity and sign-in</tspan> at the venue</text>
+  <text x="124" y="248" class="s" style="font-size:13.5px">(same work account)</text>
+  <rect x="92" y="304" width="18" height="18" rx="4" fill="#F39454"/><path d="M96 313 l4 4 l6 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="318" class="r">Decide whether you need <tspan class="h">Automatic refresh</tspan></text>
+  <text x="124" y="340" class="s" style="font-size:13.5px">in slide show on</text>
+  <rect x="92" y="396" width="18" height="18" rx="4" fill="#F39454"/><path d="M96 405 l4 4 l6 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="410" class="r">Consider <tspan class="h">Public snapshot</tspan> for audiences without</text>
+  <text x="124" y="432" class="s" style="font-size:13.5px">Power BI access, only for broadly shareable content</text>
+  <rect x="92" y="488" width="18" height="18" rx="4" fill="#F39454"/><path d="M96 497 l4 4 l6 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="124" y="502" class="r">Know which <tspan class="h">filters</tspan> you’ll demonstrate</text>
+  <path d="M690 360 H730" stroke="#F39454" stroke-width="3"/><path d="M716 352 L730 360 L716 368 Z" fill="#F39454"/>
+  <rect x="740" y="150" width="400" height="420" rx="14" fill="#141421"/>
+  <text x="772" y="186" class="lbl" style="fill:#C9DCE7">DURING THE PRESENTATION</text>
+  <circle cx="786" cy="235" r="14" fill="#F39454"/><text x="786" y="240" font-size="14" class="h" text-anchor="middle">1</text>
+  <text x="812" y="240" class="r white">Set expectations about <tspan class="h">freshness</tspan></text>
+  <text x="812" y="264" class="r iron">“this reflects this morning’s refresh”</text>
+  <circle cx="786" cy="347" r="14" fill="#F39454"/><text x="786" y="352" font-size="14" class="h" text-anchor="middle">2</text>
+  <text x="812" y="352" class="r white">Use interactivity <tspan class="h">purposefully</tspan></text>
+  <circle cx="786" cy="459" r="14" fill="#F39454"/><text x="786" y="464" font-size="14" class="h" text-anchor="middle">3</text>
+  <text x="812" y="464" class="r white">Live view won’t load? Switch to a</text>
+  <text x="812" y="488" class="r iron"><tspan class="h">snapshot or backup slide</tspan> and move on</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Rehearse the live parts</text>
+  <text x="92" y="661" font-size="14" class="iron">Snapshot is visible only to people who <tspan class="h mango">can view the report</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Keep a <tspan class="h mango">fallback</tspan> for every live slide.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

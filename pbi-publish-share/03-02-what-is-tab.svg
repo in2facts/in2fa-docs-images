@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What is embedding in a Teams tab?</title>
+  <desc id="d">Instead of sharing a link in a message that people have to click, Power BI content added as a Teams channel tab sits in a tab people can open any time, view, and interact with inside Teams. This makes key content discoverable in the channel, keeps people in Teams instead of switching to a browser, and creates a central hub for analytics in the team space.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What is embedding in a Teams tab?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Power BI content as a permanent fixture in the channel</text>
+
+  <rect x="60" y="150" width="330" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="188" class="lbl">A LINK IN A MESSAGE</text>
+  <rect x="92" y="206" width="266" height="64" rx="10" fill="#F6F6F6"/>
+  <use href="#person-g" x="116" y="240"/>
+  <rect x="140" y="222" width="150" height="7" rx="3" fill="#70706F"/><rect x="140" y="238" width="190" height="7" rx="3" fill="#C9DCE7"/><rect x="140" y="252" width="110" height="7" rx="3" fill="#C9DCE7"/>
+  <use href="#warn" x="102" y="308"/>
+  <text x="122" y="313" class="r" style="font-size:14.5px">People have to <tspan class="h">click</tspan> it</text>
+  <rect x="60" y="370" width="330" height="200" rx="14" fill="#141421"/>
+  <text x="92" y="408" class="lbl" style="fill:#D7D8D8">A CHANNEL TAB</text>
+  <text x="92" y="440" class="white" style="font-size:14.5px"><tspan class="h">Sits in a tab</tspan> people can</text>
+  <text x="92" y="462" class="white" style="font-size:14.5px">open any time, view and</text>
+  <text x="92" y="484" class="white" style="font-size:14.5px">interact with, right inside</text>
+  <text x="92" y="506" class="white" style="font-size:14.5px">Teams</text>
+  <path d="M396 470 H422" stroke="#F39454" stroke-width="3"/><path d="M420 462 L434 470 L420 478 Z" fill="#F39454"/>
+  <rect x="440" y="150" width="700" height="420" rx="14" fill="#C9DCE7"/>
+  <rect x="464" y="174" width="652" height="372" rx="10" fill="#FFFFFF"/>
+  <text x="488" y="204" class="r" style="font-size:15px"><tspan class="h"># Sales team</tspan></text>
+  <text x="513.0" y="234" class="s muted" text-anchor="middle" style="font-size:14px">Posts</text>
+  <text x="579.0" y="234" class="s muted" text-anchor="middle" style="font-size:14px">Files</text>
+  <text x="671.5" y="234" class="r" text-anchor="middle" style="font-size:14px"><tspan class="h">Sales report</tspan></text>
+  <rect x="618" y="244" width="107" height="3" rx="1.5" fill="#F39454"/>
+  <circle cx="745" cy="229" r="12" fill="#F6F6F6" stroke="#D7D8D8"/><path d="M739 229 H751 M745 223 V235" stroke="#141421" stroke-width="2"/>
+  <rect x="464" y="252" width="652" height="1.5" fill="#D7D8D8"/>
+  <rect x="488" y="270" width="380" height="252" rx="8" fill="#FFFFFF" stroke="#D7D8D8"/>
+  <rect x="504" y="286" width="152.0" height="8" rx="3" fill="#141421"/>
+  <rect x="504.0" y="438.8" width="39.77142857142857" height="67.19999999999999" fill="#C9DCE7"/>
+  <rect x="561.1714285714286" y="400.4" width="39.77142857142857" height="105.60000000000001" fill="#C9DCE7"/>
+  <rect x="618.3428571428572" y="448.4" width="39.77142857142857" height="57.599999999999994" fill="#C9DCE7"/>
+  <rect x="675.5142857142857" y="371.6" width="39.77142857142857" height="134.39999999999998" fill="#F39454"/>
+  <rect x="732.6857142857143" y="419.6" width="39.77142857142857" height="86.4" fill="#C9DCE7"/>
+  <rect x="789.8571428571429" y="390.8" width="39.77142857142857" height="115.19999999999999" fill="#C9DCE7"/>
+  <use href="#ok" x="894" y="296"/><text x="912" y="301" class="r"><tspan class="h">Discoverable</tspan></text><text x="912" y="320" class="r">in the channel</text>
+  <use href="#ok" x="894" y="363"/><text x="912" y="368" class="r"><tspan class="h">Stay in Teams</tspan>,</text><text x="912" y="387" class="r">no browser switch</text>
+  <use href="#ok" x="894" y="430"/><text x="912" y="435" class="r">A <tspan class="h">central hub</tspan></text><text x="912" y="454" class="r">for analytics</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Make key content part of the channel</text>
+  <text x="92" y="661" font-size="14" class="iron">A link gets lost; a <tspan class="h mango">tab stays</tspan> in place.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">One central <tspan class="h mango">analytics hub</tspan> in the team space.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

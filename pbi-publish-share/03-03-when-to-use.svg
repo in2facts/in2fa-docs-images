@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">When to use which</title>
+  <desc id="d">Three ways to bring Power BI content into Teams. Chat in Teams or Share to Teams: when you want to quickly get a report, dashboard or single visual in front of specific people and start a conversation; you get a message with a link. Paste a link (Topic 4): when you want the rich preview card and its action buttons in the message. Embed a tab (Topic 2): when the content should stay in the channel permanently, not just appear in one message.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">When to use which<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Three ways to bring Power BI content into Teams</text>
+
+  <rect x="60" y="150" width="348" height="420" rx="14" fill="#C9DCE7"/>
+  <circle cx="100" cy="190" r="14" fill="#141421"/><text x="100" y="195" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="196" class="r" style="font-size:18px"><tspan class="h">Chat in Teams</tspan></text>
+  <rect x="285" y="176" width="93" height="26" rx="13.0" fill="#FFFFFF"/><text x="331.5" y="193.32" font-size="12" class="h " text-anchor="middle">This topic</text>
+  <path d="M102 224 H366 a12 12 0 0 1 12 12 V268 a12 12 0 0 1 -12 12 H120 L104 292 L108 280 H102 a12 12 0 0 1 -12 -12 V236 a12 12 0 0 1 12 -12 Z" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="110" y="258" font-size="14" class="h">Report link</text><rect x="110" y="262" width="77" height="1.6" fill="#141421"/>
+  <text x="90" y="340" class="lbl">USE IT WHEN</text>
+  <text x="90" y="368" class="r" style="font-size:14.5px">Quickly get a report, dashboard</text>
+  <text x="90" y="391" class="r" style="font-size:14.5px">or single visual in front of</text>
+  <text x="90" y="414" class="r" style="font-size:14.5px">specific people and start a</text>
+  <text x="90" y="437" class="r" style="font-size:14.5px">conversation</text>
+  <rect x="90" y="470" width="288" height="1.5" fill="#D7D8D8"/>
+  <text x="90" y="500" class="lbl">YOU GET</text>
+  <text x="90" y="530" class="r" style="font-size:15px"><tspan class="h">A message with a link</tspan></text>
+  <rect x="426" y="150" width="348" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="466" cy="190" r="14" fill="#141421"/><text x="466" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="492" y="196" class="r" style="font-size:18px"><tspan class="h">Paste a link</tspan></text>
+  <rect x="671" y="176" width="73" height="26" rx="13.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="707.5" y="193.32" font-size="12" class="h " text-anchor="middle">Topic 4</text>
+  <rect x="456" y="218" width="288" height="78" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><rect x="468" y="228" width="90" height="58" rx="5" fill="#C9DCE7"/>
+  <rect x="572" y="234" width="120" height="8" rx="3" fill="#141421"/>
+  <rect x="572" y="260" width="50" height="20" rx="10" fill="#141421"/><rect x="630" y="260" width="70" height="20" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="456" y="340" class="lbl">USE IT WHEN</text>
+  <text x="456" y="368" class="r" style="font-size:14.5px">You want the rich preview</text>
+  <text x="456" y="391" class="r" style="font-size:14.5px">card and its action buttons</text>
+  <text x="456" y="414" class="r" style="font-size:14.5px">in the message</text>
+  <rect x="456" y="470" width="288" height="1.5" fill="#D7D8D8"/>
+  <text x="456" y="500" class="lbl">YOU GET</text>
+  <text x="456" y="530" class="r" style="font-size:15px"><tspan class="h">A rich preview card</tspan></text>
+  <rect x="792" y="150" width="348" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="832" cy="190" r="14" fill="#141421"/><text x="832" y="195" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="858" y="196" class="r" style="font-size:18px"><tspan class="h">Embed a tab</tspan></text>
+  <rect x="1037" y="176" width="73" height="26" rx="13.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1073.5" y="193.32" font-size="12" class="h " text-anchor="middle">Topic 2</text>
+  <rect x="822" y="222" width="70" height="26" rx="6" fill="#F6F6F6"/>
+  <rect x="900" y="222" width="70" height="26" rx="6" fill="#F6F6F6"/>
+  <rect x="978" y="222" width="90" height="26" rx="6" fill="#F39454"/>
+  <text x="1008" y="240" class="r" style="font-size:12.5px"><tspan class="h">Power BI</tspan></text>
+  <rect x="822" y="254" width="288" height="44" rx="6" fill="#F6F6F6"/>
+  <rect x="832" y="258" width="60" height="36" rx="5" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/><rect x="832" y="258" width="60" height="8" rx="3" fill="#141421"/><rect x="842.0" y="281.1" width="6.0" height="4.9" fill="#141421"/><rect x="852.0" y="277.6" width="6.0" height="8.4" fill="#141421"/><rect x="862.0" y="279.7" width="6.0" height="6.3" fill="#141421"/><rect x="872.0" y="274.8" width="6.0" height="11.2" fill="#F39454"/>
+  <text x="822" y="340" class="lbl">USE IT WHEN</text>
+  <text x="822" y="368" class="r" style="font-size:14.5px">The content should stay in</text>
+  <text x="822" y="391" class="r" style="font-size:14.5px">the channel permanently, not</text>
+  <text x="822" y="414" class="r" style="font-size:14.5px">just appear in one message</text>
+  <rect x="822" y="470" width="288" height="1.5" fill="#D7D8D8"/>
+  <text x="822" y="500" class="lbl">YOU GET</text>
+  <text x="822" y="530" class="r" style="font-size:15px"><tspan class="h">A permanent channel tab</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Match the path to the job</text>
+  <text x="92" y="661" font-size="14" class="iron">One-off conversation: <tspan class="h mango">Chat in Teams</tspan>. Rich card: <tspan class="h mango">paste</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Content that stays in the channel: <tspan class="h mango">embed a tab</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

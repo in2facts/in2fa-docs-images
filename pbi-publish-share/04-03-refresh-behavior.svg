@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">When does the content refresh?</title>
+  <desc id="d">By default the Power BI add-in pulls the latest data only when the slide loads or when you manually choose Refresh; it does not refresh on a timer during a slideshow. Refresh pulls the latest data the Power BI service already holds and does not trigger a refresh of the data source or semantic model, so the model own schedule governs freshness. Turning on Add-in options, Slide show settings, Automatic refresh in slide show (off by default) refreshes content automatically during a slideshow at a frequency you can set; it applies in slide show mode only and requires a recent enough Office version.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">When does the content refresh?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Refresh pulls what the Power BI service already holds</text>
+
+  <rect x="60" y="150" width="330" height="190" rx="14" fill="#EDEDED"/>
+  <text x="225" y="186" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Data source</tspan></text>
+  <ellipse cx="225" cy="222" rx="26" ry="9" fill="#141421"/><rect x="199" y="222" width="52" height="34" fill="#141421"/><ellipse cx="225" cy="256" rx="26" ry="9" fill="#141421"/><ellipse cx="225" cy="222" rx="26" ry="9" fill="none" stroke="#F39454" stroke-width="2"/>
+  <rect x="435" y="150" width="330" height="190" rx="14" fill="#C9DCE7"/>
+  <text x="600" y="186" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Power BI service</tspan></text>
+  <rect x="567.0" y="214.0" width="26.0" height="20.0" rx="3.0" fill="#141421"/><rect x="567.0" y="214.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><rect x="607.0" y="214.0" width="26.0" height="20.0" rx="3.0" fill="#141421"/><rect x="607.0" y="214.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><rect x="587.0" y="244.0" width="26.0" height="20.0" rx="3.0" fill="#141421"/><rect x="587.0" y="244.0" width="26.0" height="6.0" rx="2.0" fill="#F39454"/><path d="M593.0 224.0 H607.0 M580.0 234.0 L593.0 244.0 M620.0 234.0 L607.0 244.0" stroke="#F39454" stroke-width="2.0"/>
+  <rect x="810" y="150" width="330" height="190" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="975" y="186" class="r" text-anchor="middle" style="font-size:17px"><tspan class="h">Add-in on the slide</tspan></text>
+  <rect x="915" y="206" width="120" height="76" rx="8" fill="#141421"/><rect x="927" y="218" width="96" height="52" rx="4" fill="#FFFFFF"/>
+  <rect x="945.0" y="249.2" width="8.3" height="10.8" fill="#141421"/><rect x="957.9" y="242.0" width="8.3" height="18.0" fill="#141421"/><rect x="970.9" y="245.6" width="8.3" height="14.4" fill="#141421"/><rect x="983.8" y="237.2" width="8.3" height="22.8" fill="#F39454"/><rect x="996.7" y="246.8" width="8.3" height="13.2" fill="#141421"/>
+  <text x="225" y="316" class="s" text-anchor="middle">Re-queried only on the</text>
+  <text x="225" y="334" class="s" text-anchor="middle" style="font-size:13px"><tspan class="muted">semantic model’s own schedule</tspan></text>
+  <text x="600" y="316" class="s" text-anchor="middle">Holds the latest</text>
+  <text x="600" y="334" class="s" text-anchor="middle">refreshed snapshot</text>
+  <text x="975" y="316" class="s" text-anchor="middle">Shows what the</text>
+  <text x="975" y="334" class="s" text-anchor="middle">service holds</text>
+  <path d="M392 245 H421" stroke="#F39454" stroke-width="3"/><path d="M419 237 L433 245 L419 253 Z" fill="#F39454"/>
+  <path d="M767 245 H796" stroke="#F39454" stroke-width="3"/><path d="M794 237 L808 245 L794 253 Z" fill="#F39454"/>
+  <rect x="60" y="360" width="520" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="92" y="382"/><text x="118" y="398" class="ct ">By default the add-in pulls data</text>
+  <use href="#ok" x="102" y="436"/><text x="120" y="441" class="r">Only when the <tspan class="h">slide loads</tspan></text>
+  <use href="#ok" x="102" y="468"/><text x="120" y="473" class="r">Or when you choose <tspan class="h">Refresh</tspan></text>
+  <use href="#no" x="102" y="500"/><text x="120" y="505" class="r">No refresh on a timer during a slideshow</text>
+  <use href="#no" x="102" y="532"/><text x="120" y="537" class="r">Refresh does <tspan class="h">not</tspan> re-run the source refresh</text>
+  <rect x="600" y="360" width="540" height="210" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="632" y="382"/><text x="658" y="398" class="ct white">Automatic refresh in slide show</text>
+  <text x="632" y="428" class="lbl" style="fill:#C9DCE7">ADD-IN OPTIONS › SLIDE SHOW SETTINGS</text>
+  <rect x="632" y="444" width="44" height="24" rx="12" fill="#D7D8D8"/><circle cx="644" cy="456" r="9" fill="#FFFFFF"/>
+  <text x="690" y="461" class="r white">Off by default; turn it on for timed refresh</text>
+  <use href="#info-w" x="642" y="500"/><text x="660" y="505" class="r white">You can also set the refresh <tspan class="h">frequency</tspan></text>
+  <use href="#info-w" x="642" y="530"/><text x="660" y="535" class="r white">Slide show mode only, not while you edit;</text><text x="660" y="554" class="r white">needs a recent enough Office version</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Refresh shows the freshest data Power BI has</text>
+  <text x="92" y="661" font-size="14" class="iron">No timer unless you turn on <tspan class="h mango">automatic refresh</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">The <tspan class="h mango">model’s schedule</tspan> governs how current it is.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

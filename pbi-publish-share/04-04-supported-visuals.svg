@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Where annotations are supported</title>
+  <desc id="d">Data point annotations work on an add-in showing a single visual, not on an add-in showing a whole report page. Supported visual types are Cartesian charts such as bar, column and line, and Pie and Donut charts. Waterfall, Funnel, Scatter and custom visuals are not supported. If the Annotate option does not appear, check that you are looking at a single supported visual rather than a full page or an unsupported chart type.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Where annotations are supported<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Scope and visual types decide whether Annotate appears</text>
+
+  <rect x="60" y="150" width="400" height="330" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="92" y="174"/><text x="118" y="190" class="ct ">Scope</text>
+  <rect x="92" y="214" width="150" height="100" rx="6" fill="#141421"/><rect x="102" y="224" width="130" height="80" rx="3" fill="#FFFFFF"/>
+  <rect x="116.0" y="268.8" width="14.1" height="25.2" fill="#141421"/><rect x="138.0" y="252.0" width="14.1" height="42.0" fill="#141421"/><rect x="160.0" y="260.4" width="14.1" height="33.6" fill="#141421"/><rect x="181.9" y="240.8" width="14.1" height="53.2" fill="#F39454"/><rect x="203.9" y="263.2" width="14.1" height="30.8" fill="#141421"/>
+  <use href="#ok" x="242" y="214"/>
+  <rect x="290" y="214" width="64" height="46" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <rect x="300.0" y="239.4" width="6.1" height="12.6" fill="#D7D8D8"/><rect x="309.5" y="231.0" width="6.1" height="21.0" fill="#D7D8D8"/><rect x="319.0" y="235.2" width="6.1" height="16.8" fill="#D7D8D8"/><rect x="328.4" y="225.4" width="6.1" height="26.6" fill="#D7D8D8"/><rect x="337.9" y="236.6" width="6.1" height="15.4" fill="#D7D8D8"/>
+  <rect x="362" y="214" width="64" height="46" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <rect x="372.0" y="239.4" width="6.1" height="12.6" fill="#D7D8D8"/><rect x="381.5" y="231.0" width="6.1" height="21.0" fill="#D7D8D8"/><rect x="391.0" y="235.2" width="6.1" height="16.8" fill="#D7D8D8"/><rect x="400.4" y="225.4" width="6.1" height="26.6" fill="#D7D8D8"/><rect x="409.9" y="236.6" width="6.1" height="15.4" fill="#D7D8D8"/>
+  <rect x="290" y="266" width="64" height="46" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <rect x="300.0" y="291.4" width="6.1" height="12.6" fill="#D7D8D8"/><rect x="309.5" y="283.0" width="6.1" height="21.0" fill="#D7D8D8"/><rect x="319.0" y="287.2" width="6.1" height="16.8" fill="#D7D8D8"/><rect x="328.4" y="277.4" width="6.1" height="26.6" fill="#D7D8D8"/><rect x="337.9" y="288.6" width="6.1" height="15.4" fill="#D7D8D8"/>
+  <rect x="362" y="266" width="64" height="46" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5"/>
+  <rect x="372.0" y="291.4" width="6.1" height="12.6" fill="#D7D8D8"/><rect x="381.5" y="283.0" width="6.1" height="21.0" fill="#D7D8D8"/><rect x="391.0" y="287.2" width="6.1" height="16.8" fill="#D7D8D8"/><rect x="400.4" y="277.4" width="6.1" height="26.6" fill="#D7D8D8"/><rect x="409.9" y="288.6" width="6.1" height="15.4" fill="#D7D8D8"/>
+  <use href="#no" x="434" y="214"/>
+  <text x="167" y="338" class="s" text-anchor="middle"><tspan class="h">Single visual</tspan></text>
+  <text x="362" y="338" class="s" text-anchor="middle">Whole report page</text>
+  <use href="#ok" x="102" y="386"/><text x="120" y="391" class="r">Works on an add-in showing a</text>
+  <use href="#no" x="102" y="442"/><text x="120" y="447" class="r">Not on an add-in showing a</text>
+  <text x="120" y="410" class="r"><tspan class="h">single visual</tspan></text>
+  <text x="120" y="466" class="r"><tspan class="h">whole report page</tspan></text>
+  <rect x="480" y="150" width="660" height="155" rx="14" fill="#C9DCE7"/>
+  <use href="#ok" x="512" y="186"/>
+  <text x="532" y="192" class="r" style="font-size:17px"><tspan class="h">Supported visual types</tspan></text>
+  <rect x="512" y="220" width="47" height="30" rx="15.0" fill="#141421"/><text x="535.5" y="239.68" font-size="13" class="h white" text-anchor="middle">Bar</text>
+  <rect x="567" y="220" width="69" height="30" rx="15.0" fill="#141421"/><text x="601.5" y="239.68" font-size="13" class="h white" text-anchor="middle">Column</text>
+  <rect x="644" y="220" width="55" height="30" rx="15.0" fill="#141421"/><text x="671.5" y="239.68" font-size="13" class="h white" text-anchor="middle">Line</text>
+  <rect x="707" y="220" width="47" height="30" rx="15.0" fill="#141421"/><text x="730.5" y="239.68" font-size="13" class="h white" text-anchor="middle">Pie</text>
+  <rect x="762" y="220" width="62" height="30" rx="15.0" fill="#141421"/><text x="793.0" y="239.68" font-size="13" class="h white" text-anchor="middle">Donut</text>
+  <text x="512" y="280" class="r"><tspan class="h">Cartesian</tspan> charts (such as bar, column and line) and <tspan class="h">Pie / Donut</tspan> charts</text>
+  <rect x="480" y="325" width="660" height="155" rx="14" fill="#EDEDED"/>
+  <use href="#no" x="512" y="361"/>
+  <text x="532" y="367" class="r" style="font-size:17px"><tspan class="h">Not supported</tspan></text>
+  <rect x="512" y="395" width="91" height="30" rx="15.0" fill="#D7D8D8"/><text x="557.5" y="414.68" font-size="13" class="h muted" text-anchor="middle">Waterfall</text>
+  <rect x="611" y="395" width="69" height="30" rx="15.0" fill="#D7D8D8"/><text x="645.5" y="414.68" font-size="13" class="h muted" text-anchor="middle">Funnel</text>
+  <rect x="688" y="395" width="76" height="30" rx="15.0" fill="#D7D8D8"/><text x="726.0" y="414.68" font-size="13" class="h muted" text-anchor="middle">Scatter</text>
+  <rect x="772" y="395" width="127" height="30" rx="15.0" fill="#D7D8D8"/><text x="835.5" y="414.68" font-size="13" class="h muted" text-anchor="middle">Custom visuals</text>
+  <text x="512" y="455" class="s">Use generic PowerPoint shapes and text for these instead</text>
+  <rect x="60" y="500" width="1080" height="70" rx="14" fill="#141421"/>
+  <use href="#info-w" x="92" y="535"/>
+  <text x="112" y="540" class="white"><tspan class="h">Annotate option missing?</tspan> Check that you are on a <tspan class="h">single supported visual</tspan>, not a full page or an unsupported chart type</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One visual, supported type</text>
+  <text x="92" y="661" font-size="14" class="iron">Cartesian and <tspan class="h mango">Pie / Donut</tspan> charts only.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">No annotations on a <tspan class="h mango">full report page</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

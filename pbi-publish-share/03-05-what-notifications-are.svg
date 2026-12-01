@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What Power BI notifications in Teams are</title>
+  <desc id="d">Power BI sends activity-based notifications into Microsoft Teams. They are not data-threshold alerts and not report subscriptions being rerouted. They cover events such as a report or other item shared with you, someone requesting access to content you own, which you can grant from within Teams, a goal or metric assigned to you in a scorecard, an @mention in a metric note, and a metric status change such as moving off-track.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What Power BI notifications in Teams are<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Activity-based notifications about things that happen to you and your content</text>
+
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#EDEDED"/>
+  <use href="#no" x="94" y="190"/>
+  <text x="114" y="196" class="r" style="font-size:16.5px"><tspan class="h">Not data alerts</tspan></text>
+  <text x="92" y="236" class="s" style="font-size:14px">They are not data-threshold</text>
+  <text x="92" y="258" class="s" style="font-size:14px">alerts on your numbers</text>
+  <path d="M100 320 L150 296 L200 308 L250 280 L300 290" fill="none" stroke="#D7D8D8" stroke-width="3"/><path d="M92 286 H320" stroke="#70706F" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="60" y="370" width="340" height="200" rx="14" fill="#EDEDED"/>
+  <use href="#no" x="94" y="410"/>
+  <text x="114" y="416" class="r" style="font-size:16.5px"><tspan class="h">Not subscriptions</tspan></text>
+  <text x="92" y="456" class="s" style="font-size:14px">They are not report subscriptions</text>
+  <text x="92" y="478" class="s" style="font-size:14px">being rerouted to Teams</text>
+  <rect x="92" y="500" width="54" height="40" rx="4" fill="#D7D8D8"/><path d="M95 504 L119 522 L143 504" fill="none" stroke="#70706F" stroke-width="2.4"/>
+  <rect x="420" y="150" width="720" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="452" y="176"/><text x="478" y="192" class="ct ">Activity events, surfaced where you already work</text>
+  <rect x="452" y="222" width="656" height="54" rx="10" fill="#F6F6F6"/>
+  <g transform="translate(482 248) scale(0.85)"><path d="M-11 7 C-11 -4 -9 -13 0 -13 C9 -13 11 -4 11 7 L14 10 H-14 Z" fill="#141421"/><circle cy="14" r="3.5" fill="#141421"/></g>
+  <text x="510" y="254" class="r" style="font-size:14.5px">A report (or other item) was <tspan class="h">shared with you</tspan></text>
+  <rect x="452" y="288" width="656" height="54" rx="10" fill="#C9DCE7"/>
+  <g transform="translate(482 314) scale(0.85)"><path d="M-11 7 C-11 -4 -9 -13 0 -13 C9 -13 11 -4 11 7 L14 10 H-14 Z" fill="#141421"/><circle cy="14" r="3.5" fill="#141421"/></g>
+  <text x="510" y="320" class="r" style="font-size:14.5px">Someone <tspan class="h">requested access</tspan> to content you own</text>
+  <rect x="939" y="302" width="153" height="26" rx="13.0" fill="#F39454"/><text x="1015.5" y="319.32" font-size="12" class="h " text-anchor="middle">grant it from Teams</text>
+  <rect x="452" y="354" width="656" height="54" rx="10" fill="#F6F6F6"/>
+  <g transform="translate(482 380) scale(0.85)"><path d="M-11 7 C-11 -4 -9 -13 0 -13 C9 -13 11 -4 11 7 L14 10 H-14 Z" fill="#141421"/><circle cy="14" r="3.5" fill="#141421"/></g>
+  <text x="510" y="386" class="r" style="font-size:14.5px">A <tspan class="h">goal or metric was assigned</tspan> to you in a scorecard</text>
+  <rect x="452" y="420" width="656" height="54" rx="10" fill="#F6F6F6"/>
+  <g transform="translate(482 446) scale(0.85)"><path d="M-11 7 C-11 -4 -9 -13 0 -13 C9 -13 11 -4 11 7 L14 10 H-14 Z" fill="#141421"/><circle cy="14" r="3.5" fill="#141421"/></g>
+  <text x="510" y="452" class="r" style="font-size:14.5px">You were <tspan class="h">@mentioned</tspan> in a metric note</text>
+  <rect x="452" y="486" width="656" height="54" rx="10" fill="#F6F6F6"/>
+  <g transform="translate(482 512) scale(0.85)"><path d="M-11 7 C-11 -4 -9 -13 0 -13 C9 -13 11 -4 11 7 L14 10 H-14 Z" fill="#141421"/><circle cy="14" r="3.5" fill="#141421"/></g>
+  <text x="510" y="518" class="r" style="font-size:14.5px">A <tspan class="h">metric’s status changed</tspan>, for example moved off-track</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Notifications about events, not about data</text>
+  <text x="92" y="661" font-size="14" class="iron">Sharing, <tspan class="h mango">access requests</tspan>, goals and metrics.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Delivered into <tspan class="h mango">Teams</tspan>, where you already work.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

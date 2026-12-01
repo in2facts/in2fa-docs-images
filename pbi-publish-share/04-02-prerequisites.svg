@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Prerequisites to add live content</title>
+  <desc id="d">Before adding live Power BI content to PowerPoint you need Office version 2312 (Build 17126) or later, or PowerPoint on the web; the WebView2 runtime on desktop clients; a Fabric (Power BI) Free license for content in Premium or Fabric F64+ capacity, or a Pro license when the content is in shared capacity, PPU not being the gating factor; access to the report and semantic model; and PowerPoint and Power BI signed in with the same work account.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Prerequisites to add live content<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Five checks before you insert Power BI into a slide (detail in Topic 1)</text>
+
+  <rect x="60" y="150" width="600" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="92" y="188" class="lbl">PRE-FLIGHT CHECKLIST</text>
+  <rect x="92" y="216" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 226 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="232" class="r" style="font-size:15px"><tspan class="h">Office</tspan></text>
+  <text x="240" y="232" class="r" style="font-size:14.5px"><tspan class="h">Version 2312</tspan> (Build 17126) or later,</text>
+  <text x="240" y="253" class="r" style="font-size:14.5px">or PowerPoint on the web</text>
+  <rect x="92" y="270" width="536" height="1" fill="#D7D8D8"/>
+  <rect x="92" y="286" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 296 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="302" class="r" style="font-size:15px"><tspan class="h">WebView2</tspan></text>
+  <text x="240" y="302" class="r" style="font-size:14.5px">The <tspan class="h">WebView2</tspan> runtime on</text>
+  <text x="240" y="323" class="r" style="font-size:14.5px">desktop clients</text>
+  <rect x="92" y="340" width="536" height="1" fill="#D7D8D8"/>
+  <rect x="92" y="356" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 366 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="372" class="r" style="font-size:15px"><tspan class="h">License</tspan></text>
+  <text x="240" y="372" class="r" style="font-size:14.5px"><tspan class="h">Free</tspan> on Premium / Fabric <tspan class="h">F64+</tspan>;</text>
+  <text x="240" y="393" class="r" style="font-size:14.5px"><tspan class="h">Pro</tspan> only for shared capacity</text>
+  <rect x="92" y="410" width="536" height="1" fill="#D7D8D8"/>
+  <rect x="92" y="426" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 436 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="442" class="r" style="font-size:15px"><tspan class="h">Access</tspan></text>
+  <text x="240" y="442" class="r" style="font-size:14.5px"><tspan class="h">Access</tspan> to the report and the</text>
+  <text x="240" y="463" class="r" style="font-size:14.5px">semantic model</text>
+  <rect x="92" y="480" width="536" height="1" fill="#D7D8D8"/>
+  <rect x="92" y="496" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 506 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="128" y="512" class="r" style="font-size:15px"><tspan class="h">Account</tspan></text>
+  <text x="240" y="512" class="r" style="font-size:14.5px">PowerPoint and Power BI on the</text>
+  <text x="240" y="533" class="r" style="font-size:14.5px"><tspan class="h">same work account</tspan></text>
+  <rect x="690" y="150" width="450" height="290" rx="14" fill="#141421"/>
+  <text x="722" y="190" class="white" style="font-size:17px"><tspan class="h">Which license?</tspan></text>
+  <text x="722" y="216" class="iron" style="font-size:13.5px">It depends on where the content lives</text>
+  <rect x="722" y="244" width="386" height="60" rx="10" fill="#2A2A3A"/>
+  <text x="744" y="280" class="white" style="font-size:15px"><tspan class="h">Premium / Fabric F64+</tspan></text>
+  <rect x="1008" y="259" width="80" height="30" rx="15.0" fill="#F39454"/><text x="1048.0" y="279.04" font-size="14" class="h " text-anchor="middle">Free</text>
+  <rect x="722" y="320" width="386" height="60" rx="10" fill="#2A2A3A"/>
+  <text x="744" y="356" class="white" style="font-size:15px"><tspan class="h">Shared capacity</tspan></text>
+  <rect x="1008" y="335" width="80" height="30" rx="15.0" fill="#FFFFFF"/><text x="1048.0" y="355.04" font-size="14" class="h " text-anchor="middle">Pro</text>
+  <text x="722" y="414" class="white" style="font-size:14.5px">PPU is <tspan class="h">not</tspan> the gating factor</text>
+  <rect x="690" y="460" width="450" height="110" rx="14" fill="#C9DCE7"/>
+  <use href="#info-w" x="722" y="496"/>
+  <text x="742" y="501" class="r" style="font-size:15.5px"><tspan class="h">Plus access, always</tspan></text>
+  <text x="718" y="530" class="s" style="font-size:13.5px">Without access to the report and model,</text>
+  <text x="718" y="550" class="s" style="font-size:13.5px">a license alone shows no data</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Check all five before inserting</text>
+  <text x="92" y="661" font-size="14" class="iron">Details for each check are in <tspan class="h mango">Topic 1</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Capacity</tspan>, not PPU, decides the license.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">No data is exported to the slide</title>
+  <desc id="d">No data is exported when you add Power BI content to a slide: the add-in renders live data that stays in the Power BI service, a window onto the report rather than a copy. The content always respects the viewer Power BI permissions and row-level security; someone without access to the report or semantic model sees a you do not have access message instead of the data; and the PowerPoint file size is not meaningfully affected. Governance is therefore about who can use the add-in and where the entry points appear.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">No data is exported to the slide<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The add-in is a window onto the report, not a copy of it</text>
+
+  <rect x="60" y="150" width="420" height="250" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="92" y="174"/><text x="118" y="190" class="ct ">Power BI service</text>
+  <rect x="120.0" y="220.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="120.0" y="220.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><rect x="172.0" y="220.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="172.0" y="220.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><rect x="146.0" y="259.0" width="33.800000000000004" height="26.0" rx="3.9000000000000004" fill="#141421"/><rect x="146.0" y="259.0" width="33.800000000000004" height="7.800000000000001" rx="2.6" fill="#F39454"/><path d="M153.8 233.0 H172.0 M136.9 246.0 L153.8 259.0 M188.9 246.0 L172.0 259.0" stroke="#F39454" stroke-width="2.6"/>
+  <text x="232" y="242" class="r" style="font-size:15.5px"><tspan class="h">Data stays here</tspan></text>
+  <text x="232" y="264" class="s">Permissions and RLS</text>
+  <text x="92" y="340" class="r">Report and semantic model</text>
+  <text x="92" y="364" class="r">with <tspan class="h">row-level security</tspan></text>
+  <path d="M490 275 H568" stroke="#F39454" stroke-width="3"/><path d="M566 267 L580 275 L566 283 Z" fill="#F39454"/>
+  <text x="535" y="260" class="s" text-anchor="middle">live view</text>
+  <rect x="590" y="150" width="550" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="622" y="174"/><text x="648" y="190" class="ct ">PowerPoint file</text>
+  <rect x="622" y="214" width="250" height="160" rx="8" fill="#141421"/><rect x="636" y="228" width="222" height="132" rx="4" fill="#FFFFFF" stroke="#F39454" stroke-width="2" stroke-dasharray="6 4"/>
+  <rect x="660.0" y="298.6" width="24.0" height="41.4" fill="#141421"/><rect x="697.5" y="271.0" width="24.0" height="69.0" fill="#141421"/><rect x="735.0" y="284.8" width="24.0" height="55.2" fill="#141421"/><rect x="772.5" y="252.6" width="24.0" height="87.4" fill="#F39454"/><rect x="810.0" y="289.4" width="24.0" height="50.6" fill="#141421"/>
+  <text x="896" y="250" class="r" style="font-size:15.5px"><tspan class="h">A window</tspan></text>
+  <text x="896" y="272" class="s">onto the report</text>
+  <text x="896" y="316" class="r" style="font-size:15.5px"><tspan class="h">No data</tspan></text>
+  <text x="896" y="338" class="s">embedded in the file</text>
+  <rect x="60" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="94" y="456"/>
+  <text x="114" y="462" class="r" style="font-size:16px"><tspan class="h">Respects permissions</tspan></text>
+  <text x="90" y="500" class="r">Always the viewer’s Power BI</text>
+  <text x="90" y="524" class="r">permissions and <tspan class="h">RLS</tspan></text>
+  <rect x="426" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#no" x="460" y="456"/>
+  <text x="480" y="462" class="r" style="font-size:16px"><tspan class="h">No access, no data</tspan></text>
+  <text x="456" y="500" class="r">A “you don’t have access”</text>
+  <text x="456" y="524" class="r">message, not the data</text>
+  <rect x="792" y="420" width="348" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#info" x="826" y="456"/>
+  <text x="846" y="462" class="r" style="font-size:16px"><tspan class="h">File size unaffected</tspan></text>
+  <text x="822" y="500" class="r">The data is not embedded</text>
+  <text x="822" y="524" class="r">in the PowerPoint file</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Governance is about who and where, not leaks</text>
+  <text x="92" y="661" font-size="14" class="iron">Control <tspan class="h mango">who can use</tspan> the add-in.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">And <tspan class="h mango">where the entry points</tspan> appear.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

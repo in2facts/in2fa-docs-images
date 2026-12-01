@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator checklist</title>
+  <desc id="d">Administrator checklist for the PowerPoint add-in. Power BI administrators: set Enable Power BI add-in for PowerPoint appropriately under Export and sharing settings; make sure in-scope users have access to the relevant workspaces, reports and semantic models; understand capacity and licensing, Free for F64+ or Premium content and Pro for shared capacity. Microsoft 365 administrators: users are on Office version 2312 (Build 17126) or later; the WebView2 runtime is present on desktop clients; optional connected experiences are enabled and Office add-in settings allow the add-in.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator checklist<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two admin roles share the work of enabling the add-in</text>
+
+  <rect x="60" y="150" width="531" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#person" x="104" y="196"/>
+  <text x="130" y="200" class="r" style="font-size:18px"><tspan class="h">Power BI administrators</tspan></text>
+  <rect x="92" y="230" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 240 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="126" y="245" class="r" style="font-size:14.5px"><tspan class="h">Enable Power BI add-in for</tspan></text>
+  <text x="126" y="267" class="r" style="font-size:14.5px"><tspan class="h">PowerPoint</tspan> set appropriately</text>
+  <text x="126" y="289" class="r" style="font-size:14.5px">under Export and sharing settings</text>
+  <rect x="92" y="318" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 328 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="126" y="333" class="r" style="font-size:14.5px">In-scope users have <tspan class="h">access</tspan> to</text>
+  <text x="126" y="355" class="r" style="font-size:14.5px">the workspaces, reports and</text>
+  <text x="126" y="377" class="r" style="font-size:14.5px">semantic models</text>
+  <rect x="92" y="406" width="20" height="20" rx="4" fill="#F39454"/><path d="M97 416 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="126" y="421" class="r" style="font-size:14.5px">Capacity and licensing understood:</text>
+  <text x="126" y="443" class="r" style="font-size:14.5px"><tspan class="h">Free</tspan> for F64+/Premium content,</text>
+  <text x="126" y="465" class="r" style="font-size:14.5px"><tspan class="h">Pro</tspan> for shared capacity</text>
+  <rect x="88" y="498" width="475" height="52" rx="10" fill="#FFFFFF"/>
+  <text x="108" y="518" class="lbl">WHERE</text>
+  <text x="108" y="539" class="s" style="font-size:13.5px">Fabric admin portal › Tenant settings</text>
+  <rect x="609" y="150" width="531" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person-m" x="653" y="196"/>
+  <text x="679" y="200" class="r" style="font-size:18px"><tspan class="h">Microsoft 365 administrators</tspan></text>
+  <rect x="641" y="230" width="20" height="20" rx="4" fill="#F39454"/><path d="M646 240 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="675" y="245" class="r" style="font-size:14.5px">Users are on <tspan class="h">Office version 2312</tspan></text>
+  <text x="675" y="267" class="r" style="font-size:14.5px">(Build 17126) or later</text>
+  <rect x="641" y="296" width="20" height="20" rx="4" fill="#F39454"/><path d="M646 306 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="675" y="311" class="r" style="font-size:14.5px">The <tspan class="h">WebView2 runtime</tspan> is present</text>
+  <text x="675" y="333" class="r" style="font-size:14.5px">on desktop clients</text>
+  <rect x="641" y="362" width="20" height="20" rx="4" fill="#F39454"/><path d="M646 372 l4 4 l7 -8" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="675" y="377" class="r" style="font-size:14.5px"><tspan class="h">Optional connected experiences</tspan></text>
+  <text x="675" y="399" class="r" style="font-size:14.5px">are enabled and Office add-in</text>
+  <text x="675" y="421" class="r" style="font-size:14.5px">settings allow the add-in (Topic 5)</text>
+  <rect x="637" y="498" width="475" height="52" rx="10" fill="#F6F6F6"/>
+  <text x="657" y="518" class="lbl">WHERE</text>
+  <text x="657" y="539" class="s" style="font-size:13.5px">Office clients and Office add-in settings (Topic 5)</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Both sides must be ready</text>
+  <text x="92" y="661" font-size="14" class="iron">Power BI: <tspan class="h mango">setting, access, licensing</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Microsoft 365: <tspan class="h mango">Office, WebView2, add-ins</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

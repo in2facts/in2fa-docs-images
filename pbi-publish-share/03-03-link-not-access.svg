@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Sharing doesn’t grant access</title>
+  <desc id="d">Starting a Teams chat about a report sends people a link, not access. Access is still decided by Power BI permissions: someone who already has permission can open the content, someone without permission cannot get in with the link alone. Manage permissions separately in Power BI, ideally with a Microsoft 365 group on the workspace so the right people have access before you share. The share dialog may offer to grant access, but a shared link is no substitute for managed permissions.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Sharing doesn’t grant access<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">A Teams chat about a report sends a link, not a permission</text>
+
+  <rect x="60" y="150" width="310" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="90" y="176"/><text x="116" y="192" class="ct ">You share in Teams</text>
+  <path d="M102 216 H328 a12 12 0 0 1 12 12 V264 a12 12 0 0 1 -12 12 H120 L104 288 L108 276 H102 a12 12 0 0 1 -12 -12 V228 a12 12 0 0 1 12 -12 Z" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="110" y="252" font-size="14" class="h">Report link</text><rect x="110" y="256" width="77" height="1.6" fill="#141421"/>
+  <text x="90" y="330" class="r" style="font-size:14.5px">Recipients get a <tspan class="h">link</tspan></text>
+  <text x="90" y="354" class="r" style="font-size:14.5px"><tspan class="muted">not access</tspan></text>
+  <path d="M374 275 H404" stroke="#F39454" stroke-width="3"/><path d="M402 267 L416 275 L402 283 Z" fill="#F39454"/>
+  <rect x="420" y="150" width="330" height="250" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="450" y="176"/><text x="476" y="192" class="ct white">Power BI permissions</text>
+  <path d="M576 240 V232 a9 9 0 0 1 18 0 V240" fill="none" stroke="#F39454" stroke-width="3.5"/><rect x="570" y="240" width="30" height="24" rx="4" fill="#F39454"/><circle cx="585" cy="251" r="3" fill="#141421"/>
+  <text x="450" y="320" class="iron" style="font-size:14.5px">Access is still decided by</text>
+  <text x="450" y="344" class="iron" style="font-size:14.5px">permissions in <tspan class="h">Power BI</tspan></text>
+  <path d="M754 275 H784" stroke="#F39454" stroke-width="3"/><path d="M782 267 L796 275 L782 283 Z" fill="#F39454"/>
+  <rect x="800" y="150" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="830" y="190" class="lbl">WHEN THEY OPEN THE LINK</text>
+  <use href="#ok" x="834" y="230"/><text x="852" y="235" class="r"><tspan class="h">Already has permission:</tspan></text><text x="852" y="254" class="r">the content opens</text>
+  <use href="#no" x="834" y="297"/><text x="852" y="302" class="r"><tspan class="h">No permission:</tspan> the link alone</text><text x="852" y="321" class="r">does not let them in</text>
+  <rect x="60" y="420" width="540" height="150" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="92" y="446"/><text x="118" y="462" class="ct ">Manage permissions separately</text>
+  <use href="#ok" x="96" y="500"/><text x="114" y="505" class="r">Ideally a <tspan class="h">Microsoft 365 group</tspan> on the workspace</text>
+  <use href="#ok" x="96" y="534"/><text x="114" y="539" class="r">So the right people have access <tspan class="h">before</tspan> you share</text>
+  <rect x="620" y="420" width="520" height="150" rx="14" fill="#EDEDED"/>
+  <use href="#info" x="652" y="460"/>
+  <text x="672" y="465" class="r" style="font-size:15px"><tspan class="h">The share dialog may offer to grant access</tspan></text>
+  <text x="652" y="500" class="s" style="font-size:13.5px">Useful when you share a report, but the rule stands:</text>
+  <text x="652" y="522" class="s" style="font-size:13.5px">a shared link is no substitute for managed permissions</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">A link is not a permission</text>
+  <text x="92" y="661" font-size="14" class="iron">Teams carries the <tspan class="h mango">link</tspan>; Power BI decides <tspan class="h mango">access</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Give access with a <tspan class="h mango">Microsoft 365 group</tspan> first.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

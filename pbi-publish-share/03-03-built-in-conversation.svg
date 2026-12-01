@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">A built-in way to start the conversation</title>
+  <desc id="d">Power BI has a built-in feature to start a Teams conversation about content. From the Power BI service you hand a report, dashboard, visual or semantic model straight to a Teams person, group chat or channel in a couple of clicks, instead of copying a URL, switching apps and pasting it yourself. Depending on where you are it appears as Share to Teams or Chat in Teams; both open the same Teams sharing dialog.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">A built-in way to start the conversation<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Hand Power BI content straight to a Teams chat or channel in a couple of clicks</text>
+
+  <rect x="60" y="150" width="400" height="420" rx="14" fill="#EDEDED"/>
+  <text x="92" y="190" class="lbl">YOU DO NOT HAVE TO</text>
+  <circle cx="106" cy="250" r="14" fill="#D7D8D8"/>
+  <text x="106" y="255" class="muted" text-anchor="middle" style="font-size:14px"><tspan class="h">1</tspan></text>
+  <text x="136" y="251" class="muted" style="font-size:16px"><tspan class="h">Copy the URL</tspan></text>
+  <text x="136" y="275" class="muted" style="font-size:14px">from the Power BI service</text>
+  <rect x="105" y="270" width="2" height="72" fill="#D7D8D8"/>
+  <circle cx="106" cy="362" r="14" fill="#D7D8D8"/>
+  <text x="106" y="367" class="muted" text-anchor="middle" style="font-size:14px"><tspan class="h">2</tspan></text>
+  <text x="136" y="363" class="muted" style="font-size:16px"><tspan class="h">Switch apps</tspan></text>
+  <text x="136" y="387" class="muted" style="font-size:14px">over to Microsoft Teams</text>
+  <rect x="105" y="382" width="2" height="72" fill="#D7D8D8"/>
+  <circle cx="106" cy="474" r="14" fill="#D7D8D8"/>
+  <text x="106" y="479" class="muted" text-anchor="middle" style="font-size:14px"><tspan class="h">3</tspan></text>
+  <text x="136" y="475" class="muted" style="font-size:16px"><tspan class="h">Paste it yourself</tspan></text>
+  <text x="136" y="499" class="muted" style="font-size:14px">into a chat or channel</text>
+  <use href="#no" x="412" y="190"/>
+  <rect x="480" y="150" width="660" height="420" rx="14" fill="#C9DCE7"/>
+  <text x="512" y="190" class="lbl">SHARE TO TEAMS  /  CHAT IN TEAMS</text>
+  <rect x="512" y="216" width="160" height="44" rx="8" fill="#FFFFFF"/><rect x="512" y="216" width="6" height="44" rx="3" fill="#F39454"/>
+  <text x="530" y="243" class="r" style="font-size:14.5px"><tspan class="h">Report</tspan></text>
+  <rect x="512" y="272" width="160" height="44" rx="8" fill="#FFFFFF"/><rect x="512" y="272" width="6" height="44" rx="3" fill="#F39454"/>
+  <text x="530" y="299" class="r" style="font-size:14.5px"><tspan class="h">Dashboard</tspan></text>
+  <rect x="512" y="328" width="160" height="44" rx="8" fill="#FFFFFF"/><rect x="512" y="328" width="6" height="44" rx="3" fill="#F39454"/>
+  <text x="530" y="355" class="r" style="font-size:14.5px"><tspan class="h">Visual</tspan></text>
+  <rect x="512" y="384" width="160" height="44" rx="8" fill="#FFFFFF"/><rect x="512" y="384" width="6" height="44" rx="3" fill="#F39454"/>
+  <text x="530" y="411" class="r" style="font-size:14.5px"><tspan class="h">Semantic model</tspan></text>
+  <path d="M680 330 H714" stroke="#F39454" stroke-width="3"/><path d="M712 322 L726 330 L712 338 Z" fill="#F39454"/>
+  <rect x="730" y="262" width="180" height="136" rx="10" fill="#141421"/>
+  <text x="820" y="296" class="white" text-anchor="middle" style="font-size:14.5px"><tspan class="h">Teams sharing</tspan></text>
+  <text x="820" y="316" class="white" text-anchor="middle" style="font-size:14.5px"><tspan class="h">dialog</tspan></text>
+  <rect x="752" y="336" width="136" height="16" rx="4" fill="#F6F6F6"/><rect x="752" y="362" width="80" height="20" rx="10" fill="#F39454"/>
+  <path d="M914 330 H948" stroke="#F39454" stroke-width="3"/><path d="M946 322 L960 330 L946 338 Z" fill="#F39454"/>
+  <rect x="964" y="232" width="152" height="196" rx="10" fill="#FFFFFF"/>
+  <use href="#person" x="996" y="278"/>
+  <use href="#person-m" x="1030" y="278"/>
+  <use href="#person" x="1064" y="278"/>
+  <text x="1040" y="330" class="r" text-anchor="middle" style="font-size:14px"><tspan class="h">Person,</tspan></text>
+  <text x="1040" y="350" class="r" text-anchor="middle" style="font-size:14px"><tspan class="h">group chat</tspan></text>
+  <text x="1040" y="370" class="r" text-anchor="middle" style="font-size:14px"><tspan class="h">or channel</tspan></text>
+  <text x="1040" y="400" class="s" text-anchor="middle" style="font-size:13px">you choose</text>
+  <rect x="512" y="458" width="604" height="92" rx="10" fill="#FFFFFF"/>
+  <use href="#info" x="538" y="490"/>
+  <text x="558" y="495" class="r" style="font-size:15.5px"><tspan class="h">Two labels, one dialog</tspan></text>
+  <text x="558" y="523" class="s" style="font-size:13.5px"><tspan class="h">Share to Teams</tspan> or <tspan class="h">Chat in Teams</tspan>, depending on where you are</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Skip the copy-and-paste</text>
+  <text x="92" y="661" font-size="14" class="iron">Pick the <tspan class="h mango">people</tspan>, chat or channel in a couple of clicks.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Both labels open the <tspan class="h mango">same</tspan> Teams sharing dialog.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
