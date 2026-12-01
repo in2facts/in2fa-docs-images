@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">The tenant settings that gate embedding</title>
-  <desc id="d">Embedding is governed in the admin portal under OneLake catalog, Govern, Configurations, Tenant settings, Developer settings. Embed content in apps is required for the embed for your customers REST API method. Service principals can call Fabric public APIs is needed when the app authenticates with a service principal, is enabled by default for new tenants and is commonly scoped to a security group. Service principals can create workspaces, connections, and deployment pipelines is disabled by default and only for apps that provision those resources. Allow service principals to create and use profiles is for multitenant ISV apps. Publish to web governs the public embedding path and should be restricted to a small group. A service principal has access to every tenant setting it is enabled for, so always scope service-principal settings to a dedicated security group.</desc>
+  <desc id="d">Embedding is governed in the admin portal under OneLake catalog, Govern, Configurations, Tenant settings, Developer settings. Embed content in apps is required for the embed for your customers method and, as it controls REST API embedding in general, should stay on for embed for your organization apps too. Service principals can call Fabric public APIs is needed when the app authenticates with a service principal, is enabled by default for new tenants and is commonly scoped to a security group. Service principals can create workspaces, connections, and deployment pipelines is disabled by default and only for apps that provision those resources. Allow service principals to create and use profiles is for multitenant ISV apps. Publish to web governs the public embedding path and should be restricted to a small group. A service principal has access to every tenant setting it is enabled for, so always scope service-principal settings to a dedicated security group.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -40,7 +40,7 @@
   <rect x="61" y="151" width="1078" height="44" rx="13" fill="#141421"/><rect x="61" y="180" width="1078" height="15" fill="#141421"/>
   <text x="92" y="179" class="white" style="font-size:14px">OneLake catalog  ›  Govern  ›  Configurations  ›  <tspan class="h">Tenant settings</tspan>  ›  <tspan class="h mango">Developer settings</tspan></text>
   <text x="92" y="226" class="r" style="font-size:14px"><tspan class="h">Embed content in apps</tspan></text>
-  <text x="92" y="246" class="s muted" style="font-size:12.5px">Required for the embed for your customers (REST API) method</text>
+  <text x="92" y="246" class="s muted" style="font-size:12.5px">Required for app owns data; keep on for user owns data apps too</text>
   <rect x="948" y="216" width="160" height="28" rx="14.0" fill="#F39454"/><text x="1028.0" y="234.5" font-size="12.5" class="h " text-anchor="middle">Required</text>
   <rect x="92" y="256" width="1016" height="1" fill="#D7D8D8"/>
   <text x="92" y="278" class="r" style="font-size:14px"><tspan class="h">Service principals can call Fabric public APIs</tspan></text>

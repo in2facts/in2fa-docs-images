@@ -46,7 +46,7 @@
   <use href="#ok" x="96" y="507"/><text x="114" y="512" class="r">Rotate <tspan class="h">service-principal secrets</tspan></text><text x="114" y="531" class="r"><tspan class="muted">treat them as high-value credentials</tspan></text>
   <rect x="600" y="150" width="540" height="420" rx="14" fill="#141421"/>
   <use href="#brand-arrow" x="632" y="174"/><text x="658" y="190" class="ct white">Tenant settings</text>
-  <use href="#ok" x="636" y="244"/><text x="654" y="249" class="r white">Enable <tspan class="h">Embed content in apps</tspan></text><text x="654" y="268" class="r white">for app owns data, scoped to a security group</text>
+  <use href="#ok" x="636" y="244"/><text x="654" y="249" class="r white">Enable <tspan class="h">Embed content in apps</tspan></text><text x="654" y="268" class="r white">scoped to a group; needed by both embed types</text>
   <use href="#ok" x="636" y="325"/><text x="654" y="330" class="r white">Enable <tspan class="h">Service principals can call Fabric</tspan></text><text x="654" y="349" class="r white"><tspan class="h">public APIs</tspan>, scoped to a dedicated group</text>
   <use href="#ok" x="636" y="406"/><text x="654" y="411" class="r white">Leave <tspan class="h">create workspaces, connections</tspan></text><text x="654" y="430" class="r white"><tspan class="h">and deployment pipelines</tspan> off</text><text x="654" y="449" class="r white">unless the app provisions those resources</text>
   <use href="#ok" x="636" y="506"/><text x="654" y="511" class="r white">Keep <tspan class="h">Publish to web</tspan> restricted</text><text x="654" y="530" class="r white">public and search-engine discoverable</text>
