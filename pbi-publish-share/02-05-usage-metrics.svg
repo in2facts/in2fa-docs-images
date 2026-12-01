@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Built-in usage metrics</title>
+  <desc id="d">Power BI provides built-in usage metrics per report, covering the last 30 days. Opening them requires a Pro or PPU license and edit access to the report (Admin, Member or Contributor); Viewers cannot open them. The first time, Power BI creates a Usage Metrics Report semantic model in the workspace, owned by Power BI and refreshed daily; you can copy the report to build your own views. Report views count how often the report was opened; report page views count how often each page was shown, so one open with three pages visited is one report view and three page views. Usage metrics do not show why people use reports, decisions or business impact, or activity older than 30 days. With the per-user data setting off, users appear as Unnamed User. The feature is in preview, not supported in My workspace, dashboards use the older usage report, and subscription snapshots inflate report views.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Built-in usage metrics<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Per-report usage for the last 30 days, built on an auto-created semantic model</text>
+
+  <rect x="60" y="150" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">Who can open them</text>
+  <use href="#ok" x="94" y="222"/><text x="112" y="227" class="r"><tspan class="h">Pro</tspan> or <tspan class="h">PPU</tspan> license</text>
+  <use href="#ok" x="94" y="252"/><text x="112" y="257" class="r">Edit access to the report:</text>
+  <rect x="112" y="268" width="55" height="24" rx="12.0" fill="#141421"/><text x="139.5" y="284.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Admin</text>
+  <rect x="173" y="268" width="62" height="24" rx="12.0" fill="#3F3F4A"/><text x="204.0" y="284.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#F6F6F6">Member</text>
+  <rect x="241" y="268" width="95" height="24" rx="12.0" fill="#C9DCE7"/><text x="288.5" y="284.5" font-size="12" font-weight="700" text-anchor="middle" style="fill:#141421">Contributor</text>
+  <use href="#no" x="94" y="330"/><text x="112" y="335" class="r"><tspan class="h">Viewers</tspan> cannot: no menu option</text>
+  <use href="#info" x="94" y="360"/><text x="112" y="365" class="r">Per report, not per workspace</text>
+  <rect x="430" y="150" width="340" height="250" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="454" y="170"/><text x="480" y="186" class="ct ">What's behind them</text>
+  <path d="M456 210 V238 C456 246 490 246 490 238 V210" fill="#141421"/><ellipse cx="473" cy="210" rx="17" ry="6" fill="#3F3F4A"/><path d="M456 224 C456 231 490 231 490 224" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="504" y="222" class="r" font-size="14.5"><tspan class="h">Usage Metrics Report</tspan></text>
+  <text x="504" y="240" class="s">semantic model, auto-created</text>
+  <use href="#ok" x="464" y="278"/><text x="482" y="283" class="r">Created on <tspan class="h">first open</tspan> by Power BI</text>
+  <use href="#ok" x="464" y="307"/><text x="482" y="312" class="r">Refreshes <tspan class="h">daily</tspan> (up to yesterday)</text>
+  <use href="#ok" x="464" y="336"/><text x="482" y="341" class="r">Covers the <tspan class="h">last 30 days</tspan></text>
+  <use href="#ok" x="464" y="365"/><text x="482" y="370" class="r">Copy the report to build your own views</text>
+  <rect x="800" y="150" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="170"/><text x="850" y="186" class="ct ">Report vs. page views</text>
+  <rect x="846" y="208" width="56" height="70" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <rect x="872" y="214" width="56" height="70" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/>
+  <rect x="898" y="220" width="56" height="70" rx="4" fill="#F6F6F6" stroke="#141421" stroke-width="1.8"/>
+  <rect x="908" y="232" width="8" height="18" fill="#141421"/><rect x="920" y="224" width="8" height="26" fill="#F39454"/><rect x="932" y="236" width="8" height="14" fill="#141421"/>
+  <text x="1000" y="236" font-size="30" class="h mango">1</text><text x="1024" y="236" font-size="13" class="h">report view</text>
+  <text x="1000" y="272" font-size="30" class="h">3</text><text x="1024" y="272" font-size="13" class="h">page views</text>
+  <text x="824" y="314" class="s" font-size="13"><tspan class="h">Report views:</tspan> times the report was opened</text>
+  <text x="824" y="336" class="s" font-size="13"><tspan class="h">Page views:</tspan> times each page was shown</text>
+  <text x="824" y="368" class="s" font-size="13">One open, three pages visited = 1 + 3</text>
+  <rect x="60" y="416" width="520" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="434"/><text x="110" y="450" class="ct ">What they don't tell you</text>
+  <use href="#no" x="94" y="484"/><text x="112" y="489" class="r"><tspan class="h">Why</tspan> people use a report, or don't</text>
+  <use href="#no" x="94" y="511"/><text x="112" y="516" class="r">Decisions made or <tspan class="h">business impact</tspan></text>
+  <use href="#no" x="94" y="538"/><text x="112" y="543" class="r">Anything older than <tspan class="h">30 days</tspan></text>
+  <rect x="600" y="416" width="540" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="624" y="434"/><text x="650" y="450" class="ct ">Privacy and limits</text>
+  <use href="#info" x="634" y="484"/><text x="652" y="489" class="r"><tspan class="h">Per-user data</tspan> setting off → shown as <tspan class="h">Unnamed User</tspan></text>
+  <use href="#info" x="634" y="511"/><text x="652" y="516" class="r">Preview; not in <tspan class="h">My workspace</tspan>; dashboards use the old report</text>
+  <use href="#warn" x="634" y="538"/><text x="652" y="543" class="r"><tspan class="h">Subscription snapshots</tspan> inflate report views</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Useful numbers, read with care</text>
+  <text x="92" y="661" font-size="14" class="iron">Open them from the report's <tspan class="h mango">More options (...)</tspan> menu.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Export regularly if you need <tspan class="h mango">more than 30 days</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

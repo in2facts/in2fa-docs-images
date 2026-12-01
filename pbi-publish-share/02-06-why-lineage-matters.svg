@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Why data lineage matters</title>
+  <desc id="d">Why data lineage matters. For users: trust in where data comes from, auditing changes through the chain, finding which reports use a semantic model, and seeing what breaks if a model changes. For admins and governance teams: ensuring data flows through approved processes, identifying transformation and quality points, documenting data flows for compliance, and understanding dependencies to optimize refreshes. For data teams: seeing which reports depend on their model, knowing who is affected by changes, automatic documentation of data connections, and tracing errors through the pipeline.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Why data lineage matters<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Different people use the same lineage for different questions</text>
+
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#person" x="106" y="200"/>
+  <text x="84" y="260" class="r" font-size="18"><tspan class="h">For users</tspan></text>
+  <rect x="84" y="280" width="292" height="1" fill="#D7D8D8" opacity="1"/>
+  <use href="#ok" x="94" y="316"/><text x="112" y="321" class="r"><tspan class="h">Trust:</tspan> know where data comes from</text>
+  <use href="#ok" x="94" y="356"/><text x="112" y="361" class="r"><tspan class="h">Auditing:</tspan> track changes in the chain</text>
+  <use href="#ok" x="94" y="396"/><text x="112" y="401" class="r"><tspan class="h">Investigation:</tspan> find reports on a model</text>
+  <use href="#ok" x="94" y="436"/><text x="112" y="441" class="r"><tspan class="h">Impact:</tspan> see what a change breaks</text>
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#C9DCE7"/>
+  <path d="M476 176 L496 184 V198 C496 210 487 217 476 221 C465 217 456 210 456 198 V184 Z" fill="#141421"/><path d="M468 199 l6 6 l10 -11" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="454" y="260" class="r" font-size="18"><tspan class="h">For admins and governance</tspan></text>
+  <rect x="454" y="280" width="292" height="1" fill="#141421" opacity="0.18"/>
+  <use href="#ok" x="464" y="316"/><text x="482" y="321" class="r"><tspan class="h">Governance:</tspan> approved data flows</text>
+  <use href="#ok" x="464" y="356"/><text x="482" y="361" class="r"><tspan class="h">Quality:</tspan> find transformation points</text>
+  <use href="#ok" x="464" y="396"/><text x="482" y="401" class="r"><tspan class="h">Compliance:</tspan> document data flows</text>
+  <use href="#ok" x="464" y="436"/><text x="482" y="441" class="r"><tspan class="h">Capacity:</tspan> optimize refreshes</text>
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M834 186 V204 C834 211 858 211 858 204 V186" fill="#141421"/><ellipse cx="846" cy="186" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M834 195 C834 201 858 201 858 195" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="824" y="260" class="r" font-size="18"><tspan class="h">For data teams</tspan></text>
+  <rect x="824" y="280" width="292" height="1" fill="#D7D8D8" opacity="1"/>
+  <use href="#ok" x="834" y="316"/><text x="852" y="321" class="r"><tspan class="h">Impact:</tspan> which reports use my model</text>
+  <use href="#ok" x="834" y="356"/><text x="852" y="361" class="r"><tspan class="h">Change:</tspan> who is affected</text>
+  <use href="#ok" x="834" y="396"/><text x="852" y="401" class="r"><tspan class="h">Documentation:</tspan> automatic</text>
+  <use href="#ok" x="834" y="436"/><text x="852" y="441" class="r"><tspan class="h">Troubleshooting:</tspan> trace errors</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One map, three audiences</text>
+  <text x="92" y="661" font-size="14" class="iron">Users gain <tspan class="h mango">trust</tspan>; data teams see their <tspan class="h mango">impact</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Governance teams get <tspan class="h mango">documented</tspan> data flows.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

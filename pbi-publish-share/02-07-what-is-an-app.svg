@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What is a Power BI app?</title>
+  <desc id="d">A Power BI app is a curated collection of dashboards, reports and semantic models published from a workspace and distributed to a broad audience. A small team builds and collaborates in the workspace, including work-in-progress items; the app contains only the finished items chosen for consumers, with consistent navigation and branding, and reaches hundreds or thousands of viewers. Reasons to use an app instead of sharing the workspace: separation of build and consume, curation, scale, and controlled updates that go live when you re-publish.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What is a Power BI app?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Build in a workspace, deliver the finished product as an app</text>
+
+  <rect x="60" y="150" width="380" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M84 172 H100 L106 178 H130 V206 H84 Z" fill="#141421"/><rect x="84" y="184" width="46" height="3" fill="#F39454"/>
+  <text x="142" y="194" class="r" style="font-size:18px"><tspan class="h">Workspace</tspan></text>
+  <text x="142" y="214" class="s" style="font-size:13.5px">Where a small team builds</text>
+  <use href="#person" x="110" y="262"/>
+  <use href="#person" x="140" y="262"/>
+  <use href="#person" x="170" y="262"/>
+  <text x="196" y="268" class="s" style="font-size:13px">Authors</text>
+  <rect x="84" y="296" width="332" height="24" rx="6" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <text x="98" y="313" class="s" style="font-size:12.5px">Sales report</text>
+  <text x="402" y="313" class="s" text-anchor="end" style="font-size:11.5px">ready</text>
+  <rect x="84" y="326" width="332" height="24" rx="6" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.2"/>
+  <text x="98" y="343" class="s" style="font-size:12.5px">Margin report</text>
+  <text x="402" y="343" class="s" text-anchor="end" style="font-size:11.5px">ready</text>
+  <rect x="84" y="356" width="332" height="24" rx="6" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="98" y="373" class="s" style="font-size:12.5px">Draft analysis</text>
+  <text x="402" y="373" class="s" text-anchor="end" style="font-size:11.5px">work in progress</text>
+  <rect x="84" y="386" width="332" height="24" rx="6" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="98" y="403" class="s" style="font-size:12.5px">Test page</text>
+  <text x="402" y="403" class="s" text-anchor="end" style="font-size:11.5px">work in progress</text>
+  <use href="#arr" x="448" y="285"/>
+  <text x="466" y="322" class="s" text-anchor="middle" style="font-size:11.5px"><tspan class="h">Publish</tspan></text>
+  <rect x="490" y="150" width="300" height="270" rx="14" fill="#C9DCE7"/>
+  <rect x="514" y="172" width="14" height="14" rx="3" fill="#141421"/><rect x="531" y="172" width="14" height="14" rx="3" fill="#F39454"/><rect x="514" y="189" width="14" height="14" rx="3" fill="#141421"/><rect x="531" y="189" width="14" height="14" rx="3" fill="#141421"/>
+  <text x="560" y="194" class="r" style="font-size:18px"><tspan class="h">App</tspan></text>
+  <text x="560" y="214" class="s" style="font-size:13.5px">The curated product</text>
+  <rect x="514" y="250" width="252" height="32" rx="7" fill="#FFFFFF"/>
+  <rect x="518" y="251" width="30" height="30" rx="5" fill="#141421"/><rect x="524" y="267" width="5" height="9" fill="#F6F6F6"/><rect x="531" y="259" width="5" height="17" fill="#F39454"/><rect x="538" y="263" width="5" height="13" fill="#F6F6F6"/>
+  <text x="556" y="271" class="s" style="font-size:13px">Sales report</text>
+  <rect x="514" y="290" width="252" height="32" rx="7" fill="#FFFFFF"/>
+  <rect x="518" y="291" width="30" height="30" rx="5" fill="#141421"/><rect x="524" y="307" width="5" height="9" fill="#F6F6F6"/><rect x="531" y="299" width="5" height="17" fill="#F39454"/><rect x="538" y="303" width="5" height="13" fill="#F6F6F6"/>
+  <text x="556" y="311" class="s" style="font-size:13px">Margin report</text>
+  <text x="514" y="360" class="s" style="font-size:13.5px">Only finished, chosen items</text>
+  <text x="514" y="380" class="s" style="font-size:13.5px">Consistent navigation and branding</text>
+  <use href="#arr" x="798" y="285"/>
+  <rect x="840" y="150" width="300" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="864" y="194" class="r" style="font-size:18px"><tspan class="h">Broad audience</tspan></text>
+  <text x="864" y="214" class="s" style="font-size:13.5px">People who only consume</text>
+  <use href="#person-m" x="878" y="254"/>
+  <use href="#person-g" x="918" y="254"/>
+  <use href="#person-g" x="958" y="254"/>
+  <use href="#person-g" x="998" y="254"/>
+  <use href="#person-g" x="1038" y="254"/>
+  <use href="#person-m" x="1078" y="254"/>
+  <use href="#person-g" x="878" y="294"/>
+  <use href="#person-g" x="918" y="294"/>
+  <use href="#person-g" x="958" y="294"/>
+  <use href="#person-g" x="998" y="294"/>
+  <use href="#person-m" x="1038" y="294"/>
+  <use href="#person-g" x="1078" y="294"/>
+  <use href="#person-g" x="878" y="334"/>
+  <use href="#person-g" x="918" y="334"/>
+  <use href="#person-g" x="958" y="334"/>
+  <use href="#person-m" x="998" y="334"/>
+  <use href="#person-g" x="1038" y="334"/>
+  <use href="#person-g" x="1078" y="334"/>
+  <text x="864" y="390" class="s" style="font-size:13.5px">Hundreds or thousands of viewers</text>
+  <rect x="60" y="440" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="92" y="474"/>
+  <text x="110" y="479" class="r" style="font-size:15px"><tspan class="h">Build vs. consume</tspan></text>
+  <text x="84" y="508" class="s" style="font-size:13px">Authors keep editing; consumers</text>
+  <text x="84" y="527" class="s" style="font-size:13px">see only the published app</text>
+  <rect x="335" y="440" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="367" y="474"/>
+  <text x="385" y="479" class="r" style="font-size:15px"><tspan class="h">Curation</tspan></text>
+  <text x="359" y="508" class="s" style="font-size:13px">You choose what appears;</text>
+  <text x="359" y="527" class="s" style="font-size:13px">nothing half-finished leaks</text>
+  <rect x="610" y="440" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="642" y="474"/>
+  <text x="660" y="479" class="r" style="font-size:15px"><tspan class="h">Scale</tspan></text>
+  <text x="634" y="508" class="s" style="font-size:13px">One app reaches a large</text>
+  <text x="634" y="527" class="s" style="font-size:13px">audience consistently</text>
+  <rect x="885" y="440" width="255" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="917" y="474"/>
+  <text x="935" y="479" class="r" style="font-size:15px"><tspan class="h">Controlled updates</tspan></text>
+  <text x="909" y="508" class="s" style="font-size:13px">Changes go live when you</text>
+  <text x="909" y="527" class="s" style="font-size:13px">re-publish the app</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Microsoft's primary way to distribute content broadly</text>
+  <text x="92" y="661" font-size="14" class="iron">Don't add hundreds of consumers to the <tspan class="h mango">workspace</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Publish a curated <tspan class="h mango">app</tspan> for them instead.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

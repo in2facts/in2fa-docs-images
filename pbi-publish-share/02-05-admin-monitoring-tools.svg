@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Admin monitoring tools</title>
+  <desc id="d">Organization-wide monitoring, which requires admin access, relies on dedicated Fabric tools: the Govern report in the OneLake catalog (generally available) for organization-wide governance insights; the Admin monitoring workspace for tenant-level monitoring content; the Microsoft Fabric Capacity Metrics app for capacity utilization and performance; and the Feature usage and adoption report, still in preview and not planned to be expanded. Use them for organization-wide capacity planning, identifying underused workspaces for consolidation, trend analysis across departments and capacity optimization.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Admin monitoring tools<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Organization-wide monitoring now relies on dedicated Fabric tools</text>
+
+  <rect x="60" y="150" width="255" height="280" rx="14" fill="#C9DCE7"/>
+  <path d="M106 176 L128 184 V200 C128 213 118 220 106 224 C94 220 84 213 84 200 V184 Z" fill="#141421"/><path d="M97 200 l6 6 l11 -12" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="143" y="172" width="148" height="24" rx="12.0" fill="#F39454"/><text x="217.0" y="188.14" font-size="11.5" class="h " text-anchor="middle">Generally available</text>
+  <text x="84" y="260" class="r" font-size="16.5"><tspan class="h">Govern report</tspan></text>
+  <text x="84" y="287" class="s" font-size="12.5">In the OneLake catalog</text>
+  <text x="84" y="350" class="r" font-size="14">Organization-wide</text>
+  <text x="84" y="370" class="r" font-size="14">governance insights</text>
+  <rect x="335" y="150" width="255" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M359 178 H377 L383 184 H405 V218 H359 Z" fill="#141421"/><path d="M365 210 l9 -10 l7 6 l12 -14" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="359" y="260" class="r" font-size="16.5"><tspan class="h">Admin monitoring</tspan></text>
+  <text x="359" y="281" class="r" font-size="16.5"><tspan class="h">workspace</tspan></text>
+  <text x="359" y="308" class="s" font-size="12.5">For administrators</text>
+  <text x="359" y="350" class="r" font-size="14">Tenant-level monitoring</text>
+  <text x="359" y="370" class="r" font-size="14">content</text>
+  <rect x="610" y="150" width="255" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M634 214 a24 24 0 0 1 48 0" fill="none" stroke="#D7D8D8" stroke-width="7"/><path d="M634 214 a24 24 0 0 1 38 -19" fill="none" stroke="#F39454" stroke-width="7"/><path d="M658 214 l12 -14" stroke="#141421" stroke-width="3" stroke-linecap="round"/>
+  <text x="634" y="260" class="r" font-size="16.5"><tspan class="h">Fabric Capacity</tspan></text>
+  <text x="634" y="281" class="r" font-size="16.5"><tspan class="h">Metrics app</tspan></text>
+  <text x="634" y="308" class="s" font-size="12.5">Microsoft Fabric</text>
+  <text x="634" y="350" class="r" font-size="14">Capacity utilization</text>
+  <text x="634" y="370" class="r" font-size="14">and performance</text>
+  <rect x="885" y="150" width="255" height="280" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="909" y="190" width="10" height="24" fill="#D7D8D8"/><rect x="923" y="180" width="10" height="34" fill="#D7D8D8"/><rect x="937" y="194" width="10" height="20" fill="#D7D8D8"/>
+  <rect x="1045" y="172" width="71" height="24" rx="12.0" fill="#D7D8D8"/><text x="1080.5" y="188.14" font-size="11.5" class="h muted" text-anchor="middle">Preview</text>
+  <text x="909" y="260" class="r" font-size="16.5"><tspan class="h">Feature usage and</tspan></text>
+  <text x="909" y="281" class="r" font-size="16.5"><tspan class="h">adoption report</tspan></text>
+  <text x="909" y="308" class="s" font-size="12.5">Admin monitoring</text>
+  <text x="909" y="350" class="r" font-size="14">Not planned to be</text>
+  <text x="909" y="370" class="r" font-size="14">expanded further</text>
+  <rect x="60" y="450" width="1080" height="116" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="482" class="lbl">WHEN TO USE THESE TOOLS</text>
+  <rect x="84" y="498" width="271" height="30" rx="15.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="219.5" y="517.5" font-size="12.5" class="h " text-anchor="middle">Organization-wide capacity planning</text>
+  <rect x="365" y="498" width="271" height="30" rx="15.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="500.5" y="517.5" font-size="12.5" class="h " text-anchor="middle">Underused workspaces to consolidate</text>
+  <rect x="646" y="498" width="201" height="30" rx="15.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="746.5" y="517.5" font-size="12.5" class="h " text-anchor="middle">Trends across departments</text>
+  <rect x="857" y="498" width="173" height="30" rx="15.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="943.5" y="517.5" font-size="12.5" class="h " text-anchor="middle">Capacity optimization</text>
+  <use href="#warn" x="94" y="552"/>
+  <text x="112" y="556" class="s" font-size="13.5">All require <tspan class="h">admin</tspan> access</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Beyond a single workspace</text>
+  <text x="92" y="661" font-size="14" class="iron">Start with the <tspan class="h mango">Govern report</tspan> in the OneLake catalog.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Use the <tspan class="h mango">Capacity Metrics app</tspan> for capacity questions.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Best practices for monitoring</title>
+  <desc id="d">Best practices for monitoring. Be proactive: do not wait for problems, monitor regularly on a schedule, build monitoring into governance, act on findings promptly. Respect privacy: use aggregated data rather than focusing on individuals, do not assume low usage means failure, consider context such as a new report or niche audience, discuss findings with content owners. Communicate findings: share usage insights with stakeholders, explain what metrics mean, celebrate successful reports, decide on changes collaboratively. Focus on value, not just activity: high views do not always mean value, low views might be niche but important content, consider business impact, and factor in seasonal or project-based variations.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Best practices for monitoring<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Be proactive, respect privacy, share what you learn, and judge by value</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Be proactive</text>
+  <use href="#ok" x="94" y="226"/><text x="112" y="231" class="r">Don't wait for problems to appear</text>
+  <use href="#ok" x="94" y="257"/><text x="112" y="262" class="r">Monitor regularly, on a schedule</text>
+  <use href="#ok" x="94" y="288"/><text x="112" y="293" class="r">Build it into your governance</text>
+  <use href="#ok" x="94" y="319"/><text x="112" y="324" class="r">Act on findings promptly</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="634" y="172"/><text x="660" y="188" class="ct ">Respect privacy</text>
+  <use href="#ok" x="644" y="226"/><text x="662" y="231" class="r">Use <tspan class="h">aggregated</tspan> data, not individuals</text>
+  <use href="#ok" x="644" y="257"/><text x="662" y="262" class="r">Low usage doesn't mean failure</text>
+  <use href="#ok" x="644" y="288"/><text x="662" y="293" class="r">Consider context: new or niche</text>
+  <use href="#ok" x="644" y="319"/><text x="662" y="324" class="r">Discuss findings with content owners</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="388"/><text x="110" y="404" class="ct ">Communicate findings</text>
+  <use href="#ok" x="94" y="442"/><text x="112" y="447" class="r">Share usage insights with stakeholders</text>
+  <use href="#ok" x="94" y="473"/><text x="112" y="478" class="r">Explain what the metrics mean</text>
+  <use href="#ok" x="94" y="504"/><text x="112" y="509" class="r">Celebrate successful reports</text>
+  <use href="#ok" x="94" y="535"/><text x="112" y="540" class="r">Decide on changes together</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="634" y="388"/><text x="660" y="404" class="ct ">Focus on value, not activity</text>
+  <use href="#ok" x="644" y="442"/><text x="662" y="447" class="r">High views don't always mean value</text>
+  <use href="#ok" x="644" y="473"/><text x="662" y="478" class="r">Low views may be niche but important</text>
+  <use href="#ok" x="644" y="504"/><text x="662" y="509" class="r">Weigh business impact, not just numbers</text>
+  <use href="#ok" x="644" y="535"/><text x="662" y="540" class="r">Allow for seasonal or project patterns</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Usage numbers need context</text>
+  <text x="92" y="661" font-size="14" class="iron">Low views can mean <tspan class="h mango">niche but important</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Report on <tspan class="h mango">aggregated data</tspan>, not on individuals.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

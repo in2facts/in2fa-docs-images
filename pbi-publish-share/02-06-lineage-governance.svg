@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Lineage in governance and compliance</title>
+  <desc id="d">Using lineage for governance: 1, identify critical semantic models that feed the most reports; 2, manage change by knowing who touches these models and who is affected; 3, enforce standards such as requiring dataflows for data preparation; 4, keep an audit trail of modifications and their impact; 5, clarify who owns each piece of the chain. For compliance, lineage documents data flows for auditors, shows where sensitive data goes, identifies transformation and validation points, tracks access and changes, and supports data governance policies.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Lineage in governance and compliance<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Use the map to steer change and to prove how data moves</text>
+
+  <rect x="60" y="150" width="640" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Using lineage for governance</text>
+  <circle cx="100" cy="240" r="14" fill="#141421"/><text x="100" y="245" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="126" y="238" class="r" font-size="15"><tspan class="h">Identify critical semantic models</tspan></text>
+  <text x="126" y="259" class="s" font-size="13.5">Which models feed the most reports?</text>
+  <circle cx="100" cy="306" r="14" fill="#141421"/><text x="100" y="311" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="126" y="304" class="r" font-size="15"><tspan class="h">Manage change</tspan></text>
+  <text x="126" y="325" class="s" font-size="13.5">Who touches these models, and who is affected?</text>
+  <circle cx="100" cy="372" r="14" fill="#141421"/><text x="100" y="377" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="126" y="370" class="r" font-size="15"><tspan class="h">Enforce standards</tspan></text>
+  <text x="126" y="391" class="s" font-size="13.5">For example, require dataflows for data prep</text>
+  <circle cx="100" cy="438" r="14" fill="#141421"/><text x="100" y="443" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="126" y="436" class="r" font-size="15"><tspan class="h">Keep an audit trail</tspan></text>
+  <text x="126" y="457" class="s" font-size="13.5">Track modifications and their impact</text>
+  <circle cx="100" cy="504" r="14" fill="#141421"/><text x="100" y="509" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <text x="126" y="502" class="r" font-size="15"><tspan class="h">Clarify roles</tspan></text>
+  <text x="126" y="523" class="s" font-size="13.5">Who owns each piece of the chain?</text>
+  <rect x="720" y="150" width="420" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="744" y="172"/><text x="770" y="188" class="ct ">Compliance documentation</text>
+  <use href="#ok" x="754" y="228"/><text x="772" y="233" class="r">Documents data flows for <tspan class="h">auditors</tspan></text>
+  <use href="#ok" x="754" y="268"/><text x="772" y="273" class="r">Shows where <tspan class="h">sensitive data</tspan> goes</text>
+  <use href="#ok" x="754" y="308"/><text x="772" y="313" class="r">Identifies transformation and</text><text x="772" y="332" class="r">validation points</text>
+  <use href="#ok" x="754" y="367"/><text x="772" y="372" class="r">Tracks access and changes</text>
+  <use href="#ok" x="754" y="407"/><text x="772" y="412" class="r">Supports data governance policies</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">From picture to proof</text>
+  <text x="92" y="661" font-size="14" class="iron">Know your <tspan class="h mango">critical models</tspan> and who owns them.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Show auditors <tspan class="h mango">where sensitive data goes</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Practical uses of lineage</title>
+  <desc id="d">Four practical uses of lineage. 1, semantic model change: see every report that depends on the model, contact owners and plan the change, which prevents breaking reports. 2, data quality investigation: when a number looks wrong, trace back through the semantic model, the dataflow logic and the source data to fix it at the right level. 3, orphaned content discovery: find semantic models with no downstream reports and unused dataflows, then archive or delete safely. 4, security and compliance: document every system and flow that touches sensitive data to support audits.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Practical uses of lineage<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four jobs lineage makes easier</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="192" class="r" font-size="17"><tspan class="h">Semantic model change</tspan></text>
+  <text x="84" y="222" class="s" font-size="13.5">You need to update a model's structure</text>
+  <rect x="84" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M91 246 V264 C91 271 115 271 115 264 V246" fill="#70706F"/><ellipse cx="103" cy="246" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <path d="M124 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="140" y="236" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M147 246 V264 C147 271 171 271 171 264 V246" fill="#141421"/><ellipse cx="159" cy="246" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M147 255 C147 261 171 261 171 255" fill="none" stroke="#F39454" stroke-width="2"/>
+  <path d="M180 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="196" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="200" y="240" width="30" height="30" rx="5" fill="#141421"/><rect x="206" y="256" width="5" height="9" fill="#F6F6F6"/><rect x="213" y="248" width="5" height="17" fill="#F39454"/><rect x="220" y="252" width="5" height="13" fill="#F6F6F6"/>
+  <path d="M236 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="252" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="256" y="240" width="30" height="30" rx="5" fill="#141421"/><rect x="262" y="256" width="5" height="9" fill="#F6F6F6"/><rect x="269" y="248" width="5" height="17" fill="#F39454"/><rect x="276" y="252" width="5" height="13" fill="#F6F6F6"/>
+  <path d="M88 288 H286" stroke="#F39454" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <path d="M278 282 L286 288 L278 294 Z" fill="#F39454"/>
+  <text x="350" y="260" class="s"></text>
+  <text x="84" y="314" class="r" font-size="14">See every dependent report and contact its owner</text>
+  <use href="#ok" x="94" y="334"/>
+  <text x="112" y="339" class="s" font-size="13">Prevents breaking reports</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <circle cx="648" cy="186" r="14" fill="#141421"/><text x="648" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="674" y="192" class="r" font-size="17"><tspan class="h">Data quality investigation</tspan></text>
+  <text x="634" y="222" class="s" font-size="13.5">A number in a report looks wrong</text>
+  <rect x="634" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M641 246 V264 C641 271 665 271 665 264 V246" fill="#70706F"/><ellipse cx="653" cy="246" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <path d="M674 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="690" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="694" y="240" width="30" height="30" rx="6" fill="#3F3F4A"/><path d="M699 251 H705 C711 251 707 260 713 260 H719" fill="none" stroke="#F6F6F6" stroke-width="2.4"/><path d="M715 256 l4 4 l-4 4" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <path d="M730 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="746" y="236" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M753 246 V264 C753 271 777 271 777 264 V246" fill="#141421"/><ellipse cx="765" cy="246" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M753 255 C753 261 777 261 777 255" fill="none" stroke="#F39454" stroke-width="2"/>
+  <path d="M786 255 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="802" y="236" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="806" y="240" width="30" height="30" rx="5" fill="#141421"/><rect x="812" y="256" width="5" height="9" fill="#F6F6F6"/><rect x="819" y="248" width="5" height="17" fill="#F39454"/><rect x="826" y="252" width="5" height="13" fill="#F6F6F6"/>
+  <path d="M836 288 H638" stroke="#F39454" stroke-width="2.4" stroke-dasharray="5 4"/>
+  <path d="M646 282 L638 288 L646 294 Z" fill="#F39454"/>
+  <text x="900" y="260" class="s"></text>
+  <text x="634" y="314" class="r" font-size="14">Trace back: model, dataflow logic, source data</text>
+  <use href="#ok" x="644" y="334"/>
+  <text x="662" y="339" class="s" font-size="13">Quick diagnosis, fixed at the right level</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="402" r="14" fill="#141421"/><text x="98" y="407" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="124" y="408" class="r" font-size="17"><tspan class="h">Orphaned content discovery</tspan></text>
+  <text x="84" y="438" class="s" font-size="13.5">You're cleaning up old content</text>
+  <rect x="84" y="452" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M91 462 V480 C91 487 115 487 115 480 V462" fill="#70706F"/><ellipse cx="103" cy="462" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <path d="M124 471 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="140" y="452" width="38" height="38" rx="8" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="144" y="456" width="30" height="30" rx="6" fill="#3F3F4A"/><path d="M149 467 H155 C161 467 157 476 163 476 H169" fill="none" stroke="#F6F6F6" stroke-width="2.4"/><path d="M165 472 l4 4 l-4 4" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <path d="M180 471 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="196" y="452" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M203 462 V480 C203 487 227 487 227 480 V462" fill="#141421"/><ellipse cx="215" cy="462" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M203 471 C203 477 227 477 227 471" fill="none" stroke="#F39454" stroke-width="2"/>
+  <rect x="252" y="452" width="38" height="38" rx="8" fill="none" stroke="#70706F" stroke-width="1.5" stroke-dasharray="4 3"/><text x="271" y="476" font-size="12" class="h muted" text-anchor="middle">none</text>
+  <text x="350" y="476" class="s"></text>
+  <text x="84" y="530" class="r" font-size="14">Find models, reports and dataflows nothing uses</text>
+  <use href="#ok" x="94" y="550"/>
+  <text x="112" y="555" class="s" font-size="13">Remove obsolete content safely</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="402" r="14" fill="#141421"/><text x="648" y="407" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="674" y="408" class="r" font-size="17"><tspan class="h">Security and compliance</tspan></text>
+  <text x="634" y="438" class="s" font-size="13.5">Sensitive data governance</text>
+  <rect x="634" y="452" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M641 462 V480 C641 487 665 487 665 480 V462" fill="#70706F"/><ellipse cx="653" cy="462" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <path d="M674 471 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="690" y="452" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="694" y="456" width="30" height="30" rx="6" fill="#3F3F4A"/><path d="M699 467 H705 C711 467 707 476 713 476 H719" fill="none" stroke="#F6F6F6" stroke-width="2.4"/><path d="M715 472 l4 4 l-4 4" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <path d="M730 471 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="746" y="452" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <path d="M753 462 V480 C753 487 777 487 777 480 V462" fill="#141421"/><ellipse cx="765" cy="462" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M753 471 C753 477 777 477 777 471" fill="none" stroke="#F39454" stroke-width="2"/>
+  <path d="M786 471 h14" stroke="#141421" stroke-width="2"/>
+  <rect x="802" y="452" width="38" height="38" rx="8" fill="#F39454" stroke="#D7D8D8" stroke-width="1.2"/>
+  <rect x="806" y="456" width="30" height="30" rx="5" fill="#141421"/><rect x="812" y="472" width="5" height="9" fill="#F6F6F6"/><rect x="819" y="464" width="5" height="17" fill="#F39454"/><rect x="826" y="468" width="5" height="13" fill="#F6F6F6"/>
+  <text x="900" y="476" class="s"></text>
+  <text x="634" y="530" class="r" font-size="14">Document every system and flow that touches the data</text>
+  <use href="#ok" x="644" y="550"/>
+  <text x="662" y="555" class="s" font-size="13">Supports audits and compliance</text>
+  <text x="600" y="0"></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Look downstream before changing, upstream when debugging</text>
+  <text x="92" y="661" font-size="14" class="iron">Downstream: <tspan class="h mango">who is affected</tspan> by a change.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Upstream: <tspan class="h mango">where a wrong number</tspan> came from.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

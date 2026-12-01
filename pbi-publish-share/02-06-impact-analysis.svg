@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Impact analysis</title>
+  <desc id="d">Impact analysis answers which downstream content is affected if you change or refresh a semantic model or dataflow, including content in other workspaces. In lineage view, select the impact analysis button on the semantic model card; this needs write permission on the model, and is not available for external models or personal workspaces. The pane lists downstream workspaces, reports and dashboards with usage over the last 30 days, including usage through apps; items you cannot access appear as Limited access. Notify contacts emails the contact lists of the impacted workspaces, not item owners. Use it before renaming or removing columns, changing relationships or retiring a shared model, to check the blast radius and warn report owners. Republishing from Power BI Desktop warns you and links to impact analysis when other items depend on the model.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Impact analysis<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">If I change this item, what downstream content is affected, in any workspace?</text>
+
+  <rect x="60" y="150" width="470" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="180" class="lbl">IN LINEAGE VIEW</text>
+  <rect x="84" y="196" width="300" height="68" rx="10" fill="#C9DCE7" stroke="#F39454" stroke-width="2.5"/>
+  <path d="M101 221.0 V239.0 C101 246.0 125 246.0 125 239.0 V221.0" fill="#141421"/><ellipse cx="113" cy="221.0" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M101 230.0 C101 236.0 125 236.0 125 230.0" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="138" y="230.0" class="r" font-size="14"><tspan class="h">Sales semantic model</tspan></text>
+  <text x="138" y="248.0" class="s" font-size="12">Shared, certified</text>
+  <rect x="398" y="212" width="108" height="36" rx="8" fill="#141421"/><path d="M412 236 l6 -8 l5 4 l7 -10" fill="none" stroke="#F39454" stroke-width="2.4"/><text x="440" y="235" font-size="12" class="h white">Impact</text>
+  <text x="84" y="298" class="r" font-size="14">Select the <tspan class="h">impact analysis</tspan> button on the card</text>
+  <use href="#warn" x="94" y="334"/><text x="112" y="339" class="r">Needs <tspan class="h">write permission</tspan> on the model</text>
+  <use href="#info" x="94" y="362"/><text x="112" y="367" class="r">Also available for <tspan class="h">dataflows</tspan></text>
+  <use href="#no" x="94" y="390"/><text x="112" y="395" class="r">Not for external models or <tspan class="h">personal workspaces</tspan></text>
+  <path d="M536 280 H558" stroke="#F39454" stroke-width="2.4"/><path d="M556 274 L566 280 L556 286 Z" fill="#F39454"/>
+  <rect x="570" y="150" width="570" height="270" rx="14" fill="#C9DCE7"/>
+  <text x="594" y="180" class="lbl">IMPACT ANALYSIS PANE</text>
+  <rect x="594" y="194" width="122" height="70" rx="8" fill="#FFFFFF"/>
+  <text x="608" y="228" class="r" font-size="24"><tspan class="h mango">3</tspan></text>
+  <text x="608" y="252" class="s" font-size="12">Workspaces</text>
+  <rect x="726" y="194" width="122" height="70" rx="8" fill="#FFFFFF"/>
+  <text x="740" y="228" class="r" font-size="24"><tspan class="h mango">7</tspan></text>
+  <text x="740" y="252" class="s" font-size="12">Reports</text>
+  <rect x="858" y="194" width="122" height="70" rx="8" fill="#FFFFFF"/>
+  <text x="872" y="228" class="r" font-size="24"><tspan class="h mango">2</tspan></text>
+  <text x="872" y="252" class="s" font-size="12">Dashboards</text>
+  <rect x="990" y="194" width="122" height="70" rx="8" fill="#FFFFFF"/>
+  <text x="1004" y="228" class="r" font-size="24"><tspan class="h mango">412</tspan></text>
+  <text x="1004" y="252" class="s" font-size="12">Views, 30 days</text>
+  <text x="594" y="294" class="r" font-size="14">Lists downstream items, <tspan class="h">including other workspaces</tspan></text>
+  <text x="594" y="316" class="s" font-size="13.5">Usage indicators include usage through <tspan class="h">apps</tspan></text>
+  <rect x="594" y="336" width="150" height="34" rx="8" fill="#F39454"/><text x="669" y="358" font-size="13.5" class="h" text-anchor="middle">Notify contacts</text>
+  <text x="756" y="350" class="s" font-size="13.5">Emails the <tspan class="h">contact lists</tspan> of the</text>
+  <text x="756" y="368" class="s" font-size="13.5">impacted workspaces, not item owners</text>
+  <text x="594" y="400" class="s" font-size="13">Items you can't access appear as <tspan class="h">Limited access</tspan></text>
+  <rect x="60" y="440" width="1080" height="126" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="458"/><text x="110" y="474" class="ct ">Use it when you</text>
+  <rect x="84" y="494" width="194" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="181.0" y="512.5" font-size="12.5" class="h " text-anchor="middle">Rename or remove columns</text>
+  <rect x="286" y="494" width="166" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="369.0" y="512.5" font-size="12.5" class="h " text-anchor="middle">Change relationships</text>
+  <rect x="460" y="494" width="173" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="546.5" y="512.5" font-size="12.5" class="h " text-anchor="middle">Retire a shared model</text>
+  <rect x="641" y="494" width="180" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="731.0" y="512.5" font-size="12.5" class="h " text-anchor="middle">Check the blast radius</text>
+  <rect x="829" y="494" width="152" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="905.0" y="512.5" font-size="12.5" class="h " text-anchor="middle">Warn report owners</text>
+  <use href="#info" x="94" y="548"/>
+  <text x="112" y="553" class="s" font-size="13.5">Republishing from Desktop warns you and links to impact analysis when other items depend on the model</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Check the blast radius before you change</text>
+  <text x="92" y="661" font-size="14" class="iron">Only impact analysis shows <tspan class="h mango">other workspaces</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Notify contacts</tspan> before a breaking change.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

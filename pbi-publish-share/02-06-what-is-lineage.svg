@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">What is data lineage?</title>
+  <desc id="d">Data lineage traces data from its original source through transformations, semantic models and reports to the visuals users interact with, answering: where did this number come from, and how did it get here? In Power BI it shows the relationships between data sources (databases, files, APIs), dataflows and ETL processes, semantic models, reports and dashboards, and visuals within reports.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">What is data lineage?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Tracing data from its source, through models and reports, to the visual on screen</text>
+
+  <rect x="60" y="150" width="1080" height="120" rx="14" fill="#141421"/>
+  <text x="96" y="222" font-size="60" class="h mango">?</text>
+  <text x="140" y="204" class="white" font-size="24">Where did this number come from,</text>
+  <text x="140" y="236" class="white" font-size="24">and how did it get here?</text>
+  <rect x="60" y="300" width="196" height="180" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M146 336 V354 C146 361 170 361 170 354 V336" fill="#70706F"/><ellipse cx="158" cy="336" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <text x="158" y="400" class="r" text-anchor="middle" font-size="16"><tspan class="h">Data sources</tspan></text>
+  <text x="158" y="422" class="s" text-anchor="middle" font-size="13">Databases, files, APIs</text>
+  <path d="M258 390 H270" stroke="#F39454" stroke-width="2.4"/><path d="M268 384 L278 390 L268 396 Z" fill="#F39454"/>
+  <rect x="280" y="300" width="196" height="180" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="363" y="330" width="30" height="30" rx="6" fill="#3F3F4A"/><path d="M368 341 H374 C380 341 376 350 382 350 H388" fill="none" stroke="#F6F6F6" stroke-width="2.4"/><path d="M384 346 l4 4 l-4 4" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="378" y="400" class="r" text-anchor="middle" font-size="16"><tspan class="h">Dataflows</tspan></text>
+  <text x="378" y="422" class="s" text-anchor="middle" font-size="13">ETL processes</text>
+  <path d="M478 390 H490" stroke="#F39454" stroke-width="2.4"/><path d="M488 384 L498 390 L488 396 Z" fill="#F39454"/>
+  <rect x="500" y="300" width="196" height="180" rx="14" fill="#C9DCE7"/>
+  <path d="M586 336 V354 C586 361 610 361 610 354 V336" fill="#141421"/><ellipse cx="598" cy="336" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M586 345 C586 351 610 351 610 345" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="598" y="400" class="r" text-anchor="middle" font-size="16"><tspan class="h">Semantic models</tspan></text>
+  <text x="598" y="422" class="s" text-anchor="middle" font-size="13">Data models</text>
+  <path d="M698 390 H710" stroke="#F39454" stroke-width="2.4"/><path d="M708 384 L718 390 L708 396 Z" fill="#F39454"/>
+  <rect x="720" y="300" width="196" height="180" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="803" y="330" width="30" height="30" rx="5" fill="#141421"/><rect x="809" y="346" width="5" height="9" fill="#F6F6F6"/><rect x="816" y="338" width="5" height="17" fill="#F39454"/><rect x="823" y="342" width="5" height="13" fill="#F6F6F6"/>
+  <text x="818" y="400" class="r" text-anchor="middle" font-size="16"><tspan class="h">Reports</tspan></text>
+  <text x="818" y="422" class="s" text-anchor="middle" font-size="13">and dashboards</text>
+  <path d="M918 390 H930" stroke="#F39454" stroke-width="2.4"/><path d="M928 384 L938 390 L928 396 Z" fill="#F39454"/>
+  <rect x="940" y="300" width="196" height="180" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="1023" y="330" width="30" height="30" rx="5" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><path d="M1029 352 l6 -7 l5 4 l8 -10" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="1038" y="400" class="r" text-anchor="middle" font-size="16"><tspan class="h">Visuals</tspan></text>
+  <text x="1038" y="422" class="s" text-anchor="middle" font-size="13">within reports</text>
+  <rect x="60" y="500" width="1080" height="66" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M96 533 H1100" stroke="#D7D8D8" stroke-width="3"/><path d="M1094 526 L1106 533 L1094 540 Z" fill="#141421"/>
+  <rect x="440" y="520" width="320" height="26" rx="13" fill="#FFFFFF"/>
+  <text x="600" y="538" class="s" text-anchor="middle" font-size="13.5">Data flows from source to screen</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Lineage makes the path visible</text>
+  <text x="92" y="661" font-size="14" class="iron">Follow a number <tspan class="h mango">back to its source</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">See <tspan class="h mango">every item</tspan> a change can reach.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

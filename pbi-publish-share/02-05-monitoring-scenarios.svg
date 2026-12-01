@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Practical monitoring scenarios</title>
+  <desc id="d">Four practical monitoring scenarios. 1, identifying stale content: look for reports with zero or very few views in the last 30 days, find out why, then update, archive or delete; for longer history export regularly or use the audit log. 2, capacity planning: indicators are increasing refresh times, more access requests, degrading performance and approaching storage limits. 3, report effectiveness: publish, monitor, and evaluate after 2 to 4 weeks; strong adoption means maintain and promote, weak means investigate and improve or archive, mixed means build on what works. 4, access management: red flags are Admin accounts with no activity, members from past projects, B2B guests whose projects ended and mass access that is not used.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Practical monitoring scenarios<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four questions usage data helps you answer</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="192" class="r" font-size="17"><tspan class="h">Identifying stale content</tspan></text>
+  <text x="84" y="224" class="s" font-size="13.5"><tspan class="muted">Goal:</tspan> find reports that are no longer used</text>
+  <text x="84" y="256" class="r" font-size="14">Zero or very few views in <tspan class="h">30 days</tspan> → find out why</text>
+  <rect x="84" y="272" width="66" height="26" rx="13.0" fill="#141421"/><text x="117.0" y="289.32" font-size="12" class="h white" text-anchor="middle">Update</text>
+  <rect x="158" y="272" width="73" height="26" rx="13.0" fill="#141421"/><text x="194.5" y="289.32" font-size="12" class="h white" text-anchor="middle">Archive</text>
+  <rect x="239" y="272" width="66" height="26" rx="13.0" fill="#F39454"/><text x="272.0" y="289.32" font-size="12" class="h " text-anchor="middle">Delete</text>
+  <text x="84" y="330" class="s" font-size="12.5">Need more history? Export regularly, or use the audit log</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="186" r="14" fill="#141421"/><text x="648" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="674" y="192" class="r" font-size="17"><tspan class="h">Capacity planning</tspan></text>
+  <text x="634" y="224" class="s" font-size="13.5"><tspan class="muted">Goal:</tspan> plan resources for growth</text>
+  <text x="634" y="254" class="lbl">INDICATORS</text>
+  <use href="#warn" x="644" y="280"/>
+  <text x="662" y="285" class="s" font-size="13.5">Refresh times increasing</text>
+  <use href="#warn" x="894" y="280"/>
+  <text x="912" y="285" class="s" font-size="13.5">More access requests</text>
+  <use href="#warn" x="644" y="308"/>
+  <text x="662" y="313" class="s" font-size="13.5">Performance degrading</text>
+  <use href="#warn" x="894" y="308"/>
+  <text x="912" y="313" class="s" font-size="13.5">Approaching storage limits</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <circle cx="98" cy="402" r="14" fill="#141421"/><text x="98" y="407" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="124" y="408" class="r" font-size="17"><tspan class="h">Report effectiveness</tspan></text>
+  <text x="84" y="440" class="s" font-size="13.5"><tspan class="muted">Goal:</tspan> check whether a new report meets needs</text>
+  <rect x="84" y="458" width="73" height="26" rx="13.0" fill="#FFFFFF"/><text x="120.5" y="475.32" font-size="12" class="h " text-anchor="middle">Publish</text>
+  <rect x="179" y="458" width="73" height="26" rx="13.0" fill="#FFFFFF"/><text x="215.5" y="475.32" font-size="12" class="h " text-anchor="middle">Monitor</text>
+  <rect x="274" y="458" width="187" height="26" rx="13.0" fill="#FFFFFF"/><text x="367.5" y="475.32" font-size="12" class="h " text-anchor="middle">Evaluate after 2–4 weeks</text>
+  <text x="164" y="476" font-size="15" class="h mango" text-anchor="middle">›</text>
+  <text x="257" y="476" font-size="15" class="h mango" text-anchor="middle">›</text>
+  <text x="84" y="506" class="s" font-size="13.5"><tspan class="h">Strong</tspan> <tspan class="muted">→</tspan> maintain and promote</text>
+  <text x="84" y="528" class="s" font-size="13.5"><tspan class="h">Weak</tspan> <tspan class="muted">→</tspan> investigate; improve or archive</text>
+  <text x="84" y="550" class="s" font-size="13.5"><tspan class="h">Mixed</tspan> <tspan class="muted">→</tspan> build on what works</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="648" cy="402" r="14" fill="#141421"/><text x="648" y="407" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="674" y="408" class="r" font-size="17"><tspan class="h">Access management</tspan></text>
+  <text x="634" y="440" class="s" font-size="13.5"><tspan class="muted">Goal:</tspan> make sure access is appropriate, not excessive</text>
+  <text x="634" y="470" class="lbl">RED FLAGS</text>
+  <use href="#warn" x="644" y="496"/>
+  <text x="662" y="501" class="s" font-size="13.5">Admins with no activity</text>
+  <use href="#warn" x="894" y="496"/>
+  <text x="912" y="501" class="s" font-size="13.5">Members from past projects</text>
+  <use href="#warn" x="644" y="524"/>
+  <text x="662" y="529" class="s" font-size="13.5">B2B guests whose project ended</text>
+  <use href="#warn" x="894" y="524"/>
+  <text x="912" y="529" class="s" font-size="13.5">Mass access granted, not used</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Usage data drives concrete decisions</text>
+  <text x="92" y="661" font-size="14" class="iron">Clear out <tspan class="h mango">stale content</tspan> and <tspan class="h mango">unused access</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Judge new reports after <tspan class="h mango">2–4 weeks</tspan> of use.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

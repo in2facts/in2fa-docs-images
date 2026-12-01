@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Setting up monitoring practices</title>
+  <desc id="d">Setting up monitoring practices. Review schedule: weekly, a quick check of critical report usage; monthly, a workspace-level review of active content; quarterly, a comprehensive audit of all content and access; annually, a strategic review of workspace structure and consolidation. Document content usage patterns, changes made from monitoring, decisions to archive or delete, performance improvements and capacity adjustments. From finding to action: high usage but low engagement, improve design and add context; low usage of new content, promote it and ask why; growth in usage, check capacity and plan refreshes; orphaned content, archive or delete and notify stakeholders; popular pages, create separate focused reports; heavy filtering, redesign with common filters built in; high export activity, consider different output formats.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Setting up monitoring practices<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">A regular review rhythm, a record of findings, and actions that follow</text>
+
+  <rect x="60" y="150" width="1080" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">Regular review schedule</text>
+  <rect x="100" y="222" width="1000" height="4" rx="2" fill="#D7D8D8"/>
+  <circle cx="100" cy="224" r="8" fill="#F39454"/>
+  <text x="122" y="230" class="r" font-size="15"><tspan class="h">Weekly</tspan></text>
+  <text x="90" y="260" class="s" font-size="13">Quick check of critical</text>
+  <text x="90" y="278" class="s" font-size="13">report usage</text>
+  <circle cx="378" cy="224" r="10" fill="#141421"/>
+  <text x="400" y="230" class="r" font-size="15"><tspan class="h">Monthly</tspan></text>
+  <text x="368" y="260" class="s" font-size="13">Workspace-level review</text>
+  <text x="368" y="278" class="s" font-size="13">of active content</text>
+  <circle cx="656" cy="224" r="12" fill="#141421"/>
+  <text x="678" y="230" class="r" font-size="15"><tspan class="h">Quarterly</tspan></text>
+  <text x="646" y="260" class="s" font-size="13">Full audit of all content</text>
+  <text x="646" y="278" class="s" font-size="13">and access</text>
+  <circle cx="934" cy="224" r="14" fill="#141421"/>
+  <text x="956" y="230" class="r" font-size="15"><tspan class="h">Annually</tspan></text>
+  <text x="924" y="260" class="s" font-size="13">Strategic review of structure</text>
+  <text x="924" y="278" class="s" font-size="13">and consolidation</text>
+  <rect x="60" y="316" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="336"/><text x="110" y="352" class="ct ">Document findings</text>
+  <use href="#ok" x="94" y="388"/><text x="112" y="393" class="r">Content usage patterns</text>
+  <use href="#ok" x="94" y="419"/><text x="112" y="424" class="r">Changes made from monitoring</text>
+  <use href="#ok" x="94" y="450"/><text x="112" y="455" class="r">Archive or delete decisions</text>
+  <use href="#ok" x="94" y="481"/><text x="112" y="486" class="r">Performance improvements</text>
+  <use href="#ok" x="94" y="512"/><text x="112" y="517" class="r">Capacity adjustments</text>
+  <rect x="420" y="316" width="720" height="250" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="444" y="336"/><text x="470" y="352" class="ct ">From finding to action</text>
+  <text x="444" y="384" class="r" font-size="13.5"><tspan class="h">High usage, low engagement</tspan></text>
+  <path d="M680 379 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 375 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="384" class="s" font-size="13.5">Improve design; add context</text>
+  <text x="444" y="409" class="r" font-size="13.5"><tspan class="h">Low usage, new content</tspan></text>
+  <path d="M680 404 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 400 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="409" class="s" font-size="13.5">Promote it; ask why it's unused</text>
+  <text x="444" y="434" class="r" font-size="13.5"><tspan class="h">Growth in usage</tspan></text>
+  <path d="M680 429 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 425 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="434" class="s" font-size="13.5">Check capacity; plan refreshes</text>
+  <text x="444" y="459" class="r" font-size="13.5"><tspan class="h">Orphaned content</tspan></text>
+  <path d="M680 454 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 450 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="459" class="s" font-size="13.5">Archive or delete; notify stakeholders</text>
+  <text x="444" y="484" class="r" font-size="13.5"><tspan class="h">Popular pages</tspan></text>
+  <path d="M680 479 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 475 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="484" class="s" font-size="13.5">Create separate focused reports</text>
+  <text x="444" y="509" class="r" font-size="13.5"><tspan class="h">Heavy filtering</tspan></text>
+  <path d="M680 504 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 500 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="509" class="s" font-size="13.5">Redesign with common filters built in</text>
+  <text x="444" y="534" class="r" font-size="13.5"><tspan class="h">High export activity</tspan></text>
+  <path d="M680 529 h18" stroke="#F39454" stroke-width="2.2"/><path d="M696 525 l6 4 l-6 4 Z" fill="#F39454"/>
+  <text x="712" y="534" class="s" font-size="13.5">Consider different output formats</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Make monitoring a routine</text>
+  <text x="92" y="661" font-size="14" class="iron">Review on a <tspan class="h mango">fixed rhythm</tspan>, from weekly to annually.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Record what you found and <tspan class="h mango">what you changed</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Best practices for managing lineage</title>
+  <desc id="d">Best practices for managing lineage. Plan your architecture: dataflow strategy, shared versus dedicated semantic models, naming conventions, and documenting the intended architecture. Keep lineage clean: remove unused models and reports, archive rather than delete, avoid unnecessary connections, consolidate when possible. Communicate: explain what lineage shows, document critical data flows, explain when to consider impact, support governance conversations. Monitor: review for orphaned content, check for complex relationships, identify improvements, support planning. Use lineage for planning: check existing semantic models when designing reports, reuse them, plan dataflows for complex transformations, and document as you build.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Best practices for managing lineage<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Plan it, keep it clean, talk about it, watch it, and build with it</text>
+
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Plan your architecture</text>
+  <use href="#ok" x="94" y="226"/><text x="112" y="231" class="r">Decide your dataflow strategy</text>
+  <use href="#ok" x="94" y="256"/><text x="112" y="261" class="r">Shared vs. dedicated models</text>
+  <use href="#ok" x="94" y="286"/><text x="112" y="291" class="r">Agree naming conventions</text>
+  <use href="#ok" x="94" y="316"/><text x="112" y="321" class="r">Document the intended design</text>
+  <rect x="430" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="454" y="172"/><text x="480" y="188" class="ct ">Keep lineage clean</text>
+  <use href="#ok" x="464" y="226"/><text x="482" y="231" class="r">Remove unused models and reports</text>
+  <use href="#ok" x="464" y="256"/><text x="482" y="261" class="r">Archive rather than delete</text>
+  <use href="#ok" x="464" y="286"/><text x="482" y="291" class="r">No unnecessary connections</text>
+  <use href="#ok" x="464" y="316"/><text x="482" y="321" class="r">Consolidate when possible</text>
+  <rect x="800" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="172"/><text x="850" y="188" class="ct ">Communicate about it</text>
+  <use href="#ok" x="834" y="226"/><text x="852" y="231" class="r">Explain what lineage shows</text>
+  <use href="#ok" x="834" y="256"/><text x="852" y="261" class="r">Document critical data flows</text>
+  <use href="#ok" x="834" y="286"/><text x="852" y="291" class="r">Explain when to check impact</text>
+  <use href="#ok" x="834" y="316"/><text x="852" y="321" class="r">Support governance talks</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="388"/><text x="110" y="404" class="ct ">Monitor lineage</text>
+  <use href="#ok" x="94" y="442"/><text x="112" y="447" class="r">Review for orphaned content</text>
+  <use href="#ok" x="94" y="472"/><text x="112" y="477" class="r">Spot complex relationships</text>
+  <use href="#ok" x="94" y="502"/><text x="112" y="507" class="r">Find improvements</text>
+  <use href="#ok" x="94" y="532"/><text x="112" y="537" class="r">Feed planning conversations</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="634" y="388"/><text x="660" y="404" class="ct ">Use it for planning</text>
+  <use href="#ok" x="644" y="442"/><text x="662" y="447" class="r">Check existing models first</text>
+  <use href="#ok" x="644" y="472"/><text x="662" y="477" class="r">Reuse models for clarity</text>
+  <use href="#ok" x="644" y="502"/><text x="662" y="507" class="r">Plan dataflows for complex prep</text>
+  <use href="#ok" x="644" y="532"/><text x="662" y="537" class="r">Document as you build</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Good lineage is designed, not discovered</text>
+  <text x="92" y="661" font-size="14" class="iron">Decide <tspan class="h mango">dataflows, model sharing and names</tspan> up front.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Reuse</tspan> existing semantic models before building new ones.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

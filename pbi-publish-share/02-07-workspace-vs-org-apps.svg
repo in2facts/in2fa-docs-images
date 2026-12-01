@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Workspace apps and org apps</title>
+  <desc id="d">Workspace apps and org apps coexist. A workspace app is the classic Power BI app: one per workspace, audiences defined in the app (up to 25), changes go live when you re-publish, consumers install it or get it auto-installed, it holds reports, dashboards and more, and Admins and Members create it (Contributors only if allowed). An org app is a generally available Fabric item: several per workspace, audiences are child items of the org app, it is not versioned so changes are live on save, no install is needed, it holds reports, paginated reports, notebooks, maps, real-time dashboards and Fabric Apps but not dashboards or scorecards, and Contributors can also create it through New, Org app.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Workspace apps and org apps<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two ways to package content for consumers; they coexist</text>
+
+  <rect x="60" y="150" width="1080" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="420" y="160" width="340" height="396" rx="10" fill="#C9DCE7"/><rect x="780" y="160" width="340" height="396" rx="10" fill="#F6F6F6"/>
+  <rect x="440" y="176" width="11.200000000000001" height="11.200000000000001" rx="2.4000000000000004" fill="#141421"/><rect x="453.6" y="176" width="11.200000000000001" height="11.200000000000001" rx="2.4000000000000004" fill="#F39454"/><rect x="440" y="189.6" width="11.200000000000001" height="11.200000000000001" rx="2.4000000000000004" fill="#141421"/><rect x="453.6" y="189.6" width="11.200000000000001" height="11.200000000000001" rx="2.4000000000000004" fill="#141421"/>
+  <text x="476" y="197" class="r" style="font-size:17px"><tspan class="h">Workspace app</tspan></text>
+  <text x="476" y="215" class="s" style="font-size:12.5px">The classic Power BI app</text>
+  <rect x="800" y="176" width="26" height="26" rx="6" fill="#F39454"/><path d="M806 196 L813 182 L820 196 Z" fill="#141421"/>
+  <text x="836" y="197" class="r" style="font-size:17px"><tspan class="h">Org app</tspan></text>
+  <text x="836" y="215" class="s" style="font-size:12.5px">A Fabric item, generally available</text>
+  <text x="84" y="258" class="r" style="font-size:14.5px"><tspan class="h">Per workspace</tspan></text>
+  <text x="440" y="258" class="r" style="font-size:14px">One</text>
+  <text x="800" y="258" class="r" style="font-size:14px">Several</text>
+  <rect x="84" y="278" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="302" class="r" style="font-size:14.5px"><tspan class="h">Audiences</tspan></text>
+  <text x="440" y="302" class="r" style="font-size:14px">Defined in the app (up to 25)</text>
+  <text x="800" y="302" class="r" style="font-size:14px">Child items of the org app</text>
+  <rect x="84" y="322" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="346" class="r" style="font-size:14.5px"><tspan class="h">Updates</tspan></text>
+  <text x="440" y="346" class="r" style="font-size:14px">Live when you re-publish</text>
+  <text x="800" y="346" class="r" style="font-size:14px">Not versioned: live on save</text>
+  <rect x="84" y="366" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="390" class="r" style="font-size:14.5px"><tspan class="h">Consumers</tspan></text>
+  <text x="440" y="390" class="r" style="font-size:14px">Install it (or auto-install)</text>
+  <text x="800" y="390" class="r" style="font-size:14px">No install needed</text>
+  <rect x="84" y="410" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="434" class="r" style="font-size:14.5px"><tspan class="h">Content</tspan></text>
+  <text x="440" y="434" class="r" style="font-size:14px">Reports, dashboards and more</text>
+  <text x="800" y="434" class="r" style="font-size:14px">Reports, paginated reports, notebooks,</text>
+  <rect x="84" y="454" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="478" class="r" style="font-size:14.5px"><tspan class="h">Can't include</tspan></text>
+  <text x="440" y="478" class="r" style="font-size:14px">—</text>
+  <text x="800" y="478" class="r" style="font-size:14px">Dashboards and scorecards</text>
+  <rect x="84" y="498" width="1036" height="1" fill="#D7D8D8"/>
+  <text x="84" y="522" class="r" style="font-size:14.5px"><tspan class="h">Who creates</tspan></text>
+  <text x="440" y="522" class="r" style="font-size:14px">Admin, Member (Contributor if allowed)</text>
+  <text x="800" y="522" class="r" style="font-size:14px">Also Contributors: New › Org app</text>
+  <text x="800" y="446" class="s" style="font-size:12px">maps, real-time dashboards, Fabric Apps</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">This topic covers workspace apps</text>
+  <text x="92" y="661" font-size="14" class="iron">One app per workspace, <tspan class="h mango">audiences</tspan>, versioned updates.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Check Microsoft Learn on <tspan class="h mango">org apps</tspan>: this area moves fast.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

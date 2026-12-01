@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Understanding lineage visually</title>
+  <desc id="d">The lineage view reads from data sources (SQL database, Excel or CSV files, cloud APIs) through the transformation layer (dataflows) to the data model (semantic models) and on to reports and dashboards. For a selected semantic model, upstream dependencies are what it depends on, such as the dataflows feeding it and where its data ultimately comes from; downstream dependencies are what depends on it, such as the reports using it and who is affected by a change.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Understanding lineage visually<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Read the lineage view from sources on the left to content on the right</text>
+
+  <rect x="60" y="150" width="1080" height="286" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="84" y="180" class="lbl">DATA SOURCES</text>
+  <text x="330" y="180" class="lbl">TRANSFORMATION</text>
+  <text x="570" y="180" class="lbl">DATA MODEL</text>
+  <text x="850" y="180" class="lbl">REPORTS AND DASHBOARDS</text>
+  <rect x="84" y="196" width="190" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M101 217.0 V235.0 C101 242.0 125 242.0 125 235.0 V217.0" fill="#70706F"/><ellipse cx="113" cy="217.0" rx="12" ry="4.5" fill="#D7D8D8" stroke="#70706F" stroke-width="1.5"/>
+  <text x="138" y="231.0" class="r" font-size="14">SQL database</text>
+  <rect x="84" y="272" width="190" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M103 288.0 H117 L124 295.0 V316.0 H103 Z" fill="#FFFFFF" stroke="#70706F" stroke-width="2"/><path d="M117 288.0 V295.0 H124" fill="none" stroke="#70706F" stroke-width="2"/><path d="M107 303.0 h12 M107 308.0 h9" stroke="#70706F" stroke-width="1.8"/>
+  <text x="138" y="307.0" class="r" font-size="14">Excel / CSV</text>
+  <rect x="84" y="348" width="190" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <path d="M105 387.0 H122 a6 6 0 0 0 0 -12 a8 8 0 0 0 -15 -2 a6 6 0 0 0 -2 14 Z" fill="#70706F"/>
+  <text x="138" y="383.0" class="r" font-size="14">Cloud API</text>
+  <rect x="330" y="272" width="200" height="64" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="344" y="289.0" width="30" height="30" rx="6" fill="#3F3F4A"/><path d="M349 300.0 H355 C361 300.0 357 309.0 363 309.0 H369" fill="none" stroke="#F6F6F6" stroke-width="2.4"/><path d="M365 305.0 l4 4 l-4 4" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="384" y="304.0" class="r" font-size="14"><tspan class="h">Dataflow</tspan></text>
+  <text x="384" y="322.0" class="s" font-size="12">Cleans and transforms</text>
+  <rect x="570" y="272" width="200" height="64" rx="10" fill="#C9DCE7" stroke="#F39454" stroke-width="2.5"/>
+  <path d="M587 295.0 V313.0 C587 320.0 611 320.0 611 313.0 V295.0" fill="#141421"/><ellipse cx="599" cy="295.0" rx="12" ry="4.5" fill="#3F3F4A"/><path d="M587 304.0 C587 310.0 611 310.0 611 304.0" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="624" y="304.0" class="r" font-size="14"><tspan class="h">Semantic model</tspan></text>
+  <text x="624" y="322.0" class="s" font-size="12">Selected item</text>
+  <rect x="850" y="196" width="200" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="864" y="211.0" width="30" height="30" rx="5" fill="#141421"/><rect x="870" y="227.0" width="5" height="9" fill="#F6F6F6"/><rect x="877" y="219.0" width="5" height="17" fill="#F39454"/><rect x="884" y="223.0" width="5" height="13" fill="#F6F6F6"/>
+  <text x="904" y="231.0" class="r" font-size="14">Sales report</text>
+  <rect x="850" y="272" width="200" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="864" y="287.0" width="30" height="30" rx="5" fill="#141421"/><rect x="870" y="303.0" width="5" height="9" fill="#F6F6F6"/><rect x="877" y="295.0" width="5" height="17" fill="#F39454"/><rect x="884" y="299.0" width="5" height="13" fill="#F6F6F6"/>
+  <text x="904" y="307.0" class="r" font-size="14">Margin report</text>
+  <rect x="850" y="348" width="200" height="60" rx="10" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="864" y="363.0" width="30" height="30" rx="5" fill="#141421"/><rect x="869" y="368.0" width="9" height="9" rx="1.5" fill="#F39454"/><rect x="880" y="368.0" width="9" height="9" rx="1.5" fill="#F6F6F6"/><rect x="869" y="379.0" width="20" height="9" rx="1.5" fill="#F6F6F6"/>
+  <text x="904" y="383.0" class="r" font-size="14">Dashboard</text>
+  <path d="M274 226 C302 226 302 304 328 304" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M274 302 C302 302 302 304 328 304" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M274 378 C302 378 302 304 328 304" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M530 304 H562" stroke="#141421" stroke-width="2.4"/><path d="M560 298 L570 304 L560 310 Z" fill="#141421"/>
+  <path d="M770 304 C810 304 810 226 848 226" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M770 304 C810 304 810 302 848 302" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M770 304 C810 304 810 378 848 378" fill="none" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M560 412 H120" stroke="#F39454" stroke-width="3"/><path d="M128 404 L114 412 L128 420 Z" fill="#F39454"/>
+  <path d="M780 412 H1050" stroke="#F39454" stroke-width="3"/><path d="M1042 404 L1056 412 L1042 420 Z" fill="#F39454"/>
+  <rect x="270" y="400" width="150" height="24" rx="12" fill="#FFFFFF"/><text x="345" y="417" font-size="13" class="h" text-anchor="middle">Upstream</text>
+  <rect x="840" y="400" width="150" height="24" rx="12" fill="#FFFFFF"/><text x="915" y="417" font-size="13" class="h" text-anchor="middle">Downstream</text>
+  <rect x="60" y="452" width="530" height="114" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="468"/><text x="110" y="484" class="ct ">Upstream: what it depends on</text>
+  <use href="#dot" x="94" y="514"/><text x="112" y="519" class="r">What dataflows feed this semantic model?</text>
+  <use href="#dot" x="94" y="540"/><text x="112" y="545" class="r">Where does the data ultimately come from?</text>
+  <rect x="610" y="452" width="530" height="114" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="634" y="468"/><text x="660" y="484" class="ct ">Downstream: what depends on it</text>
+  <use href="#dot" x="644" y="514"/><text x="662" y="519" class="r">Which reports use this semantic model?</text>
+  <use href="#dot" x="644" y="540"/><text x="662" y="545" class="r">Who's affected if I change it?</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Pick an item, then look both ways</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Upstream</tspan> explains where its data comes from.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Downstream</tspan> shows who a change will reach.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
