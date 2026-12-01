@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Create workspaces setting</title>
+  <desc id="d">The Create workspaces setting in the Workspace settings group designates who can create workspaces, a data-culture decision. Everyone usually mirrors an open policy already used for SharePoint sites or Teams. Only specific security groups indicates a governance plan, limiting creation to a curated set of users such as a Workspace Creators group, the Center of Excellence or trained business champions. This setting is behind the question why can I not create a workspace, and directly affects Session 2.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Create workspaces<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Who can create workspaces is a data-culture decision</text>
+
+  <rect x="60" y="150" width="530" height="300" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="192" r="10" fill="#FFFFFF" stroke="#70706F" stroke-width="2"/>
+  <text x="124" y="198" class="r" style="font-size:18px"><tspan class="h">Everyone</tspan></text>
+  <use href="#person-g" x="112" y="252"/>
+  <use href="#person-g" x="148" y="252"/>
+  <use href="#person-g" x="184" y="252"/>
+  <use href="#person-g" x="220" y="252"/>
+  <use href="#person-g" x="256" y="252"/>
+  <use href="#person-g" x="292" y="252"/>
+  <use href="#person-g" x="328" y="252"/>
+  <text x="92" y="306" class="lbl">WHAT IT SIGNALS</text>
+  <text x="92" y="336" class="r" style="font-size:14.5px">Usually mirrors an <tspan class="h">open policy</tspan> already used</text>
+  <text x="92" y="360" class="r" style="font-size:14.5px">for SharePoint sites or Teams</text>
+  <rect x="610" y="150" width="530" height="300" rx="14" fill="#141421"/>
+  <circle cx="650" cy="192" r="10" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="650" cy="192" r="5" fill="#F39454"/>
+  <text x="674" y="198" class="white" style="font-size:18px"><tspan class="h">Only specific security groups</tspan></text>
+  <use href="#person-m" x="662" y="252"/>
+  <use href="#person-m" x="698" y="252"/>
+  <use href="#person-m" x="734" y="252"/>
+  <use href="#person-g" x="770" y="252"/>
+  <use href="#person-g" x="806" y="252"/>
+  <use href="#person-g" x="842" y="252"/>
+  <use href="#person-g" x="878" y="252"/>
+  <rect x="644" y="228" width="98" height="44" rx="10" fill="none" stroke="#F39454" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text x="642" y="306" class="lbl" style="fill:#D7D8D8">WHAT IT SIGNALS</text>
+  <text x="642" y="336" class="white" style="font-size:14.5px">A <tspan class="h">governance plan</tspan>: creation limited to a</text>
+  <text x="642" y="360" class="white" style="font-size:14.5px">curated set of users, for example</text>
+  <rect x="642" y="380" width="166" height="26" rx="13.0" fill="#F39454"/><text x="725.0" y="397.5" font-size="12.5" class="h " text-anchor="middle">“Workspace Creators”</text>
+  <rect x="816" y="380" width="166" height="26" rx="13.0" fill="#FFFFFF"/><text x="899.0" y="397.5" font-size="12.5" class="h " text-anchor="middle">Center of Excellence</text>
+  <rect x="642" y="412" width="208" height="26" rx="13.0" fill="#FFFFFF"/><text x="746.0" y="429.5" font-size="12.5" class="h " text-anchor="middle">Trained business champions</text>
+  <rect x="60" y="470" width="1080" height="100" rx="14" fill="#C9DCE7"/>
+  <rect x="92" y="494" width="370" height="52" rx="12" fill="#FFFFFF"/><path d="M118 546 L112 560 L132 546 Z" fill="#FFFFFF"/>
+  <text x="277" y="526" class="r" text-anchor="middle" style="font-size:15px"><tspan class="h">“Why can’t I create a workspace?”</tspan></text>
+  <path d="M480 520 H528" stroke="#F39454" stroke-width="3"/><path d="M526 512 L540 520 L526 528 Z" fill="#F39454"/>
+  <text x="556" y="515" class="r" style="font-size:15px">This setting is behind the question,</text>
+  <text x="556" y="538" class="r" style="font-size:15px">and it directly affects <tspan class="h">Session 2</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Open or governed: choose deliberately</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Everyone</tspan> mirrors an open policy.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Security groups</tspan> signal a governance plan.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

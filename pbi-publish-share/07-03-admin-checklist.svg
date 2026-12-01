@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Administrator checklist for integration settings</title>
+  <desc id="d">Administrator checklist: enable Teams integration and coordinate the app status in the Teams admin portal; decide whether to auto-install the Power BI app for Teams; confirm the PowerPoint add-in setting and, if blocking is required, disable it on the Office side too; enable the Excel live-connection setting and ensure users have Build permission on the relevant models; decide who may use the Power BI MCP server endpoint, mind the service-principal dependency, and remember it does not govern Fabric IQ (Session 9).</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Administrator checklist<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Five decisions for the Microsoft 365 integrations</text>
+
+  <rect x="60" y="150" width="1080" height="72" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="92" y="175" width="22" height="22" rx="5" fill="#141421" stroke="#141421" stroke-width="1.8"/>
+  <path d="M97 186 l4.5 4.5 l8 -9" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="186" r="14" fill="#141421"/><text x="150" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="180" y="181" class="r" style="font-size:15.5px"><tspan class="h">Enable Teams integration</tspan></text>
+  <text x="180" y="204" class="s" style="font-size:13.5px">Coordinate the app status in the Teams admin portal</text>
+  <text x="910" y="191" class="lbl">RELATED</text>
+  <rect x="980" y="172" width="136" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1048.0" y="190.68" font-size="13" class="h " text-anchor="middle">Teams admin portal</text>
+  <rect x="60" y="234" width="1080" height="72" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="92" y="259" width="22" height="22" rx="5" fill="#141421" stroke="#141421" stroke-width="1.8"/>
+  <path d="M97 270 l4.5 4.5 l8 -9" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="270" r="14" fill="#141421"/><text x="150" y="275" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="180" y="265" class="r" style="font-size:15.5px"><tspan class="h">Decide on auto-install</tspan></text>
+  <text x="180" y="288" class="s" style="font-size:13.5px">Whether the Power BI app for Teams installs automatically</text>
+  <text x="910" y="275" class="lbl">RELATED</text>
+  <rect x="980" y="256" width="136" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1048.0" y="274.68" font-size="13" class="h " text-anchor="middle">Session 3, Topic 1</text>
+  <rect x="60" y="318" width="1080" height="72" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="92" y="343" width="22" height="22" rx="5" fill="#141421" stroke="#141421" stroke-width="1.8"/>
+  <path d="M97 354 l4.5 4.5 l8 -9" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="354" r="14" fill="#141421"/><text x="150" y="359" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="180" y="349" class="r" style="font-size:15.5px"><tspan class="h">Confirm the PowerPoint add-in setting</tspan></text>
+  <text x="180" y="372" class="s" style="font-size:13.5px">If blocking is required, disable it on the Office side too</text>
+  <text x="910" y="359" class="lbl">RELATED</text>
+  <rect x="980" y="340" width="136" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1048.0" y="358.68" font-size="13" class="h " text-anchor="middle">Office side</text>
+  <rect x="60" y="402" width="1080" height="72" rx="14" fill="#C9DCE7"/>
+  <rect x="92" y="427" width="22" height="22" rx="5" fill="#141421" stroke="#141421" stroke-width="1.8"/>
+  <path d="M97 438 l4.5 4.5 l8 -9" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="438" r="14" fill="#141421"/><text x="150" y="443" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="180" y="433" class="r" style="font-size:15.5px"><tspan class="h">Enable the Excel live-connection setting</tspan></text>
+  <text x="180" y="456" class="s" style="font-size:13.5px">Ensure users have Build permission on the relevant models</text>
+  <text x="910" y="443" class="lbl">RELATED</text>
+  <rect x="980" y="424" width="136" height="28" rx="14.0" fill="#FFFFFF"/><text x="1048.0" y="442.68" font-size="13" class="h " text-anchor="middle">Build permission</text>
+  <rect x="60" y="486" width="1080" height="72" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="92" y="511" width="22" height="22" rx="5" fill="#141421" stroke="#141421" stroke-width="1.8"/>
+  <path d="M97 522 l4.5 4.5 l8 -9" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="150" cy="522" r="14" fill="#141421"/><text x="150" y="527" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <text x="180" y="517" class="r" style="font-size:15.5px"><tspan class="h">Decide who may use the MCP server endpoint</tspan></text>
+  <text x="180" y="540" class="s" style="font-size:13.5px">Mind the service-principal dependency; it does not govern Fabric IQ</text>
+  <text x="910" y="527" class="lbl">RELATED</text>
+  <rect x="980" y="508" width="136" height="28" rx="14.0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1.5"/><text x="1048.0" y="526.68" font-size="13" class="h " text-anchor="middle">Session 9</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Check both sides of each integration</text>
+  <text x="92" y="661" font-size="14" class="iron">Power BI settings are only <tspan class="h mango">half</tspan> the picture.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Teams, Office and <tspan class="h mango">Build</tspan> complete it.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

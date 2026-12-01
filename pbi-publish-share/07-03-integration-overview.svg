@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Microsoft 365 integration settings</title>
+  <desc id="d">Three sessions embed Power BI in another Microsoft 365 application: Teams in Session 3, PowerPoint in Session 4 and Excel in Session 5. Each integration has a Power BI tenant setting that exposes its entry points, but enabling the Power BI side is often only half the picture: the companion application (Teams, Office, Excel) frequently has its own admin control that must also allow the integration.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Microsoft 365 integration settings<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Tenant settings that expose Power BI’s entry points in Teams, PowerPoint and Excel</text>
+
+  <rect x="60" y="150" width="348" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="88" y="172" width="40" height="40" rx="8" fill="#141421"/><text x="108" y="199" font-size="19" text-anchor="middle" class="h" style="fill:#F39454">T</text>
+  <text x="142" y="192" class="r" style="font-size:19px"><tspan class="h">Teams</tspan></text>
+  <text x="142" y="210" class="lbl">SESSION 3</text>
+  <rect x="88" y="240" width="292" height="64" rx="10" fill="#F39454"/>
+  <text x="106" y="264" class="lbl" style="fill:#141421">POWER BI SIDE</text>
+  <text x="106" y="288" class="s" style="font-size:13.5px">Tenant setting exposes entry points</text>
+  <text x="234" y="327" font-size="20" class="h mango" text-anchor="middle">+</text>
+  <rect x="88" y="338" width="292" height="64" rx="10" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="106" y="362" class="lbl">TEAMS SIDE</text>
+  <text x="106" y="386" class="s" style="font-size:13.5px">Often its own admin control</text>
+  <rect x="426" y="150" width="348" height="270" rx="14" fill="#C9DCE7"/>
+  <rect x="454" y="172" width="40" height="40" rx="8" fill="#141421"/><text x="474" y="199" font-size="19" text-anchor="middle" class="h" style="fill:#F39454">P</text>
+  <text x="508" y="192" class="r" style="font-size:19px"><tspan class="h">PowerPoint</tspan></text>
+  <text x="508" y="210" class="lbl">SESSION 4</text>
+  <rect x="454" y="240" width="292" height="64" rx="10" fill="#F39454"/>
+  <text x="472" y="264" class="lbl" style="fill:#141421">POWER BI SIDE</text>
+  <text x="472" y="288" class="s" style="font-size:13.5px">Tenant setting exposes entry points</text>
+  <text x="600" y="327" font-size="20" class="h mango" text-anchor="middle">+</text>
+  <rect x="454" y="338" width="292" height="64" rx="10" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="472" y="362" class="lbl">OFFICE SIDE</text>
+  <text x="472" y="386" class="s" style="font-size:13.5px">Often its own admin control</text>
+  <rect x="792" y="150" width="348" height="270" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <rect x="820" y="172" width="40" height="40" rx="8" fill="#141421"/><text x="840" y="199" font-size="19" text-anchor="middle" class="h" style="fill:#F39454">X</text>
+  <text x="874" y="192" class="r" style="font-size:19px"><tspan class="h">Excel</tspan></text>
+  <text x="874" y="210" class="lbl">SESSION 5</text>
+  <rect x="820" y="240" width="292" height="64" rx="10" fill="#F39454"/>
+  <text x="838" y="264" class="lbl" style="fill:#141421">POWER BI SIDE</text>
+  <text x="838" y="288" class="s" style="font-size:13.5px">Tenant setting exposes entry points</text>
+  <text x="966" y="327" font-size="20" class="h mango" text-anchor="middle">+</text>
+  <rect x="820" y="338" width="292" height="64" rx="10" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="838" y="362" class="lbl">EXCEL SIDE</text>
+  <text x="838" y="386" class="s" style="font-size:13.5px">Often its own admin control</text>
+  <rect x="60" y="440" width="1080" height="130" rx="14" fill="#EDEDED"/>
+  <path d="M140 470 A35 35 0 0 0 140 540 Z" fill="#F39454"/><path d="M146 470 A35 35 0 0 1 146 540 Z" fill="#FFFFFF" stroke="#70706F" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="210" y="490" class="r" style="font-size:17px">Enabling <tspan class="h">Power BI’s side</tspan> is often only <tspan class="h">half</tspan> the picture</text>
+  <text x="210" y="520" class="r" style="font-size:14.5px">The companion application (Teams, Office, Excel) frequently has its own admin control</text>
+  <text x="210" y="544" class="r" style="font-size:14.5px">that must also allow the integration. This topic gathers the Power BI settings in one place.</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">One place for three integrations</text>
+  <text x="92" y="661" font-size="14" class="iron">Each integration has a <tspan class="h mango">Power BI tenant setting</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Check the <tspan class="h mango">companion app</tspan> control too.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

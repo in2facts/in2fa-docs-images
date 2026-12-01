@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Excel live connection setting</title>
+  <desc id="d">Users can work with semantic models in Excel using a live connection makes Analyze in Excel and any live connection from Excel to a semantic model available. The real gate for a specific model is Build permission, or a Contributor, Member or Admin workspace role, on that model. Models on an on-premises data gateway also need Allow XMLA endpoints and Analyze in Excel with on-premises semantic models in the Integration settings group. Every integration needs the Power BI tenant setting and a companion control: Teams integration with the Teams admin app status Allowed, the PowerPoint add-in with the Office admin add-in enabled, and the Excel live connection with Build permission on the model.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Excel live connections<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">The tenant setting makes the feature available; Build permission is the real gate</text>
+
+  <rect x="60" y="150" width="336" height="232" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="100" cy="188" r="14" fill="#141421"/><text x="100" y="193" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="194" class="r" style="font-size:16.5px"><tspan class="h">Tenant setting</tspan></text>
+  <text x="88" y="234" class="r" style="font-size:14.5px">Users can work with semantic</text>
+  <text x="88" y="257" class="r" style="font-size:14.5px">models in Excel using a live</text>
+  <text x="88" y="280" class="r" style="font-size:14.5px">connection</text>
+  <text x="88" y="322" class="s" style="font-size:13.5px"><tspan class="h">Makes it available</tspan> for</text>
+  <text x="88" y="342" class="s" style="font-size:13.5px">Analyze in Excel and any live</text>
+  <text x="88" y="362" class="s" style="font-size:13.5px">connection from Excel</text>
+  <path d="M399 266 H418" stroke="#F39454" stroke-width="3"/><path d="M416 258 L430 266 L416 274 Z" fill="#F39454"/>
+  <rect x="432" y="150" width="336" height="232" rx="14" fill="#C9DCE7"/>
+  <circle cx="472" cy="188" r="14" fill="#141421"/><text x="472" y="193" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="496" y="194" class="r" style="font-size:16.5px"><tspan class="h">Real gate per model</tspan></text>
+  <text x="460" y="234" class="r" style="font-size:14.5px"><tspan class="h">Build permission</tspan> on the model,</text>
+  <text x="460" y="257" class="r" style="font-size:14.5px">or a workspace role:</text>
+  <rect x="460" y="290" width="106" height="28" rx="14.0" fill="#FFFFFF"/><text x="513.0" y="308.68" font-size="13" class="h " text-anchor="middle">Contributor</text>
+  <rect x="574" y="290" width="69" height="28" rx="14.0" fill="#FFFFFF"/><text x="608.5" y="308.68" font-size="13" class="h " text-anchor="middle">Member</text>
+  <rect x="651" y="290" width="62" height="28" rx="14.0" fill="#FFFFFF"/><text x="682.0" y="308.68" font-size="13" class="h " text-anchor="middle">Admin</text>
+  <text x="460" y="354" class="s" style="font-size:13.5px">Read-only, refreshable connection</text>
+  <path d="M771 266 H790" stroke="#F39454" stroke-width="3"/><path d="M788 258 L802 266 L788 274 Z" fill="#F39454"/>
+  <rect x="804" y="150" width="336" height="232" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="844" cy="188" r="14" fill="#141421"/><text x="844" y="193" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="868" y="194" class="r" style="font-size:16.5px"><tspan class="h">On-premises gateway</tspan></text>
+  <text x="832" y="234" class="r" style="font-size:14.5px">Models on an on-premises data</text>
+  <text x="832" y="257" class="r" style="font-size:14.5px">gateway also need <tspan class="h">Allow XMLA</tspan></text>
+  <text x="832" y="280" class="r" style="font-size:14.5px"><tspan class="h">endpoints and Analyze in Excel</tspan></text>
+  <text x="832" y="303" class="r" style="font-size:14.5px"><tspan class="h">with on-premises semantic models</tspan></text>
+  <text x="832" y="348" class="lbl">INTEGRATION SETTINGS GROUP</text>
+  <rect x="60" y="400" width="1080" height="170" rx="14" fill="#EDEDED"/>
+  <text x="92" y="432" class="lbl">EVERY INTEGRATION NEEDS BOTH SIDES</text>
+  <rect x="92" y="446" width="328" height="104" rx="10" fill="#FFFFFF"/>
+  <text x="112" y="470" class="lbl">POWER BI TENANT SETTING</text>
+  <text x="112" y="490" class="r" style="font-size:13.5px"><tspan class="h">Enable Teams integration</tspan></text>
+  <text x="112" y="514" class="h mango" style="font-size:12px">AND</text>
+  <text x="112" y="536" class="r" style="font-size:13.5px">Teams admin: app Allowed</text>
+  <rect x="436" y="446" width="328" height="104" rx="10" fill="#FFFFFF"/>
+  <text x="456" y="470" class="lbl">POWER BI TENANT SETTING</text>
+  <text x="456" y="490" class="r" style="font-size:13.5px"><tspan class="h">Enable Power BI add-in for PowerPoint</tspan></text>
+  <text x="456" y="514" class="h mango" style="font-size:12px">AND</text>
+  <text x="456" y="536" class="r" style="font-size:13.5px">Office admin: add-in enabled</text>
+  <rect x="780" y="446" width="328" height="104" rx="10" fill="#FFFFFF"/>
+  <text x="800" y="470" class="lbl">POWER BI TENANT SETTING</text>
+  <text x="800" y="490" class="r" style="font-size:13.5px"><tspan class="h">Excel live connection</tspan></text>
+  <text x="800" y="514" class="h mango" style="font-size:12px">AND</text>
+  <text x="800" y="536" class="r" style="font-size:13.5px">Build permission on the model</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Available is not the same as allowed</text>
+  <text x="92" y="661" font-size="14" class="iron">The setting only makes Excel <tspan class="h mango">available</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Build permission</tspan> decides it per model.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

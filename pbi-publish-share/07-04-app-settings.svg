@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">App settings group</title>
+  <desc id="d">Push apps to end users lets app creators install an app directly for end users, without requiring them to find and install it from AppSource; it supports Session 2, Topic 7 (Distribute with Apps). Publish apps to the entire organization controls which users can publish an app to the entire organization, as opposed to specific audiences or groups; combined with the audience controls from Session 2, it governs how broadly content can be pushed.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">App settings group<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Two settings that govern how apps reach end users</text>
+
+  <rect x="60" y="150" width="530" height="420" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="92" y="176"/><text x="118" y="192" class="ct ">Push apps to end users</text>
+  <use href="#person" x="112" y="262"/>
+  <text x="112" y="296" class="s" text-anchor="middle" style="font-size:13px">App creator</text>
+  <path d="M140 256 H202" stroke="#F39454" stroke-width="3"/><path d="M200 248 L214 256 L200 264 Z" fill="#F39454"/>
+  <rect x="222" y="226" width="64" height="60" rx="12" fill="#F39454"/><rect x="238" y="242" width="32" height="28" rx="5" fill="#141421"/>
+  <text x="254" y="306" class="s" text-anchor="middle" style="font-size:13px">App</text>
+  <path d="M294 256 H356" stroke="#F39454" stroke-width="3"/><path d="M354 248 L368 256 L354 264 Z" fill="#F39454"/>
+  <use href="#person-m" x="400" y="262"/>
+  <use href="#person-m" x="440" y="262"/>
+  <use href="#person-m" x="480" y="262"/>
+  <text x="440" y="296" class="s" text-anchor="middle" style="font-size:13px">End users</text>
+  <rect x="92" y="326" width="466" height="44" rx="10" fill="#EDEDED"/>
+  <use href="#no" x="116" y="348"/>
+  <text x="136" y="353" class="r" style="font-size:14px"><tspan class="muted">No need to find and install it from AppSource</tspan></text>
+  <use href="#ok" x="102" y="404"/><text x="120" y="409" class="r">The app is installed <tspan class="h">directly</tspan> for end users</text>
+  <use href="#ok" x="102" y="438"/><text x="120" y="443" class="r">Supports <tspan class="h">Session 2, Topic 7</tspan> (Distribute with Apps)</text>
+  <rect x="610" y="150" width="530" height="420" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="642" y="176"/><text x="668" y="192" class="ct ">Publish apps to the entire organization</text>
+  <circle cx="760" cy="300" r="78" fill="#FFFFFF"/><circle cx="726" cy="316" r="36" fill="#141421"/>
+  <text x="726" y="321" class="white" text-anchor="middle" style="font-size:12.5px"><tspan class="h">Groups</tspan></text>
+  <text x="790" y="262" class="r" text-anchor="middle" style="font-size:13px"><tspan class="h">Entire org</tspan></text>
+  <text x="870" y="262" class="r" style="font-size:15px">Controls <tspan class="h">which users</tspan></text>
+  <text x="870" y="286" class="r" style="font-size:15px">can publish to the</text>
+  <text x="870" y="310" class="r" style="font-size:15px"><tspan class="h">entire organization</tspan></text>
+  <text x="870" y="334" class="s" style="font-size:13.5px">(not specific audiences)</text>
+  <rect x="642" y="404" width="466" height="140" rx="10" fill="#FFFFFF"/>
+  <use href="#info" x="676" y="444"/>
+  <text x="696" y="449" class="r" style="font-size:15px"><tspan class="h">Combined with the audience controls</tspan></text>
+  <text x="696" y="480" class="r" style="font-size:14.5px">from Session 2, this setting governs</text>
+  <text x="696" y="504" class="r" style="font-size:14.5px">how broadly content can be pushed</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Two levers for app distribution</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Push</tspan> installs the app directly for users.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Entire organization</tspan> is a controlled scope.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

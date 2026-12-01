@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">MCP server endpoint setting</title>
+  <desc id="d">Users can use the Power BI Model Context Protocol server endpoint (preview), in the Integration settings group, lets users connect MCP clients such as GitHub Copilot to Power BI and use MCP tools on the Power BI items they can already access. It governs the Power BI Authoring MCP experience and the earlier consumption endpoint, but not Fabric IQ MCP, so it is not a kill switch for AI access to Power BI data. To let service principals connect, Service principals can call Fabric public APIs in Developer settings must also be enabled. Covered in Session 9, Topic 2.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">AI agents (MCP)<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Users can use the Power BI Model Context Protocol server endpoint (preview)</text>
+
+  <rect x="60" y="150" width="336" height="170" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="88" y="190" class="r" style="font-size:17px"><tspan class="h">MCP client</tspan></text>
+  <text x="88" y="240" class="r" style="font-size:14.5px">For example</text>
+  <text x="88" y="264" class="r" style="font-size:14.5px"><tspan class="h">GitHub Copilot</tspan></text>
+  <path d="M399 235 H418" stroke="#F39454" stroke-width="3"/><path d="M416 227 L430 235 L416 243 Z" fill="#F39454"/>
+  <rect x="432" y="150" width="336" height="170" rx="14" fill="#C9DCE7"/>
+  <text x="460" y="190" class="r" style="font-size:17px"><tspan class="h">Tenant setting</tspan></text>
+  <rect x="692" y="172" width="44" height="24" rx="12" fill="#F39454"/><circle cx="724" cy="184" r="9" fill="#FFFFFF"/>
+  <text x="460" y="240" class="r" style="font-size:14.5px">Integration settings</text>
+  <text x="460" y="264" class="r" style="font-size:14.5px">group, <tspan class="h">preview</tspan></text>
+  <path d="M771 235 H790" stroke="#F39454" stroke-width="3"/><path d="M788 227 L802 235 L788 243 Z" fill="#F39454"/>
+  <rect x="804" y="150" width="336" height="170" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <text x="832" y="190" class="r" style="font-size:17px"><tspan class="h">Power BI items</tspan></text>
+  <text x="832" y="240" class="r" style="font-size:14.5px">Only items the user</text>
+  <text x="832" y="264" class="r" style="font-size:14.5px">can <tspan class="h">already access</tspan></text>
+  <rect x="60" y="340" width="348" height="230" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="88" y="366"/><text x="114" y="382" class="ct ">Governs</text>
+  <use href="#ok" x="94" y="424"/><text x="112" y="429" class="r">The <tspan class="h">Power BI Authoring</tspan> MCP experience</text>
+  <use href="#ok" x="94" y="458"/><text x="112" y="463" class="r">The earlier consumption endpoint</text>
+  <text x="88" y="546" class="lbl">COVERED IN SESSION 9, TOPIC 2</text>
+  <rect x="426" y="340" width="348" height="230" rx="14" fill="#EDEDED"/>
+  <use href="#brand-arrow" x="454" y="366"/><text x="480" y="382" class="ct ">Does not govern</text>
+  <use href="#no" x="460" y="424"/><text x="478" y="429" class="r"><tspan class="h">Fabric IQ MCP</tspan></text>
+  <text x="454" y="470" class="r" style="font-size:14.5px">So it is <tspan class="h">not a kill switch</tspan> for AI</text>
+  <text x="454" y="493" class="r" style="font-size:14.5px">access to Power BI data</text>
+  <rect x="792" y="340" width="348" height="230" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="820" y="366"/><text x="846" y="382" class="ct white">Service principals</text>
+  <text x="820" y="426" class="r white" style="font-size:14.5px">To let service principals connect,</text>
+  <text x="820" y="449" class="r white" style="font-size:14.5px">also enable <tspan class="h">Service principals can</tspan></text>
+  <text x="820" y="472" class="r white" style="font-size:14.5px"><tspan class="h">call Fabric public APIs</tspan></text>
+  <text x="820" y="495" class="r white" style="font-size:14.5px">(Developer settings)</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Not a kill switch for AI access</text>
+  <text x="92" y="661" font-size="14" class="iron">It does <tspan class="h mango">not</tspan> govern Fabric IQ MCP (Session 9).</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Service principals need a <tspan class="h mango">second setting</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
