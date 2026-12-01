@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Licensing in brief</title>
-  <desc id="d">To share content you generally need a Power BI Pro or Premium Per User license, unless the content is hosted in Premium or Fabric capacity. Recipients also need Pro or PPU to view shared content, unless the workspace is in Fabric F64 or higher capacity, or an existing Premium P capacity, in which case free users can consume it. Free users can only open the content if both the report and its semantic model are in that capacity; otherwise they are prompted to upgrade.</desc>
+  <desc id="d">To share content you need a Power BI Pro or Premium Per User license; capacity changes who can view shared content, not who can share it. Recipients also need Pro or PPU to view shared content, unless the workspace is in Fabric F64 or higher capacity, or an existing Premium P capacity, in which case free users can consume it. Free users can only open the content if both the report and its semantic model are in that capacity; otherwise they are prompted to upgrade.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -40,12 +40,12 @@
   <circle cx="100" cy="190" r="14" fill="#141421"/><text x="100" y="195" font-size="14" class="h mango" text-anchor="middle">1</text>
   <text x="126" y="196" class="r" style="font-size:18px"><tspan class="h">To share</tspan></text>
   <rect x="92" y="224" width="104" height="32" rx="16.0" fill="#141421"/><text x="144.0" y="245.04" font-size="14" class="h white" text-anchor="middle">Pro or PPU</text>
-  <text x="92" y="290" class="r" style="font-size:14.5px">You generally need a <tspan class="h">Power BI</tspan></text>
-  <text x="92" y="314" class="r" style="font-size:14.5px"><tspan class="h">Pro</tspan> or <tspan class="h">Premium Per User</tspan></text>
-  <text x="92" y="338" class="r" style="font-size:14.5px"><tspan class="h">(PPU)</tspan> license</text>
-  <text x="92" y="392" class="lbl">UNLESS</text>
-  <text x="92" y="424" class="r" style="font-size:14.5px">The content is hosted in</text>
-  <text x="92" y="448" class="r" style="font-size:14.5px"><tspan class="h">Premium or Fabric capacity</tspan></text>
+  <text x="92" y="290" class="r" style="font-size:14.5px">You need a <tspan class="h">Power BI Pro</tspan> or</text>
+  <text x="92" y="314" class="r" style="font-size:14.5px"><tspan class="h">Premium Per User (PPU)</tspan></text>
+  <text x="92" y="338" class="r" style="font-size:14.5px">license</text>
+  <text x="92" y="392" class="lbl">ALWAYS</text>
+  <text x="92" y="424" class="r" style="font-size:14.5px">Capacity changes who can</text>
+  <text x="92" y="448" class="r" style="font-size:14.5px"><tspan class="h">view</tspan>, not who can <tspan class="h">share</tspan></text>
   <rect x="420" y="150" width="340" height="420" rx="14" fill="#C9DCE7"/>
   <circle cx="460" cy="190" r="14" fill="#141421"/><text x="460" y="195" font-size="14" class="h mango" text-anchor="middle">2</text>
   <text x="486" y="196" class="r" style="font-size:18px"><tspan class="h">To view</tspan></text>
@@ -71,7 +71,7 @@
   <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
   <use href="#brand-arrow" x="92" y="614"/>
   <text x="120" y="630" font-size="17" class="h white">Capacity changes who needs a paid license</text>
-  <text x="92" y="661" font-size="14" class="iron">Pro or PPU is the <tspan class="h mango">default</tspan> on both sides.</text>
+  <text x="92" y="661" font-size="14" class="iron">Sharing <tspan class="h mango">always</tspan> needs Pro or PPU.</text>
   <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
   <text x="640" y="661" font-size="14" class="iron">Free viewers: report <tspan class="h mango">and</tspan> model in that capacity.</text>
 
