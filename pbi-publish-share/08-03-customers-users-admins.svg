@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">What this means for users and admins</title>
-  <desc id="d">In embed for your customers, end users need no Power BI license and no Power BI account, the major commercial advantage of the model. The app identity needs a Pro or PPU license to publish content, unless a service principal publishes through the Post Import In Group REST API, and production embedding requires a capacity; free trial tokens are for development only. RLS is the app’s responsibility: it must pass the correct effective identity, and getting this wrong is the principal security risk. R and Python visuals are not supported; support ended in May 2026 and they render blank. For multitenancy, ISVs can use service principal profiles to keep each customer’s data isolated.</desc>
+  <desc id="d">In embed for your customers, end users need no Power BI license and no Power BI account, the major commercial advantage of the model. The app identity needs a Pro or PPU license to publish content, unless a service principal publishes through the Post Import In Group REST API, and production embedding requires a capacity; free trial tokens are for development only. RLS is the app’s responsibility: it must pass the correct effective identity, and getting this wrong is the principal security risk. R and Python visuals are not supported; support for embedding reports that contain them ended in May 2026, and R and Python visuals in Power BI as a whole retire in May 2027. For multitenancy, ISVs can use service principal profiles to keep each customer’s data isolated.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -54,7 +54,7 @@
   <use href="#brand-arrow" x="454" y="374"/><text x="480" y="390" class="ct ">R and Python visuals</text>
   <use href="#no" x="458" y="428"/><text x="476" y="433" class="r"><tspan class="h">Not supported</tspan> here</text>
   <use href="#info" x="458" y="459"/><text x="476" y="464" class="r">Support ended in May 2026</text>
-  <use href="#no" x="458" y="490"/><text x="476" y="495" class="r">They render blank</text>
+  <use href="#warn" x="458" y="490"/><text x="476" y="495" class="r">All R and Python visuals</text><text x="476" y="514" class="r">retire in <tspan class="h">May 2027</tspan></text>
   <rect x="792" y="350" width="348" height="220" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
   <use href="#brand-arrow" x="820" y="374"/><text x="846" y="390" class="ct ">Multitenancy</text>
   <use href="#ok" x="824" y="428"/><text x="842" y="433" class="r"><tspan class="h">Service principal profiles</tspan></text>

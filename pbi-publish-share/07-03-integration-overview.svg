@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Microsoft 365 integration settings</title>
-  <desc id="d">Three sessions embed Power BI in another Microsoft 365 application: Teams in Session 3, PowerPoint in Session 4 and Excel in Session 5. Each integration has a Power BI tenant setting that exposes its entry points, but enabling the Power BI side is often only half the picture: the companion application (Teams, Office, Excel) frequently has its own admin control that must also allow the integration.</desc>
+  <desc id="d">Three sessions embed Power BI in another Microsoft 365 application: Teams in Session 3, PowerPoint in Session 4 and Excel in Session 5. Each integration has a Power BI tenant setting that exposes its entry points, but enabling the Power BI side is often only half the picture: the companion application (Teams, Office, Excel) frequently has its own admin control that must also allow the integration. The topic also covers the Power BI MCP server endpoint setting used by AI agents (Session 9).</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -76,7 +76,7 @@
   <text x="210" y="544" class="r" style="font-size:14.5px">that must also allow the integration. This topic gathers the Power BI settings in one place.</text>
   <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
   <use href="#brand-arrow" x="92" y="614"/>
-  <text x="120" y="630" font-size="17" class="h white">One place for three integrations</text>
+  <text x="120" y="630" font-size="17" class="h white">One place for the integration settings</text>
   <text x="92" y="661" font-size="14" class="iron">Each integration has a <tspan class="h mango">Power BI tenant setting</tspan>.</text>
   <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
   <text x="640" y="661" font-size="14" class="iron">Check the <tspan class="h mango">companion app</tspan> control too.</text>

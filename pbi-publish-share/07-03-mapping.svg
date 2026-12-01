@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Mapping integration settings to the course</title>
-  <desc id="d">Session 3, Power BI in Teams: Enable Microsoft Teams integration and Install Power BI app for Teams automatically, both in Export and sharing settings. Session 4, Power BI in PowerPoint: Enable Power BI add-in for PowerPoint, Export and sharing settings. Session 5, Power BI in Excel: Users can work with semantic models in Excel using a live connection, Export and sharing settings, and Allow XMLA endpoints and Analyze in Excel with on-premises semantic models, Integration settings. Session 9, Power BI MCP Servers: Users can use the Power BI Model Context Protocol server endpoint (preview), Integration settings.</desc>
+  <desc id="d">Session 3, Power BI in Teams: Enable Microsoft Teams integration and Install Power BI app for Microsoft Teams automatically, both in Export and sharing settings. Session 4, Power BI in PowerPoint: Enable Power BI add-in for PowerPoint, Export and sharing settings. Session 5, Power BI in Excel: Users can work with semantic models in Excel using a live connection, Export and sharing settings, and Allow XMLA endpoints and Analyze in Excel with on-premises semantic models, Integration settings. Session 9, Power BI MCP Servers: Users can use the Power BI Model Context Protocol server endpoint (preview), Integration settings.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -40,7 +40,7 @@
   <text x="350" y="187" class="r" style="font-size:14.5px"><tspan class="h">Enable Microsoft Teams integration</tspan></text>
   <rect x="936" y="167" width="204" height="28" rx="14.0" fill="#141421"/><text x="1038.0" y="185.68" font-size="13" class="h white" text-anchor="middle">Export and sharing settings</text>
   <rect x="326" y="220" width="594" height="62" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
-  <text x="350" y="257" class="r" style="font-size:14.5px"><tspan class="h">Install Power BI app for Teams automatically</tspan></text>
+  <text x="350" y="257" class="r" style="font-size:14.5px"><tspan class="h">Install Power BI app for Microsoft Teams automatically</tspan></text>
   <rect x="936" y="237" width="204" height="28" rx="14.0" fill="#141421"/><text x="1038.0" y="255.68" font-size="13" class="h white" text-anchor="middle">Export and sharing settings</text>
   <rect x="326" y="290" width="594" height="62" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
   <text x="350" y="327" class="r" style="font-size:14.5px"><tspan class="h">Enable Power BI add-in for PowerPoint</tspan></text>

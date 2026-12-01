@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
   <title id="t">Mapping settings to the course</title>
-  <desc id="d">Mapping Export and sharing settings to course sessions. Session 1, Share, Publish and Endorse: Publish to web, Allow shareable links to grant access to everyone in your organization (Topic 1), and Users can set up email subscriptions (Topic 2). Session 5, Power BI in Excel: Export to Excel, Export to .csv and Download reports. Session 6, Share Semantic Models Externally: the guest-user access gates and Allow specific users to turn on external data sharing.</desc>
+  <desc id="d">Mapping Export and sharing settings to course sessions. Session 1, Share, Publish and Endorse: Publish to web and Allow shareable links to grant access to everyone in your organization (Topic 1), and Users can set up email subscriptions (Topic 2). Session 5, Power BI in Excel: Export to Excel, Export to .csv and Download reports. Session 6, Share Semantic Models Externally: the guest-user access gates and Allow specific users to turn on external data sharing.</desc>
   <defs>
     <style>
       text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
@@ -58,8 +58,8 @@
   <use href="#ok" x="824" y="338"/><text x="842" y="343" class="r white">Allow specific users to turn</text><text x="842" y="362" class="r white">on external data sharing</text>
   <rect x="60" y="482" width="1080" height="88" rx="14" fill="#EDEDED"/>
   <text x="92" y="518" class="lbl">SESSION 1 SPLITS BY TOPIC</text>
-  <rect x="92" y="530" width="200" height="28" rx="14.0" fill="#FFFFFF"/><text x="192.0" y="548.68" font-size="13" class="h " text-anchor="middle">Topic 1: shareable links</text>
-  <rect x="304" y="530" width="229" height="28" rx="14.0" fill="#FFFFFF"/><text x="418.5" y="548.68" font-size="13" class="h " text-anchor="middle">Topic 2: email subscriptions</text>
+  <rect x="92" y="530" width="317" height="28" rx="14.0" fill="#FFFFFF"/><text x="250.5" y="548.68" font-size="13" class="h " text-anchor="middle">Topic 1: Publish to web, shareable links</text>
+  <rect x="421" y="530" width="229" height="28" rx="14.0" fill="#FFFFFF"/><text x="535.5" y="548.68" font-size="13" class="h " text-anchor="middle">Topic 2: email subscriptions</text>
   <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
   <use href="#brand-arrow" x="92" y="614"/>
   <text x="120" y="630" font-size="17" class="h white">Every setting has a session behind it</text>
