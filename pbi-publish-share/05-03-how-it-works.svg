@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">How Analyze in Excel works</title>
+  <desc id="d">How Analyze in Excel works: 1, start in the Power BI service and choose Analyze in Excel on a semantic model or report; 2, Power BI generates a full Excel workbook wired to the model, saved to OneDrive or SharePoint and opened in Excel for the web, or downloaded as .xlsx without OneDrive; 3, sign in if prompted and complete any MFA; 4, in the Query and Refresh Data dialog choose Enable, or Yes in Excel for the web; 5, build your analysis from the PivotTable Fields pane and refresh at any time. You see only the data your RLS role allows, with the fields, measures, hierarchies and relationships of the model. No .odc file is involved anymore, and the connection is read-only.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">How Analyze in Excel works<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Power BI generates a full workbook; no .odc file anymore</text>
+
+  <rect x="60" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="96" cy="184" r="14" fill="#141421"/><text x="96" y="189" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="82" y="232" class="r" style="font-size:15.5px"><tspan class="h">Start in Power BI</tspan></text>
+  <text x="82" y="260" class="s" style="font-size:13px">Choose <tspan class="h">Analyze in</tspan></text>
+  <text x="82" y="280" class="s" style="font-size:13px"><tspan class="h">Excel</tspan> on a model</text>
+  <text x="82" y="300" class="s" style="font-size:13px">or report</text>
+  <path d="M262 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="280" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="316" cy="184" r="14" fill="#141421"/><text x="316" y="189" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="302" y="232" class="r" style="font-size:15.5px"><tspan class="h">Workbook generated</tspan></text>
+  <text x="302" y="260" class="s" style="font-size:13px">Wired to the model,</text>
+  <text x="302" y="280" class="s" style="font-size:13px">saved or downloaded</text>
+  <text x="302" y="300" class="s" style="font-size:13px">(see below)</text>
+  <path d="M482 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="500" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="536" cy="184" r="14" fill="#141421"/><text x="536" y="189" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="522" y="232" class="r" style="font-size:15.5px"><tspan class="h">Authenticate</tspan></text>
+  <text x="522" y="260" class="s" style="font-size:13px">Sign in if prompted;</text>
+  <text x="522" y="280" class="s" style="font-size:13px">complete any MFA</text>
+  <path d="M702 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="720" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="756" cy="184" r="14" fill="#141421"/><text x="756" y="189" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="742" y="232" class="r" style="font-size:15.5px"><tspan class="h">Enable the query</tspan></text>
+  <text x="742" y="260" class="s" style="font-size:13px"><tspan class="h">Query and Refresh</tspan></text>
+  <text x="742" y="280" class="s" style="font-size:13px"><tspan class="h">Data</tspan>: choose Enable</text>
+  <text x="742" y="300" class="s" style="font-size:13px">(<tspan class="h">Yes</tspan> on the web)</text>
+  <path d="M922 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="940" y="150" width="200" height="210" rx="14" fill="#C9DCE7"/>
+  <circle cx="976" cy="184" r="14" fill="#141421"/><text x="976" y="189" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <text x="962" y="232" class="r" style="font-size:15.5px"><tspan class="h">Analyze</tspan></text>
+  <text x="962" y="260" class="s" style="font-size:13px">PivotTable Fields</text>
+  <text x="962" y="280" class="s" style="font-size:13px">lists the model;</text>
+  <text x="962" y="300" class="s" style="font-size:13px"><tspan class="h">Refresh</tspan> any time</text>
+  <rect x="60" y="376" width="530" height="190" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="394"/><text x="110" y="410" class="ct ">Where the workbook goes</text>
+  <rect x="84" y="428" width="230" height="114" rx="10" fill="#C9DCE7"/>
+  <text x="100" y="454" class="r" style="font-size:14px"><tspan class="h">With OneDrive /</tspan></text>
+  <text x="100" y="474" class="r" style="font-size:14px"><tspan class="h">SharePoint</tspan></text>
+  <text x="100" y="498" class="s" style="font-size:13px">Saved there and opened</text>
+  <text x="100" y="516" class="s" style="font-size:13px">in <tspan class="h">Excel for the web</tspan></text>
+  <rect x="326" y="428" width="240" height="114" rx="10" fill="#F6F6F6"/>
+  <text x="342" y="454" class="r" style="font-size:14px"><tspan class="h">Without OneDrive</tspan></text>
+  <text x="342" y="480" class="s" style="font-size:13px">The <tspan class="h">.xlsx downloads</tspan>;</text>
+  <text x="342" y="498" class="s" style="font-size:13px">open it in desktop Excel</text>
+  <rect x="610" y="376" width="530" height="190" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="634" y="394"/><text x="660" y="410" class="ct ">What you see</text>
+  <use href="#ok" x="644" y="446"/><text x="662" y="451" class="r">Only data your <tspan class="h">RLS</tspan> role allows</text>
+  <use href="#ok" x="644" y="480"/><text x="662" y="485" class="r">All fields, measures and hierarchies you may use</text>
+  <use href="#ok" x="644" y="514"/><text x="662" y="519" class="r">The model's <tspan class="h">relationships</tspan>, for multi-table pivots</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Generated, connected, read-only</text>
+  <text x="92" y="661" font-size="14" class="iron">Choose <tspan class="h mango">Enable</tspan> when Excel asks to query the data.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Each user sees only their <tspan class="h mango">RLS</tspan>-filtered data.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

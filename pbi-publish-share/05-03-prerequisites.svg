@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Prerequisites for Analyze in Excel</title>
+  <desc id="d">Prerequisites for Analyze in Excel. User: a Pro or PPU license, or Free for content on F64+ capacity; a current Microsoft 365 build of Excel, or Excel for the web on Mac; Build permission on the model or at least the Contributor role in its workspace; an active Power BI account; and the live connection tenant setting enabled. Pro plus read access is not enough: without Build the option does not appear. Semantic model: the owner may disable it, and models using an on-premises gateway also need the Allow XMLA endpoints and Analyze in Excel with on-premises semantic models setting. Network: a constant internet connection, a reachable Power BI service, and possibly firewall configuration.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Prerequisites<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">What the user, the model and the network must have in place</text>
+
+  <rect x="60" y="150" width="520" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">User</text>
+  <use href="#ok" x="94" y="226"/><text x="112" y="231" class="r"><tspan class="h">Pro</tspan> or <tspan class="h">PPU</tspan>, or Free on F64+ capacity</text>
+  <use href="#ok" x="94" y="258"/><text x="112" y="263" class="r">A current <tspan class="h">Microsoft 365</tspan> Excel (Mac: web)</text>
+  <use href="#ok" x="94" y="290"/><text x="112" y="295" class="r"><tspan class="h">Build</tspan> permission on the model, or</text><text x="112" y="314" class="r">at least <tspan class="h">Contributor</tspan> in its workspace</text>
+  <use href="#ok" x="94" y="341"/><text x="112" y="346" class="r">An active Power BI account</text>
+  <use href="#ok" x="94" y="373"/><text x="112" y="378" class="r">The <tspan class="h">live connection</tspan> tenant setting</text><text x="112" y="397" class="r">is enabled (Topic 1)</text>
+  <rect x="84" y="476" width="472" height="66" rx="8" fill="#FFFFFF"/>
+  <use href="#no" x="104" y="500"/>
+  <text x="122" y="505" class="r" style="font-size:14px"><tspan class="h">Pro + read access</tspan> is not enough</text>
+  <text x="122" y="526" class="s" style="font-size:13px">Without Build, the option doesn't appear</text>
+  <rect x="600" y="150" width="540" height="236" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="624" y="172"/><text x="650" y="188" class="ct ">Semantic model</text>
+  <use href="#info" x="634" y="226"/><text x="652" y="231" class="r">The owner may disable it for a model</text>
+  <use href="#info" x="634" y="258"/><text x="652" y="263" class="r">Gateway models also need <tspan class="h">Allow XMLA</tspan></text><text x="652" y="282" class="r"><tspan class="h">endpoints and Analyze in Excel with</tspan></text><text x="652" y="301" class="r"><tspan class="h">on-premises semantic models</tspan></text>
+  <use href="#info" x="634" y="328"/><text x="652" y="333" class="r">No option? You lack Build, or the</text><text x="652" y="352" class="r">model doesn't support it</text>
+  <rect x="600" y="402" width="540" height="164" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="624" y="422"/><text x="650" y="438" class="ct ">Network</text>
+  <use href="#warn" x="634" y="474"/><text x="652" y="479" class="r">A <tspan class="h">constant</tspan> internet connection</text>
+  <use href="#warn" x="634" y="502"/><text x="652" y="507" class="r">The Power BI service must be reachable</text>
+  <use href="#warn" x="634" y="530"/><text x="652" y="535" class="r">Firewalls may need configuration</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Build permission is the usual gate</text>
+  <text x="92" y="661" font-size="14" class="iron">Missing option? Ask the owner for <tspan class="h mango">Build</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Gateway models need the <tspan class="h mango">XMLA</tspan> setting too.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

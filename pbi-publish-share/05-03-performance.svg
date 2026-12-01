@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Performance considerations</title>
+  <desc id="d">Performance of Analyze in Excel depends on network speed, Power BI service responsiveness, model size, query complexity and concurrent users. Typically connecting takes a few seconds, retrieval depends on query size, building pivots is usually fast and filtering is near real time. If it is slow, check the network, filter to a smaller set, simplify the PivotTable, avoid very large queries and contact your admin. For very large models, reduce scope with date filters, fewer dimensions and summaries, use a Power BI report when the analysis outgrows Excel, or extract periodically to reduce live queries.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Performance considerations<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">What makes a live connection fast or slow, and how to handle large models</text>
+
+  <rect x="60" y="150" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">What affects speed</text>
+  <use href="#dot" x="94" y="222"/><text x="112" y="227" class="r">Network speed</text>
+  <use href="#dot" x="94" y="252"/><text x="112" y="257" class="r">Service responsiveness</text>
+  <use href="#dot" x="94" y="282"/><text x="112" y="287" class="r">Model size</text>
+  <use href="#dot" x="94" y="312"/><text x="112" y="317" class="r">Query complexity</text>
+  <use href="#dot" x="94" y="342"/><text x="112" y="347" class="r">Concurrent users</text>
+  <rect x="430" y="150" width="340" height="250" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="454" y="170"/><text x="480" y="186" class="ct ">Typical experience</text>
+  <text x="454" y="228" class="r" style="font-size:14px"><tspan class="h">Connecting</tspan></text>
+  <text x="746" y="228" class="s" text-anchor="end" style="font-size:13px">a few seconds</text>
+  <text x="454" y="268" class="r" style="font-size:14px"><tspan class="h">Retrieving</tspan></text>
+  <text x="746" y="268" class="s" text-anchor="end" style="font-size:13px">depends on query size</text>
+  <text x="454" y="308" class="r" style="font-size:14px"><tspan class="h">Building pivots</tspan></text>
+  <text x="746" y="308" class="s" text-anchor="end" style="font-size:13px">usually fast</text>
+  <text x="454" y="348" class="r" style="font-size:14px"><tspan class="h">Filtering</tspan></text>
+  <text x="746" y="348" class="s" text-anchor="end" style="font-size:13px">near real time</text>
+  <rect x="800" y="150" width="340" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="170"/><text x="850" y="186" class="ct ">If it's slow</text>
+  <use href="#ok" x="834" y="222"/><text x="852" y="227" class="r">Check the network</text>
+  <use href="#ok" x="834" y="252"/><text x="852" y="257" class="r">Filter to a smaller set</text>
+  <use href="#ok" x="834" y="282"/><text x="852" y="287" class="r">Simplify the PivotTable</text>
+  <use href="#ok" x="834" y="312"/><text x="852" y="317" class="r">Avoid very large queries</text>
+  <use href="#ok" x="834" y="342"/><text x="852" y="347" class="r">Contact your admin</text>
+  <rect x="60" y="416" width="1080" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="436"/><text x="110" y="452" class="ct ">Very large models</text>
+  <rect x="84" y="472" width="340" height="72" rx="8" fill="#F6F6F6"/>
+  <text x="100" y="500" class="r" style="font-size:14.5px"><tspan class="h">Reduce scope</tspan></text>
+  <text x="100" y="524" class="s" style="font-size:12.5px">Date filters, fewer dimensions, summaries</text>
+  <rect x="436" y="472" width="340" height="72" rx="8" fill="#F6F6F6"/>
+  <text x="452" y="500" class="r" style="font-size:14.5px"><tspan class="h">Use Power BI instead</tspan></text>
+  <text x="452" y="524" class="s" style="font-size:12.5px">When the analysis outgrows Excel</text>
+  <rect x="788" y="472" width="340" height="72" rx="8" fill="#F6F6F6"/>
+  <text x="804" y="500" class="r" style="font-size:14.5px"><tspan class="h">Scheduled approach</tspan></text>
+  <text x="804" y="524" class="s" style="font-size:12.5px">Periodic extracts, fewer live queries</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Ask the model for less</text>
+  <text x="92" y="661" font-size="14" class="iron"><tspan class="h mango">Filter and summarize</tspan> before you pivot on detail.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">If it keeps growing, build a <tspan class="h mango">Power BI report</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
