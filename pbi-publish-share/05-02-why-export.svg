@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Why export to Excel?</title>
+  <desc id="d">Common reasons to export Power BI data to Excel: further analysis with formulas, PivotTables, complex calculations and other data; custom reporting with your own formatting, visualizations and specialized reports; sharing with people who do not use Power BI, external partners, documents and compliance archives; offline access without a connection or internet; and data exploration to examine raw data, spot outliers and check data quality.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Why export to Excel?<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Five common reasons people take Power BI data into Excel</text>
+
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Further analysis</text>
+  <use href="#ok" x="94" y="224"/><text x="112" y="229" class="r">Formulas and functions</text>
+  <use href="#ok" x="94" y="254"/><text x="112" y="259" class="r">PivotTables</text>
+  <use href="#ok" x="94" y="284"/><text x="112" y="289" class="r">Complex calculations</text>
+  <use href="#ok" x="94" y="314"/><text x="112" y="319" class="r">Combine with other data</text>
+  <rect x="430" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="454" y="172"/><text x="480" y="188" class="ct ">Custom reporting</text>
+  <use href="#ok" x="464" y="224"/><text x="482" y="229" class="r">Reformat to your preference</text>
+  <use href="#ok" x="464" y="254"/><text x="482" y="259" class="r">Custom visualizations</text>
+  <use href="#ok" x="464" y="284"/><text x="482" y="289" class="r">Specialized reports</text>
+  <use href="#ok" x="464" y="314"/><text x="482" y="319" class="r">Tailored to an audience</text>
+  <rect x="800" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="172"/><text x="850" y="188" class="ct ">Sharing</text>
+  <use href="#ok" x="834" y="224"/><text x="852" y="229" class="r">Email to non-Power BI users</text>
+  <use href="#ok" x="834" y="254"/><text x="852" y="259" class="r">External partners</text>
+  <use href="#ok" x="834" y="284"/><text x="852" y="289" class="r">Include in documents</text>
+  <use href="#ok" x="834" y="314"/><text x="852" y="319" class="r">Archive for compliance</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="388"/><text x="110" y="404" class="ct ">Offline access</text>
+  <use href="#ok" x="94" y="444"/><text x="112" y="449" class="r">Work without a connection</text>
+  <use href="#ok" x="94" y="476"/><text x="112" y="481" class="r">On a plane or remote site</text>
+  <use href="#ok" x="344" y="444"/><text x="362" y="449" class="r">Present without internet</text>
+  <use href="#ok" x="344" y="476"/><text x="362" y="481" class="r">Backup of key data</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="634" y="388"/><text x="660" y="404" class="ct ">Data exploration</text>
+  <use href="#ok" x="644" y="444"/><text x="662" y="449" class="r">Examine raw data closely</text>
+  <use href="#ok" x="644" y="476"/><text x="662" y="481" class="r">Spot outliers and anomalies</text>
+  <use href="#ok" x="894" y="444"/><text x="912" y="449" class="r">Check data quality</text>
+  <use href="#ok" x="894" y="476"/><text x="912" y="481" class="r">Go deeper than the visual</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Pick the reason before you export</text>
+  <text x="92" y="661" font-size="14" class="iron">Many analyses can stay <tspan class="h mango">in Power BI</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Export when you truly need <tspan class="h mango">Excel's tools</tspan> or a file.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

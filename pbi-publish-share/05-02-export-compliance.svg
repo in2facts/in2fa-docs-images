@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Export and compliance</title>
+  <desc id="d">Export and compliance. Audit trails record when you export, what data you exported and whether the export succeeded, and admins can view export activity; this supports compliance checks, understanding data usage, finding issues and security investigations. After export, RLS was applied so only authorized data was exported, a static export gets no automatic updates, sensitivity labels travel with .xlsx files while .csv files carry none, and unlabeled static exports must be protected by you. Share only with authorized people, respect classifications and policies, and delete exports you no longer need.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Export and compliance<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Exports are tracked, and governance continues after the download</text>
+
+  <rect x="60" y="150" width="520" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Audit trails</text>
+  <text x="84" y="228" class="lbl">WHAT IS TRACKED</text>
+  <use href="#ok" x="94" y="256"/><text x="112" y="261" class="r"><tspan class="h">When</tspan> you export</text>
+  <use href="#ok" x="94" y="288"/><text x="112" y="293" class="r"><tspan class="h">What</tspan> data you exported</text>
+  <use href="#ok" x="94" y="320"/><text x="112" y="325" class="r">Whether the export <tspan class="h">succeeded</tspan></text>
+  <use href="#ok" x="94" y="352"/><text x="112" y="357" class="r">Admins can <tspan class="h">view</tspan> export activity</text>
+  <text x="84" y="404" class="lbl">USED FOR</text>
+  <rect x="84" y="418" width="145" height="28" rx="14.0" fill="#FFFFFF"/><text x="156.5" y="436.5" font-size="12.5" class="h " text-anchor="middle">Compliance checks</text>
+  <rect x="237" y="418" width="96" height="28" rx="14.0" fill="#FFFFFF"/><text x="285.0" y="436.5" font-size="12.5" class="h " text-anchor="middle">Data usage</text>
+  <rect x="84" y="454" width="124" height="28" rx="14.0" fill="#FFFFFF"/><text x="146.0" y="472.5" font-size="12.5" class="h " text-anchor="middle">Finding issues</text>
+  <rect x="216" y="454" width="187" height="28" rx="14.0" fill="#FFFFFF"/><text x="309.5" y="472.5" font-size="12.5" class="h " text-anchor="middle">Security investigations</text>
+  <rect x="600" y="150" width="540" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="624" y="172"/><text x="650" y="188" class="ct ">Data governance after export</text>
+  <use href="#ok" x="634" y="228"/><text x="652" y="233" class="r"><tspan class="h">RLS</tspan> applied at export time: only</text><text x="652" y="252" class="r">your authorized data was exported</text>
+  <use href="#info" x="634" y="283"/><text x="652" y="288" class="r">A static export gets <tspan class="h">no automatic updates</tspan></text>
+  <use href="#info" x="634" y="319"/><text x="652" y="324" class="r">Labels travel with <tspan class="h">.xlsx</tspan>; <tspan class="h">.csv</tspan> has none</text>
+  <use href="#warn" x="634" y="355"/><text x="652" y="360" class="r">Unlabeled static exports: <tspan class="h">protect them yourself</tspan></text>
+  <text x="624" y="404" class="lbl">REMEMBER</text>
+  <use href="#ok" x="634" y="432"/><text x="652" y="437" class="r">Share only with authorized people</text>
+  <use href="#ok" x="634" y="462"/><text x="652" y="467" class="r">Respect classifications and policies</text>
+  <use href="#ok" x="634" y="492"/><text x="652" y="497" class="r">Delete exports you no longer need</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Downloaded, but not ungoverned</text>
+  <text x="92" y="661" font-size="14" class="iron">Admins can see <tspan class="h mango">who exported what</tspan>, and when.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Unlabeled copies are <tspan class="h mango">your responsibility</tspan>.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

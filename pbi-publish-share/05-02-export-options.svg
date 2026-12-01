@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Export options</title>
+  <desc id="d">Four export options. Summarized data exports the values as the visual shows them, respecting its filters, as .xlsx up to 150,000 rows or .csv up to 30,000 rows. Underlying data exports the detail rows behind the visual if the owner allows it, with the same limits. Data with current layout exports a table or matrix as laid out, .xlsx only, up to 150,000 data intersections. The .xlsx with a live connection keeps a live link to the semantic model, stays refreshable, holds up to 500,000 rows and needs Build permission; it is gated by the live connection tenant setting rather than Export to Excel.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Export options<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">What to export, which format, and how many rows</text>
+
+  <rect x="60" y="150" width="255" height="336" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="96" cy="184" r="14" fill="#141421"/><text x="96" y="189" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="82" y="232" class="r" style="font-size:16px"><tspan class="h">Summarized data</tspan></text>
+  <text x="82" y="262" class="s" style="font-size:13px">Values as the visual shows them</text>
+  <text x="82" y="282" class="s" style="font-size:13px">Respects the visual's filters</text>
+  <text x="82" y="330" class="lbl">FORMAT AND LIMIT</text>
+  <text x="82" y="354" class="r" style="font-size:13.5px">.xlsx 150,000 · .csv 30,000</text>
+  <text x="82" y="398" class="lbl">USE IT WHEN</text>
+  <text x="82" y="422" class="r" style="font-size:13.5px">The numbers as shown</text>
+  <rect x="335" y="150" width="255" height="336" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="371" cy="184" r="14" fill="#141421"/><text x="371" y="189" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="357" y="232" class="r" style="font-size:16px"><tspan class="h">Underlying data</tspan></text>
+  <text x="357" y="262" class="s" style="font-size:13px">The detail rows behind the visual</text>
+  <text x="357" y="282" class="s" style="font-size:13px">Owner must allow it; may be off</text>
+  <text x="357" y="330" class="lbl">FORMAT AND LIMIT</text>
+  <text x="357" y="354" class="r" style="font-size:13.5px">.xlsx 150,000 · .csv 30,000</text>
+  <text x="357" y="398" class="lbl">USE IT WHEN</text>
+  <text x="357" y="422" class="r" style="font-size:13.5px">Detail and reconciliation</text>
+  <rect x="610" y="150" width="255" height="336" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="646" cy="184" r="14" fill="#141421"/><text x="646" y="189" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="632" y="232" class="r" style="font-size:16px"><tspan class="h">Data with current layout</tspan></text>
+  <text x="632" y="262" class="s" style="font-size:13px">Table or matrix, laid out as shown</text>
+  <text x="632" y="282" class="s" style="font-size:13px">Up to 150,000 data intersections</text>
+  <text x="632" y="330" class="lbl">FORMAT AND LIMIT</text>
+  <text x="632" y="354" class="r" style="font-size:13.5px">.xlsx only</text>
+  <text x="632" y="398" class="lbl">USE IT WHEN</text>
+  <text x="632" y="422" class="r" style="font-size:13.5px">The table shape matters</text>
+  <rect x="885" y="150" width="255" height="336" rx="14" fill="#C9DCE7"/>
+  <circle cx="921" cy="184" r="14" fill="#141421"/><text x="921" y="189" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="907" y="232" class="r" style="font-size:16px"><tspan class="h">.xlsx with live connection</tspan></text>
+  <text x="907" y="262" class="s" style="font-size:13px">Live link to the semantic model</text>
+  <text x="907" y="282" class="s" style="font-size:13px">Stays refreshable in Excel</text>
+  <text x="907" y="330" class="lbl">FORMAT AND LIMIT</text>
+  <text x="907" y="354" class="r" style="font-size:13.5px">.xlsx only · 500,000 rows</text>
+  <text x="907" y="398" class="lbl">USE IT WHEN</text>
+  <text x="907" y="422" class="r" style="font-size:13.5px">Refresh without re-exporting</text>
+  <use href="#warn" x="917" y="460"/>
+  <text x="935" y="465" class="s" style="font-size:13px">Needs <tspan class="h">Build</tspan> permission</text>
+  <rect x="60" y="502" width="1080" height="64" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#info" x="94" y="534"/>
+  <text x="112" y="539" class="r" style="font-size:14px">The live-connection export is gated by the <tspan class="h">live connection</tspan> tenant setting, not by <tspan class="h">Export to Excel</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Summarized is usually enough</text>
+  <text x="92" y="661" font-size="14" class="iron">Choose <tspan class="h mango">underlying</tspan> only when you need the detail.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Choose <tspan class="h mango">live connection</tspan> when it must stay refreshable.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Working with exported data</title>
+  <desc id="d">Working with exported data in Excel: PivotTables to reorganize, cross-tabulate and summarize; formulas for derived metrics, ratios and benchmarks; visualizations not available in Power BI; and consolidation with other data and exports. When sharing the file by email, Teams, SharePoint or in documents, remember it is a snapshot with no automatic updates that shows every row you exported. Protection depends on the file type: a plain .xlsx export keeps the report sensitivity label, an .xlsx with a live connection gets the semantic model label and re-applies RLS on refresh, and a .csv file cannot carry a label.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Working with exported data<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Analyze it in Excel, then share it with its protection in mind</text>
+
+  <rect x="60" y="150" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="92" y="184"/>
+  <text x="110" y="189" class="r" style="font-size:15.5px"><tspan class="h">PivotTables</tspan></text>
+  <text x="84" y="226" class="s" style="font-size:13.5px">Reorganize by dimension</text>
+  <text x="84" y="247" class="s" style="font-size:13.5px">Cross-tabulate, summarize</text>
+  <rect x="335" y="150" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="367" y="184"/>
+  <text x="385" y="189" class="r" style="font-size:15.5px"><tspan class="h">Formulas</tspan></text>
+  <text x="359" y="226" class="s" style="font-size:13.5px">Derived metrics, ratios</text>
+  <text x="359" y="247" class="s" style="font-size:13.5px">Compare to benchmarks</text>
+  <rect x="610" y="150" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="642" y="184"/>
+  <text x="660" y="189" class="r" style="font-size:15.5px"><tspan class="h">Visualizations</tspan></text>
+  <text x="634" y="226" class="s" style="font-size:13.5px">Charts not in Power BI</text>
+  <text x="634" y="247" class="s" style="font-size:13.5px">Format for presentation</text>
+  <rect x="885" y="150" width="255" height="150" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#ok" x="917" y="184"/>
+  <text x="935" y="189" class="r" style="font-size:15.5px"><tspan class="h">Consolidation</tspan></text>
+  <text x="909" y="226" class="s" style="font-size:13.5px">Combine with other data</text>
+  <text x="909" y="247" class="s" style="font-size:13.5px">Merge several exports</text>
+  <rect x="60" y="316" width="520" height="250" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="336"/><text x="110" y="352" class="ct ">Sharing the file</text>
+  <text x="84" y="384" class="r" style="font-size:14px">Email, Teams or SharePoint, a repository, or inside</text>
+  <text x="84" y="404" class="r" style="font-size:14px">other documents</text>
+  <use href="#warn" x="94" y="444"/><text x="112" y="449" class="r">It's a <tspan class="h">snapshot</tspan>: recipients see export-time data</text>
+  <use href="#warn" x="94" y="476"/><text x="112" y="481" class="r">No automatic updates: <tspan class="h">re-export</tspan> when data changes</text>
+  <use href="#warn" x="94" y="508"/><text x="112" y="513" class="r">A static copy shows <tspan class="h">every row you exported</tspan></text>
+  <rect x="600" y="316" width="540" height="250" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="624" y="336"/><text x="650" y="352" class="ct ">Protection by file type</text>
+  <rect x="624" y="376" width="492" height="42" rx="8" fill="#FFFFFF"/>
+  <text x="640" y="403" class="r" style="font-size:14px"><tspan class="h">.xlsx export</tspan></text>
+  <rect x="913" y="385" width="187" height="24" rx="12.0" fill="#141421"/><text x="1006.5" y="401.32" font-size="12" class="h white" text-anchor="middle">Keeps the report's label</text>
+  <rect x="624" y="428" width="492" height="42" rx="8" fill="#FFFFFF"/>
+  <text x="640" y="455" class="r" style="font-size:14px"><tspan class="h">.xlsx live connection</tspan></text>
+  <rect x="873" y="437" width="227" height="24" rx="12.0" fill="#141421"/><text x="986.5" y="453.32" font-size="12" class="h white" text-anchor="middle">Model's label + RLS on refresh</text>
+  <rect x="624" y="480" width="492" height="42" rx="8" fill="#FFFFFF"/>
+  <text x="640" y="507" class="r" style="font-size:14px"><tspan class="h">.csv</tspan></text>
+  <rect x="900" y="489" width="200" height="24" rx="12.0" fill="#D7D8D8"/><text x="1000.0" y="505.32" font-size="12" class="h muted" text-anchor="middle">No label: unprotected copy</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Excel adds flexibility; you add the care</text>
+  <text x="92" y="661" font-size="14" class="iron">Re-export instead of sharing <tspan class="h mango">stale data</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Treat <tspan class="h mango">.csv</tspan> files as unprotected copies.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

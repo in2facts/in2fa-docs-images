@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Troubleshooting export issues</title>
+  <desc id="d">Troubleshooting exports. Export option not available: an admin or the report owner may have disabled it, or your license or the visual type may not support it; check the policy, verify your license, try another visual or ask the owner. Exceeded export limit: too many rows or columns, or others exporting at once; filter, export fewer columns, use summarized data, retry off-peak or ask the admin. Export does not complete: a dropped connection, a timeout, or a service or browser issue; check the connection, retry, filter or try another browser. File will not open: a corrupted or incomplete download, an old Excel version or the wrong format; re-export, update Excel and select .xlsx.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Troubleshooting export issues<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Four common problems, their likely causes and what to try</text>
+
+  <rect x="60" y="150" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="94" y="184"/>
+  <text x="114" y="190" class="r" style="font-size:17px"><tspan class="h">"Export option not available"</tspan></text>
+  <text x="84" y="226" class="lbl">LIKELY CAUSES</text>
+  <text x="336" y="226" class="lbl">TRY</text>
+  <use href="#dot" x="90" y="249"/>
+  <text x="102" y="254" class="s" style="font-size:13.5px">Admin disabled export</text>
+  <use href="#ok" x="346" y="249"/>
+  <text x="364" y="254" class="s" style="font-size:13.5px">Check the export policy</text>
+  <use href="#dot" x="90" y="279"/>
+  <text x="102" y="284" class="s" style="font-size:13.5px">License or visual type</text>
+  <use href="#ok" x="346" y="279"/>
+  <text x="364" y="284" class="s" style="font-size:13.5px">Verify your license; try a visual</text>
+  <use href="#dot" x="90" y="309"/>
+  <text x="102" y="314" class="s" style="font-size:13.5px">Report owner disabled it</text>
+  <use href="#ok" x="346" y="309"/>
+  <text x="364" y="314" class="s" style="font-size:13.5px">Ask the report owner</text>
+  <rect x="610" y="150" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <use href="#warn" x="644" y="184"/>
+  <text x="664" y="190" class="r" style="font-size:17px"><tspan class="h">"Exceeded export limit"</tspan></text>
+  <text x="634" y="226" class="lbl">LIKELY CAUSES</text>
+  <text x="886" y="226" class="lbl">TRY</text>
+  <use href="#dot" x="640" y="249"/>
+  <text x="652" y="254" class="s" style="font-size:13.5px">More rows than the limit</text>
+  <use href="#ok" x="896" y="249"/>
+  <text x="914" y="254" class="s" style="font-size:13.5px">Filter or export fewer columns</text>
+  <use href="#dot" x="640" y="279"/>
+  <text x="652" y="284" class="s" style="font-size:13.5px">Too many columns</text>
+  <use href="#ok" x="896" y="279"/>
+  <text x="914" y="284" class="s" style="font-size:13.5px">Use summarized, not underlying</text>
+  <use href="#dot" x="640" y="309"/>
+  <text x="652" y="314" class="s" style="font-size:13.5px">Others exporting at once</text>
+  <use href="#ok" x="896" y="309"/>
+  <text x="914" y="314" class="s" style="font-size:13.5px">Retry off-peak; ask the admin</text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="94" y="400"/>
+  <text x="114" y="406" class="r" style="font-size:17px"><tspan class="h">Export doesn't complete</tspan></text>
+  <text x="84" y="442" class="lbl">LIKELY CAUSES</text>
+  <text x="336" y="442" class="lbl">TRY</text>
+  <use href="#dot" x="90" y="465"/>
+  <text x="102" y="470" class="s" style="font-size:13.5px">Connection dropped</text>
+  <use href="#ok" x="346" y="465"/>
+  <text x="364" y="470" class="s" style="font-size:13.5px">Check the connection; retry</text>
+  <use href="#dot" x="90" y="495"/>
+  <text x="102" y="500" class="s" style="font-size:13.5px">Timeout on large data</text>
+  <use href="#ok" x="346" y="495"/>
+  <text x="364" y="500" class="s" style="font-size:13.5px">Filter to a smaller dataset</text>
+  <use href="#dot" x="90" y="525"/>
+  <text x="102" y="530" class="s" style="font-size:13.5px">Service or browser issue</text>
+  <use href="#ok" x="346" y="525"/>
+  <text x="364" y="530" class="s" style="font-size:13.5px">Try another browser; support</text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#warn" x="644" y="400"/>
+  <text x="664" y="406" class="r" style="font-size:17px"><tspan class="h">File won't open in Excel</tspan></text>
+  <text x="634" y="442" class="lbl">LIKELY CAUSES</text>
+  <text x="886" y="442" class="lbl">TRY</text>
+  <use href="#dot" x="640" y="465"/>
+  <text x="652" y="470" class="s" style="font-size:13.5px">Corrupted or incomplete file</text>
+  <use href="#ok" x="896" y="465"/>
+  <text x="914" y="470" class="s" style="font-size:13.5px">Re-export the data</text>
+  <use href="#dot" x="640" y="495"/>
+  <text x="652" y="500" class="s" style="font-size:13.5px">Excel version too old</text>
+  <use href="#ok" x="896" y="495"/>
+  <text x="914" y="500" class="s" style="font-size:13.5px">Update Excel (Microsoft 365)</text>
+  <use href="#dot" x="640" y="525"/>
+  <text x="652" y="530" class="s" style="font-size:13.5px">Wrong format downloaded</text>
+  <use href="#ok" x="896" y="525"/>
+  <text x="914" y="530" class="s" style="font-size:13.5px">Select .xlsx; check file size</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Most problems are policy or size</text>
+  <text x="92" y="661" font-size="14" class="iron">Missing option: ask the <tspan class="h mango">admin or report owner</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Too big or too slow: <tspan class="h mango">filter</tspan> and try again.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

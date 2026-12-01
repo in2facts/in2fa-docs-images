@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Best practices for exporting</title>
+  <desc id="d">Best practices for exporting. Before: ask whether Power BI could do it instead, decide between live data and a snapshot, filter to only what you need, and choose the right option, where summarized data is usually enough. After: protect sensitive files and delete unused ones, note the date, source and filters, and re-export on a schedule rather than sharing stale data. Sharing: confirm you may share and the recipients may see the data, use a secure method, limit recipients for sensitive data, mark it confidential, set an expiry if possible, and document what you shared.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Best practices for exporting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Think before, protect after, and share with care</text>
+
+  <rect x="60" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="172"/><text x="110" y="188" class="ct ">Before you export</text>
+  <use href="#ok" x="94" y="236"/>
+  <text x="112" y="241" class="r" style="font-size:14px">Could you do this in <tspan class="h">Power BI</tspan> instead?</text>
+  <use href="#ok" x="94" y="280"/>
+  <text x="112" y="285" class="r" style="font-size:14px">Live data or a snapshot?</text>
+  <use href="#ok" x="94" y="324"/>
+  <text x="112" y="329" class="r" style="font-size:14px"><tspan class="h">Filter</tspan> to only what you need</text>
+  <use href="#ok" x="94" y="368"/>
+  <text x="112" y="373" class="r" style="font-size:14px">Choose the right option: <tspan class="h">summarized</tspan></text>
+  <text x="112" y="398" class="r" style="font-size:14px">is usually enough</text>
+  <rect x="430" y="150" width="340" height="416" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="454" y="172"/><text x="480" y="188" class="ct ">After you export</text>
+  <use href="#ok" x="464" y="236"/>
+  <text x="482" y="241" class="r" style="font-size:14px"><tspan class="h">Protect</tspan> sensitive files; delete unused</text>
+  <text x="482" y="266" class="r" style="font-size:14px">ones</text>
+  <use href="#ok" x="464" y="302"/>
+  <text x="482" y="307" class="r" style="font-size:14px">Note the <tspan class="h">date, source and filters</tspan></text>
+  <use href="#ok" x="464" y="346"/>
+  <text x="482" y="351" class="r" style="font-size:14px"><tspan class="h">Re-export</tspan> on a schedule; never share</text>
+  <text x="482" y="376" class="r" style="font-size:14px">stale data</text>
+  <rect x="800" y="150" width="340" height="416" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="824" y="172"/><text x="850" y="188" class="ct ">Sharing guidelines</text>
+  <use href="#ok" x="834" y="236"/>
+  <text x="852" y="241" class="r" style="font-size:14px">Check you may share, and they may see</text>
+  <use href="#ok" x="834" y="280"/>
+  <text x="852" y="285" class="r" style="font-size:14px">Use a <tspan class="h">secure</tspan> transmission method</text>
+  <use href="#ok" x="834" y="324"/>
+  <text x="852" y="329" class="r" style="font-size:14px">Sensitive data: <tspan class="h">limit recipients</tspan>,</text>
+  <text x="852" y="354" class="r" style="font-size:14px">mark it confidential, set expiry</text>
+  <use href="#ok" x="834" y="390"/>
+  <text x="852" y="395" class="r" style="font-size:14px">Document what you shared</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Exported data still deserves governance</text>
+  <text x="92" y="661" font-size="14" class="iron">Export <tspan class="h mango">only what you need</tspan>, for a clear purpose.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Know <tspan class="h mango">who receives it</tspan> and keep it current.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

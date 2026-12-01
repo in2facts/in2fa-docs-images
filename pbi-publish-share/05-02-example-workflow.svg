@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+  <title id="t">Example workflow</title>
+  <desc id="d">An example workflow with exported data: 1, export sales data from Power BI; 2, create a PivotTable showing sales by product and month; 3, add a calculated column for profit margin; 4, build a custom chart for a specific audience; 5, share the Excel file with stakeholders. The file is a snapshot of the exported data, so re-export when the data changes.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="500" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Example workflow<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">From a Power BI export to an Excel file your stakeholders can use</text>
+
+  <rect x="60" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="96" cy="184" r="14" fill="#141421"/><text x="96" y="189" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <rect x="156" y="172" width="34" height="26" rx="4" fill="#141421"/><rect x="162" y="185" width="5" height="8" fill="#F6F6F6"/><rect x="170" y="179" width="5" height="14" fill="#F39454"/><rect x="178" y="182" width="5" height="11" fill="#F6F6F6"/>
+  <path d="M196 185 h14" stroke="#F39454" stroke-width="2.4"/><path d="M208 180 l6 5 l-6 5 Z" fill="#F39454"/>
+  <rect x="218" y="172" width="30" height="26" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><path d="M228 172 V198 M238 172 V198 M218 181 H248 M218 189 H248" stroke="#141421" stroke-width="1"/>
+  <text x="82" y="250" class="r" style="font-size:18px"><tspan class="h">Export</tspan></text>
+  <text x="82" y="280" class="s" style="font-size:14px">Sales data from</text>
+  <text x="82" y="301" class="s" style="font-size:14px">Power BI</text>
+  <path d="M262 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="280" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="316" cy="184" r="14" fill="#141421"/><text x="316" y="189" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <rect x="406" y="172" width="62" height="28" rx="3" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><rect x="406" y="172" width="62" height="8" fill="#141421"/><rect x="406" y="172" width="16" height="28" fill="#141421"/><rect x="428" y="185" width="14" height="5" fill="#F39454"/><rect x="446" y="192" width="14" height="5" fill="#D7D8D8"/>
+  <text x="302" y="250" class="r" style="font-size:18px"><tspan class="h">PivotTable</tspan></text>
+  <text x="302" y="280" class="s" style="font-size:14px">Sales by product</text>
+  <text x="302" y="301" class="s" style="font-size:14px">and month</text>
+  <path d="M482 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="500" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="536" cy="184" r="14" fill="#141421"/><text x="536" y="189" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <rect x="626" y="172" width="62" height="28" rx="4" fill="#141421"/><text x="657" y="191" font-size="13" class="h mango" text-anchor="middle">fx  %</text>
+  <text x="522" y="250" class="r" style="font-size:18px"><tspan class="h">Calculate</tspan></text>
+  <text x="522" y="280" class="s" style="font-size:14px">Add a calculated</text>
+  <text x="522" y="301" class="s" style="font-size:14px">profit margin column</text>
+  <path d="M702 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="720" y="150" width="200" height="210" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="756" cy="184" r="14" fill="#141421"/><text x="756" y="189" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <rect x="846" y="172" width="62" height="28" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><path d="M852 194 l12 -9 l10 6 l16 -13" fill="none" stroke="#F39454" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="742" y="250" class="r" style="font-size:18px"><tspan class="h">Chart</tspan></text>
+  <text x="742" y="280" class="s" style="font-size:14px">Build a custom chart</text>
+  <text x="742" y="301" class="s" style="font-size:14px">for your audience</text>
+  <path d="M922 255 h16" stroke="#F39454" stroke-width="3"/>
+  <rect x="940" y="150" width="200" height="210" rx="14" fill="#C9DCE7"/>
+  <circle cx="976" cy="184" r="14" fill="#141421"/><text x="976" y="189" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <rect x="1066" y="172" width="40" height="28" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="2"/><path d="M1067 174 L1086 188 L1105 174" fill="none" stroke="#141421" stroke-width="2"/>
+  <use href="#person" x="1120" y="188"/>
+  <text x="962" y="250" class="r" style="font-size:18px"><tspan class="h">Share</tspan></text>
+  <text x="962" y="280" class="s" style="font-size:14px">Send the Excel file</text>
+  <text x="962" y="301" class="s" style="font-size:14px">to stakeholders</text>
+  <rect x="60" y="380" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="400"/>
+  <text x="120" y="416" font-size="17" class="h white">Excel adds the analysis Power BI didn't</text>
+  <text x="92" y="447" font-size="14" class="iron">The file is a <tspan class="h mango">snapshot</tspan> of the exported data.</text>
+  <rect x="619" y="428" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="447" font-size="14" class="iron"><tspan class="h mango">Re-export</tspan> when the data changes before you share again.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="486" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

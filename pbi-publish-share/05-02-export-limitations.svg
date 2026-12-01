@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Limitations and constraints</title>
+  <desc id="d">Export limitations. When an export hits a limit, the file footer states that the data exceeded the allowed volume and some data might be omitted; DirectQuery exports are capped at 16 MB uncompressed, so you may get fewer rows; filter or export a subset; these are platform limits, not admin settings. Security always applies: you can only export data you are permitted to view, row-level security is applied, and export cannot bypass security. Large exports take longer, use Power BI resources and can slow others or time out, so filter first, prefer summarized data, export off-peak and ask the admin for very large needs.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Limitations and constraints<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Row limits, security and performance shape every export</text>
+
+  <rect x="60" y="150" width="520" height="260" rx="14" fill="#C9DCE7"/>
+  <use href="#brand-arrow" x="84" y="170"/><text x="110" y="186" class="ct ">When you hit a limit</text>
+  <use href="#warn" x="94" y="224"/><text x="112" y="229" class="r">The file footer says data <tspan class="h">exceeded the allowed</tspan></text><text x="112" y="248" class="r"><tspan class="h">volume</tspan> and some may be omitted</text>
+  <use href="#warn" x="94" y="277"/><text x="112" y="282" class="r"><tspan class="h">DirectQuery</tspan> exports are capped at <tspan class="h">16 MB</tspan></text><text x="112" y="301" class="r">uncompressed, so you may get fewer rows</text>
+  <use href="#warn" x="94" y="330"/><text x="112" y="335" class="r">Filter to reduce the dataset, or export a subset</text>
+  <use href="#warn" x="94" y="364"/><text x="112" y="369" class="r">Platform limits: not an admin setting</text>
+  <rect x="600" y="150" width="540" height="260" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="624" y="170"/><text x="650" y="186" class="ct ">Security always applies</text>
+  <use href="#ok" x="634" y="224"/><text x="652" y="229" class="r">Only data you have permission to view</text>
+  <use href="#ok" x="634" y="260"/><text x="652" y="265" class="r"><tspan class="h">Row-level security</tspan> is applied</text>
+  <use href="#no" x="634" y="296"/><text x="652" y="301" class="r">Nothing you can't access or aren't authorized for</text>
+  <use href="#no" x="634" y="332"/><text x="652" y="337" class="r">Export can't bypass security</text>
+  <rect x="60" y="426" width="1080" height="140" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <use href="#brand-arrow" x="84" y="446"/><text x="110" y="462" class="ct ">Large exports affect everyone</text>
+  <use href="#warn" x="94" y="498"/><text x="112" y="503" class="r">Take longer and use Power BI resources</text>
+  <use href="#warn" x="94" y="530"/><text x="112" y="535" class="r">Can slow others or time out</text>
+  <use href="#ok" x="630" y="498"/><text x="648" y="503" class="r">Filter first; prefer <tspan class="h">summarized</tspan> data</text>
+  <use href="#ok" x="630" y="530"/><text x="648" y="535" class="r">Export <tspan class="h">off-peak</tspan>; ask the admin if huge</text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Export less, more precisely</text>
+  <text x="92" y="661" font-size="14" class="iron">RLS means you only ever export <tspan class="h mango">your authorized data</tspan>.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron"><tspan class="h mango">Filter before exporting</tspan> to stay within the limits.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>

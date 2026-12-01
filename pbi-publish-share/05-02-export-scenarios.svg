@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
+  <title id="t">Scenarios for exporting</title>
+  <desc id="d">Five export scenarios. Quick data check: filter, export summarized data, review and delete, for fast validation. Custom analysis: export, build a PivotTable or formulas and a chart, then share, using Excel's full toolset. Offline presentation: export key data, build a workbook and save it for offline use. External sharing: export, format and email the file to people without Power BI. Data archive: export at a point in time, date-stamp the file name and store it for compliance and history.</desc>
+  <defs>
+    <style>
+      text { font-family: Circe, "Century Gothic", "Segoe UI", Arial, sans-serif; fill: #141421; }
+      .h { font-weight: 700; }
+      .muted { fill: #70706F; }
+      .white { fill: #F6F6F6; }
+      .iron { fill: #D7D8D8; }
+      .mango { fill: #F39454; }
+      .lbl { font-size: 11.5px; letter-spacing: 1.2px; fill: #70706F; font-weight: 700; }
+      .r { font-size: 14.5px; }
+      .s { font-size: 13px; }
+      .chip { font-size: 13px; font-weight: 700; }
+      .ct { font-size: 17px; font-weight: 700; }
+    </style>
+    <g id="ok"><circle r="9" fill="#F39454"/><path d="M-4 0 l3 3 l5 -6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="no"><circle r="9" fill="#D7D8D8"/><path d="M-3.5 -3.5 l7 7 M3.5 -3.5 l-7 7" stroke="#70706F" stroke-width="2" stroke-linecap="round"/></g>
+    <g id="warn"><circle r="8.5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/><path d="M0 -4.5 V1" stroke="#F39454" stroke-width="2.2" stroke-linecap="round"/><circle cy="4.5" r="1.3" fill="#F39454"/></g>
+    <g id="info"><circle r="8.5" fill="#C9DCE7"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="info-w"><circle r="8.5" fill="#FFFFFF"/><path d="M0 -1 V4.5" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/><circle cy="-4.5" r="1.3" fill="#141421"/></g>
+    <g id="dot"><circle r="4" fill="#141421"/></g>
+    <g id="brand-arrow" fill="none" stroke="#F39454" stroke-width="2.4" stroke-linecap="square">
+      <path d="M1 13 L11 3"/><path d="M4 2 H11 V9"/><path d="M15 2 V15"/>
+    </g>
+    <g id="arr"><rect x="0" y="-4" width="20" height="8" fill="#F39454"/><path d="M18 -11 L32 0 L18 11 Z" fill="#F39454"/></g>
+    <g id="arr-d"><rect x="-4" y="0" width="8" height="14" fill="#F39454"/><path d="M-11 12 L0 24 L11 12 Z" fill="#F39454"/></g>
+    <g id="person"><circle cy="-6" r="6" fill="#141421"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#141421"/></g>
+    <g id="person-m"><circle cy="-6" r="6" fill="#F39454"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#F39454"/></g>
+    <g id="person-g"><circle cy="-6" r="6" fill="#70706F"/><path d="M-11 11 C-11 1 11 1 11 11 Z" fill="#70706F"/></g>
+  </defs>
+
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <text x="60" y="82" font-size="36">Scenarios for exporting<tspan class="mango h">_</tspan></text>
+  <text x="60" y="114" font-size="16" class="muted">Five everyday reasons, each with a short path</text>
+
+  <rect x="60" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="186" r="14" fill="#141421"/><text x="98" y="191" font-size="14" class="h mango" text-anchor="middle">1</text>
+  <text x="124" y="192" class="r" style="font-size:16.5px"><tspan class="h">Quick data check</tspan></text>
+  <text x="84" y="228" class="s" style="font-size:13.5px"><tspan class="muted">Goal:</tspan> Verify specific data points</text>
+  <rect x="84" y="246" width="292" height="40" rx="8" fill="#F6F6F6"/>
+  <text x="98" y="271" class="s" style="font-size:12.5px">Filter › export summarized › review › delete</text>
+  <use href="#ok" x="94" y="318"/>
+  <text x="112" y="323" class="r" style="font-size:13.5px"><tspan class="h">Fast validation</tspan></text>
+  <rect x="430" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="468" cy="186" r="14" fill="#141421"/><text x="468" y="191" font-size="14" class="h mango" text-anchor="middle">2</text>
+  <text x="494" y="192" class="r" style="font-size:16.5px"><tspan class="h">Custom analysis</tspan></text>
+  <text x="454" y="228" class="s" style="font-size:13.5px"><tspan class="muted">Goal:</tspan> Analysis Power BI doesn't offer</text>
+  <rect x="454" y="246" width="292" height="40" rx="8" fill="#F6F6F6"/>
+  <text x="468" y="271" class="s" style="font-size:12.5px">Export › PivotTable or formulas › chart › share</text>
+  <use href="#ok" x="464" y="318"/>
+  <text x="482" y="323" class="r" style="font-size:13.5px"><tspan class="h">Excel's full toolset</tspan></text>
+  <rect x="800" y="150" width="340" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="838" cy="186" r="14" fill="#141421"/><text x="838" y="191" font-size="14" class="h mango" text-anchor="middle">3</text>
+  <text x="864" y="192" class="r" style="font-size:16.5px"><tspan class="h">Offline presentation</tspan></text>
+  <text x="824" y="228" class="s" style="font-size:13.5px"><tspan class="muted">Goal:</tspan> Present without internet</text>
+  <rect x="824" y="246" width="292" height="40" rx="8" fill="#F6F6F6"/>
+  <text x="838" y="271" class="s" style="font-size:12.5px">Export key data › build workbook › save offline</text>
+  <use href="#ok" x="834" y="318"/>
+  <text x="852" y="323" class="r" style="font-size:13.5px"><tspan class="h">Works anywhere</tspan></text>
+  <rect x="60" y="366" width="530" height="200" rx="14" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+  <circle cx="98" cy="402" r="14" fill="#141421"/><text x="98" y="407" font-size="14" class="h mango" text-anchor="middle">4</text>
+  <text x="124" y="408" class="r" style="font-size:16.5px"><tspan class="h">External sharing</tspan></text>
+  <text x="84" y="444" class="s" style="font-size:13.5px"><tspan class="muted">Goal:</tspan> Recipients without Power BI</text>
+  <rect x="84" y="462" width="482" height="40" rx="8" fill="#F6F6F6"/>
+  <text x="98" y="487" class="s" style="font-size:12.5px">Export › format › email or share the file</text>
+  <use href="#ok" x="94" y="534"/>
+  <text x="112" y="539" class="r" style="font-size:13.5px"><tspan class="h">A broader audience</tspan></text>
+  <rect x="610" y="366" width="530" height="200" rx="14" fill="#C9DCE7"/>
+  <circle cx="648" cy="402" r="14" fill="#141421"/><text x="648" y="407" font-size="14" class="h mango" text-anchor="middle">5</text>
+  <text x="674" y="408" class="r" style="font-size:16.5px"><tspan class="h">Data archive</tspan></text>
+  <text x="634" y="444" class="s" style="font-size:13.5px"><tspan class="muted">Goal:</tspan> Keep a point-in-time record</text>
+  <rect x="634" y="462" width="482" height="40" rx="8" fill="#FFFFFF"/>
+  <text x="648" y="487" class="s" style="font-size:12.5px">Export › date-stamp the name › store it</text>
+  <use href="#ok" x="644" y="534"/>
+  <text x="662" y="539" class="r" style="font-size:13.5px"><tspan class="h">Compliance and history</tspan></text>
+  <rect x="60" y="594" width="1080" height="86" rx="14" fill="#141421"/>
+  <use href="#brand-arrow" x="92" y="614"/>
+  <text x="120" y="630" font-size="17" class="h white">Match the export to the job</text>
+  <text x="92" y="661" font-size="14" class="iron">Quick checks can be <tspan class="h mango">deleted</tspan> afterwards.</text>
+  <rect x="619" y="642" width="1.5" height="26" fill="#70706F"/>
+  <text x="640" y="661" font-size="14" class="iron">Archives need a <tspan class="h mango">date stamp</tspan> and a safe place.</text>
+
+  <!-- Footer -->
+  <text x="1140" y="706" font-size="12" class="muted" text-anchor="end">in2Facts · Power BI Publish &amp; Share</text>
+</svg>
