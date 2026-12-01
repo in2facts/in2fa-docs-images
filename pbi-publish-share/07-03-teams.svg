@@ -52,7 +52,7 @@
   <text x="118" y="492" class="r" style="font-size:14.5px">also coordinate with your <tspan class="h">Teams admin</tspan></text>
   <text x="118" y="524" class="s" style="font-size:13.5px">Underpins everything in <tspan class="h">Session 3</tspan></text>
   <rect x="590" y="150" width="550" height="420" rx="14" fill="#C9DCE7"/>
-  <use href="#brand-arrow" x="622" y="176"/><text x="648" y="192" class="ct ">Install Power BI app for Teams automatically</text>
+  <use href="#brand-arrow" x="622" y="176"/><text x="648" y="192" class="ct ">Install Power BI app for Microsoft Teams automatically</text>
   <text x="622" y="228" class="lbl" style="fill:#141421">ONLY WHEN ALL OF THESE ARE TRUE</text>
   <rect x="622" y="244" width="486" height="50" rx="10" fill="#FFFFFF"/>
   <circle cx="650" cy="269.0" r="14" fill="#141421"/><text x="650" y="274.0" font-size="14" class="h mango" text-anchor="middle">1</text>
