@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Calculated columns</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="500" lengthAdjust="spacing">SWITCH instead of nested IF</text>
+  <rect x="568" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">The same logic, written three ways. SWITCH keeps every branch on one flat level.</text>
+
+  <!-- ==================== Card 1: nested IF ==================== -->
+  <rect x="60" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="90" cy="202" r="14" fill="#A9AAAA"/><text x="90" y="207.4" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">×</text>
+  <text x="112" y="207" font-size="16" font-weight="700" fill="#141421">Nested IF</text>
+  <text x="384" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">avoid</text>
+  <text x="76" y="236" font-size="12" fill="#70706F">IF inside IF: every extra class adds a level</text>
+  <text x="76" y="252" font-size="12" fill="#70706F">of nesting and another closing bracket.</text>
+
+  <rect x="76" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="88" y="288" xml:space="preserve"><tspan fill="#F39454">IF</tspan> (</text>
+    <text x="88" y="305" xml:space="preserve">  Product[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
+    <text x="88" y="322" xml:space="preserve">  <tspan fill="#F39454">IF</tspan> (</text>
+    <text x="88" y="339" xml:space="preserve">    Product[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
+    <text x="88" y="356" xml:space="preserve">    <tspan fill="#FBD3B8">"High"</tspan></text>
+    <text x="88" y="373" xml:space="preserve">  <tspan fill="#F39454" font-weight="700">)</tspan></text>
+    <text x="88" y="390" xml:space="preserve"><tspan fill="#F39454" font-weight="700">)</tspan></text>
+  </g>
+
+  <text x="76" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">SHAPE: EACH IF INSIDE THE PREVIOUS ONE</text>
+  <rect x="76" y="424" width="308" height="100" fill="#FFFFFF" stroke="#141421" stroke-width="1"/>
+  <text x="88" y="441" font-size="11" fill="#141421"><tspan font-weight="700">IF</tspan>  ListPrice &lt; 100  →  Low</text>
+  <rect x="96" y="450" width="268" height="66" fill="#F6F6F6" stroke="#141421" stroke-width="1"/>
+  <text x="108" y="467" font-size="11" fill="#141421"><tspan font-weight="700">IF</tspan>  ListPrice &lt; 1000  →  Medium</text>
+  <rect x="116" y="476" width="228" height="32" fill="#FBD3B8" stroke="#141421" stroke-width="1"/>
+  <text x="128" y="496" font-size="11" fill="#141421"><tspan font-weight="700">else</tspan>  →  High</text>
+
+  <text x="76" y="556" font-size="13" font-weight="700" fill="#141421">Hard to read, easy to break.</text>
+  <text x="76" y="574" font-size="12" fill="#70706F">A fourth class means a third level of nesting.</text>
+
+  <!-- ==================== Card 2: SWITCH on values ==================== -->
+  <rect x="430" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="460" cy="202" r="14" fill="#F39454"/><text x="460" y="207.4" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">1</text>
+  <text x="482" y="207" font-size="16" font-weight="700" fill="#141421">SWITCH on values</text>
+  <text x="754" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">exact match</text>
+  <text x="446" y="236" font-size="12" fill="#70706F">Evaluates one expression and compares</text>
+  <text x="446" y="252" font-size="12" fill="#70706F">its result to a list of exact values.</text>
+
+  <rect x="446" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="458" y="288" xml:space="preserve"><tspan fill="#F39454">SWITCH</tspan> (</text>
+    <text x="458" y="305" xml:space="preserve">  Product[Size],</text>
+    <text x="458" y="322" xml:space="preserve">  <tspan fill="#FBD3B8">"S"</tspan>, <tspan fill="#FBD3B8">"Small"</tspan>,</text>
+    <text x="458" y="339" xml:space="preserve">  <tspan fill="#FBD3B8">"M"</tspan>, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
+    <text x="458" y="356" xml:space="preserve">  <tspan fill="#FBD3B8">"L"</tspan>, <tspan fill="#FBD3B8">"Large"</tspan>,</text>
+    <text x="458" y="373" xml:space="preserve">  <tspan fill="#FBD3B8">"Other"</tspan></text>
+    <text x="458" y="390" xml:space="preserve">)</text>
+  </g>
+
+  <text x="446" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">EXAMPLE: SIZE = "M"</text>
+  <!-- row 1 -->
+  <rect x="446" y="424" width="120" height="22" fill="#F6F6F6"/>
+  <text x="456" y="439" font-size="11" fill="#70706F">Size = "S"</text>
+  <text x="574" y="439" font-size="11" fill="#A9AAAA">false</text>
+  <rect x="652" y="424" width="102" height="22" fill="#F6F6F6"/>
+  <text x="703" y="439" font-size="11" fill="#A9AAAA" text-anchor="middle">Small</text>
+  <!-- row 2: match -->
+  <rect x="446" y="450" width="120" height="22" fill="#F39454"/>
+  <text x="456" y="465" font-size="11" font-weight="700" fill="#141421">Size = "M"</text>
+  <text x="574" y="465" font-size="11" font-weight="700" fill="#F39454">TRUE</text>
+  <line x1="614" y1="461" x2="646" y2="461" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <rect x="652" y="450" width="102" height="22" fill="#141421"/>
+  <text x="703" y="465" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle">Medium</text>
+  <!-- row 3 -->
+  <rect x="446" y="476" width="120" height="22" fill="#F6F6F6"/>
+  <text x="456" y="491" font-size="11" fill="#A9AAAA">Size = "L"</text>
+  <text x="574" y="491" font-size="11" fill="#A9AAAA">skipped</text>
+  <rect x="652" y="476" width="102" height="22" fill="#F6F6F6"/>
+  <text x="703" y="491" font-size="11" fill="#A9AAAA" text-anchor="middle">Large</text>
+  <!-- row 4: else -->
+  <rect x="446.5" y="502.5" width="119" height="21" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="456" y="517" font-size="11" fill="#A9AAAA">else</text>
+  <text x="574" y="517" font-size="11" fill="#A9AAAA">skipped</text>
+  <rect x="652" y="502" width="102" height="22" fill="#F6F6F6"/>
+  <text x="703" y="517" font-size="11" fill="#A9AAAA" text-anchor="middle">Other</text>
+
+  <text x="446" y="556" font-size="13" font-weight="700" fill="#141421">One expression, a list of matches.</text>
+  <text x="446" y="574" font-size="12" fill="#70706F">For codes, sizes, categories: discrete values.</text>
+
+  <!-- ==================== Card 3: SWITCH ( TRUE () ) ==================== -->
+  <rect x="800" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="830" cy="202" r="14" fill="#F39454"/><text x="830" y="207.4" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">2</text>
+  <text x="852" y="207" font-size="16" font-weight="700" fill="#141421">SWITCH ( TRUE () )</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">conditions</text>
+  <text x="816" y="236" font-size="12" fill="#70706F">Tests the conditions from top to bottom and</text>
+  <text x="816" y="252" font-size="12" fill="#70706F">returns the result of the first TRUE one.</text>
+
+  <rect x="816" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="828" y="288" xml:space="preserve"><tspan fill="#F39454">SWITCH</tspan> (</text>
+    <text x="828" y="305" xml:space="preserve">  <tspan fill="#F39454">TRUE</tspan> (),</text>
+    <text x="828" y="322" xml:space="preserve">  Product[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
+    <text x="828" y="339" xml:space="preserve">  Product[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
+    <text x="828" y="356" xml:space="preserve">  <tspan fill="#FBD3B8">"High"</tspan></text>
+    <text x="828" y="373" xml:space="preserve">)</text>
+  </g>
+
+  <text x="816" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">EXAMPLE: LISTPRICE = 650</text>
+  <!-- row 1 -->
+  <rect x="816" y="424" width="130" height="22" fill="#F6F6F6"/>
+  <text x="826" y="439" font-size="11" fill="#70706F">ListPrice &lt; 100</text>
+  <text x="954" y="439" font-size="11" fill="#A9AAAA">false</text>
+  <rect x="1032" y="424" width="92" height="22" fill="#F6F6F6"/>
+  <text x="1078" y="439" font-size="11" fill="#A9AAAA" text-anchor="middle">Low</text>
+  <!-- row 2: first TRUE -->
+  <rect x="816" y="450" width="130" height="22" fill="#F39454"/>
+  <text x="826" y="465" font-size="11" font-weight="700" fill="#141421">ListPrice &lt; 1000</text>
+  <text x="954" y="465" font-size="11" font-weight="700" fill="#F39454">TRUE</text>
+  <line x1="994" y1="461" x2="1026" y2="461" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <rect x="1032" y="450" width="92" height="22" fill="#141421"/>
+  <text x="1078" y="465" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle">Medium</text>
+  <!-- row 3: else -->
+  <rect x="816.5" y="476.5" width="129" height="21" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="826" y="491" font-size="11" fill="#A9AAAA">else</text>
+  <text x="954" y="491" font-size="11" fill="#A9AAAA">skipped</text>
+  <rect x="1032" y="476" width="92" height="22" fill="#F6F6F6"/>
+  <text x="1078" y="491" font-size="11" fill="#A9AAAA" text-anchor="middle">High</text>
+  <text x="816" y="517" font-size="11" fill="#70706F">After the first TRUE, the rest is not tested.</text>
+
+  <text x="816" y="556" font-size="13" font-weight="700" fill="#141421">Ranges and mixed conditions.</text>
+  <text x="816" y="574" font-size="12" fill="#70706F">The order of the conditions matters.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="636" x2="1140" y2="636" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="672" font-size="20" fill="#141421">Same result as nested IF, <tspan font-weight="700">but flat, readable and easy to extend.</tspan></text>
+  <text x="1140" y="671" font-size="14" fill="#70706F" text-anchor="end">Add a class = add one line</text>
+</svg>
