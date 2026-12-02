@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+    <marker id="head-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#A9AAAA"/>
+    </marker>
+    <path id="funnel" d="M0 0 H14 L9 6 V13 L5 11 V6 Z"/>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">CALCULATE measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="330" lengthAdjust="spacing">Filter propagation</text>
+  <rect x="400" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">The initial report filters travel from the dimension tables to the fact table before a measure calculates.</text>
+
+  <!-- ==================== Step labels ==================== -->
+  <g font-size="15" font-weight="700" fill="#141421">
+    <circle cx="71" cy="190" r="11" fill="#F39454"/><text x="71" y="195" font-size="13" text-anchor="middle">1</text>
+    <text x="90" y="195">The report sets filters</text>
+    <circle cx="373" cy="190" r="11" fill="#F39454"/><text x="373" y="195" font-size="13" text-anchor="middle">2</text>
+    <text x="392" y="195">Filters propagate 1 → many</text>
+    <circle cx="811" cy="190" r="11" fill="#F39454"/><text x="811" y="195" font-size="13" text-anchor="middle">3</text>
+    <text x="830" y="195">The measure calculates</text>
+  </g>
+
+  <!-- ==================== 1. Initial report filters ==================== -->
+  <rect x="60" y="210" width="240" height="318" fill="#FFFFFF"/>
+  <text x="80" y="236" font-size="10.5" font-weight="700" fill="#A9AAAA">INITIAL REPORT FILTERS</text>
+  <g font-size="13" fill="#141421">
+    <rect x="80" y="248" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="257" fill="#141421"/><text x="116" y="269">Fields on rows</text>
+    <rect x="80" y="294" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="303" fill="#141421"/><text x="116" y="315">Fields on columns</text>
+    <rect x="80" y="340" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="349" fill="#141421"/><text x="116" y="361">Fields on slicers</text>
+    <rect x="80" y="386" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="395" fill="#141421"/><text x="116" y="407">Fields on the X-axis</text>
+    <rect x="80" y="432" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="441" fill="#141421"/><text x="116" y="453">Fields on the Y-axis</text>
+    <rect x="80" y="478" width="200" height="32" fill="#FBD3B8"/><use href="#funnel" x="92" y="487" fill="#141421"/><text x="116" y="499">Fields on legends</text>
+  </g>
+
+  <!-- converging filter arrows -->
+  <g fill="none" stroke="#F39454" stroke-width="2">
+    <path d="M282 264 C326 264, 326 379, 358 379"/>
+    <path d="M282 310 C326 310, 326 379, 358 379"/>
+    <path d="M282 356 C326 356, 326 379, 358 379"/>
+    <path d="M282 402 C326 402, 326 379, 358 379"/>
+    <path d="M282 448 C326 448, 326 379, 358 379"/>
+    <path d="M282 494 C326 494, 326 379, 358 379" marker-end="url(#head-mango)"/>
+  </g>
+
+  <!-- ==================== 2. Propagation ==================== -->
+  <rect x="362" y="349" width="140" height="60" fill="#141421"/>
+  <text x="432" y="376" font-size="14" font-weight="700" fill="#F6F6F6" text-anchor="middle">Dimension tables</text>
+  <text x="432" y="394" font-size="12" fill="#A9AAAA" text-anchor="middle">1-side</text>
+
+  <line x1="504" y1="379" x2="576" y2="379" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="540" y="368" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle">propagation</text>
+  <text x="540" y="398" font-size="11" fill="#70706F" text-anchor="middle">1 → many</text>
+
+  <!-- fact table cylinder -->
+  <path d="M580 353 V405 A70 10 0 0 0 720 405 V353 Z" fill="#141421"/>
+  <ellipse cx="650" cy="353" rx="70" ry="10" fill="#33333F" stroke="#141421" stroke-width="1"/>
+  <text x="650" y="384" font-size="14" font-weight="700" fill="#F6F6F6" text-anchor="middle">Fact table(s)</text>
+  <text x="650" y="401" font-size="12" fill="#A9AAAA" text-anchor="middle">many-side</text>
+  <text x="650" y="440" font-size="12" fill="#70706F" text-anchor="middle">only the filtered rows are left</text>
+
+  <!-- ==================== 3. Calculate ==================== -->
+  <line x1="722" y1="379" x2="796" y2="379" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#head-grey)"/>
+  <text x="759" y="368" font-size="11" fill="#70706F" text-anchor="middle">optional</text>
+
+  <polygon points="880,309 960,379 880,449 800,379" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6" text-anchor="middle">
+    <text x="880" y="370">Manipulate</text>
+    <text x="880" y="386">initial report</text>
+    <text x="880" y="402">filters?</text>
+  </g>
+
+  <!-- branches -->
+  <path d="M880 451 V466 H720 V496" fill="none" stroke="#A9AAAA" stroke-width="2" marker-end="url(#head-grey)"/>
+  <path d="M880 466 H1020 V496" fill="none" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="730" y="488" font-size="12" fill="#141421"><tspan font-weight="700">No</tspan> <tspan fill="#70706F">(default)</tspan></text>
+  <text x="1030" y="488" font-size="12" font-weight="700" fill="#F39454">Yes</text>
+
+  <!-- No -->
+  <rect x="600.5" y="500.5" width="239" height="69" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="616" y="526" font-size="14" font-weight="700" fill="#141421">Aggregation or</text>
+  <text x="616" y="544" font-size="14" font-weight="700" fill="#141421">iteration measure</text>
+  <text x="616" y="561" font-size="12" fill="#70706F">the filters are used as they are</text>
+
+  <!-- Yes -->
+  <rect x="901" y="501" width="238" height="118" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="916" y="526" font-size="14" font-weight="700" fill="#141421">CALCULATE measure</text>
+  <text x="916" y="544" font-size="12" fill="#70706F">with manipulation of the filters:</text>
+  <g font-size="12" font-weight="700" fill="#141421">
+    <rect x="916" y="554" width="8" height="8" fill="#F39454"/><text x="932" y="562">Neglect</text>
+    <rect x="916" y="572" width="8" height="8" fill="#F39454"/><text x="932" y="580">Neglect + replace</text>
+    <rect x="916" y="590" width="8" height="8" fill="#F39454"/><text x="932" y="598">Respect + add</text>
+  </g>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="650" x2="1140" y2="650" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="686" font-size="20" fill="#141421">The report filters the model first. <tspan font-weight="700">CALCULATE can change those filters.</tspan></text>
+  <text x="1140" y="685" font-size="14" fill="#70706F" text-anchor="end">Filters flow from the 1-side to the many-side</text>
+</svg>

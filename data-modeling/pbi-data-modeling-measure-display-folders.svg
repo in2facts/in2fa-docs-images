@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 928" width="1200" height="928" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+    <!-- folder icons -->
+    <g id="folder1"><path d="M0 -9 h5 l1.5 2 h7.5 v9 h-14 z" fill="#F39454"/></g>
+    <g id="folder2"><path d="M0.5 -8.5 h4.5 l1.5 2 h7 v8 h-13 z" fill="#FBD3B8" stroke="#F39454" stroke-width="1"/></g>
+    <!-- measure icon -->
+    <g id="measure"><rect x="0.5" y="-9.5" width="10" height="11" fill="none" stroke="#70706F" stroke-width="1"/><rect x="2.5" y="-7.5" width="6" height="2.5" fill="#70706F"/><path d="M2.5 -2.5 h1.5 M5 -2.5 h1.5 M2.5 -0.5 h1.5 M5 -0.5 h1.5" stroke="#70706F" stroke-width="1"/></g>
+    <!-- table icon -->
+    <g id="table"><rect x="0.5" y="-10.5" width="14" height="12" fill="#FFFFFF" stroke="#141421" stroke-width="1"/><path d="M0.5 -6.5 h14 M0.5 -2.5 h14 M5.5 -6.5 v8" stroke="#141421" stroke-width="1"/></g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="928" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="440" lengthAdjust="spacing">Display folder convention</text>
+  <rect x="510" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Measures are grouped by calculation type, so the name and the folder of a measure tell the same story.</text>
+
+  <!-- ==================== Fields pane ==================== -->
+  <rect x="60" y="164" width="410" height="650" fill="#FFFFFF"/>
+  <text x="76" y="190" font-size="10.5" font-weight="700" fill="#A9AAAA">FIELDS PANE</text>
+  <g font-size="12" fill="#141421">
+    <use href="#table" x="76" y="218"/><text x="98" y="218" font-weight="700">Sales</text>
+
+    <use href="#folder1" x="94" y="236"/><text x="114" y="236" font-weight="700">01 Base Measures</text>
+    <use href="#folder2" x="114" y="254"/><text x="134" y="254">01 Aggregation Measures</text>
+    <use href="#measure" x="134" y="272"/><text x="152" y="272">Revenue (€)</text>
+    <use href="#folder2" x="114" y="290"/><text x="134" y="290">02 Iteration Measures</text>
+    <use href="#measure" x="134" y="308"/><text x="152" y="308">Margin (€)</text>
+    <use href="#folder2" x="114" y="326"/><text x="134" y="326">03 Calculate Measures</text>
+    <use href="#measure" x="134" y="344"/><text x="152" y="344">Active Customers (#)</text>
+
+    <use href="#folder1" x="94" y="362"/><text x="114" y="362" font-weight="700">02 Aggregations</text>
+    <use href="#measure" x="114" y="380"/><text x="132" y="380"><tspan fill="#F39454" font-weight="700">Average</tspan> Order Value (€)</text>
+
+    <use href="#folder1" x="94" y="398"/><text x="114" y="398" font-weight="700">03 Time Intelligence</text>
+    <use href="#folder2" x="114" y="416"/><text x="134" y="416">01 To-Date</text>
+    <use href="#measure" x="134" y="434"/><text x="152" y="434">Revenue (€) <tspan fill="#F39454" font-weight="700">(ytd)</tspan></text>
+    <use href="#folder2" x="114" y="452"/><text x="134" y="452">02 Previous Period</text>
+    <use href="#measure" x="134" y="470"/><text x="152" y="470">Revenue (€) <tspan fill="#F39454" font-weight="700">(py)</tspan></text>
+    <use href="#folder2" x="114" y="488"/><text x="134" y="488">03 Rolling</text>
+    <use href="#measure" x="134" y="506"/><text x="152" y="506">Revenue (€) <tspan fill="#F39454" font-weight="700">(r12m)</tspan></text>
+    <use href="#folder2" x="114" y="524"/><text x="134" y="524">04 Same-Period</text>
+    <use href="#measure" x="134" y="542"/><text x="152" y="542">Revenue (€) <tspan fill="#F39454" font-weight="700">(sply)</tspan></text>
+
+    <use href="#folder1" x="94" y="560"/><text x="114" y="560" font-weight="700">04 Scenarios</text>
+    <use href="#measure" x="114" y="578"/><text x="132" y="578">Revenue <tspan fill="#F39454" font-weight="700">BDG</tspan> (€)</text>
+
+    <use href="#folder1" x="94" y="596"/><text x="114" y="596" font-weight="700">05 Variances</text>
+    <use href="#folder2" x="114" y="614"/><text x="134" y="614">01 Period-over-Period</text>
+    <use href="#measure" x="134" y="632"/><text x="152" y="632">Revenue <tspan fill="#F39454" font-weight="700">Δ YoY</tspan> (€)</text>
+    <use href="#measure" x="114" y="650"/><text x="132" y="650">Revenue <tspan fill="#F39454" font-weight="700">Δ ACT vs BDG</tspan> (€)</text>
+
+    <use href="#folder1" x="94" y="668"/><text x="114" y="668" font-weight="700">06 Ratios</text>
+    <use href="#measure" x="114" y="686"/><text x="132" y="686">Revenue per Employee <tspan fill="#F39454" font-weight="700">(€/fte)</tspan></text>
+
+    <use href="#folder1" x="94" y="704"/><text x="114" y="704" font-weight="700">07 Ranks</text>
+    <use href="#measure" x="114" y="722"/><text x="132" y="722"><tspan fill="#F39454" font-weight="700">Rank</tspan> Customers <tspan fill="#F39454" font-weight="700">(pos)</tspan></text>
+
+    <use href="#folder1" x="94" y="740"/><text x="114" y="740" font-weight="700">08 Flags</text>
+    <use href="#measure" x="114" y="758"/><text x="132" y="758"><tspan fill="#F39454" font-weight="700">Is</tspan> Key Account <tspan fill="#F39454" font-weight="700">(flag)</tspan></text>
+
+    <use href="#folder1" x="94" y="776"/><text x="114" y="776" font-weight="700">09 Technical</text>
+  </g>
+  <use href="#measure" x="114" y="794"/><text x="132" y="794" font-size="12" fill="#141421">Title Color <tspan fill="#F39454" font-weight="700">(hex)</tspan></text>
+
+  <!-- ==================== Mapping ==================== -->
+  <rect x="500" y="164" width="640" height="384" fill="#FFFFFF"/>
+  <text x="520" y="190" font-size="10.5" font-weight="700" fill="#A9AAAA">THE NAME DECIDES THE FOLDER</text>
+  <text x="1120" y="190" font-size="11" fill="#70706F" text-anchor="end">a named category always wins over Base Measures</text>
+  <g font-size="11">
+    <!-- rows: chip y = baseline - 15 -->
+    <rect x="520" y="206" width="180" height="22" fill="#FBD3B8"/><text x="530" y="221" font-family="Consolas, 'Courier New', monospace" fill="#141421">Δ ACT vs BDG</text>
+    <rect x="520" y="238" width="180" height="22" fill="#FBD3B8"/><text x="530" y="253" font-family="Consolas, 'Courier New', monospace" fill="#141421">Δ MoM  Δ QoQ  Δ YoY</text>
+    <rect x="520" y="270" width="180" height="22" fill="#FBD3B8"/><text x="530" y="285" font-family="Consolas, 'Courier New', monospace" fill="#141421">(ytd) (py) (r12m) …</text>
+    <rect x="520" y="302" width="180" height="22" fill="#FBD3B8"/><text x="530" y="317" font-family="Consolas, 'Courier New', monospace" fill="#141421">BDG  TGT  FCST</text>
+    <rect x="520" y="334" width="180" height="22" fill="#FBD3B8"/><text x="530" y="349" font-family="Consolas, 'Courier New', monospace" fill="#141421">Average Median Min …</text>
+    <rect x="520" y="366" width="180" height="22" fill="#FBD3B8"/><text x="530" y="381" font-family="Consolas, 'Courier New', monospace" fill="#141421">(km/h)  (€/fte)</text>
+    <rect x="520" y="398" width="180" height="22" fill="#FBD3B8"/><text x="530" y="413" font-family="Consolas, 'Courier New', monospace" fill="#141421">Rank … (pos)</text>
+    <rect x="520" y="430" width="180" height="22" fill="#FBD3B8"/><text x="530" y="445" font-family="Consolas, 'Courier New', monospace" fill="#141421">Is / Has … (flag)</text>
+    <rect x="520" y="462" width="180" height="22" fill="#FBD3B8"/><text x="530" y="477" font-family="Consolas, 'Courier New', monospace" fill="#141421">(txt) (html) (hex)</text>
+    <rect x="520.5" y="494.5" width="179" height="21" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/><text x="530" y="509" fill="#70706F">no other qualifier</text>
+  </g>
+  <g stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)">
+    <line x1="708" y1="217" x2="736" y2="217"/><line x1="708" y1="249" x2="736" y2="249"/>
+    <line x1="708" y1="281" x2="736" y2="281"/><line x1="708" y1="313" x2="736" y2="313"/>
+    <line x1="708" y1="345" x2="736" y2="345"/><line x1="708" y1="377" x2="736" y2="377"/>
+    <line x1="708" y1="409" x2="736" y2="409"/><line x1="708" y1="441" x2="736" y2="441"/>
+    <line x1="708" y1="473" x2="736" y2="473"/><line x1="708" y1="505" x2="736" y2="505"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#141421">
+    <text x="744" y="222">05 Variances</text>
+    <text x="744" y="254">05 Variances\01 Period-over-Period</text>
+    <text x="744" y="286">03 Time Intelligence\<tspan font-size="11" font-weight="400" fill="#70706F">  to-date, previous, rolling, same-period</tspan></text>
+    <text x="744" y="318">04 Scenarios</text>
+    <text x="744" y="350">02 Aggregations</text>
+    <text x="744" y="382">06 Ratios</text>
+    <text x="744" y="414">07 Ranks</text>
+    <text x="744" y="446">08 Flags</text>
+    <text x="744" y="478">09 Technical</text>
+    <text x="744" y="510">01 Base Measures\<tspan font-size="11" font-weight="400" fill="#70706F">  by DAX: SUM, SUMX or CALCULATE</tspan></text>
+  </g>
+
+  <!-- ==================== Rule cards ==================== -->
+  <!-- card 1 -->
+  <rect x="500" y="568" width="200" height="246" fill="#FFFFFF"/>
+  <circle cx="528" cy="596" r="12" fill="#F39454"/><text x="528" y="600.6" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">1</text>
+  <text x="548" y="601" font-size="15" font-weight="700" fill="#141421">Two-digit prefix</text>
+  <text x="516" y="630" font-size="12" fill="#70706F">Digits sort before letters, so</text>
+  <text x="516" y="646" font-size="12" fill="#70706F">folders keep a fixed order.</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#141421">
+    <text x="516" y="676"><tspan fill="#F39454" font-weight="700">01</tspan> Base Measures</text>
+    <text x="516" y="694"><tspan fill="#F39454" font-weight="700">02</tspan> Aggregations</text>
+    <text x="516" y="712" fill="#A9AAAA">…</text>
+    <text x="516" y="730"><tspan fill="#F39454" font-weight="700">09</tspan> Technical</text>
+  </g>
+  <text x="516" y="778" font-size="13" font-weight="700" fill="#141421">Always two digits.</text>
+  <text x="516" y="796" font-size="12" fill="#70706F">01, not 1: so 10 sorts after 09.</text>
+
+  <!-- card 2 -->
+  <rect x="720" y="568" width="200" height="246" fill="#FFFFFF"/>
+  <circle cx="748" cy="596" r="12" fill="#F39454"/><text x="748" y="600.6" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">2</text>
+  <text x="768" y="601" font-size="15" font-weight="700" fill="#141421">Two levels at most</text>
+  <text x="736" y="630" font-size="12" fill="#70706F">Folder\Subfolder, and</text>
+  <text x="736" y="646" font-size="12" fill="#70706F">never deeper than that.</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11">
+    <text x="736" y="676" fill="#141421">05 Variances</text>
+    <text x="736" y="694" fill="#141421" xml:space="preserve">  01 Period-over-Period</text>
+    <text x="736" y="712" fill="#A9AAAA" xml:space="preserve">    <tspan text-decoration="line-through">01 Year-over-Year</tspan></text>
+    <text x="736" y="730" fill="#A9AAAA" font-family="Circe, 'Segoe UI', Arial, sans-serif" xml:space="preserve">    ✕ third level</text>
+  </g>
+  <text x="736" y="778" font-size="13" font-weight="700" fill="#141421">Too wide? Add a sibling.</text>
+  <text x="736" y="796" font-size="12" fill="#70706F">Not a third level.</text>
+
+  <!-- card 3 -->
+  <rect x="940" y="568" width="200" height="246" fill="#FFFFFF"/>
+  <circle cx="968" cy="596" r="12" fill="#F39454"/><text x="968" y="600.6" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">3</text>
+  <text x="988" y="601" font-size="15" font-weight="700" fill="#141421">Two or more</text>
+  <text x="956" y="630" font-size="12" fill="#70706F">A subfolder with one measure</text>
+  <text x="956" y="646" font-size="12" fill="#70706F">adds a click, not structure.</text>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11">
+    <text x="956" y="676" fill="#141421">04 Scenarios</text>
+    <text x="956" y="694" fill="#A9AAAA" xml:space="preserve">  <tspan text-decoration="line-through">01 Budget</tspan></text>
+    <text x="956" y="712" fill="#A9AAAA" xml:space="preserve">    Revenue BDG (€)</text>
+    <text x="956" y="730" fill="#A9AAAA" font-family="Circe, 'Segoe UI', Arial, sans-serif" xml:space="preserve">    ✕ only one measure</text>
+  </g>
+  <text x="956" y="778" font-size="13" font-weight="700" fill="#141421">Fold it into the parent.</text>
+  <text x="956" y="796" font-size="12" fill="#70706F">Never a folder per measure.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="854" x2="1140" y2="854" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="890" font-size="20" fill="#141421">The name decides the folder: <tspan font-weight="700">one measure, one folder.</tspan></text>
+  <text x="1140" y="889" font-size="14" fill="#70706F" text-anchor="end">Companion to the measure naming convention</text>
+</svg>
