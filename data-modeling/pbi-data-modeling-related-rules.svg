@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+    <marker id="head-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#141421"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Calculated columns</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="360" lengthAdjust="spacing">When RELATED works</text>
+  <rect x="428" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Three rules decide whether RELATED returns a value or an error.</text>
+
+  <!-- ==================== Card 1: many to one ==================== -->
+  <rect x="60" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="90" cy="202" r="14" fill="#F39454"/><text x="90" y="207.4" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">1</text>
+  <text x="112" y="207" font-size="16" font-weight="700" fill="#141421">Many to one</text>
+  <text x="384" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">direction</text>
+  <text x="76" y="236" font-size="12" fill="#70706F">From the many side, RELATED fetches the</text>
+  <text x="76" y="252" font-size="12" fill="#70706F">one matching value on the one side.</text>
+
+  <rect x="76" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="88" y="288" xml:space="preserve"><tspan fill="#A9AAAA">-- calculated column in Sales</tspan></text>
+    <text x="88" y="305" xml:space="preserve">MSRP =</text>
+    <text x="88" y="322" xml:space="preserve">  <tspan fill="#F39454">RELATED</tspan> ( 'Product'[ListPrice] )</text>
+    <text x="88" y="356" xml:space="preserve"><tspan fill="#A9AAAA">-- calculated column in Product</tspan></text>
+    <text x="88" y="373" xml:space="preserve">Order Count =</text>
+    <text x="88" y="390" xml:space="preserve">  COUNTROWS ( <tspan fill="#F39454">RELATEDTABLE</tspan> ( Sales ) )</text>
+  </g>
+
+  <text x="76" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">DIRECTION DECIDES THE FUNCTION</text>
+  <!-- tables -->
+  <rect x="160" y="428" width="84" height="26" fill="#141421"/>
+  <text x="202" y="446" font-size="12" font-weight="700" fill="#F6F6F6" text-anchor="middle">Product</text>
+  <rect x="160" y="500" width="84" height="26" fill="#141421"/>
+  <text x="202" y="518" font-size="12" font-weight="700" fill="#F6F6F6" text-anchor="middle">Sales</text>
+  <line x1="202" y1="456" x2="202" y2="498" stroke="#A9AAAA" stroke-width="1.5"/>
+  <text x="208" y="470" font-size="12" font-weight="700" fill="#141421">1</text>
+  <text x="208" y="496" font-size="14" font-weight="700" fill="#141421" font-family="Consolas, 'Courier New', monospace">*</text>
+  <!-- RELATED: up -->
+  <line x1="150" y1="512" x2="150" y2="444" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="142" y="474" font-size="11" font-weight="700" fill="#F39454" text-anchor="end">RELATED</text>
+  <text x="142" y="489" font-size="11" fill="#70706F" text-anchor="end">one value</text>
+  <!-- RELATEDTABLE: down -->
+  <line x1="254" y1="441" x2="254" y2="509" stroke="#141421" stroke-width="2" marker-end="url(#head-ink)"/>
+  <text x="262" y="474" font-size="11" font-weight="700" fill="#141421">RELATEDTABLE</text>
+  <text x="262" y="489" font-size="11" fill="#70706F">a table of rows</text>
+
+  <text x="76" y="556" font-size="13" font-weight="700" fill="#141421">Many → one returns one value.</text>
+  <text x="76" y="574" font-size="12" fill="#70706F">One → many needs RELATEDTABLE instead.</text>
+
+  <!-- ==================== Card 2: row context ==================== -->
+  <rect x="430" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="460" cy="202" r="14" fill="#F39454"/><text x="460" y="207.4" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">2</text>
+  <text x="482" y="207" font-size="16" font-weight="700" fill="#141421">Row context</text>
+  <text x="754" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">context</text>
+  <text x="446" y="236" font-size="12" fill="#70706F">RELATED reads the key of the current row,</text>
+  <text x="446" y="252" font-size="12" fill="#70706F">so there has to be a current row.</text>
+
+  <rect x="446" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="458" y="288" xml:space="preserve"><tspan fill="#A9AAAA">-- measure: no row context, error</tspan></text>
+    <text x="458" y="305" xml:space="preserve">Bad = <tspan fill="#F39454">RELATED</tspan> ( 'Product'[ListPrice] )</text>
+    <text x="458" y="339" xml:space="preserve"><tspan fill="#A9AAAA">-- measure: SUMX gives a row context</tspan></text>
+    <text x="458" y="356" xml:space="preserve">List Value =</text>
+    <text x="458" y="373" xml:space="preserve">  <tspan fill="#F39454">SUMX</tspan> ( Sales, Sales[Units]</text>
+    <text x="458" y="390" xml:space="preserve">    * <tspan fill="#F39454">RELATED</tspan> ( 'Product'[ListPrice] ) )</text>
+  </g>
+
+  <text x="446" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">WHERE IS THE CURRENT ROW?</text>
+  <!-- row 1 -->
+  <rect x="446" y="424" width="150" height="26" fill="#FBD3B8"/>
+  <text x="456" y="441" font-size="11" font-weight="700" fill="#141421">Calculated column</text>
+  <text x="606" y="441" font-size="11" font-weight="700" fill="#F39454">✓</text>
+  <text x="620" y="441" font-size="11" fill="#141421">every row, automatically</text>
+  <!-- row 2 -->
+  <rect x="446" y="456" width="150" height="26" fill="#FBD3B8"/>
+  <text x="456" y="473" font-size="11" font-weight="700" fill="#141421">SUMX, FILTER, …</text>
+  <text x="606" y="473" font-size="11" font-weight="700" fill="#F39454">✓</text>
+  <text x="620" y="473" font-size="11" fill="#141421">the row being iterated</text>
+  <!-- row 3 -->
+  <rect x="446.5" y="488.5" width="149" height="25" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="456" y="505" font-size="11" fill="#A9AAAA">Measure on its own</text>
+  <text x="606" y="505" font-size="11" font-weight="700" fill="#A9AAAA">✕</text>
+  <text x="620" y="505" font-size="11" fill="#A9AAAA">no current row: error</text>
+
+  <text x="446" y="556" font-size="13" font-weight="700" fill="#141421">No current row, no RELATED.</text>
+  <text x="446" y="574" font-size="12" fill="#70706F">In a measure, wrap it in an iterator.</text>
+
+  <!-- ==================== Card 3: regular relationship ==================== -->
+  <rect x="800" y="170" width="340" height="426" fill="#FFFFFF"/>
+  <circle cx="830" cy="202" r="14" fill="#F39454"/><text x="830" y="207.4" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">3</text>
+  <text x="852" y="207" font-size="16" font-weight="700" fill="#141421">Regular relationship</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">relationship</text>
+  <text x="816" y="236" font-size="12" fill="#70706F">RELATED needs a guaranteed one side.</text>
+  <text x="816" y="252" font-size="12" fill="#70706F">A limited relationship does not have one.</text>
+
+  <rect x="816" y="266" width="308" height="136" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
+    <text x="828" y="288" xml:space="preserve"><tspan fill="#A9AAAA">-- limited: LOOKUPVALUE, not RELATED</tspan></text>
+    <text x="828" y="305" xml:space="preserve">MSRP =</text>
+    <text x="828" y="322" xml:space="preserve">  <tspan fill="#F39454">LOOKUPVALUE</tspan> (</text>
+    <text x="828" y="339" xml:space="preserve">    'Product'[ListPrice],</text>
+    <text x="828" y="356" xml:space="preserve">    'Product'[ProductID],</text>
+    <text x="828" y="373" xml:space="preserve">    Sales[ProductID]</text>
+    <text x="828" y="390" xml:space="preserve">  )</text>
+  </g>
+
+  <!-- regular -->
+  <text x="816" y="416" font-size="10.5" font-weight="700" fill="#A9AAAA">REGULAR: ONE-TO-MANY, SAME SOURCE</text>
+  <rect x="816" y="424" width="80" height="24" fill="#141421"/>
+  <text x="856" y="440" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">Product</text>
+  <line x1="896" y1="436" x2="966" y2="436" stroke="#141421" stroke-width="1.5"/>
+  <text x="902" y="431" font-size="11" font-weight="700" fill="#141421">1</text>
+  <text x="954" y="433" font-size="12" font-weight="700" fill="#141421" font-family="Consolas, 'Courier New', monospace">*</text>
+  <rect x="966" y="424" width="80" height="24" fill="#141421"/>
+  <text x="1006" y="440" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">Sales</text>
+  <text x="1056" y="440" font-size="11" font-weight="700" fill="#F39454">✓ works</text>
+
+  <!-- limited -->
+  <text x="816" y="474" font-size="10.5" font-weight="700" fill="#A9AAAA">LIMITED: MANY-TO-MANY OR CROSS-SOURCE</text>
+  <rect x="816.5" y="482.5" width="79" height="23" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="856" y="498" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle">Product</text>
+  <line x1="896" y1="494" x2="966" y2="494" stroke="#A9AAAA" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="900" y="489" font-size="12" font-weight="700" fill="#70706F" font-family="Consolas, 'Courier New', monospace">*</text>
+  <text x="954" y="489" font-size="12" font-weight="700" fill="#70706F" font-family="Consolas, 'Courier New', monospace">*</text>
+  <rect x="966.5" y="482.5" width="79" height="23" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="1006" y="498" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle">Sales</text>
+  <text x="1056" y="498" font-size="11" font-weight="700" fill="#A9AAAA">✕ error</text>
+  <text x="816" y="524" font-size="11" fill="#70706F">LOOKUPVALUE matches on the key without a relationship.</text>
+
+  <text x="816" y="556" font-size="13" font-weight="700" fill="#141421">Regular relationships only.</text>
+  <text x="816" y="574" font-size="12" fill="#70706F">No guaranteed one side, no single value.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="636" x2="1140" y2="636" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="672" font-size="20" fill="#141421">RELATED: <tspan font-weight="700">many side, row context, regular relationship.</tspan></text>
+  <text x="1140" y="671" font-size="14" fill="#70706F" text-anchor="end">Otherwise: RELATEDTABLE or LOOKUPVALUE</text>
+</svg>
