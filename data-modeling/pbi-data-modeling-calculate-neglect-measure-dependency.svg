@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+    <marker id="head-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#A9AAAA"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">CALCULATE measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="350" lengthAdjust="spacing">Measure dependency</text>
+  <rect x="420" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Each measure builds on a parent measure, instead of repeating its code.</text>
+
+  <!-- ==================== Numerator links (behind) ==================== -->
+  <path d="M220 322 V404 H520 V446" fill="none" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#head-grey)"/>
+  <path d="M520 404 H900 V446" fill="none" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#head-grey)"/>
+  <text x="228" y="372" font-size="11" font-weight="700" fill="#70706F">numerator</text>
+
+  <!-- ==================== Parent links ==================== -->
+  <line x1="382" y1="260" x2="436" y2="260" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="410" y="250" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle">neglect</text>
+  <text x="410" y="280" font-size="11" fill="#70706F" text-anchor="middle">category</text>
+  <line x1="762" y1="260" x2="816" y2="260" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="790" y="250" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle">neglect</text>
+  <text x="790" y="280" font-size="11" fill="#70706F" text-anchor="middle">color</text>
+  <line x1="640" y1="322" x2="640" y2="446" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="648" y="372" font-size="11" font-weight="700" fill="#F39454">denominator</text>
+  <line x1="1020" y1="322" x2="1020" y2="446" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="1028" y="372" font-size="11" font-weight="700" fill="#F39454">denominator</text>
+
+  <!-- ==================== 1. Revenue ==================== -->
+  <rect x="60" y="200" width="320" height="120" fill="#FFFFFF"/>
+  <circle cx="86" cy="228" r="13" fill="#F39454"/><text x="86" y="233" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">1</text>
+  <text x="108" y="233" font-size="14" font-weight="700" fill="#141421">Revenue</text>
+  <text x="364" y="222" font-size="11" fill="#A9AAAA" text-anchor="end">base measure</text>
+  <rect x="76" y="250" width="288" height="50" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="88" y="270" xml:space="preserve"><tspan fill="#F39454">SUMX</tspan> ( Sales, Sales[OrderQuantity]</text>
+    <text x="88" y="288" xml:space="preserve">  * Sales[UnitPrice] )</text>
+  </g>
+
+  <!-- ==================== 2. Total Revenue (all PCN) ==================== -->
+  <rect x="440" y="200" width="320" height="120" fill="#FFFFFF"/>
+  <circle cx="466" cy="228" r="13" fill="#F39454"/><text x="466" y="233" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">2</text>
+  <text x="488" y="233" font-size="14" font-weight="700" fill="#141421">Total Revenue (all PCN)</text>
+  <text x="744" y="222" font-size="11" fill="#A9AAAA" text-anchor="end">child of 1</text>
+  <rect x="456" y="250" width="288" height="50" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="468" y="270" xml:space="preserve"><tspan fill="#F39454">CALCULATE</tspan> ( <tspan fill="#FBD3B8">[Revenue]</tspan>,</text>
+    <text x="468" y="288" xml:space="preserve">  <tspan fill="#F39454">ALL</tspan> ( Categories[ProductCategoryName] ) )</text>
+  </g>
+
+  <!-- ==================== 3. Total Revenue (all PCN - Colors) ==================== -->
+  <rect x="820" y="200" width="320" height="120" fill="#FFFFFF"/>
+  <circle cx="846" cy="228" r="13" fill="#F39454"/><text x="846" y="233" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">3</text>
+  <text x="868" y="233" font-size="14" font-weight="700" fill="#141421">Total Revenue (all PCN - Colors)</text>
+  <text x="1124" y="215" font-size="11" fill="#A9AAAA" text-anchor="end">child of 2</text>
+  <rect x="836" y="250" width="288" height="50" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="848" y="270" xml:space="preserve"><tspan fill="#F39454">CALCULATE</tspan> ( <tspan fill="#FBD3B8">[Total Revenue (all PCN)]</tspan>,</text>
+    <text x="848" y="288" xml:space="preserve">  <tspan fill="#F39454">ALL</tspan> ( Product[Color] ) )</text>
+  </g>
+
+  <!-- ==================== Tip ==================== -->
+  <rect x="60" y="450" width="320" height="120" fill="#FFFFFF"/>
+  <rect x="60" y="450" width="4" height="120" fill="#F39454"/>
+  <text x="80" y="478" font-size="14" font-weight="700" fill="#141421">Parent - child dependency</text>
+  <text x="80" y="502" font-size="12" fill="#70706F">Each child reuses its parent instead of</text>
+  <text x="80" y="518" font-size="12" fill="#70706F">repeating its code. Change the parent</text>
+  <text x="80" y="534" font-size="12" fill="#70706F">once, and every child follows.</text>
+  <text x="80" y="556" font-size="12" fill="#141421"><tspan font-weight="700" fill="#F39454">—</tspan> parent   <tspan font-weight="700" fill="#A9AAAA">- -</tspan> numerator</text>
+
+  <!-- ==================== 4. Revenue as % of Total ==================== -->
+  <rect x="440" y="450" width="320" height="120" fill="#FFFFFF"/>
+  <circle cx="466" cy="478" r="13" fill="#F39454"/><text x="466" y="483" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">4</text>
+  <text x="488" y="483" font-size="14" font-weight="700" fill="#141421">Revenue as % of Total</text>
+  <text x="744" y="472" font-size="11" fill="#A9AAAA" text-anchor="end">1 ÷ 2</text>
+  <rect x="456" y="500" width="288" height="50" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="468" y="520" xml:space="preserve"><tspan fill="#F39454">DIVIDE</tspan> ( <tspan fill="#FBD3B8">[Revenue]</tspan>,</text>
+    <text x="468" y="538" xml:space="preserve">  <tspan fill="#FBD3B8">[Total Revenue (all PCN)]</tspan> )</text>
+  </g>
+
+  <!-- ==================== 5. Revenue as % of Total (all colors) ==================== -->
+  <rect x="820" y="450" width="320" height="120" fill="#FFFFFF"/>
+  <circle cx="846" cy="478" r="13" fill="#F39454"/><text x="846" y="483" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">5</text>
+  <text x="868" y="483" font-size="14" font-weight="700" fill="#141421">Revenue as % of Total (all colors)</text>
+  <text x="1124" y="465" font-size="11" fill="#A9AAAA" text-anchor="end">1 ÷ 3</text>
+  <rect x="836" y="500" width="288" height="50" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="848" y="520" xml:space="preserve"><tspan fill="#F39454">DIVIDE</tspan> ( <tspan fill="#FBD3B8">[Revenue]</tspan>,</text>
+    <text x="848" y="538" xml:space="preserve">  <tspan fill="#FBD3B8">[Total Revenue (all PCN - Colors)]</tspan> )</text>
+  </g>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="606" x2="1140" y2="606" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="642" font-size="20" fill="#141421">Write the logic once, <tspan font-weight="700">reuse it in every child measure.</tspan></text>
+  <text x="1140" y="641" font-size="14" fill="#70706F" text-anchor="end">DIVIDE: safe division of numerator and denominator</text>
+</svg>
