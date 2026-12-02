@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="620" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Introduction</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="430" lengthAdjust="spacing">Measures and attributes</text>
+  <rect x="500" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Every business question splits into what you measure and how you slice it.</text>
+
+  <!-- ==================== Example question ==================== -->
+  <rect x="60" y="164" width="1080" height="66" fill="#FFFFFF"/>
+  <text x="80" y="188" font-size="10.5" font-weight="700" fill="#A9AAAA">EXAMPLE QUESTION</text>
+  <text x="80" y="216" font-size="18" fill="#141421">What is my <tspan font-weight="700" fill="#F39454">Total Sales</tspan> for a selected <tspan font-weight="700" text-decoration="underline">Year</tspan> and <tspan font-weight="700" text-decoration="underline">Region</tspan>?</text>
+  <text x="1120" y="198" font-size="12" font-weight="700" fill="#F39454" text-anchor="end">Total Sales <tspan font-weight="400" fill="#70706F">= a measure</tspan></text>
+  <text x="1120" y="216" font-size="12" font-weight="700" fill="#141421" text-anchor="end"><tspan text-decoration="underline">Year</tspan>, <tspan text-decoration="underline">Region</tspan> <tspan font-weight="400" fill="#70706F">= attributes</tspan></text>
+
+  <!-- ==================== Row 1: measuring ==================== -->
+  <rect x="60" y="250" width="1080" height="120" fill="#FFFFFF"/>
+  <rect x="80" y="270" width="250" height="80" fill="#F6F6F6"/>
+  <text x="96" y="290" font-size="10.5" font-weight="700" fill="#A9AAAA">QUESTION</text>
+  <text x="96" y="316" font-size="17" font-weight="700" fill="#141421">What are you</text>
+  <text x="96" y="337" font-size="17" font-weight="700" fill="#141421">measuring?</text>
+  <line x1="336" y1="317" x2="372" y2="317" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+
+  <text x="380" y="290" font-size="10.5" font-weight="700" fill="#A9AAAA">EXAMPLES</text>
+  <rect x="380" y="300" width="105" height="34" fill="#F39454"/>
+  <text x="432.5" y="322" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">Units</text>
+  <rect x="497" y="300" width="105" height="34" fill="#F39454"/>
+  <text x="549.5" y="322" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">Total Sales</text>
+  <rect x="614" y="300" width="105" height="34" fill="#F39454"/>
+  <text x="666.5" y="322" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">Gross Profit</text>
+  <line x1="726" y1="317" x2="762" y2="317" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+
+  <rect x="770" y="270" width="350" height="80" fill="#141421"/>
+  <text x="790" y="304" font-size="22" font-weight="700" fill="#F39454">Measures</text>
+  <text x="790" y="330" font-size="14" fill="#F6F6F6">calculations that live in <tspan font-weight="700">fact tables</tspan></text>
+
+  <!-- ==================== Row 2: slicing ==================== -->
+  <rect x="60" y="390" width="1080" height="120" fill="#FFFFFF"/>
+  <rect x="80" y="410" width="250" height="80" fill="#F6F6F6"/>
+  <text x="96" y="430" font-size="10.5" font-weight="700" fill="#A9AAAA">QUESTION</text>
+  <text x="96" y="456" font-size="17" font-weight="700" fill="#141421">How are you analyzing</text>
+  <text x="96" y="477" font-size="17" font-weight="700" fill="#141421">or slicing?</text>
+  <line x1="336" y1="457" x2="372" y2="457" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+
+  <text x="380" y="430" font-size="10.5" font-weight="700" fill="#A9AAAA">EXAMPLES</text>
+  <rect x="380" y="440" width="105" height="34" fill="#FBD3B8"/>
+  <text x="432.5" y="462" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">by Time</text>
+  <rect x="497" y="440" width="105" height="34" fill="#FBD3B8"/>
+  <text x="549.5" y="462" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">by Geography</text>
+  <rect x="614" y="440" width="105" height="34" fill="#FBD3B8"/>
+  <text x="666.5" y="462" font-size="14" font-weight="700" fill="#141421" text-anchor="middle">by Campaign</text>
+  <line x1="726" y1="457" x2="762" y2="457" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+
+  <rect x="770.5" y="410.5" width="349" height="79" fill="#FFFFFF" stroke="#141421" stroke-width="1"/>
+  <text x="790" y="444" font-size="22" font-weight="700" fill="#141421">Attributes</text>
+  <text x="790" y="470" font-size="14" fill="#70706F">columns that live in <tspan font-weight="700" fill="#141421">dimension tables</tspan></text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="546" x2="1140" y2="546" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="582" font-size="20" fill="#141421">Measures go on <tspan font-weight="700">fact tables</tspan>, attributes on <tspan font-weight="700">dimension tables</tspan>.</text>
+  <text x="1140" y="581" font-size="14" fill="#70706F" text-anchor="end">Connected by one-to-many relationships</text>
+</svg>
