@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+    <marker id="head-grey" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#A9AAAA"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">CALCULATE measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="330" lengthAdjust="spacing">Context transition</text>
+  <rect x="400" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Two calculated columns in the Products table. Only CALCULATE turns the current row into a filter.</text>
+
+  <!-- ==================== Card 1: no transition ==================== -->
+  <rect x="60" y="170" width="525" height="450" fill="#FFFFFF"/>
+  <text x="76" y="207" font-size="16" font-weight="700" fill="#141421">Revenue (no transition)</text>
+  <text x="569" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">row context only</text>
+  <text x="76" y="236" font-size="12" fill="#70706F">The row context knows the current product, but it does not filter Sales.</text>
+  <rect x="76" y="252" width="493" height="30" fill="#141421"/>
+  <text x="88" y="272" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6"><tspan fill="#F39454">SUMX</tspan> ( Sales, Sales[OrderQuantity] * Sales[UnitPrice] )</text>
+
+  <text x="76" y="314" font-size="10.5" font-weight="700" fill="#A9AAAA">CURRENT ROW OF PRODUCTS</text>
+  <rect x="76.5" y="322.5" width="179" height="25" fill="#F6F6F6" stroke="#141421" stroke-width="1"/>
+  <text x="166" y="340" font-size="12" font-weight="700" fill="#141421" text-anchor="middle">Mountain-100</text>
+  <line x1="258" y1="335" x2="334" y2="335" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="296" y="330" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="middle">✕</text>
+  <text x="76" y="374" font-size="11" fill="#70706F">no filter on Sales:</text>
+  <text x="76" y="390" font-size="11" fill="#70706F">SUMX iterates every row</text>
+
+  <text x="340" y="314" font-size="10.5" font-weight="700" fill="#A9AAAA">SALES ROWS SEEN BY SUMX</text>
+  <rect x="340" y="322" width="229" height="22" fill="#141421"/>
+  <text x="352" y="337" font-size="11" font-weight="700" fill="#F6F6F6">Product</text>
+  <text x="557" y="337" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="end">Amount</text>
+  <rect x="340" y="344" width="229" height="120" fill="#F39454" fill-opacity="0.18"/>
+  <g stroke="#FFFFFF" stroke-width="1"><line x1="340" y1="364" x2="569" y2="364"/><line x1="340" y1="384" x2="569" y2="384"/><line x1="340" y1="404" x2="569" y2="404"/><line x1="340" y1="424" x2="569" y2="424"/><line x1="340" y1="444" x2="569" y2="444"/></g>
+  <g font-size="11" fill="#141421">
+    <text x="352" y="358">Mountain-100</text><text x="557" y="358" text-anchor="end">500</text>
+    <text x="352" y="378">Road-150</text><text x="557" y="378" text-anchor="end">400</text>
+    <text x="352" y="398">Mountain-100</text><text x="557" y="398" text-anchor="end">600</text>
+    <text x="352" y="418">Helmet</text><text x="557" y="418" text-anchor="end">150</text>
+    <text x="352" y="438">Road-150</text><text x="557" y="438" text-anchor="end">400</text>
+    <text x="352" y="458">Mountain-100</text><text x="557" y="458" text-anchor="end">400</text>
+  </g>
+  <text x="557" y="484" font-size="12" font-weight="700" fill="#141421" text-anchor="end">all rows = 2,450</text>
+
+  <text x="76" y="512" font-size="10.5" font-weight="700" fill="#A9AAAA">RESULT IN THE CALCULATED COLUMN</text>
+  <rect x="76.5" y="520.5" width="154" height="27" fill="#F6F6F6" stroke="#141421" stroke-width="1"/>
+  <text x="88" y="538" font-size="11" fill="#141421">Mountain-100</text><text x="219" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">2,450</text>
+  <rect x="245" y="520" width="155" height="28" fill="#F6F6F6"/>
+  <text x="257" y="538" font-size="11" fill="#141421">Road-150</text><text x="388" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">2,450</text>
+  <rect x="414" y="520" width="155" height="28" fill="#F6F6F6"/>
+  <text x="426" y="538" font-size="11" fill="#141421">Helmet</text><text x="557" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">2,450</text>
+
+  <text x="76" y="582" font-size="13" font-weight="700" fill="#141421">The same grand total on every row.</text>
+  <text x="76" y="600" font-size="12" fill="#70706F">For each product, SUMX iterates all of Sales.</text>
+
+  <!-- ==================== Card 2: transition ==================== -->
+  <rect x="615" y="170" width="525" height="450" fill="#FFFFFF"/>
+  <text x="631" y="207" font-size="16" font-weight="700" fill="#141421">Revenue (transition)</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">CALCULATE</text>
+  <text x="631" y="236" font-size="12" fill="#70706F">CALCULATE turns the current product into a filter, which reaches Sales.</text>
+  <rect x="631" y="252" width="493" height="30" fill="#141421"/>
+  <text x="643" y="272" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6"><tspan fill="#F39454">CALCULATE</tspan> ( <tspan fill="#F39454">SUMX</tspan> ( Sales, Sales[OrderQuantity] * Sales[UnitPrice] ) )</text>
+
+  <text x="631" y="314" font-size="10.5" font-weight="700" fill="#A9AAAA">CURRENT ROW OF PRODUCTS</text>
+  <rect x="631.5" y="322.5" width="179" height="25" fill="#F6F6F6" stroke="#141421" stroke-width="1"/>
+  <text x="721" y="340" font-size="12" font-weight="700" fill="#141421" text-anchor="middle">Mountain-100</text>
+  <line x1="721" y1="350" x2="721" y2="380" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="731" y="370" font-size="11" font-weight="700" fill="#F39454">transition</text>
+  <rect x="631" y="384" width="180" height="26" fill="#FBD3B8"/>
+  <path d="M640 391 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="656" y="401" font-size="11" font-weight="700" fill="#141421">Product = Mountain-100</text>
+  <path d="M813 397 H850 V336 H889" fill="none" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+
+  <text x="895" y="314" font-size="10.5" font-weight="700" fill="#A9AAAA">SALES ROWS SEEN BY SUMX</text>
+  <rect x="895" y="322" width="229" height="22" fill="#141421"/>
+  <text x="907" y="337" font-size="11" font-weight="700" fill="#F6F6F6">Product</text>
+  <text x="1112" y="337" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="end">Amount</text>
+  <rect x="895" y="344" width="229" height="120" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="895" y="344" width="229" height="20" fill="#F39454" fill-opacity="0.18"/>
+  <rect x="895" y="384" width="229" height="20" fill="#F39454" fill-opacity="0.18"/>
+  <rect x="895" y="444" width="229" height="20" fill="#F39454" fill-opacity="0.18"/>
+  <g font-size="11">
+    <text x="907" y="358" font-weight="700" fill="#141421">Mountain-100</text><text x="1112" y="358" font-weight="700" fill="#141421" text-anchor="end">500</text>
+    <text x="907" y="378" fill="#A9AAAA">Road-150</text><text x="1112" y="378" fill="#A9AAAA" text-anchor="end">400</text>
+    <text x="907" y="398" font-weight="700" fill="#141421">Mountain-100</text><text x="1112" y="398" font-weight="700" fill="#141421" text-anchor="end">600</text>
+    <text x="907" y="418" fill="#A9AAAA">Helmet</text><text x="1112" y="418" fill="#A9AAAA" text-anchor="end">150</text>
+    <text x="907" y="438" fill="#A9AAAA">Road-150</text><text x="1112" y="438" fill="#A9AAAA" text-anchor="end">400</text>
+    <text x="907" y="458" font-weight="700" fill="#141421">Mountain-100</text><text x="1112" y="458" font-weight="700" fill="#141421" text-anchor="end">400</text>
+  </g>
+  <text x="1112" y="484" font-size="12" font-weight="700" fill="#141421" text-anchor="end">filtered rows = 1,500</text>
+
+  <text x="631" y="512" font-size="10.5" font-weight="700" fill="#A9AAAA">RESULT IN THE CALCULATED COLUMN</text>
+  <rect x="631" y="520" width="155" height="28" fill="#F39454"/>
+  <text x="643" y="538" font-size="11" fill="#141421">Mountain-100</text><text x="774" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">1,500</text>
+  <rect x="800" y="520" width="155" height="28" fill="#FBD3B8"/>
+  <text x="812" y="538" font-size="11" fill="#141421">Road-150</text><text x="943" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">800</text>
+  <rect x="969" y="520" width="155" height="28" fill="#FBD3B8"/>
+  <text x="981" y="538" font-size="11" fill="#141421">Helmet</text><text x="1112" y="538" font-size="12" font-weight="700" fill="#141421" text-anchor="end">150</text>
+
+  <text x="631" y="582" font-size="13" font-weight="700" fill="#141421">The revenue of each product.</text>
+  <text x="631" y="600" font-size="12" fill="#70706F">Every column of the current row becomes a filter.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="650" x2="1140" y2="650" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="686" font-size="20" fill="#141421"><tspan font-weight="700">CALCULATE</tspan> turns the current row into a filter.</text>
+  <text x="1140" y="685" font-size="14" fill="#70706F" text-anchor="end">Every [Measure] reference does this implicitly</text>
+</svg>

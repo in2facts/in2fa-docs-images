@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="700" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">CALCULATE measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="530" lengthAdjust="spacing">Manipulate the filter context</text>
+  <rect x="600" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">The same report filters, changed in three different ways by a filter argument of CALCULATE.</text>
+
+  <!-- ==================== Card 1: neglect ==================== -->
+  <rect x="60" y="170" width="340" height="430" fill="#FFFFFF"/>
+  <text x="76" y="207" font-size="16" font-weight="700" fill="#141421">Neglect</text>
+  <text x="384" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">ALL, REMOVEFILTERS</text>
+  <text x="76" y="236" font-size="12" fill="#70706F">Removes the filter on a column, so the</text>
+  <text x="76" y="252" font-size="12" fill="#70706F">calculation sees all of its values again.</text>
+  <rect x="76" y="266" width="308" height="34" fill="#141421"/>
+  <text x="88" y="288" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6"><tspan fill="#F39454">ALL</tspan> ( Categories[ProductCategoryName] )</text>
+
+  <text x="76" y="330" font-size="10.5" font-weight="700" fill="#A9AAAA">BEFORE: FILTERS FROM THE REPORT</text>
+  <rect x="76" y="340" width="140" height="24" fill="#FBD3B8"/>
+  <path d="M83 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="99" y="356" font-size="11" font-weight="700" fill="#141421">Category = Bikes</text>
+  <rect x="222" y="340" width="162" height="24" fill="#FBD3B8"/>
+  <path d="M229 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="245" y="356" font-size="11" font-weight="700" fill="#141421">Color = Red, Black</text>
+
+  <line x1="146" y1="368" x2="146" y2="402" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="156" y="389" font-size="11" font-weight="700" fill="#F39454">neglect</text>
+  <line x1="303" y1="368" x2="303" y2="402" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="313" y="389" font-size="11" font-weight="700" fill="#70706F">respect</text>
+
+  <text x="76" y="424" font-size="10.5" font-weight="700" fill="#A9AAAA">AFTER: FILTERS FOR THE CALCULATION</text>
+  <rect x="76.5" y="432.5" width="139" height="23" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="88" y="448" font-size="11" fill="#A9AAAA">Category: all</text>
+  <rect x="222" y="432" width="162" height="24" fill="#FBD3B8"/>
+  <path d="M229 438 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="245" y="448" font-size="11" font-weight="700" fill="#141421">Color = Red, Black</text>
+
+  <rect x="76" y="472" width="308" height="44" fill="#F6F6F6"/>
+  <text x="88" y="489" font-size="10.5" font-weight="700" fill="#A9AAAA">RESULT</text>
+  <text x="88" y="507" font-size="12" font-weight="700" fill="#141421">Red and black products of all categories</text>
+
+  <text x="76" y="556" font-size="13" font-weight="700" fill="#141421">The filter is removed.</text>
+  <text x="76" y="574" font-size="12" fill="#70706F">Typical for totals and % of total.</text>
+
+  <!-- ==================== Card 2: neglect + replace ==================== -->
+  <rect x="430" y="170" width="340" height="430" fill="#FFFFFF"/>
+  <text x="446" y="207" font-size="16" font-weight="700" fill="#141421">Neglect + replace</text>
+  <text x="754" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">column = value</text>
+  <text x="446" y="236" font-size="12" fill="#70706F">Removes the filter on the same column</text>
+  <text x="446" y="252" font-size="12" fill="#70706F">and puts a new filter in its place.</text>
+  <rect x="446" y="266" width="308" height="34" fill="#141421"/>
+  <text x="458" y="288" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">Products[Color] = <tspan fill="#FBD3B8">"Red"</tspan></text>
+
+  <text x="446" y="330" font-size="10.5" font-weight="700" fill="#A9AAAA">BEFORE: FILTERS FROM THE REPORT</text>
+  <rect x="446" y="340" width="140" height="24" fill="#FBD3B8"/>
+  <path d="M453 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="469" y="356" font-size="11" font-weight="700" fill="#141421">Category = Bikes</text>
+  <rect x="592" y="340" width="162" height="24" fill="#FBD3B8"/>
+  <path d="M599 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="615" y="356" font-size="11" font-weight="700" fill="#141421">Color = Red, Black</text>
+
+  <line x1="516" y1="368" x2="516" y2="402" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="526" y="389" font-size="11" font-weight="700" fill="#70706F">respect</text>
+  <line x1="673" y1="368" x2="673" y2="402" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="683" y="389" font-size="11" font-weight="700" fill="#F39454">replace</text>
+
+  <text x="446" y="424" font-size="10.5" font-weight="700" fill="#A9AAAA">AFTER: FILTERS FOR THE CALCULATION</text>
+  <rect x="446" y="432" width="140" height="24" fill="#FBD3B8"/>
+  <path d="M453 438 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="469" y="448" font-size="11" font-weight="700" fill="#141421">Category = Bikes</text>
+  <rect x="592" y="432" width="162" height="24" fill="#F39454"/>
+  <path d="M599 438 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="615" y="448" font-size="11" font-weight="700" fill="#141421">Color = Red</text>
+
+  <rect x="446" y="472" width="308" height="44" fill="#F6F6F6"/>
+  <text x="458" y="489" font-size="10.5" font-weight="700" fill="#A9AAAA">RESULT</text>
+  <text x="458" y="507" font-size="12" font-weight="700" fill="#141421">Red bikes</text>
+
+  <text x="446" y="556" font-size="13" font-weight="700" fill="#141421">The filter is overwritten.</text>
+  <text x="446" y="574" font-size="12" fill="#70706F">Red, even if the slicer says Blue.</text>
+
+  <!-- ==================== Card 3: respect + add ==================== -->
+  <rect x="800" y="170" width="340" height="430" fill="#FFFFFF"/>
+  <text x="816" y="207" font-size="16" font-weight="700" fill="#141421">Respect + add</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">KEEPFILTERS, FILTER ( VALUES )</text>
+  <text x="816" y="236" font-size="12" fill="#70706F">Keeps the existing filter and adds the new</text>
+  <text x="816" y="252" font-size="12" fill="#70706F">one with AND, so it can only narrow down.</text>
+  <rect x="816" y="266" width="308" height="34" fill="#141421"/>
+  <text x="828" y="288" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6"><tspan fill="#F39454">KEEPFILTERS</tspan> ( Products[Color] = <tspan fill="#FBD3B8">"Red"</tspan> )</text>
+
+  <text x="816" y="330" font-size="10.5" font-weight="700" fill="#A9AAAA">BEFORE: FILTERS FROM THE REPORT</text>
+  <rect x="816" y="340" width="140" height="24" fill="#FBD3B8"/>
+  <path d="M823 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="839" y="356" font-size="11" font-weight="700" fill="#141421">Category = Bikes</text>
+  <rect x="962" y="340" width="162" height="24" fill="#FBD3B8"/>
+  <path d="M969 346 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="985" y="356" font-size="11" font-weight="700" fill="#141421">Color = Red, Black</text>
+
+  <line x1="886" y1="368" x2="886" y2="402" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="896" y="389" font-size="11" font-weight="700" fill="#70706F">respect</text>
+  <line x1="1043" y1="368" x2="1043" y2="402" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="1053" y="389" font-size="11" font-weight="700" fill="#F39454">add (AND)</text>
+
+  <text x="816" y="424" font-size="10.5" font-weight="700" fill="#A9AAAA">AFTER: FILTERS FOR THE CALCULATION</text>
+  <rect x="816" y="432" width="140" height="24" fill="#FBD3B8"/>
+  <path d="M823 438 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="839" y="448" font-size="11" font-weight="700" fill="#141421">Category = Bikes</text>
+  <rect x="962" y="432" width="162" height="24" fill="#F39454"/>
+  <path d="M969 438 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="985" y="448" font-size="11" font-weight="700" fill="#141421">Red, Black <tspan font-weight="400">AND</tspan> Red</text>
+
+  <rect x="816" y="472" width="308" height="44" fill="#F6F6F6"/>
+  <text x="828" y="489" font-size="10.5" font-weight="700" fill="#A9AAAA">RESULT</text>
+  <text x="828" y="507" font-size="12" font-weight="700" fill="#141421">Red bikes</text>
+
+  <text x="816" y="556" font-size="13" font-weight="700" fill="#141421">The filter is narrowed down.</text>
+  <text x="816" y="574" font-size="12" fill="#70706F">Slicer on Blue? Then nothing is left.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="636" x2="1140" y2="636" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="672" font-size="20" fill="#141421">A filter on the same column is <tspan font-weight="700">replaced, unless wrapped in KEEPFILTERS.</tspan></text>
+  <text x="1140" y="671" font-size="14" fill="#70706F" text-anchor="end">Different columns combine with AND</text>
+</svg>

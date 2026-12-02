@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <marker id="head-mango" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">CALCULATE measures</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="510" lengthAdjust="spacing">Propagate the filter context</text>
+  <rect x="580" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">The new filter context flows through the relationships. CALCULATE can change the path and the direction.</text>
+
+  <!-- ==================== Card 1: default ==================== -->
+  <rect x="60" y="170" width="340" height="450" fill="#FFFFFF"/>
+  <text x="76" y="207" font-size="16" font-weight="700" fill="#141421">Default propagation</text>
+  <text x="384" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">default</text>
+  <text x="76" y="236" font-size="12" fill="#70706F">A filter on the one-side flows to every</text>
+  <text x="76" y="252" font-size="12" fill="#70706F">related table on the many-side.</text>
+  <rect x="76" y="266" width="308" height="80" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="88" y="285" xml:space="preserve"><tspan fill="#F39454">CALCULATE</tspan> (</text>
+    <text x="88" y="301" xml:space="preserve">  [Revenue],</text>
+    <text x="88" y="317" xml:space="preserve">  Categories[ProductCategoryName] = <tspan fill="#FBD3B8">"Bikes"</tspan></text>
+    <text x="88" y="333" xml:space="preserve">)</text>
+  </g>
+
+  <rect x="162" y="372" width="135" height="28" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="229.5" y="391" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">Categories</text>
+  <rect x="305" y="375" width="70" height="22" fill="#F39454"/>
+  <path d="M311 380 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="326" y="390" font-size="11" font-weight="700" fill="#141421">Bikes</text>
+  <line x1="229.5" y1="403" x2="229.5" y2="420" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <rect x="162" y="422" width="135" height="28" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="229.5" y="441" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">Products</text>
+  <line x1="229.5" y1="453" x2="229.5" y2="470" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <rect x="162" y="472" width="135" height="28" fill="#141421"/>
+  <text x="229.5" y="491" font-size="13" font-weight="700" fill="#F6F6F6" text-anchor="middle">Sales</text>
+  <text x="229.5" y="528" font-size="11" fill="#70706F" text-anchor="middle">only the Sales rows of Bikes are left</text>
+
+  <text x="76" y="576" font-size="13" font-weight="700" fill="#141421">From the one-side to the many-side.</text>
+  <text x="76" y="594" font-size="12" fill="#70706F">Exactly like the initial report filters.</text>
+
+  <!-- ==================== Card 2: USERELATIONSHIP ==================== -->
+  <rect x="430" y="170" width="340" height="450" fill="#FFFFFF"/>
+  <text x="446" y="207" font-size="16" font-weight="700" fill="#141421">Another relationship</text>
+  <text x="754" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">USERELATIONSHIP</text>
+  <text x="446" y="236" font-size="12" fill="#70706F">Activates an inactive relationship,</text>
+  <text x="446" y="252" font-size="12" fill="#70706F">for this one calculation only.</text>
+  <rect x="446" y="266" width="308" height="80" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="458" y="285" xml:space="preserve"><tspan fill="#F39454">CALCULATE</tspan> (</text>
+    <text x="458" y="301" xml:space="preserve">  [Revenue],</text>
+    <text x="458" y="317" xml:space="preserve">  <tspan fill="#F39454">USERELATIONSHIP</tspan> (</text>
+    <text x="458" y="333" xml:space="preserve">    Sales[Ship Date], 'Date'[Date] ) )</text>
+  </g>
+
+  <rect x="532" y="372" width="135" height="28" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="599.5" y="391" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">Date</text>
+  <rect x="532" y="472" width="135" height="28" fill="#141421"/>
+  <text x="599.5" y="491" font-size="13" font-weight="700" fill="#F6F6F6" text-anchor="middle">Sales</text>
+  <line x1="565" y1="402" x2="565" y2="470" stroke="#A9AAAA" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="557" y="432" font-size="11" font-weight="700" fill="#70706F" text-anchor="end">Order Date</text>
+  <text x="557" y="447" font-size="11" fill="#A9AAAA" text-anchor="end">inactive now</text>
+  <line x1="634" y1="402" x2="634" y2="468" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="642" y="432" font-size="11" font-weight="700" fill="#F39454">Ship Date</text>
+  <text x="642" y="447" font-size="11" fill="#70706F">active for this calculation</text>
+  <text x="599.5" y="528" font-size="11" fill="#70706F" text-anchor="middle">revenue by ship date instead of order date</text>
+
+  <text x="446" y="576" font-size="13" font-weight="700" fill="#141421">Another path.</text>
+  <text x="446" y="594" font-size="12" fill="#70706F">The active relationship is ignored this time.</text>
+
+  <!-- ==================== Card 3: CROSSFILTER ==================== -->
+  <rect x="800" y="170" width="340" height="450" fill="#FFFFFF"/>
+  <text x="816" y="207" font-size="16" font-weight="700" fill="#141421">Another direction</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">CROSSFILTER</text>
+  <text x="816" y="236" font-size="12" fill="#70706F">Changes the direction of a relationship,</text>
+  <text x="816" y="252" font-size="12" fill="#70706F">or switches it off with NONE.</text>
+  <rect x="816" y="266" width="308" height="80" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#F6F6F6">
+    <text x="828" y="285" xml:space="preserve"><tspan fill="#F39454">CALCULATE</tspan> (</text>
+    <text x="828" y="301" xml:space="preserve">  <tspan fill="#F39454">COUNTROWS</tspan> ( Customers ),</text>
+    <text x="828" y="317" xml:space="preserve">  <tspan fill="#F39454">CROSSFILTER</tspan> ( Sales[CustomerKey],</text>
+    <text x="828" y="333" xml:space="preserve">    Customers[CustomerKey], <tspan fill="#FBD3B8">BOTH</tspan> ) )</text>
+  </g>
+
+  <rect x="902" y="372" width="135" height="28" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="969.5" y="391" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">Products</text>
+  <rect x="1045" y="375" width="79" height="22" fill="#F39454"/>
+  <path d="M1051 380 h10 l-4 5 v5 l-2 1.5 v-6.5 z" fill="#141421"/>
+  <text x="1066" y="390" font-size="11" font-weight="700" fill="#141421">Helmet</text>
+  <line x1="969.5" y1="403" x2="969.5" y2="420" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <rect x="902" y="422" width="135" height="28" fill="#141421"/>
+  <text x="969.5" y="441" font-size="13" font-weight="700" fill="#F6F6F6" text-anchor="middle">Sales</text>
+  <line x1="969.5" y1="453" x2="969.5" y2="470" stroke="#F39454" stroke-width="2" marker-end="url(#head-mango)"/>
+  <text x="980" y="465" font-size="11" font-weight="700" fill="#F39454">BOTH<tspan font-weight="400" fill="#70706F">: also from many to one</tspan></text>
+  <rect x="902" y="472" width="135" height="28" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="969.5" y="491" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">Customers</text>
+  <text x="969.5" y="528" font-size="11" fill="#70706F" text-anchor="middle">customers who bought a helmet</text>
+
+  <text x="816" y="576" font-size="13" font-weight="700" fill="#141421">Another direction.</text>
+  <text x="816" y="594" font-size="12" fill="#70706F">BOTH, ONEWAY or NONE, this time only.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="650" x2="1140" y2="650" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="686" font-size="20" fill="#141421">Filters flow from one to many. <tspan font-weight="700">CALCULATE can choose another path.</tspan></text>
+  <text x="1140" y="685" font-size="14" fill="#70706F" text-anchor="end">The model itself does not change</text>
+</svg>
