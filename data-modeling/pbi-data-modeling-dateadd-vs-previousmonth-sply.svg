@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="680" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Time intelligence filters</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">DATEADD versus the shortcuts</text>
+  <rect x="616" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">MTD-1 and PREVIOUSMONTH return different periods. MTD-12 and SAMEPERIODLASTYEAR always return the same one.</text>
+
+  <!-- ==================== LEFT: MTD-1 vs PREVIOUSMONTH ==================== -->
+  <rect x="60" y="170" width="520" height="350" fill="#FFFFFF"/>
+  <circle cx="90" cy="202" r="14" fill="#F39454"/><text x="90" y="207.5" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">≠</text>
+  <text x="112" y="207" font-size="16" font-weight="700" fill="#141421">MTD-1 versus PREVIOUSMONTH</text>
+  <text x="564" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">not a shortcut</text>
+
+  <rect x="76" y="222" width="488" height="54" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6" xml:space="preserve">
+    <text x="88" y="243"><tspan fill="#C9DCE7">MTD-1 </tspan> = <tspan fill="#F39454">DATEADD</tspan> ( <tspan fill="#F39454">DATESMTD</tspan> ( d ), -1, MONTH )</text>
+    <text x="88" y="263"><tspan fill="#C9DCE7">PM    </tspan> = <tspan fill="#F39454">PREVIOUSMONTH</tspan> ( d )</text>
+  </g>
+  <text x="552" y="263" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#70706F" text-anchor="end">d = OrderDate[FullDate]</text>
+
+  <rect x="76" y="290" width="488" height="28" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6">
+    <text x="88" y="309">Selected</text>
+    <text x="210" y="309">MTD-1 <tspan font-weight="400" fill="#A9AAAA">DATEADD</tspan></text>
+    <text x="400" y="309">PREVIOUSMONTH</text>
+  </g>
+
+  <g stroke="#D7D8D8" stroke-width="1">
+    <line x1="76" y1="382" x2="564" y2="382"/>
+    <line x1="76" y1="446" x2="564" y2="446"/>
+  </g>
+
+  <!-- highlights: periods that differ -->
+  <rect x="392" y="326" width="172" height="48" fill="#FBD3B8" fill-opacity="0.55" stroke="#F39454" stroke-width="1.5"/>
+  <rect x="392" y="454" width="172" height="48" fill="#FBD3B8" fill-opacity="0.55" stroke="#F39454" stroke-width="1.5"/>
+
+  <!-- row 1: 15-Aug-2024 -->
+  <text x="88" y="356" font-size="14" font-weight="700" fill="#141421">15-Aug-2024</text>
+  <text x="210" y="344" font-size="12" fill="#141421">01-Jul : 15-Jul-2024</text>
+  <rect x="210" y="352" width="160" height="10" fill="#D7D8D8"/><rect x="210" y="352" width="77.4" height="10" fill="#141421"/>
+  <text x="400" y="344" font-size="12" font-weight="700" fill="#141421">01-Jul : 31-Jul-2024</text>
+  <rect x="400" y="352" width="160" height="10" fill="#F39454"/>
+
+  <!-- row 2: Aug-2024 -->
+  <text x="88" y="420" font-size="14" font-weight="700" fill="#141421">Aug-2024</text>
+  <text x="210" y="408" font-size="12" fill="#141421">01-Jul : 31-Jul-2024</text>
+  <rect x="210" y="416" width="160" height="10" fill="#141421"/>
+  <text x="400" y="408" font-size="12" fill="#141421">01-Jul : 31-Jul-2024</text>
+  <rect x="400" y="416" width="160" height="10" fill="#F39454"/>
+
+  <!-- row 3: 2024 -->
+  <text x="88" y="484" font-size="14" font-weight="700" fill="#141421">2024</text>
+  <text x="210" y="472" font-size="12" fill="#141421">01-Nov : 30-Nov-2024</text>
+  <rect x="210" y="480" width="160" height="10" fill="#141421"/>
+  <text x="400" y="472" font-size="12" font-weight="700" fill="#141421">01-Dec : 31-Dec-2023</text>
+  <rect x="400" y="480" width="160" height="10" fill="#F39454"/>
+
+  <!-- ==================== RIGHT: MTD-12 vs SAMEPERIODLASTYEAR ==================== -->
+  <rect x="620" y="170" width="520" height="350" fill="#FFFFFF"/>
+  <circle cx="650" cy="202" r="14" fill="#141421"/><text x="650" y="207.5" font-size="16" font-weight="700" fill="#F6F6F6" text-anchor="middle">=</text>
+  <text x="672" y="207" font-size="16" font-weight="700" fill="#141421">MTD-12 versus SAMEPERIODLASTYEAR</text>
+  <text x="1124" y="192" font-size="11" fill="#A9AAAA" text-anchor="end">a true shortcut</text>
+
+  <rect x="636" y="222" width="488" height="54" fill="#141421"/>
+  <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6" xml:space="preserve">
+    <text x="648" y="243"><tspan fill="#C9DCE7">MTD-12</tspan> = <tspan fill="#F39454">DATEADD</tspan> ( <tspan fill="#F39454">DATESMTD</tspan> ( d ), -12, MONTH )</text>
+    <text x="648" y="263"><tspan fill="#C9DCE7">SPLY  </tspan> = <tspan fill="#F39454">SAMEPERIODLASTYEAR</tspan> ( d )</text>
+  </g>
+  <text x="1112" y="263" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#70706F" text-anchor="end">d = OrderDate[FullDate]</text>
+
+  <rect x="636" y="290" width="488" height="28" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6">
+    <text x="648" y="309">Selected</text>
+    <text x="770" y="309">MTD-12 <tspan font-weight="400" fill="#A9AAAA">DATEADD</tspan></text>
+    <text x="960" y="309">SAMEPERIODLASTYEAR</text>
+  </g>
+
+  <g stroke="#D7D8D8" stroke-width="1">
+    <line x1="636" y1="382" x2="1124" y2="382"/>
+    <line x1="636" y1="446" x2="1124" y2="446"/>
+  </g>
+
+  <!-- row 1: 15-Aug-2024 -->
+  <text x="648" y="356" font-size="14" font-weight="700" fill="#141421">15-Aug-2024</text>
+  <text x="770" y="344" font-size="12" fill="#141421">01-Aug : 15-Aug-2023</text>
+  <rect x="770" y="352" width="160" height="10" fill="#D7D8D8"/><rect x="770" y="352" width="77.4" height="10" fill="#141421"/>
+  <text x="960" y="344" font-size="12" fill="#141421">01-Aug : 15-Aug-2023</text>
+  <rect x="960" y="352" width="160" height="10" fill="#D7D8D8"/><rect x="960" y="352" width="77.4" height="10" fill="#F39454"/>
+
+  <!-- row 2: Aug-2024 -->
+  <text x="648" y="420" font-size="14" font-weight="700" fill="#141421">Aug-2024</text>
+  <text x="770" y="408" font-size="12" fill="#141421">01-Aug : 31-Aug-2023</text>
+  <rect x="770" y="416" width="160" height="10" fill="#141421"/>
+  <text x="960" y="408" font-size="12" fill="#141421">01-Aug : 31-Aug-2023</text>
+  <rect x="960" y="416" width="160" height="10" fill="#F39454"/>
+
+  <!-- row 3: 2024 -->
+  <text x="648" y="484" font-size="14" font-weight="700" fill="#141421">2024</text>
+  <text x="770" y="472" font-size="12" fill="#141421">01-Dec : 31-Dec-2023</text>
+  <rect x="770" y="480" width="160" height="10" fill="#141421"/>
+  <text x="960" y="472" font-size="12" fill="#141421">01-Dec : 31-Dec-2023</text>
+  <rect x="960" y="480" width="160" height="10" fill="#F39454"/>
+
+  <!-- ==================== Explanation ==================== -->
+  <use href="#brand-arrow" x="60" y="540"/>
+  <text x="86" y="556" font-size="17" font-weight="700" fill="#141421">PREVIOUSMONTH returns a whole month</text>
+  <text x="60" y="580" font-size="14" fill="#141421">It takes the month before the <tspan font-weight="700">first</tspan> selected date, so a partial month</text>
+  <text x="60" y="598" font-size="14" fill="#141421">becomes a full month, and a year jumps to December of the year before.</text>
+
+  <use href="#brand-arrow" x="620" y="540"/>
+  <text x="646" y="556" font-size="17" font-weight="700" fill="#141421">SAMEPERIODLASTYEAR shifts the same dates</text>
+  <text x="620" y="580" font-size="14" fill="#141421">It equals DATEADD ( d, -1, YEAR ): the selected dates move one year back,</text>
+  <text x="620" y="598" font-size="14" fill="#141421">so it returns exactly the same period as MTD-12, for every selection.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="622" x2="1140" y2="622" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="656" font-size="20" fill="#141421">Use <tspan font-weight="700">DATEADD</tspan> for like-for-like, <tspan font-weight="700">PREVIOUSMONTH</tspan> only for the full previous month.</text>
+  <text x="1140" y="655" font-size="14" fill="#70706F" text-anchor="end">Next: Time Intelligence Offsets</text>
+</svg>
