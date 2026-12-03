@@ -7,7 +7,7 @@
   <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
   <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="356" lengthAdjust="spacing">Reverse engineering</text>
   <rect x="424" y="106" width="22" height="6" fill="#F39454"/>
-  <text x="60" y="140" font-size="16" fill="#70706F">Take the whalebone curve apart: every visual element needs its own measures, 13 in total.</text>
+  <text x="60" y="140" font-size="16" fill="#70706F">Take the whalebone curve apart: every visual element needs its own measures, 14 in total.</text>
 
   <!-- ==================== Chart ==================== -->
   <rect x="60" y="176" width="580" height="36" fill="#C9DCE7"/>
@@ -79,9 +79,9 @@
   <rect x="690" y="546" width="450" height="50" fill="#FFFFFF"/>
   <circle cx="710" cy="565" r="11" fill="#F39454"/><text x="710" y="570" font-size="13" font-weight="700" fill="#141421" text-anchor="middle">6</text>
   <text x="730" y="570" font-size="15" font-weight="700" fill="#141421">Conclusion</text>
-  <text x="1126" y="570" font-size="12" fill="#70706F" text-anchor="end">1 measure</text>
-  <text x="730" y="590" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#141421" xml:space="preserve">[Pareto Conclusion]</text>
-  <text x="1140" y="614" font-size="13" font-weight="700" fill="#141421" text-anchor="end">13 measures in total</text>
+  <text x="1126" y="570" font-size="12" fill="#70706F" text-anchor="end">2 measures</text>
+  <text x="730" y="590" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#141421" xml:space="preserve">[Pareto 20 pct (%)]   [Pareto Conclusion]</text>
+  <text x="1140" y="614" font-size="13" font-weight="700" fill="#141421" text-anchor="end">14 measures in total</text>
 
   <!-- ==================== Key message ==================== -->
   <line x1="60" y1="640" x2="1140" y2="640" stroke="#D7D8D8" stroke-width="1"/>

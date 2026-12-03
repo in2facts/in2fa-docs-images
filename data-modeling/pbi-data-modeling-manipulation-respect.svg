@@ -25,12 +25,12 @@
 
   <rect x="60" y="206" width="380" height="28" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
   <use href="#funnel" x="72" y="213" fill="#F39454"/>
-  <text x="94" y="225" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#141421">'Categories'[SubcategoryName] = "Mountain Bikes"</text>
+  <text x="94" y="225" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#141421">'Categories'[ProductSubcategoryName] = "Mountain Bikes"</text>
 
   <rect x="60" y="250" width="380" height="36" fill="#141421"/>
   <g font-size="14" font-weight="700" fill="#F6F6F6">
     <text x="76" y="273">Category</text>
-    <text x="210" y="273">SubcategoryName</text>
+    <text x="210" y="273">ProductSubcategoryName</text>
   </g>
   <rect x="60" y="286" width="380" height="170" fill="#FFFFFF"/>
   <rect x="60" y="286" width="380" height="34" fill="#F39454" fill-opacity="0.18"/>
@@ -56,8 +56,8 @@
   <rect x="490" y="262" width="220" height="82" fill="#141421"/>
   <g font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#F6F6F6">
     <text x="508" y="286"><tspan fill="#F39454">VALUES</tspan> (</text>
-    <text x="526" y="308" font-size="13" fill="#C9DCE7">'Categories'</text>
-    <text x="526" y="326" font-size="13" fill="#C9DCE7">[SubcategoryName] <tspan fill="#F6F6F6">)</tspan></text>
+    <text x="526" y="308" font-size="12" fill="#C9DCE7">'Categories'</text>
+    <text x="526" y="326" font-size="12" fill="#C9DCE7">[ProductSubcategoryName] <tspan fill="#F6F6F6">)</tspan></text>
   </g>
   <text x="600" y="366" font-size="13" fill="#70706F" text-anchor="middle">reads the column through the filter</text>
   <line x1="712" y1="303" x2="758" y2="303" stroke="#F39454" stroke-width="2" marker-end="url(#arrow-head)"/>
@@ -70,7 +70,7 @@
   <text x="794" y="225" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#141421">filter respected</text>
 
   <rect x="760" y="250" width="380" height="36" fill="#141421"/>
-  <text x="776" y="273" font-size="14" font-weight="700" fill="#F6F6F6">SubcategoryName</text>
+  <text x="776" y="273" font-size="14" font-weight="700" fill="#F6F6F6">ProductSubcategoryName</text>
   <rect x="760" y="286" width="380" height="34" fill="#F39454" fill-opacity="0.18"/>
   <text x="776" y="308" font-size="15" font-weight="700" fill="#141421">Mountain Bikes</text>
   <rect x="760" y="250" width="380" height="70" fill="none" stroke="#F39454" stroke-width="2"/>
@@ -79,14 +79,14 @@
   <!-- compare with NEGLECT -->
   <rect x="760" y="346" width="380" height="110" fill="none" stroke="#70706F" stroke-width="1.5" stroke-dasharray="6 4"/>
   <text x="776" y="372" font-size="14" font-weight="700" fill="#70706F">Compare with NEGLECT</text>
-  <text x="776" y="396" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#70706F">ALL ( 'Categories'[SubcategoryName] )</text>
+  <text x="776" y="396" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#70706F">ALL ( 'Categories'[ProductSubcategoryName] )</text>
   <text x="776" y="420" font-size="14" fill="#70706F">Mountain Bikes, Road Bikes, Touring Bikes,</text>
   <text x="776" y="440" font-size="14" fill="#70706F">Helmets, Gloves: 5 rows, filter ignored</text>
   <text x="1140" y="478" font-size="13" fill="#70706F" text-anchor="end">VALUES returns exactly what the filter allows</text>
 
   <!-- ==================== Code ==================== -->
   <rect x="60" y="494" width="1080" height="40" fill="#141421"/>
-  <text x="80" y="520" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#F6F6F6"># Subcategories = <tspan fill="#F39454">COUNTROWS</tspan> ( <tspan fill="#F39454">VALUES</tspan> ( <tspan fill="#C9DCE7">'Categories'[SubcategoryName]</tspan> ) )   <tspan fill="#70706F">-- returns 1</tspan></text>
+  <text x="80" y="520" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#F6F6F6"># Subcategories = <tspan fill="#F39454">COUNTROWS</tspan> ( <tspan fill="#F39454">VALUES</tspan> ( <tspan fill="#C9DCE7">'Categories'[ProductSubcategoryName]</tspan> ) )   <tspan fill="#70706F">-- returns 1</tspan></text>
 
   <!-- ==================== Explanation ==================== -->
   <use href="#brand-arrow" x="60" y="548"/>

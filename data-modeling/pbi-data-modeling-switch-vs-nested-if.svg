@@ -26,9 +26,9 @@
   <rect x="76" y="266" width="308" height="136" fill="#141421"/>
   <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
     <text x="88" y="288" xml:space="preserve"><tspan fill="#F39454">IF</tspan> (</text>
-    <text x="88" y="305" xml:space="preserve">  Product[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
+    <text x="88" y="305" xml:space="preserve">  Products[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
     <text x="88" y="322" xml:space="preserve">  <tspan fill="#F39454">IF</tspan> (</text>
-    <text x="88" y="339" xml:space="preserve">    Product[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
+    <text x="88" y="339" xml:space="preserve">    Products[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
     <text x="88" y="356" xml:space="preserve">    <tspan fill="#FBD3B8">"High"</tspan></text>
     <text x="88" y="373" xml:space="preserve">  <tspan fill="#F39454" font-weight="700">)</tspan></text>
     <text x="88" y="390" xml:space="preserve"><tspan fill="#F39454" font-weight="700">)</tspan></text>
@@ -56,7 +56,7 @@
   <rect x="446" y="266" width="308" height="136" fill="#141421"/>
   <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
     <text x="458" y="288" xml:space="preserve"><tspan fill="#F39454">SWITCH</tspan> (</text>
-    <text x="458" y="305" xml:space="preserve">  Product[Size],</text>
+    <text x="458" y="305" xml:space="preserve">  Products[Size],</text>
     <text x="458" y="322" xml:space="preserve">  <tspan fill="#FBD3B8">"S"</tspan>, <tspan fill="#FBD3B8">"Small"</tspan>,</text>
     <text x="458" y="339" xml:space="preserve">  <tspan fill="#FBD3B8">"M"</tspan>, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
     <text x="458" y="356" xml:space="preserve">  <tspan fill="#FBD3B8">"L"</tspan>, <tspan fill="#FBD3B8">"Large"</tspan>,</text>
@@ -106,8 +106,8 @@
   <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">
     <text x="828" y="288" xml:space="preserve"><tspan fill="#F39454">SWITCH</tspan> (</text>
     <text x="828" y="305" xml:space="preserve">  <tspan fill="#F39454">TRUE</tspan> (),</text>
-    <text x="828" y="322" xml:space="preserve">  Product[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
-    <text x="828" y="339" xml:space="preserve">  Product[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
+    <text x="828" y="322" xml:space="preserve">  Products[ListPrice] &lt; 100, <tspan fill="#FBD3B8">"Low"</tspan>,</text>
+    <text x="828" y="339" xml:space="preserve">  Products[ListPrice] &lt; 1000, <tspan fill="#FBD3B8">"Medium"</tspan>,</text>
     <text x="828" y="356" xml:space="preserve">  <tspan fill="#FBD3B8">"High"</tspan></text>
     <text x="828" y="373" xml:space="preserve">)</text>
   </g>
