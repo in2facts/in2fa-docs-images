@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Filter-clear and filter-keep columns</title>
+  <desc>A Date table with four columns tagged to calendar categories (filter-clear) and two columns without a category (filter-keep). A DATEADD by one quarter clears the filters on Year and Month Number and sets a new point in time, while the filters on IsWorkingDay and Day Name are kept.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="700" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Filter-clear and filter-keep columns</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Time intelligence clears filters on columns tagged to a category. Every other column keeps its filter.</text>
+
+  <!-- ============ DATE TABLE ============ -->
+  <g fill="none" stroke-width="1.5">
+    <path d="M62,124 V116 H722 V124" stroke="#C8473A"/>
+    <path d="M728,124 V116 H1058 V124" stroke="#3E8E5A"/>
+  </g>
+  <text x="392" y="108" font-size="12" font-weight="700" fill="#A0392E" text-anchor="middle" letter-spacing="0.5">FILTER-CLEAR · tagged to a category</text>
+  <text x="893" y="108" font-size="12" font-weight="700" fill="#2D6B43" text-anchor="middle" letter-spacing="0.5">FILTER-KEEP · no category</text>
+
+  <g font-size="14" font-weight="600" text-anchor="middle" fill="#FFFFFF">
+    <rect x="60"  y="130" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="143" y="155">Year</text>
+    <rect x="226" y="130" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="309" y="155">Year Quarter</text>
+    <rect x="392" y="130" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="475" y="155">Year Month</text>
+    <rect x="558" y="130" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="641" y="155">Month Number</text>
+    <rect x="724" y="130" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="807" y="155">IsWorkingDay</text>
+    <rect x="890" y="130" width="170" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="975" y="155">Day Name</text>
+  </g>
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="88"  y="180" width="110" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="143" y="196" fill="#A0392E">Year</text>
+    <rect x="254" y="180" width="110" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="309" y="196" fill="#A0392E">Quarter</text>
+    <rect x="420" y="180" width="110" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="475" y="196" fill="#A0392E">Month</text>
+    <rect x="586" y="180" width="110" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="641" y="196" fill="#A0392E">Month of Year</text>
+    <rect x="752" y="180" width="110" height="24" rx="12" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="807" y="196" fill="#2D6B43">no category</text>
+    <rect x="920" y="180" width="110" height="24" rx="12" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="975" y="196" fill="#2D6B43">no category</text>
+  </g>
+
+  <!-- ============ BEFORE ============ -->
+  <rect x="60" y="232" width="310" height="336" rx="10" fill="#F4F6F9"/>
+  <text x="76" y="256" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER CONTEXT BEFORE</text>
+  <g>
+    <rect x="74" y="268" width="282" height="50" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="88" y="290" font-size="15" font-weight="700" fill="#2E3B4E">Year = 2021</text>
+    <text x="88" y="308" font-size="12" fill="#7A8797">from the matrix row</text>
+    <rect x="296" y="283" width="48" height="20" rx="10" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="320" y="297" font-size="11" font-weight="600" fill="#A0392E" text-anchor="middle">clear</text>
+
+    <rect x="74" y="326" width="282" height="50" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="88" y="348" font-size="15" font-weight="700" fill="#2E3B4E">Month Number = 8</text>
+    <text x="88" y="366" font-size="12" fill="#7A8797">from the matrix row</text>
+    <rect x="296" y="341" width="48" height="20" rx="10" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="320" y="355" font-size="11" font-weight="600" fill="#A0392E" text-anchor="middle">clear</text>
+
+    <rect x="74" y="384" width="282" height="50" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="88" y="406" font-size="15" font-weight="700" fill="#2E3B4E">IsWorkingDay = TRUE</text>
+    <text x="88" y="424" font-size="12" fill="#7A8797">from a slicer</text>
+    <rect x="296" y="399" width="48" height="20" rx="10" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="320" y="413" font-size="11" font-weight="600" fill="#2D6B43" text-anchor="middle">keep</text>
+
+    <rect x="74" y="442" width="282" height="50" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="88" y="464" font-size="15" font-weight="700" fill="#2E3B4E">Day Name = Monday</text>
+    <text x="88" y="482" font-size="12" fill="#7A8797">from a slicer</text>
+    <rect x="296" y="457" width="48" height="20" rx="10" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="320" y="471" font-size="11" font-weight="600" fill="#2D6B43" text-anchor="middle">keep</text>
+  </g>
+
+  <!-- ============ MEASURE ============ -->
+  <path d="M372,400 H387.2" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="400" y="318" width="320" height="164" rx="10" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">
+    <text x="414" y="344" font-weight="700" fill="#1F3A5F">Sales Last Quarter =</text>
+    <text x="414" y="366">CALCULATE (</text>
+    <text x="436" y="386">[Sales Amount],</text>
+    <text x="436" y="406">DATEADD ( 'Gregorian', -1, QUARTER )</text>
+    <text x="414" y="426">)</text>
+  </g>
+  <text x="560" y="460" font-size="12.5" font-style="italic" fill="#5B6B7F" text-anchor="middle">Result: sales on working Mondays in May 2021</text>
+  <path d="M722,400 H737.2" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- ============ AFTER ============ -->
+  <rect x="750" y="232" width="310" height="336" rx="10" fill="#F4F6F9"/>
+  <text x="766" y="256" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER CONTEXT AFTER</text>
+  <g>
+    <rect x="764" y="268" width="282" height="50" rx="8" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="778" y="290" font-size="15" font-weight="700" fill="#A0392E" text-decoration="line-through">Year = 2021</text>
+    <text x="778" y="308" font-size="12" fill="#A0392E">✗ cleared: dependency of Quarter</text>
+
+    <rect x="764" y="326" width="282" height="50" rx="8" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="778" y="348" font-size="15" font-weight="700" fill="#A0392E" text-decoration="line-through">Month Number = 8</text>
+    <text x="778" y="366" font-size="12" fill="#A0392E">✗ cleared: dependency of Quarter</text>
+
+    <rect x="764" y="384" width="282" height="50" rx="8" fill="#1F3A5F"/>
+    <text x="778" y="406" font-size="15" font-weight="700" fill="#FFFFFF">Year 2021 · Month Number 5</text>
+    <text x="778" y="424" font-size="12" fill="#DCE4EE">new point in time, one quarter back</text>
+
+    <rect x="764" y="442" width="282" height="50" rx="8" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="778" y="464" font-size="15" font-weight="700" fill="#2E3B4E">IsWorkingDay = TRUE</text>
+    <text x="778" y="482" font-size="12" fill="#2D6B43">✓ kept: filter-keep column</text>
+
+    <rect x="764" y="500" width="282" height="50" rx="8" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="778" y="522" font-size="15" font-weight="700" fill="#2E3B4E">Day Name = Monday</text>
+    <text x="778" y="540" font-size="12" fill="#2D6B43">✓ kept: filter-keep column</text>
+  </g>
+
+  <!-- ============ HOW TO CLEAR A FILTER-KEEP COLUMN ============ -->
+  <rect x="60" y="592" width="1000" height="86" rx="10" fill="#FFFBEB" stroke="#F0DFA0"/>
+  <text x="80" y="618" font-size="15" font-weight="700" fill="#5C4A00">Need to clear a filter-keep column as well?</text>
+  <g font-size="13" fill="#2E3B4E">
+    <circle cx="90" cy="643" r="10" fill="#1F3A5F"/>
+    <text x="90" y="647.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="108" y="642">Add <tspan font-family="Consolas, Menlo, monospace" font-weight="700">REMOVEFILTERS ( 'Date'[IsWorkingDay] )</tspan></text>
+    <text x="108" y="662">to the CALCULATE in the measure.</text>
+
+    <circle cx="560" cy="643" r="10" fill="#1F3A5F"/>
+    <text x="560" y="647.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="578" y="642">Tag it as <tspan font-weight="700">time-related</tspan> in the calendar (TMDL only). All functions</text>
+    <text x="578" y="662">except DATEADD and SAMEPERIODLASTYEAR then clear it.</text>
+  </g>
+</svg>

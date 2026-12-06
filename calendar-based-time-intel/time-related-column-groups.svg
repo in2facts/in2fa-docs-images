@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Time-related column groups</title>
+  <desc>The Calendar Options dialog only lists the time unit categories, without a time-related option. In TMDL a calendarColumnGroup without a category makes IsWorkingDay a time-related column. With a slicer IsWorkingDay = TRUE, PARALLELPERIOD on the Gregorian calendar keeps the filter, while PARALLELPERIOD on GregorianWithWorkingDay clears it.</desc>
+
+  <rect width="1120" height="640" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Time-related column groups</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Columns tagged as time-related have no category, yet time intelligence clears their filters. You can only add them in TMDL or an external tool.</text>
+
+  <!-- ===================== CALENDAR OPTIONS ===================== -->
+  <rect x="60" y="100" width="400" height="236" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
+  <text x="80" y="128" font-size="16" font-weight="700" fill="#A0392E">✗  Calendar Options dialog</text>
+  <text x="80" y="150" font-size="12" fill="#7A8797">Category list when you assign a column</text>
+
+  <rect x="80" y="162" width="360" height="124" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <g font-size="12.5" fill="#2E3B4E">
+    <text x="96" y="184">Year</text>
+    <text x="96" y="206">Quarter</text>
+    <text x="96" y="228">Quarter of Year</text>
+    <text x="96" y="250">Month</text>
+    <text x="96" y="272">Month of Year</text>
+    <text x="270" y="184">Week · Week of Year …</text>
+    <text x="270" y="206">Date</text>
+    <text x="270" y="228">Day of Year</text>
+    <text x="270" y="250">Day of Month</text>
+    <text x="270" y="272">Day of Week</text>
+  </g>
+  <rect x="80" y="296" width="150" height="26" rx="6" fill="none" stroke="#C8473A" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="155" y="314" font-size="12.5" fill="#A0392E" text-anchor="middle" text-decoration="line-through">Time-related</text>
+  <text x="244" y="314" font-size="12.5" fill="#A0392E">not in the list</text>
+
+  <!-- ===================== TMDL ===================== -->
+  <rect x="480" y="100" width="580" height="236" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="500" y="128" font-size="16" font-weight="700" fill="#2D6B43">✓  TMDL view or an external tool</text>
+  <text x="500" y="150" font-size="12" fill="#7A8797">e.g. Tabular Editor</text>
+
+  <rect x="500" y="162" width="540" height="160" rx="6" fill="#FFFFFF" stroke="#CFE3D6"/>
+  <rect x="501" y="272" width="538" height="44" fill="#E3F2E8"/>
+  <g font-size="13" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">
+    <text x="516" y="186"><tspan fill="#1F3A5F" font-weight="700">calendar</tspan> 'GregorianWithWorkingDay'</text>
+    <text x="540" y="206">calendarColumnGroup = year</text>
+    <text x="564" y="226">primaryColumn: Year</text>
+    <text x="540" y="246">calendarColumnGroup = date</text>
+    <text x="564" y="266">primaryColumn: Date</text>
+    <text x="540" y="290" font-weight="700" fill="#2D6B43">calendarColumnGroup</text>
+    <text x="564" y="308" font-weight="700" fill="#2D6B43">column: IsWorkingDay</text>
+  </g>
+  <g font-size="12.5" fill="#2D6B43">
+    <text x="1028" y="290" text-anchor="end" font-weight="700">no category =</text>
+    <text x="1028" y="308" text-anchor="end" font-weight="700">time-related group</text>
+  </g>
+
+  <!-- ===================== EFFECT ===================== -->
+  <rect x="60" y="356" width="1000" height="262" rx="10" fill="#F4F6F9"/>
+  <text x="80" y="384" font-size="16" font-weight="700" fill="#1F3A5F">The effect: slicer IsWorkingDay = TRUE, full previous year</text>
+
+  <text x="80" y="412" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER IN CALCULATE</text>
+  <text x="532" y="412" font-size="11" fill="#8A96A5" letter-spacing="0.5">ISWORKINGDAY IS</text>
+  <text x="692" y="412" font-size="11" fill="#8A96A5" letter-spacing="0.5">RESULT</text>
+
+  <!-- row A -->
+  <rect x="76" y="422" width="968" height="48" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="92" y="451" font-size="13" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">PARALLELPERIOD ( <tspan font-weight="700" fill="#1F3A5F">'Gregorian'</tspan>, -1, YEAR )</text>
+  <rect x="532" y="434" width="136" height="24" rx="12" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <text x="600" y="450" font-size="12" fill="#7A8797" text-anchor="middle">not in the calendar</text>
+  <text x="692" y="451" font-size="13.5" fill="#2E3B4E"><tspan fill="#3E8E5A" font-weight="700">✓ filter kept:</tspan> only last year's working days</text>
+
+  <!-- row B -->
+  <rect x="76" y="480" width="968" height="48" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="92" y="509" font-size="13" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">PARALLELPERIOD ( <tspan font-weight="700" fill="#2D6B43">'GregorianWithWorkingDay'</tspan>, -1, YEAR )</text>
+  <rect x="532" y="492" width="136" height="24" rx="12" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="600" y="508" font-size="12" font-weight="600" fill="#2D6B43" text-anchor="middle">time-related</text>
+  <text x="692" y="509" font-size="13.5" fill="#2E3B4E"><tspan fill="#C8473A" font-weight="700">✗ filter cleared:</tspan> all days of last year</text>
+
+  <g font-size="13" fill="#2E3B4E">
+    <text x="80" y="562"><tspan font-weight="700">Exception:</tspan> DATEADD and SAMEPERIODLASTYEAR keep filters on time-related columns; all other time intelligence functions clear them.</text>
+    <text x="80" y="586"><tspan font-weight="700">Keep the filter anyway:</tspan> add <tspan font-family="Consolas, Menlo, monospace">VALUES ( 'Date'[IsWorkingDay] )</tspan> as an extra filter to CALCULATE.</text>
+  </g>
+</svg>
