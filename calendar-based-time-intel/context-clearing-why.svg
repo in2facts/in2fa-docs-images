@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="584" viewBox="0 0 1120 584" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Context clearing: why the engine clears filters before it shifts</title>
+  <desc>In the matrix row Year 2021, Month of Year 8, Sales Last Quarter uses DATEADD ( 'Gregorian', -1, QUARTER ) and returns 50,023, the Sales Amount of Month of Year 5. Without context clearing, the current filter Month of Year 8 and the shifted filter Month of Year 5 would be applied together, which no row satisfies, so the result would be blank. The engine therefore first clears the filters on the shifted category Quarter, its dependencies Year and Month of Year and their dependents, then shifts August 2021 one quarter back to May 2021, and evaluates Sales Amount there: 50,023.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3E8E5A"/></marker>
+  </defs>
+  <rect width="1120" height="584" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Context clearing: clear first, then shift</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Two points in time in one filter context conflict, so the engine clears the related filters before it shifts.</text>
+  <!-- ============ THE MATRIX ROW ============ -->
+  <rect x="60" y="100" width="600" height="202" rx="10" fill="#F4F6F9"/>
+  <text x="80" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5">MATRIX, GREGORIAN CALENDAR, 2021</text>
+  <rect x="80" y="136" width="434" height="26" fill="#1F3A5F"/>
+  <text x="90" y="153" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Year</text>
+  <text x="154" y="153" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Month of Year</text>
+  <text x="364" y="153" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">Sales Amount</text>
+  <text x="504" y="153" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">Sales Last Quarter</text>
+  <rect x="80" y="162" width="434" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="90" y="179" font-size="12.5" fill="#2E3B4E" text-anchor="start">2021</text>
+  <text x="154" y="179" font-size="12.5" fill="#2E3B4E" text-anchor="start">5</text>
+  <rect x="256" y="164" width="116" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="364" y="179" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">50,023</text>
+  <text x="504" y="179" font-size="12.5" fill="#2E3B4E" text-anchor="end"></text>
+  <rect x="80" y="188" width="434" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="90" y="205" font-size="12.5" fill="#2E3B4E" text-anchor="start">2021</text>
+  <text x="154" y="205" font-size="12.5" fill="#2E3B4E" text-anchor="start">6</text>
+  <text x="364" y="205" font-size="12.5" fill="#2E3B4E" text-anchor="end">93,672</text>
+  <text x="504" y="205" font-size="12.5" fill="#2E3B4E" text-anchor="end"></text>
+  <rect x="80" y="214" width="434" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="90" y="231" font-size="12.5" fill="#2E3B4E" text-anchor="start">2021</text>
+  <text x="154" y="231" font-size="12.5" fill="#2E3B4E" text-anchor="start">7</text>
+  <text x="364" y="231" font-size="12.5" fill="#2E3B4E" text-anchor="end">95,689</text>
+  <text x="504" y="231" font-size="12.5" fill="#2E3B4E" text-anchor="end"></text>
+  <rect x="80" y="240" width="434" height="26" fill="#E8EEF6" stroke="#E1E6ED"/>
+  <text x="90" y="257" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="start">2021</text>
+  <text x="154" y="257" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="start">8</text>
+  <text x="364" y="257" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="end">104,476</text>
+  <rect x="376" y="242" width="136" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="504" y="257" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">50,023</text>
+  <path d="M518,253.0 C564,253.0 564,175.0 528.8,175.0" fill="none" stroke="#3E8E5A" stroke-width="1.8" marker-end="url(#arrG)"/>
+  <text x="564" y="218.0" font-size="12" font-weight="700" fill="#2D6B43">−1 quarter</text>
+  <text x="80" y="294" font-size="12.5" fill="#5B6B7F">In the row <tspan font-weight="700" fill="#2E3B4E">Month of Year = 8</tspan>, Sales Last Quarter returns the Sales Amount of <tspan font-weight="700" fill="#2E3B4E">Month of Year = 5</tspan>.</text>
+  <!-- ============ THE MEASURE ============ -->
+  <rect x="680" y="100" width="380" height="202" rx="10" fill="#F4F6F9"/>
+  <text x="700" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5">THE MEASURE</text>
+  <g font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">
+    <text x="700" y="148" xml:space="preserve">Sales Last Quarter =</text>
+    <text x="700" y="166" xml:space="preserve">CALCULATE (</text>
+    <text x="700" y="184" xml:space="preserve">    [Sales Amount],</text>
+    <text x="700" y="202" xml:space="preserve">    DATEADD ( 'Gregorian', -1, <tspan font-weight="700" fill="#1F3A5F">QUARTER</tspan> )</text>
+    <text x="700" y="220" xml:space="preserve">)</text>
+  </g>
+  <text x="700" y="262" font-size="11.5" fill="#5B6B7F">Shifted category</text>
+    <rect x="700.0" y="268" width="69.0" height="22" rx="11.0" fill="#1F3A5F" stroke="#1F3A5F" stroke-width="1.3"/>
+    <text x="734.5" y="283.5" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Quarter</text>
+  <text x="812" y="262" font-size="11.5" fill="#5B6B7F">Its dependencies</text>
+    <rect x="812.0" y="268" width="49.0" height="22" rx="11.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+    <text x="836.5" y="283.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Year</text>
+    <rect x="867.0" y="268" width="111.0" height="22" rx="11.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+    <text x="922.5" y="283.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Month of Year</text>
+  <!-- ============ WITHOUT CLEARING ============ -->
+  <rect x="60" y="318" width="490" height="246" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
+  <text x="80" y="348" font-size="16" font-weight="700" fill="#A0392E">✗  Without context clearing</text>
+  <text x="80" y="378" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER FROM THE MATRIX ROW</text>
+    <rect x="80.0" y="386" width="94.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="127.0" y="403.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Year = 2021</text>
+    <rect x="180.0" y="386" width="135.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="247.5" y="403.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Month of Year = 8</text>
+  <text x="80" y="436" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER FROM THE SHIFT</text>
+    <rect x="80.0" y="444" width="94.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="127.0" y="461.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Year = 2021</text>
+    <rect x="180.0" y="444" width="135.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="247.5" y="461.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Month of Year = 5</text>
+  <text x="80" y="494" font-size="11" fill="#8A96A5" letter-spacing="0.5">BOTH APPLIED TOGETHER</text>
+    <rect x="80.0" y="502" width="186.0" height="26" rx="13.0" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.3"/>
+    <text x="173.0" y="519.5" font-size="12.5" font-weight="600" fill="#A0392E" text-anchor="middle">Month of Year = 8 and = 5</text>
+  <text x="280" y="520" font-size="13" fill="#A0392E"><tspan font-weight="700">no rows</tspan>, so the result is blank</text>
+  <!-- ============ WITH CLEARING ============ -->
+  <rect x="570" y="318" width="490" height="246" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="590" y="348" font-size="16" font-weight="700" fill="#2D6B43">✓  With context clearing: what the engine does</text>
+  <circle cx="600" cy="376" r="9" fill="#3E8E5A"/>
+  <text x="600" y="380" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="616" y="380" font-size="13" fill="#2E3B4E">Clear Quarter, its dependencies and their dependents</text>
+    <rect x="616.0" y="390" width="94.0" height="26" rx="13.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+    <text x="663.0" y="407.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Year = 2021</text>
+    <line x1="624.0" y1="403.0" x2="702.0" y2="403.0" stroke="#8A520A" stroke-width="1.6"/>
+    <rect x="716.0" y="390" width="135.0" height="26" rx="13.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+    <text x="783.5" y="407.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Month of Year = 8</text>
+    <line x1="724.0" y1="403.0" x2="843.0" y2="403.0" stroke="#8A520A" stroke-width="1.6"/>
+  <circle cx="600" cy="438" r="9" fill="#3E8E5A"/>
+  <text x="600" y="442" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="616" y="442" font-size="13" fill="#2E3B4E">Shift the current period one quarter back</text>
+    <rect x="616.0" y="452" width="79.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="655.5" y="469.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Aug 2021</text>
+  <line x1="701.0" y1="465" x2="730.2" y2="465" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+    <rect x="747.0" y="452" width="80.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="787.0" y="469.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">May 2021</text>
+  <circle cx="600" cy="500" r="9" fill="#3E8E5A"/>
+  <text x="600" y="504" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="616" y="504" font-size="13" fill="#2E3B4E">Evaluate Sales Amount in the new filter context</text>
+    <rect x="616.0" y="514" width="94.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="663.0" y="531.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Year = 2021</text>
+    <rect x="716.0" y="514" width="135.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+    <text x="783.5" y="531.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Month of Year = 5</text>
+  <line x1="858.96875" y1="527" x2="882.2" y2="527" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+    <rect x="899.0" y="514" width="73.0" height="26" rx="13.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+    <text x="935.5" y="531.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">50,023 ✓</text>
+</svg>
