@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="610" viewBox="0 0 1120 610" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Calendar categories form a parent-child hierarchy</title>
+  <desc>On the left the categories Year, Quarter, Month and Date, each one containing the next. On the right their values: 2025 contains Q1 to Q4 2025, Q1 2025 contains Jan, Feb and Mar 2025, and Jan 2025 contains 1 Jan to 31 Jan 2025.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
+    </marker>
+    <marker id="arrN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="610" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Calendar categories form a parent-child hierarchy</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Each value is part of exactly one value on the level above: Jan 2025 is part of Q1 2025, which is part of 2025.</text>
+
+  <!-- ============ CATEGORIES ============ -->
+  <rect x="60" y="100" width="180" height="480" rx="10" fill="#F4F6F9"/>
+  <text x="150" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5" text-anchor="middle">CATEGORIES</text>
+
+  <g fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)">
+    <line x1="150" y1="182" x2="150" y2="256"/>
+    <line x1="150" y1="302" x2="150" y2="376"/>
+    <line x1="150" y1="422" x2="150" y2="496"/>
+  </g>
+  <g font-size="15" font-weight="600" fill="#5C4A00" text-anchor="middle">
+    <rect x="90" y="138" width="120" height="44" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="150" y="165">Year</text>
+    <rect x="90" y="258" width="120" height="44" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="150" y="285">Quarter</text>
+    <rect x="90" y="378" width="120" height="44" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="150" y="405">Month</text>
+    <rect x="90" y="498" width="120" height="44" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="150" y="525">Date</text>
+  </g>
+
+  <!-- ============ VALUES ============ -->
+  <rect x="270" y="100" width="790" height="480" rx="10" fill="#F4F6F9"/>
+  <text x="665" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5" text-anchor="middle">VALUES</text>
+
+  <!-- row guides -->
+  <g stroke="#E1E6ED" stroke-dasharray="4 4">
+    <line x1="240" y1="160" x2="270" y2="160"/>
+    <line x1="240" y1="280" x2="270" y2="280"/>
+    <line x1="240" y1="400" x2="270" y2="400"/>
+    <line x1="240" y1="520" x2="270" y2="520"/>
+  </g>
+
+  <!-- connectors: highlighted path 2025 > Q1 > Jan > 1 Jan in navy -->
+  <g fill="none" stroke-width="1.8">
+    <path d="M770,182 C770,220 560,220 560,256" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M770,182 C770,220 700,220 700,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M770,182 C770,220 840,220 840,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M770,182 C770,220 980,220 980,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
+
+    <path d="M560,302 C560,340 420,340 420,376" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M560,302 V376" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M560,302 C560,340 700,340 700,376" stroke="#5B6B7F" marker-end="url(#arr)"/>
+
+    <path d="M420,422 C420,460 350,460 350,496" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M420,422 C420,460 490,460 490,496" stroke="#5B6B7F" marker-end="url(#arr)"/>
+  </g>
+
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <!-- year -->
+    <rect x="715" y="138" width="110" height="44" rx="6" fill="#1F3A5F"/>
+    <text x="770" y="165" fill="#FFFFFF">2025</text>
+
+    <!-- quarters -->
+    <rect x="505" y="258" width="110" height="44" rx="6" fill="#1F3A5F"/>
+    <text x="560" y="285" fill="#FFFFFF">Q1 2025</text>
+    <rect x="645" y="258" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="700" y="285" fill="#1F3A5F">Q2 2025</text>
+    <rect x="785" y="258" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="840" y="285" fill="#1F3A5F">Q3 2025</text>
+    <rect x="925" y="258" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="980" y="285" fill="#1F3A5F">Q4 2025</text>
+
+    <!-- months -->
+    <rect x="365" y="378" width="110" height="44" rx="6" fill="#1F3A5F"/>
+    <text x="420" y="405" fill="#FFFFFF">Jan 2025</text>
+    <rect x="505" y="378" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="560" y="405" fill="#1F3A5F">Feb 2025</text>
+    <rect x="645" y="378" width="110" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="700" y="405" fill="#1F3A5F">Mar 2025</text>
+
+    <!-- dates -->
+    <rect x="290" y="498" width="120" height="44" rx="6" fill="#1F3A5F"/>
+    <text x="350" y="525" fill="#FFFFFF">1 Jan 2025</text>
+    <text x="420" y="522" fill="#5B6B7F" font-size="20" font-weight="700">…</text>
+    <rect x="430" y="498" width="120" height="44" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+    <text x="490" y="525" fill="#1F3A5F">31 Jan 2025</text>
+  </g>
+
+  <!-- elided children -->
+  <g font-size="12" font-style="italic" fill="#8A96A5" text-anchor="middle">
+    <text x="910" y="405">Q2 – Q4 contain their own 3 months</text>
+    <text x="700" y="525">Feb and Mar contain their own dates</text>
+  </g>
+</svg>
