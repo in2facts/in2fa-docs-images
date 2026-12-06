@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Dependency lattice: shifting by Quarter</title>
+  <desc>The 15 calendar categories in five levels, each pointing to the categories it depends on. Shifting by Quarter clears the filters on Quarter, Year, Quarter of Year, Month of Year, Month, Week of Year, Week, Day of Year and Date. Month of Quarter, Week of Month, Day of Week, Week of Quarter, Day of Month and Day of Quarter keep their filters.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8A96A5"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="660" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Dependency lattice: shifting by Quarter</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">DATEADD ( 'Gregorian', -1, QUARTER ) clears the filters on the shifted category, its dependencies and their dependents.</text>
+  <g font-size="13" fill="#2E3B4E">
+    <rect x="60" y="94" width="26" height="16" rx="4" fill="#1F3A5F"/><text x="94" y="107">Shifted category</text>
+    <rect x="230" y="94" width="26" height="16" rx="4" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="264" y="107">Filter cleared</text>
+    <rect x="380" y="94" width="26" height="16" rx="4" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="414" y="107">Filter kept</text>
+    <line x1="520" y1="102" x2="545" y2="102" stroke="#8A96A5" stroke-width="1.5" marker-end="url(#arr)"/><text x="566" y="107">depends on</text>
+  </g>
+  <rect x="60" y="128" width="1000" height="440" rx="10" fill="#F4F6F9"/>
+  <text x="84" y="185" font-size="12" fill="#8A96A5" text-anchor="middle">L0</text>
+  <text x="84" y="275" font-size="12" fill="#8A96A5" text-anchor="middle">L1</text>
+  <text x="84" y="365" font-size="12" fill="#8A96A5" text-anchor="middle">L2</text>
+  <text x="84" y="455" font-size="12" fill="#8A96A5" text-anchor="middle">L3</text>
+  <text x="84" y="545" font-size="12" fill="#8A96A5" text-anchor="middle">L4</text>
+  <g fill="none" stroke="#8A96A5" stroke-width="1.5" marker-end="url(#arr)">
+    <line x1="260" y1="250.0" x2="217.8" y2="209.5"/>
+    <line x1="260" y1="250.0" x2="302.2" y2="209.5"/>
+    <line x1="440" y1="250.0" x2="378.9" y2="208.1"/>
+    <line x1="440" y1="250.0" x2="510.7" y2="207.6"/>
+    <line x1="660" y1="250.0" x2="589.3" y2="207.6"/>
+    <line x1="660" y1="250.0" x2="721.1" y2="208.1"/>
+    <line x1="880" y1="250.0" x2="799.5" y2="207.1"/>
+    <line x1="880" y1="250.0" x2="931.6" y2="208.7"/>
+    <line x1="350" y1="340.0" x2="298.4" y2="298.7"/>
+    <line x1="350" y1="340.0" x2="401.6" y2="298.7"/>
+    <line x1="550" y1="340.0" x2="479.3" y2="297.6"/>
+    <line x1="550" y1="340.0" x2="620.7" y2="297.6"/>
+    <line x1="760" y1="340.0" x2="698.9" y2="298.1"/>
+    <line x1="760" y1="340.0" x2="840.5" y2="297.1"/>
+    <line x1="450" y1="430.0" x2="388.9" y2="388.1"/>
+    <line x1="450" y1="430.0" x2="511.1" y2="388.1"/>
+    <line x1="670" y1="430.0" x2="589.5" y2="387.1"/>
+    <line x1="670" y1="430.0" x2="721.6" y2="388.7"/>
+    <line x1="560" y1="520.0" x2="489.3" y2="477.6"/>
+    <line x1="560" y1="520.0" x2="630.7" y2="477.6"/>
+  </g>
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="105.0" y="160.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="180" y="185" fill="#A0392E">Year</text>
+    <rect x="265.0" y="160.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="340" y="185" fill="#A0392E">Quarter of Year</text>
+    <rect x="475.0" y="160.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="550" y="185" fill="#7A8797" font-weight="400">Month of Quarter</text>
+    <rect x="685.0" y="160.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="760" y="185" fill="#7A8797" font-weight="400">Week of Month</text>
+    <rect x="895.0" y="160.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="970" y="185" fill="#7A8797" font-weight="400">Day of Week</text>
+    <rect x="185.0" y="250.0" width="150" height="40" rx="6" fill="#1F3A5F"/><text x="260" y="275" fill="#FFFFFF">Quarter</text>
+    <rect x="365.0" y="250.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="440" y="275" fill="#A0392E">Month of Year</text>
+    <rect x="585.0" y="250.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="660" y="275" fill="#7A8797" font-weight="400">Week of Quarter</text>
+    <rect x="805.0" y="250.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="880" y="275" fill="#7A8797" font-weight="400">Day of Month</text>
+    <rect x="275.0" y="340.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="350" y="365" fill="#A0392E">Month</text>
+    <rect x="475.0" y="340.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="550" y="365" fill="#A0392E">Week of Year</text>
+    <rect x="685.0" y="340.0" width="150" height="40" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.5"/><text x="760" y="365" fill="#7A8797" font-weight="400">Day of Quarter</text>
+    <rect x="375.0" y="430.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="450" y="455" fill="#A0392E">Week</text>
+    <rect x="595.0" y="430.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="670" y="455" fill="#A0392E">Day of Year</text>
+    <rect x="485.0" y="520.0" width="150" height="40" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/><text x="560" y="545" fill="#A0392E">Date</text>
+  </g>
+  <text x="60" y="596" font-size="13" fill="#5B6B7F">Each box stands for all columns (primary and associated) assigned to that category.</text>
+  <text x="60" y="618" font-size="13" fill="#5B6B7F">Categories above a box are its dependencies; categories below it are its dependents.</text>
+</svg>
