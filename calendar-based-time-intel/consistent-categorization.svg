@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="540" viewBox="0 0 1120 540" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Consistent categorization across calendars</title>
+  <desc>A matrix of Date table columns against two calendars, Gregorian and GregorianWithWorkingDay. Year and Date get the same category in both calendars, which is allowed. Month Number is Month of Year in one calendar and time-related in the other, which is not allowed. IsWorkingDay is only used in one calendar, which is allowed.</desc>
+
+  <rect width="1120" height="540" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Consistent categorization across calendars</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Several calendars on the same table may use a column, but each one must give it the same category.</text>
+
+  <!-- ===================== MATRIX ===================== -->
+  <rect x="60" y="100" width="1000" height="268" rx="10" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <path d="M70,100 H1050 A10,10 0 0 1 1060,110 V144 H60 V110 A10,10 0 0 1 70,100 Z" fill="#1F3A5F"/>
+  <g font-size="13" font-weight="700" fill="#FFFFFF">
+    <text x="80" y="127">Date table column</text>
+    <text x="320" y="127">Calendar: Gregorian</text>
+    <text x="540" y="127">Calendar: GregorianWithWorkingDay</text>
+    <text x="820" y="127">Result</text>
+  </g>
+
+  <!-- row backgrounds -->
+  <rect x="61" y="256" width="998" height="56" fill="#FBE3E0"/>
+  <g stroke="#E1E6ED">
+    <line x1="61" y1="200" x2="1059" y2="200"/>
+    <line x1="61" y1="256" x2="1059" y2="256"/>
+    <line x1="61" y1="312" x2="1059" y2="312"/>
+  </g>
+
+  <!-- column names -->
+  <g font-size="15" font-weight="700" fill="#2E3B4E">
+    <text x="80" y="177">Year</text>
+    <text x="80" y="233">Date</text>
+    <text x="80" y="289" fill="#A0392E">Month Number</text>
+    <text x="80" y="345">IsWorkingDay</text>
+  </g>
+
+  <!-- category chips -->
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <!-- Year -->
+    <rect x="320" y="158" width="150" height="28" rx="14" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="395" y="177" fill="#5C4A00">Year</text>
+    <rect x="540" y="158" width="150" height="28" rx="14" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="615" y="177" fill="#5C4A00">Year</text>
+
+    <!-- Date -->
+    <rect x="320" y="214" width="150" height="28" rx="14" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="395" y="233" fill="#5C4A00">Date</text>
+    <rect x="540" y="214" width="150" height="28" rx="14" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="615" y="233" fill="#5C4A00">Date</text>
+
+    <!-- Month Number: conflict -->
+    <rect x="320" y="270" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#C8473A" stroke-width="2"/>
+    <text x="395" y="289" fill="#A0392E">Month of Year</text>
+    <rect x="540" y="270" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#C8473A" stroke-width="2" stroke-dasharray="5 3"/>
+    <text x="615" y="289" fill="#A0392E">Time-related</text>
+    <text x="505" y="291" font-size="20" font-weight="700" fill="#C8473A">≠</text>
+
+    <!-- IsWorkingDay -->
+    <text x="395" y="345" font-weight="400" font-style="italic" fill="#8A96A5">not used</text>
+    <rect x="540" y="326" width="150" height="28" rx="14" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="615" y="345" fill="#3F4A57">Time-related</text>
+  </g>
+
+  <!-- results -->
+  <g font-size="14" fill="#2E3B4E">
+    <text x="820" y="177"><tspan fill="#3E8E5A" font-weight="700">✓</tspan>  same category in both</text>
+    <text x="820" y="233"><tspan fill="#3E8E5A" font-weight="700">✓</tspan>  same category in both</text>
+    <text x="820" y="289" fill="#A0392E" font-weight="700">✗  two categories: not allowed</text>
+    <text x="820" y="345"><tspan fill="#3E8E5A" font-weight="700">✓</tspan>  used by one calendar only</text>
+  </g>
+
+  <!-- legend -->
+  <g font-size="12" fill="#5B6B7F">
+    <rect x="60" y="382" width="26" height="16" rx="8" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="94" y="395">Complete category</text>
+    <rect x="230" y="382" width="26" height="16" rx="8" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.5"/>
+    <text x="264" y="395">Partial category</text>
+    <rect x="390" y="382" width="26" height="16" rx="8" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="424" y="395">Time-related (no category, TMDL only)</text>
+  </g>
+
+  <!-- ===================== RULE + FIX ===================== -->
+  <rect x="60" y="418" width="490" height="100" rx="10" fill="#FFFBEB" stroke="#F0DFA0"/>
+  <text x="80" y="444" font-size="15" font-weight="700" fill="#5C4A00">The rule</text>
+  <g font-size="13.5" fill="#2E3B4E">
+    <text x="80" y="468">Once a column has a category in one calendar, every other</text>
+    <text x="80" y="488">calendar on the table must give it that same category,</text>
+    <text x="80" y="508">or leave the column out.</text>
+  </g>
+
+  <rect x="570" y="418" width="490" height="100" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="590" y="444" font-size="15" font-weight="700" fill="#2D6B43">Fixing the Month Number conflict</text>
+  <g font-size="13.5" fill="#2E3B4E">
+    <text x="590" y="468">•  Give it the same category in both calendars, or</text>
+    <text x="590" y="488">•  leave it out of one of the calendars, or</text>
+    <text x="590" y="508">•  use a separate column for the other category.</text>
+  </g>
+</svg>
