@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Exercises: the model, the calendars and the four measures</title>
+  <desc>The exercise model has a Date table with Date, Year and IsWorkingDay, related one-to-many to a Sales table on Date and Order Date. The Date table has two calendars: Gregorian, with Year and Date, and GregorianWithWorkingDay, with Year, Date and IsWorkingDay as a time-related column. Four measures shift Total Quantity one year back: OneYearAgoQuantity and OneYearAgoQuantityTimeRelated use DATEADD, a lateral shift (exercise 2.1); FullLastYearQuantity and FullLastYearQuantityTimeRelated use PARALLELPERIOD, a hierarchical shift (exercise 2.2).</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+  <rect width="1120" height="660" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Exercises: one model, two calendars, four measures</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Each measure shifts Total Quantity one year back. Compare the shift type (rows) and the calendar (columns).</text>
+  <!-- ============ SEMANTIC MODEL ============ -->
+  <rect x="60" y="96" width="470" height="224" rx="10" fill="#F4F6F9"/>
+  <text x="80" y="120" font-size="11" fill="#8A96A5" letter-spacing="0.5" text-anchor="start">SEMANTIC MODEL</text>
+  <rect x="80" y="136" width="170" height="108" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <path d="M86,136 H244 A6,6 0 0 1 250,142 V166 H80 V142 A6,6 0 0 1 86,136 Z" fill="#1F3A5F"/>
+  <text x="92" y="156" font-size="14" font-weight="700" fill="#FFFFFF">Date</text>
+  <text x="94" y="184" font-size="13" fill="#2E3B4E">Date</text>
+  <text x="94" y="210" font-size="13" fill="#2E3B4E">Year</text>
+  <line x1="88" y1="192" x2="242" y2="192" stroke="#E1E6ED"/>
+  <text x="94" y="236" font-size="13" fill="#2E3B4E">IsWorkingDay</text>
+  <line x1="88" y1="218" x2="242" y2="218" stroke="#E1E6ED"/>
+  <rect x="340" y="136" width="170" height="82" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <path d="M346,136 H504 A6,6 0 0 1 510,142 V166 H340 V142 A6,6 0 0 1 346,136 Z" fill="#1F3A5F"/>
+  <text x="352" y="156" font-size="14" font-weight="700" fill="#FFFFFF">Sales</text>
+  <text x="354" y="184" font-size="13" fill="#2E3B4E">Order Date</text>
+  <text x="354" y="210" font-size="13" fill="#2E3B4E">Quantity</text>
+  <line x1="348" y1="192" x2="502" y2="192" stroke="#E1E6ED"/>
+  <line x1="250" y1="179" x2="340" y2="179" stroke="#5B6B7F" stroke-width="1.8"/>
+  <text x="258" y="172" font-size="12" font-weight="700" fill="#5B6B7F">1</text>
+  <text x="332" y="174" font-size="15" font-weight="700" fill="#5B6B7F" text-anchor="end">*</text>
+  <text x="80" y="290" font-size="12.5" fill="#5B6B7F">One-to-many: <tspan font-weight="700" fill="#2E3B4E">Date[Date]</tspan> → <tspan font-weight="700" fill="#2E3B4E">Sales[Order Date]</tspan></text>
+  <text x="80" y="308" font-size="12.5" fill="#5B6B7F">Base measure: <tspan font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E">Total Quantity = SUM ( Sales[Quantity] )</tspan></text>
+  <!-- ============ CALENDARS ============ -->
+  <rect x="550" y="96" width="510" height="224" rx="10" fill="#F4F6F9"/>
+  <text x="570" y="120" font-size="11" fill="#8A96A5" letter-spacing="0.5" text-anchor="start">CALENDARS ON THE DATE TABLE</text>
+  <rect x="570" y="136" width="230" height="168" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="584" y="160" font-size="14" font-weight="700" fill="#1F3A5F">Gregorian</text>
+  <text x="584" y="193" font-size="12" fill="#5B6B7F">Year</text>
+  <rect x="674.0" y="176" width="47.0" height="24" rx="12.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="697.5" y="192.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Year</text>
+  <text x="584" y="229" font-size="12" fill="#5B6B7F">Date</text>
+  <rect x="674.0" y="212" width="49.0" height="24" rx="12.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="698.5" y="228.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Date</text>
+  <rect x="814" y="136" width="230" height="168" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="828" y="160" font-size="14" font-weight="700" fill="#1F3A5F">GregorianWithWorkingDay</text>
+  <text x="828" y="193" font-size="12" fill="#5B6B7F">Year</text>
+  <rect x="918.0" y="176" width="47.0" height="24" rx="12.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="941.5" y="192.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Year</text>
+  <text x="828" y="229" font-size="12" fill="#5B6B7F">Date</text>
+  <rect x="918.0" y="212" width="49.0" height="24" rx="12.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="942.5" y="228.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Date</text>
+  <text x="828" y="265" font-size="12" fill="#5B6B7F">Time-related</text>
+  <rect x="918.0" y="248" width="107.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="971.5" y="264.5" font-size="12.5" font-weight="600" fill="#3F4A57" text-anchor="middle">IsWorkingDay</text>
+  <!-- ============ MEASURES ============ -->
+  <path d="M70,340 H1050 A10,10 0 0 1 1060,350 V376 H60 V350 A10,10 0 0 1 70,340 Z" fill="#1F3A5F"/>
+  <text x="80" y="363" font-size="13" font-weight="700" fill="#FFFFFF">Shift type</text>
+  <text x="460" y="363" font-size="13" font-weight="700" fill="#FFFFFF">Calendar: 'Gregorian'</text>
+  <text x="770" y="363" font-size="13" font-weight="700" fill="#FFFFFF">Calendar: 'GregorianWithWorkingDay'</text>
+  <rect x="60" y="376" width="1000" height="118" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="80" y="404" font-size="15" font-weight="700" fill="#1F3A5F">Lateral shift</text>
+  <rect x="182.8" y="388" width="91.0" height="22" rx="11.0" fill="#E8EEF6" stroke="#9DB2CF" stroke-width="1.3"/>
+  <text x="228.3" y="403.5" font-size="12.5" font-weight="600" fill="#1F3A5F" text-anchor="middle">Exercise 2.1</text>
+  <text x="80" y="428" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">DATEADD ( …, -1, YEAR )</text>
+  <rect x="80.0" y="446" width="76.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+  <text x="118.0" y="462.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Mar 2024</text>
+  <line x1="162.0" y1="458" x2="191.2" y2="458" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="208.0" y="446" width="76.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+  <text x="246.0" y="462.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Mar 2023</text>
+  <text x="296" y="463" font-size="12" font-style="italic" fill="#5B6B7F">same level</text>
+  <line x1="440" y1="376" x2="440" y2="494" stroke="#E1E6ED"/>
+  <rect x="460" y="415.0" width="270" height="40" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.3"/>
+  <text x="595.0" y="440.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">[OneYearAgoQuantity]</text>
+  <line x1="750" y1="376" x2="750" y2="494" stroke="#E1E6ED"/>
+  <rect x="770" y="415.0" width="270" height="40" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.3"/>
+  <text x="905.0" y="440.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">[OneYearAgoQuantityTimeRelated]</text>
+  <rect x="60" y="494" width="1000" height="118" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <text x="80" y="522" font-size="15" font-weight="700" fill="#1F3A5F">Hierarchical shift</text>
+  <rect x="220.0" y="506" width="91.0" height="22" rx="11.0" fill="#E8EEF6" stroke="#9DB2CF" stroke-width="1.3"/>
+  <text x="265.5" y="521.5" font-size="12.5" font-weight="600" fill="#1F3A5F" text-anchor="middle">Exercise 2.2</text>
+  <text x="80" y="546" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">PARALLELPERIOD ( …, -1, YEAR )</text>
+  <rect x="80.0" y="564" width="76.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+  <text x="118.0" y="580.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Mar 2024</text>
+  <line x1="162.0" y1="576" x2="191.2" y2="576" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="208.0" y="564" width="84.0" height="24" rx="12.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="250.0" y="580.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">all of 2023</text>
+  <text x="304" y="581" font-size="12" font-style="italic" fill="#5B6B7F">coarser level</text>
+  <line x1="440" y1="494" x2="440" y2="612" stroke="#E1E6ED"/>
+  <rect x="460" y="533.0" width="270" height="40" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.3"/>
+  <text x="595.0" y="558.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">[FullLastYearQuantity]</text>
+  <line x1="750" y1="494" x2="750" y2="612" stroke="#E1E6ED"/>
+  <rect x="770" y="533.0" width="270" height="40" rx="6" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.3"/>
+  <text x="905.0" y="558.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">[FullLastYearQuantityTimeRelated]</text>
+  <rect x="60" y="340" width="1000" height="272" rx="10" fill="none" stroke="#C5CDD8"/>
+  <text x="60" y="638" font-size="13" fill="#5B6B7F">The exercises show the measures in a table by Year and IsWorkingDay, next to Total Quantity.</text>
+</svg>
