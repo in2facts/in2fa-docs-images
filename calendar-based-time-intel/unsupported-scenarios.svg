@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Unsupported scenarios and limitations</title>
+  <desc>Four limitations of calendars. Not supported: live connected or composite models, only models without them. Not yet: authoring calendars in the Power BI Service; author them in Power BI Desktop or with TMDL and external tools, then publish. Avoid: auto date/time tables together with custom calendars; keep auto date/time off. Caution: a calendar defined on a fact table itself, for example Date mapped to Sales[Order Date], combined with row-level security rules on that table, can make time intelligence return unexpected results; prefer calendars on a dedicated Date table.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="590" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Unsupported scenarios and limitations</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Calendars are a preview feature. Check these four points before you build a model on them.</text>
+
+  <!-- ===================== 1. LIVE / COMPOSITE ===================== -->
+  <rect x="60" y="104" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="86" cy="131" r="11" fill="#1F3A5F"/>
+  <text x="86" y="136" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="106" y="136" font-size="15" font-weight="700" fill="#1F3A5F">Live connected or composite models</text>
+  <rect x="410" y="118" width="120" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+  <text x="470" y="135" font-size="12" font-weight="700" fill="#A0392E" text-anchor="middle">✗ Not supported</text>
+  <text x="80" y="160" font-size="13" fill="#2E3B4E">You can't use calendars in these models.</text>
+
+  <g text-anchor="middle">
+    <rect x="80" y="180" width="140" height="84" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.5"/>
+    <text x="150" y="206" font-size="14" font-weight="700" fill="#2D6B43">Import</text>
+    <text x="150" y="224" font-size="11" fill="#5B6B7F">data in the model</text>
+    <text x="150" y="250" font-size="13" font-weight="700" fill="#2D6B43">✓ calendars</text>
+
+    <rect x="235" y="180" width="140" height="84" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/>
+    <text x="305" y="206" font-size="14" font-weight="700" fill="#A0392E">Live connection</text>
+    <text x="305" y="224" font-size="11" fill="#5B6B7F">to another model</text>
+    <text x="305" y="250" font-size="13" font-weight="700" fill="#A0392E">✗ no calendars</text>
+
+    <rect x="390" y="180" width="140" height="84" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/>
+    <text x="460" y="206" font-size="14" font-weight="700" fill="#A0392E">Composite</text>
+    <text x="460" y="224" font-size="11" fill="#5B6B7F">mixed storage modes</text>
+    <text x="460" y="250" font-size="13" font-weight="700" fill="#A0392E">✗ no calendars</text>
+  </g>
+  <text x="80" y="309" font-size="12.5" font-style="italic" fill="#5B6B7F">Check the storage mode before you plan calendars on a shared model.</text>
+
+  <!-- ===================== 2. SERVICE AUTHORING ===================== -->
+  <rect x="570" y="104" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="596" cy="131" r="11" fill="#1F3A5F"/>
+  <text x="596" y="136" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="616" y="136" font-size="15" font-weight="700" fill="#1F3A5F">Authoring in the Power BI Service</text>
+  <rect x="950" y="118" width="90" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
+  <text x="995" y="135" font-size="12" font-weight="700" fill="#A0392E" text-anchor="middle">✗ Not yet</text>
+  <text x="590" y="160" font-size="13" fill="#2E3B4E">You can't create or edit calendars in the Service yet.</text>
+
+  <g text-anchor="middle">
+    <rect x="590" y="180" width="180" height="84" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.5"/>
+    <text x="680" y="206" font-size="14" font-weight="700" fill="#2D6B43">Power BI Desktop</text>
+    <text x="680" y="224" font-size="11" fill="#5B6B7F">or TMDL and external tools</text>
+    <text x="680" y="250" font-size="13" font-weight="700" fill="#2D6B43">✓ author calendars</text>
+
+    <rect x="860" y="180" width="180" height="84" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.5"/>
+    <text x="950" y="206" font-size="14" font-weight="700" fill="#A0392E">Power BI Service</text>
+    <text x="950" y="224" font-size="11" fill="#5B6B7F">web modeling</text>
+    <text x="950" y="250" font-size="13" font-weight="700" fill="#A0392E">✗ not yet</text>
+
+    <text x="815" y="214" font-size="12" font-weight="600" fill="#5B6B7F">publish</text>
+  </g>
+  <line x1="774" y1="222" x2="845.2" y2="222" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="590" y="309" font-size="12.5" font-style="italic" fill="#5B6B7F">Author calendars in Desktop, then publish the model.</text>
+
+  <!-- ===================== 3. AUTO DATE/TIME ===================== -->
+  <rect x="60" y="340" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="86" cy="367" r="11" fill="#1F3A5F"/>
+  <text x="86" y="372" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="106" y="372" font-size="15" font-weight="700" fill="#1F3A5F">Auto date/time with custom calendars</text>
+  <rect x="450" y="354" width="80" height="24" rx="12" fill="#FCEBD2" stroke="#C27A12"/>
+  <text x="490" y="371" font-size="12" font-weight="700" fill="#8A520A" text-anchor="middle">⚠ Avoid</text>
+  <text x="80" y="396" font-size="13" fill="#2E3B4E">Don't combine hidden auto date/time tables with custom calendars.</text>
+
+  <rect x="80" y="416" width="450" height="84" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="96" y="438" font-size="11" fill="#8A96A5" letter-spacing="0.5">OPTIONS › CURRENT FILE › DATA LOAD</text>
+  <text x="96" y="460" font-size="12" font-weight="700" fill="#2E3B4E">Time intelligence</text>
+  <rect x="96" y="472" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="122" y="485" font-size="13" fill="#2E3B4E">Auto date/time</text>
+  <rect x="360" y="468" width="150" height="24" rx="12" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="435" y="485" font-size="12" font-weight="700" fill="#2D6B43" text-anchor="middle">✓ keep it unchecked</text>
+  <text x="80" y="551" font-size="12.5" font-style="italic" fill="#5B6B7F">Use a dedicated Date table with calendars instead.</text>
+
+  <!-- ===================== 4. RLS ===================== -->
+  <rect x="570" y="340" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="596" cy="367" r="11" fill="#1F3A5F"/>
+  <text x="596" y="372" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="616" y="372" font-size="15" font-weight="700" fill="#1F3A5F">Row-level security on fact tables</text>
+  <rect x="940" y="354" width="100" height="24" rx="12" fill="#FCEBD2" stroke="#C27A12"/>
+  <text x="990" y="371" font-size="12" font-weight="700" fill="#8A520A" text-anchor="middle">⚠ Caution</text>
+  <text x="590" y="396" font-size="13" fill="#2E3B4E">A calendar defined on the fact table itself, which also has RLS rules.</text>
+
+  <!-- fact table that defines the calendar -->
+  <rect x="590" y="412" width="220" height="122" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <path d="M596,412 H804 A6,6 0 0 1 810,418 V438 H590 V418 A6,6 0 0 1 596,412 Z" fill="#1F3A5F"/>
+  <text x="604" y="430" font-size="13" font-weight="700" fill="#FFFFFF">Sales</text>
+  <text x="802" y="430" font-size="11" fill="#C5CDD8" text-anchor="end">fact table, no Date table</text>
+  <rect x="602" y="446" width="196" height="52" rx="6" fill="#FFF3C4" stroke="#E0B100"/>
+  <text x="612" y="462" font-size="12" font-weight="700" fill="#5C4A00">Calendar defined on Sales</text>
+  <g font-size="11.5" fill="#5C4A00">
+    <text x="612" y="478">Date → Sales[Order Date]</text>
+    <text x="612" y="493">Year → Sales[Order Year]</text>
+  </g>
+  <rect x="602" y="504" width="196" height="22" rx="11" fill="#FFFFFF" stroke="#6B7A8C"/>
+  <g fill="none" stroke="#3F4A57" stroke-width="1.4">
+    <path d="M621,513 v-3 a3.5,3.5 0 0 1 7,0 v3"/>
+  </g>
+  <rect x="619" y="513" width="11" height="8" rx="1.5" fill="#3F4A57"/>
+  <text x="638" y="519" font-size="12" font-weight="600" fill="#3F4A57">RLS rule: Region = West</text>
+
+  <line x1="814" y1="473" x2="846.2" y2="473" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- result -->
+  <rect x="860" y="412" width="180" height="122" rx="6" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.5"/>
+  <g text-anchor="middle">
+    <text x="950" y="456" font-size="13" font-weight="700" fill="#8A520A">⚠ Time intelligence</text>
+    <text x="950" y="478" font-size="13" fill="#8A520A">can return</text>
+    <text x="950" y="498" font-size="13" font-weight="700" fill="#8A520A">unexpected results</text>
+  </g>
+  <text x="590" y="551" font-size="12.5" font-style="italic" fill="#5B6B7F">Prefer calendars on a dedicated Date table; test each role with View as.</text>
+</svg>
