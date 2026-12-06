@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>SAMEPERIODLASTYEAR versus DATEADD -12 MONTH around a leap day</title>
+  <desc>SAMEPERIODLASTYEAR on a calendar matches the day of the year, so after 28 February a leap year is out of step by one day: 1 March 2024 gets 2 March 2023 (10,434), 28 February 2025 gets only 28 February 2024 (23,625), and 1 March 2025 gets 29 February 2024 (3,703). DATEADD ( 'Gregorian', -12, MONTH ) matches the day of the month: 1 March 2024 gets 1 March 2023 (3,360), 28 February 2025 gets 28 and 29 February 2024 together (27,329), and 29 February 2024 has no counterpart in 2023, so it is blank.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#C8473A"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3E8E5A"/></marker>
+  </defs>
+  <rect width="1120" height="600" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Same period last year around a leap day</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Both functions shift one year back, but they match a different position: the day of the year or the day of the month.</text>
+  <rect x="60" y="96" width="490" height="460" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
+  <text x="80" y="124" font-size="13.5" font-weight="700" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">SAMEPERIODLASTYEAR ( 'Gregorian' )</text>
+  <text x="80" y="146" font-size="13" fill="#5B6B7F">Matches the same day of the year</text>
+  <g fill="none" stroke-width="1.8">
+    <line x1="182.0" y1="260" x2="182.0" y2="220.8" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <line x1="286.0" y1="260" x2="286.0" y2="220.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+    <line x1="390.0" y1="260" x2="390.0" y2="220.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+    <line x1="494.0" y1="260" x2="494.0" y2="220.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+    <line x1="182.0" y1="362" x2="182.0" y2="322.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+    <line x1="286.0" y1="362" x2="286.0" y2="322.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+    <line x1="390.0" y1="362" x2="390.0" y2="322.8" stroke="#C8473A" marker-end="url(#arrR)"/>
+  </g>
+  <text x="82" y="189" font-size="14" font-weight="700" fill="#1F3A5F">2023</text>
+  <rect x="136" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="182.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">28 Feb</text>
+  <text x="182.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 59 · 2,006</text>
+  <rect x="240" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="286.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">1 Mar</text>
+  <text x="286.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 60 · 3,360</text>
+  <rect x="344" y="160" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="390.0" y="180" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle">2 Mar</text>
+  <text x="390.0" y="198" font-size="11" fill="#A0392E" text-anchor="middle">day 61 · 10,434</text>
+  <rect x="448" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="494.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">3 Mar</text>
+  <text x="494.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 62 · 6,981</text>
+  <text x="82" y="291" font-size="14" font-weight="700" fill="#1F3A5F">2024</text>
+  <rect x="136" y="262" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="182.0" y="282" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle">28 Feb</text>
+  <text x="182.0" y="300" font-size="11" fill="#A0392E" text-anchor="middle">day 59 · 23,625</text>
+  <rect x="240" y="262" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="286.0" y="282" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle" font-style="italic">29 Feb</text>
+  <text x="286.0" y="300" font-size="11" fill="#A0392E" text-anchor="middle">day 60 · 3,703</text>
+  <rect x="344" y="262" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="390.0" y="282" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle">1 Mar</text>
+  <text x="390.0" y="300" font-size="11" fill="#A0392E" text-anchor="middle">day 61 · 4,528</text>
+  <rect x="448" y="262" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="494.0" y="282" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">2 Mar</text>
+  <text x="494.0" y="300" font-size="11" fill="#8A96A5" text-anchor="middle">day 62 · 2,777</text>
+  <text x="82" y="393" font-size="14" font-weight="700" fill="#1F3A5F">2025</text>
+  <rect x="136" y="364" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="182.0" y="384" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle">28 Feb</text>
+  <text x="182.0" y="402" font-size="11" fill="#A0392E" text-anchor="middle">day 59</text>
+  <rect x="240" y="364" width="92" height="48" rx="6" fill="#FBE3E0" stroke="#C8473A" stroke-width="1.6"/>
+  <text x="286.0" y="384" font-size="13.5" font-weight="700" fill="#A0392E" text-anchor="middle">1 Mar</text>
+  <text x="286.0" y="402" font-size="11" fill="#A0392E" text-anchor="middle">day 60</text>
+  <rect x="344" y="364" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="390.0" y="384" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">2 Mar</text>
+  <text x="390.0" y="402" font-size="11" fill="#8A96A5" text-anchor="middle">day 61</text>
+  <text x="80" y="446" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#A0392E">✗</tspan>  1 Mar 2024 gets 2 Mar 2023: <tspan font-weight="700">10,434</tspan></text>
+  <text x="80" y="476" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#A0392E">✗</tspan>  28 Feb 2025 gets only 28 Feb 2024: <tspan font-weight="700">23,625</tspan></text>
+  <text x="80" y="506" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#A0392E">✗</tspan>  1 Mar 2025 gets 29 Feb 2024: <tspan font-weight="700">3,703</tspan></text>
+  <rect x="570" y="96" width="490" height="460" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="590" y="124" font-size="13.5" font-weight="700" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">DATEADD ( 'Gregorian', -12, MONTH )</text>
+  <text x="590" y="146" font-size="13" fill="#5B6B7F">Matches the same day of the month</text>
+  <g fill="none" stroke-width="1.8">
+    <line x1="692.0" y1="260" x2="692.0" y2="220.8" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <line x1="900.0" y1="260" x2="805.7" y2="214.8" stroke="#3E8E5A" marker-end="url(#arrG)"/>
+    <line x1="1004.0" y1="260" x2="909.7" y2="214.8" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <line x1="683.0" y1="362" x2="690.2" y2="322.6" stroke="#3E8E5A" marker-end="url(#arrG)"/>
+    <line x1="701.0" y1="362" x2="786.5" y2="317.2" stroke="#3E8E5A" marker-end="url(#arrG)"/>
+    <line x1="796.0" y1="362" x2="890.3" y2="316.8" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <line x1="900.0" y1="362" x2="994.3" y2="316.8" stroke="#5B6B7F" marker-end="url(#arr)"/>
+  </g>
+  <text x="592" y="189" font-size="14" font-weight="700" fill="#1F3A5F">2023</text>
+  <rect x="646" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="692.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">28 Feb</text>
+  <text x="692.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 59 · 2,006</text>
+  <rect x="750" y="160" width="92" height="48" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.6"/>
+  <text x="796.0" y="180" font-size="13.5" font-weight="700" fill="#2D6B43" text-anchor="middle">1 Mar</text>
+  <text x="796.0" y="198" font-size="11" fill="#2D6B43" text-anchor="middle">day 60 · 3,360</text>
+  <rect x="854" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="900.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">2 Mar</text>
+  <text x="900.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 61 · 10,434</text>
+  <rect x="958" y="160" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="1004.0" y="180" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">3 Mar</text>
+  <text x="1004.0" y="198" font-size="11" fill="#8A96A5" text-anchor="middle">day 62 · 6,981</text>
+  <text x="592" y="291" font-size="14" font-weight="700" fill="#1F3A5F">2024</text>
+  <rect x="646" y="262" width="92" height="48" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.6"/>
+  <text x="692.0" y="282" font-size="13.5" font-weight="700" fill="#2D6B43" text-anchor="middle">28 Feb</text>
+  <text x="692.0" y="300" font-size="11" fill="#2D6B43" text-anchor="middle">day 59 · 23,625</text>
+  <rect x="750" y="262" width="92" height="48" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.6"/>
+  <text x="796.0" y="282" font-size="13.5" font-weight="700" fill="#2D6B43" text-anchor="middle" font-style="italic">29 Feb</text>
+  <text x="796.0" y="300" font-size="11" fill="#2D6B43" text-anchor="middle">day 60 · 3,703</text>
+  <rect x="854" y="262" width="92" height="48" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.6"/>
+  <text x="900.0" y="282" font-size="13.5" font-weight="700" fill="#2D6B43" text-anchor="middle">1 Mar</text>
+  <text x="900.0" y="300" font-size="11" fill="#2D6B43" text-anchor="middle">day 61 · 4,528</text>
+  <rect x="958" y="262" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="1004.0" y="282" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">2 Mar</text>
+  <text x="1004.0" y="300" font-size="11" fill="#8A96A5" text-anchor="middle">day 62 · 2,777</text>
+  <text x="592" y="393" font-size="14" font-weight="700" fill="#1F3A5F">2025</text>
+  <rect x="646" y="364" width="92" height="48" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.6"/>
+  <text x="692.0" y="384" font-size="13.5" font-weight="700" fill="#2D6B43" text-anchor="middle">28 Feb</text>
+  <text x="692.0" y="402" font-size="11" fill="#2D6B43" text-anchor="middle">day 59</text>
+  <rect x="750" y="364" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="796.0" y="384" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">1 Mar</text>
+  <text x="796.0" y="402" font-size="11" fill="#8A96A5" text-anchor="middle">day 60</text>
+  <rect x="854" y="364" width="92" height="48" rx="6" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="900.0" y="384" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="middle">2 Mar</text>
+  <text x="900.0" y="402" font-size="11" fill="#8A96A5" text-anchor="middle">day 61</text>
+  <text x="590" y="446" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#2D6B43">✓</tspan>  1 Mar 2024 gets 1 Mar 2023: <tspan font-weight="700">3,360</tspan></text>
+  <text x="590" y="476" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#2D6B43">✓</tspan>  28 Feb 2025 gets 28 + 29 Feb 2024: <tspan font-weight="700">27,329</tspan></text>
+  <text x="590" y="506" font-size="13" fill="#2E3B4E"><tspan font-weight="700" fill="#5B6B7F">–</tspan>  29 Feb 2024 has no 29 Feb 2023, so it is blank</text>
+  <text x="60" y="584" font-size="13" fill="#5B6B7F">Values from the Gregorian calendar example. Arrows point from a date to the date or dates whose Sales Amount it returns.</text>
+</svg>
