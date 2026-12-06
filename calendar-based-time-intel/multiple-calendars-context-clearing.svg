@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>One calendar referenced, filters cleared on every calendar of the table</title>
+  <desc>A Date table holds a Gregorian and a Fiscal calendar. A measure uses DATEADD on the Gregorian calendar only. Afterwards Month is shifted from Mar 2025 to Feb 2025, the Fiscal Year filter FY25 is cleared because Fiscal Year is tagged as Year in the Fiscal calendar, and IsWorkingDay is kept because it is not tagged in any calendar.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="650" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">One calendar referenced, filters cleared on every calendar</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">The Date table holds two calendars. The measure only references Gregorian, yet the Fiscal Year filter is removed too.</text>
+
+  <!-- ============ DATE TABLE ============ -->
+  <text x="60" y="114" font-size="11" fill="#8A96A5" letter-spacing="0.5">DATE TABLE: COLUMNS AND THEIR CALENDAR TAGS</text>
+  <g font-size="14" font-weight="600" text-anchor="middle">
+    <rect x="60"  y="124" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="143" y="149" fill="#FFFFFF">Year</text>
+    <rect x="226" y="124" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="309" y="149" fill="#FFFFFF">Month</text>
+    <rect x="392" y="124" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="475" y="149" fill="#FFFFFF">Date</text>
+    <rect x="558" y="124" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="641" y="149" fill="#FFFFFF">Fiscal Year</text>
+    <rect x="724" y="124" width="166" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="807" y="149" fill="#FFFFFF">Fiscal Period</text>
+    <rect x="890" y="124" width="170" height="40" fill="#1F3A5F" stroke="#FFFFFF"/>
+    <text x="975" y="149" fill="#FFFFFF">IsWorkingDay</text>
+  </g>
+  <g font-size="12" font-weight="600" text-anchor="middle">
+    <rect x="78"  y="174" width="130" height="24" rx="12" fill="#E8EEF6" stroke="#1F3A5F"/>
+    <text x="143" y="190" fill="#1F3A5F">Gregorian · Year</text>
+    <rect x="244" y="174" width="130" height="24" rx="12" fill="#E8EEF6" stroke="#1F3A5F"/>
+    <text x="309" y="190" fill="#1F3A5F">Gregorian · Month</text>
+    <rect x="410" y="174" width="130" height="24" rx="12" fill="#E8EEF6" stroke="#1F3A5F"/>
+    <text x="475" y="190" fill="#1F3A5F">Gregorian · Date</text>
+    <rect x="576" y="174" width="130" height="24" rx="12" fill="#EFEAF7" stroke="#6B4FA0"/>
+    <text x="641" y="190" fill="#5B3E99">Fiscal · Year</text>
+    <rect x="742" y="174" width="130" height="24" rx="12" fill="#EFEAF7" stroke="#6B4FA0"/>
+    <text x="807" y="190" fill="#5B3E99">Fiscal · Month</text>
+    <rect x="910" y="174" width="130" height="24" rx="12" fill="#F4F6F9" stroke="#C5CDD8"/>
+    <text x="975" y="190" fill="#7A8797" font-weight="400">in no calendar</text>
+  </g>
+
+  <!-- ============ BEFORE ============ -->
+  <rect x="60" y="232" width="320" height="270" rx="10" fill="#F4F6F9"/>
+  <text x="78" y="258" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER CONTEXT BEFORE</text>
+
+  <g>
+    <rect x="76" y="272" width="288" height="62" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="92" y="298" font-size="15" font-weight="700" fill="#2E3B4E">Month = Mar 2025</text>
+    <text x="92" y="319" font-size="12" fill="#7A8797">from the visual's rows</text>
+    <rect x="274" y="284" width="78" height="20" rx="10" fill="#E8EEF6" stroke="#1F3A5F"/>
+    <text x="313" y="298" font-size="11" font-weight="600" fill="#1F3A5F" text-anchor="middle">Gregorian</text>
+
+    <rect x="76" y="344" width="288" height="62" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="92" y="370" font-size="15" font-weight="700" fill="#2E3B4E">Fiscal Year = FY25</text>
+    <text x="92" y="391" font-size="12" fill="#7A8797">from a slicer</text>
+    <rect x="274" y="356" width="78" height="20" rx="10" fill="#EFEAF7" stroke="#6B4FA0"/>
+    <text x="313" y="370" font-size="11" font-weight="600" fill="#5B3E99" text-anchor="middle">Fiscal</text>
+
+    <rect x="76" y="416" width="288" height="62" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="92" y="442" font-size="15" font-weight="700" fill="#2E3B4E">IsWorkingDay = TRUE</text>
+    <text x="92" y="463" font-size="12" fill="#7A8797">from a slicer</text>
+    <rect x="274" y="428" width="78" height="20" rx="10" fill="#F4F6F9" stroke="#C5CDD8"/>
+    <text x="313" y="442" font-size="11" fill="#7A8797" text-anchor="middle">none</text>
+  </g>
+
+  <!-- ============ MEASURE ============ -->
+  <path d="M380,367 L393.2,367" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="410" y="290" width="300" height="154" rx="10" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.5"/>
+  <g font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">
+    <text x="426" y="318" font-weight="700" fill="#1F3A5F">Sales PM =</text>
+    <text x="426" y="340">CALCULATE (</text>
+    <text x="452" y="360">[Sales],</text>
+    <text x="452" y="380">DATEADD ( <tspan font-weight="700" fill="#1F3A5F">'Gregorian'</tspan>, -1, MONTH )</text>
+    <text x="426" y="400">)</text>
+  </g>
+  <text x="560" y="428" font-size="12" font-style="italic" fill="#5B6B7F" text-anchor="middle">references only the Gregorian calendar</text>
+  <path d="M710,367 L723.2,367" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+
+  <!-- ============ AFTER ============ -->
+  <rect x="740" y="232" width="320" height="270" rx="10" fill="#F4F6F9"/>
+  <text x="758" y="258" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER CONTEXT AFTER</text>
+
+  <g>
+    <rect x="756" y="272" width="288" height="62" rx="8" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="772" y="298" font-size="15" font-weight="700" fill="#2E3B4E">Month = Feb 2025</text>
+    <text x="772" y="319" font-size="12" fill="#2D6B43">✓ shifted to the previous month</text>
+    <rect x="954" y="284" width="78" height="20" rx="10" fill="#E8EEF6" stroke="#1F3A5F"/>
+    <text x="993" y="298" font-size="11" font-weight="600" fill="#1F3A5F" text-anchor="middle">Gregorian</text>
+
+    <rect x="756" y="344" width="288" height="62" rx="8" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="772" y="370" font-size="15" font-weight="700" fill="#A0392E" text-decoration="line-through">Fiscal Year = FY25</text>
+    <text x="772" y="391" font-size="12" fill="#A0392E">✗ cleared, although Fiscal isn't referenced</text>
+    <rect x="954" y="356" width="78" height="20" rx="10" fill="#EFEAF7" stroke="#6B4FA0"/>
+    <text x="993" y="370" font-size="11" font-weight="600" fill="#5B3E99" text-anchor="middle">Fiscal</text>
+
+    <rect x="756" y="416" width="288" height="62" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+    <text x="772" y="442" font-size="15" font-weight="700" fill="#2E3B4E">IsWorkingDay = TRUE</text>
+    <text x="772" y="463" font-size="12" fill="#5B6B7F">✓ kept: not tagged in any calendar</text>
+    <rect x="954" y="428" width="78" height="20" rx="10" fill="#F4F6F9" stroke="#C5CDD8"/>
+    <text x="993" y="442" font-size="11" fill="#7A8797" text-anchor="middle">none</text>
+  </g>
+
+  <!-- ============ WHY ============ -->
+  <rect x="60" y="526" width="1000" height="92" rx="10" fill="#FFFBEB" stroke="#F0DFA0"/>
+  <text x="80" y="554" font-size="15" font-weight="700" fill="#5C4A00">Why?</text>
+  <g font-size="13.5" fill="#2E3B4E">
+    <text x="80" y="578">Context clearing runs on <tspan font-weight="700">every calendar defined on the same table</tspan>, not only on the one the function references.</text>
+    <text x="80" y="600">Setting Month in Gregorian also clears Year and Month in the Fiscal calendar, so any filter on Fiscal Year or Fiscal Period is lost.</text>
+  </g>
+</svg>

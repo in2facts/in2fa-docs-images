@@ -3,7 +3,7 @@
   <desc>A 4-4-5 fiscal calendar with FY25 P03 (5 weeks) selected. Classic time intelligence subtracts one calendar month from every date and returns 23 Jan to 28 Feb, 37 days that spill into P01 and P03. Calendar-based time intelligence steps back one value in the sorted Fiscal Month column and returns exactly the rows tagged FY25 P02, 26 Jan to 22 Feb, 28 days.</desc>
 
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
     </marker>
     <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -59,7 +59,7 @@
   <text x="845" y="306" font-size="13" fill="#FFFFFF" text-anchor="middle">Selection · 23 Feb – 29 Mar · 35 days</text>
 
   <!-- shift arrow -->
-  <path d="M800,316 C800,340 545,330 545,348" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M800,316 C800,340 545,330 545,337.2" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
   <text x="815" y="340" font-size="12" font-style="italic" fill="#5B6B7F">each date − 1 calendar month</text>
 
   <!-- result: 23 Jan (x360) – 28 Feb (x730) -->
@@ -91,7 +91,7 @@
     <rect x="510" y="515" width="110" height="28" rx="14" fill="#F4F6F9" stroke="#C5CDD8"/>
     <text x="565" y="534" fill="#7A8797">FY25 P04</text>
   </g>
-  <path d="M425,514 C425,500 315,500 315,512" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <path d="M425,514 C425,500 315,500 315,501.2" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
   <text x="650" y="526" font-size="12" fill="#5B6B7F">Values of the Fiscal Month column, in sort order.</text>
   <text x="650" y="543" font-size="12" fill="#5B6B7F">Step back one value: P03 → P02, then take its rows.</text>
 

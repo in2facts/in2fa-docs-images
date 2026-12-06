@@ -3,10 +3,10 @@
   <desc>On the left the categories Year, Quarter, Month and Date, each one containing the next. On the right their values: 2025 contains Q1 to Q4 2025, Q1 2025 contains Jan, Feb and Mar 2025, and Jan 2025 contains 1 Jan to 31 Jan 2025.</desc>
 
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
     </marker>
-    <marker id="arrN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arrN" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#1F3A5F"/>
     </marker>
   </defs>
@@ -21,9 +21,9 @@
   <text x="150" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5" text-anchor="middle">CATEGORIES</text>
 
   <g fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)">
-    <line x1="150" y1="182" x2="150" y2="256"/>
-    <line x1="150" y1="302" x2="150" y2="376"/>
-    <line x1="150" y1="422" x2="150" y2="496"/>
+    <line x1="150" y1="182" x2="150" y2="245.2"/>
+    <line x1="150" y1="302" x2="150" y2="365.2"/>
+    <line x1="150" y1="422" x2="150" y2="485.2"/>
   </g>
   <g font-size="15" font-weight="600" fill="#5C4A00" text-anchor="middle">
     <rect x="90" y="138" width="120" height="44" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
@@ -50,17 +50,17 @@
 
   <!-- connectors: highlighted path 2025 > Q1 > Jan > 1 Jan in navy -->
   <g fill="none" stroke-width="1.8">
-    <path d="M770,182 C770,220 560,220 560,256" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
-    <path d="M770,182 C770,220 700,220 700,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
-    <path d="M770,182 C770,220 840,220 840,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
-    <path d="M770,182 C770,220 980,220 980,256" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M770,182 C770,220 560,220 560,243.4" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M770,182 C770,220 700,220 700,245.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M770,182 C770,220 840,220 840,245.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M770,182 C770,220 980,220 980,245.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
 
-    <path d="M560,302 C560,340 420,340 420,376" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
-    <path d="M560,302 V376" stroke="#5B6B7F" marker-end="url(#arr)"/>
-    <path d="M560,302 C560,340 700,340 700,376" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M560,302 C560,340 420,340 420,363.4" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M560,302 L560,365.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M560,302 C560,340 700,340 700,365.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
 
-    <path d="M420,422 C420,460 350,460 350,496" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
-    <path d="M420,422 C420,460 490,460 490,496" stroke="#5B6B7F" marker-end="url(#arr)"/>
+    <path d="M420,422 C420,460 350,460 350,483.4" stroke="#1F3A5F" stroke-width="2.5" marker-end="url(#arrN)"/>
+    <path d="M420,422 C420,460 490,460 490,485.2" stroke="#5B6B7F" marker-end="url(#arr)"/>
   </g>
 
   <g font-size="14" font-weight="600" text-anchor="middle">

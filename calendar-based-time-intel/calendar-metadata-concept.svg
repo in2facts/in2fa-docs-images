@@ -3,7 +3,7 @@
   <desc>A Date table with its columns on the left. On the right, a Gregorian calendar definition maps primary and associated columns of that table to time unit categories. ISO and Fiscal calendars are stacked behind it to show that one date table can hold several calendars.</desc>
 
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arrow" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
     </marker>
   </defs>
@@ -127,13 +127,13 @@
 
     <!-- ============ CHIPS -> CATEGORIES ============ -->
     <g fill="none" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#arrow)">
-      <path d="M840,190 H888"/>
-      <path d="M840,240 H888"/>
-      <path d="M840,285 C865,285 865,302 888,302"/>
-      <path d="M840,320 C865,320 865,302 888,302" marker-end="none"/>
-      <path d="M840,370 C865,370 865,387 888,387"/>
-      <path d="M840,405 C865,405 865,387 888,387" marker-end="none"/>
-      <path d="M840,455 H888"/>
+      <path d="M840,190 L877.2,190"/>
+      <path d="M840,240 L877.2,240"/>
+      <path d="M840,285 C865,285 865,302 877.2,302"/>
+      <path d="M840,320 C865,320 865,302 877.2,302" marker-end="none"/>
+      <path d="M840,370 C865,370 865,387 877.2,387"/>
+      <path d="M840,405 C865,405 865,387 877.2,387" marker-end="none"/>
+      <path d="M840,455 L877.2,455"/>
     </g>
 
     <!-- primary chips -->

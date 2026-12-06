@@ -3,7 +3,7 @@
   <desc>Complete categories Year, Quarter, Month, Week and Date on the left, each part of the one above. Partial categories on the right, one row per complete category: Quarter of Year; Month of Year and Month of Quarter; Week of Year, Week of Quarter and Week of Month; Day of Year, Day of Quarter, Day of Month and Day of Week.</desc>
 
   <defs>
-    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
     </marker>
   </defs>
@@ -23,32 +23,32 @@
   <!-- ============ ARROWS ============ -->
   <g fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)">
     <!-- complete: is part of the level above -->
-    <line x1="155" y1="232" x2="155" y2="190"/>
-    <line x1="155" y1="332" x2="155" y2="290"/>
-    <line x1="155" y1="432" x2="155" y2="390"/>
-    <line x1="155" y1="532" x2="155" y2="490"/>
+    <line x1="155" y1="232" x2="155" y2="200.8"/>
+    <line x1="155" y1="332" x2="155" y2="300.8"/>
+    <line x1="155" y1="432" x2="155" y2="400.8"/>
+    <line x1="155" y1="532" x2="155" y2="500.8"/>
 
     <!-- complete -> first partial -->
-    <line x1="225" y1="260" x2="303" y2="260"/>
-    <line x1="225" y1="360" x2="303" y2="360"/>
-    <line x1="225" y1="460" x2="303" y2="460"/>
-    <line x1="225" y1="560" x2="303" y2="560"/>
+    <line x1="225" y1="260" x2="292.2" y2="260"/>
+    <line x1="225" y1="360" x2="292.2" y2="360"/>
+    <line x1="225" y1="460" x2="292.2" y2="460"/>
+    <line x1="225" y1="560" x2="292.2" y2="560"/>
 
     <!-- partial rows -->
-    <line x1="455" y1="360" x2="483" y2="360"/>
-    <line x1="455" y1="460" x2="483" y2="460"/>
-    <line x1="635" y1="460" x2="663" y2="460"/>
-    <line x1="455" y1="560" x2="483" y2="560"/>
-    <line x1="635" y1="560" x2="663" y2="560"/>
-    <line x1="815" y1="560" x2="843" y2="560"/>
+    <line x1="455" y1="360" x2="472.2" y2="360"/>
+    <line x1="455" y1="460" x2="472.2" y2="460"/>
+    <line x1="635" y1="460" x2="652.2" y2="460"/>
+    <line x1="455" y1="560" x2="472.2" y2="560"/>
+    <line x1="635" y1="560" x2="652.2" y2="560"/>
+    <line x1="815" y1="560" x2="832.2" y2="560"/>
 
     <!-- partial columns -->
-    <line x1="380" y1="332" x2="380" y2="290"/>
-    <line x1="380" y1="432" x2="380" y2="390"/>
-    <line x1="380" y1="532" x2="380" y2="490"/>
-    <line x1="560" y1="432" x2="560" y2="390"/>
-    <line x1="560" y1="532" x2="560" y2="490"/>
-    <line x1="740" y1="532" x2="740" y2="490"/>
+    <line x1="380" y1="332" x2="380" y2="300.8"/>
+    <line x1="380" y1="432" x2="380" y2="400.8"/>
+    <line x1="380" y1="532" x2="380" y2="500.8"/>
+    <line x1="560" y1="432" x2="560" y2="400.8"/>
+    <line x1="560" y1="532" x2="560" y2="500.8"/>
+    <line x1="740" y1="532" x2="740" y2="500.8"/>
   </g>
 
   <!-- ============ COMPLETE BOXES ============ -->
