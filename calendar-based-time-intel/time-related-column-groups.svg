@@ -1,33 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>Time-related column groups</title>
-  <desc>The Calendar Options dialog only lists the time unit categories, without a time-related option. In TMDL a calendarColumnGroup without a category makes IsWorkingDay a time-related column. With a slicer IsWorkingDay = TRUE, PARALLELPERIOD on the Gregorian calendar keeps the filter, while PARALLELPERIOD on GregorianWithWorkingDay clears it.</desc>
+  <desc>Newer versions of the calendar dialog have a Time-related columns tab; in TMDL a calendarColumnGroup without a category makes IsWorkingDay a time-related column. With a slicer IsWorkingDay = TRUE, PARALLELPERIOD on the Gregorian calendar keeps the filter, while PARALLELPERIOD on GregorianWithWorkingDay clears it.</desc>
 
   <rect width="1120" height="640" fill="#FFFFFF"/>
 
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Time-related column groups</text>
-  <text x="60" y="74" font-size="15" fill="#5B6B7F">Columns tagged as time-related have no category, yet time intelligence clears their filters. You can only add them in TMDL or an external tool.</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Time-related columns have no category, yet most time intelligence functions clear their filters.</text>
 
-  <!-- ===================== CALENDAR OPTIONS ===================== -->
-  <rect x="60" y="100" width="400" height="236" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
-  <text x="80" y="128" font-size="16" font-weight="700" fill="#A0392E">✗  Calendar Options dialog</text>
-  <text x="80" y="150" font-size="12" fill="#7A8797">Category list when you assign a column</text>
+  <!-- ===================== CALENDAR DIALOG ===================== -->
+  <rect x="60" y="100" width="400" height="236" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="80" y="128" font-size="16" font-weight="700" fill="#2D6B43">✓  Calendar dialog</text>
+  <text x="80" y="150" font-size="12" fill="#7A8797">Time-related columns tab, in newer Desktop versions</text>
 
-  <rect x="80" y="162" width="360" height="124" rx="6" fill="#FFFFFF" stroke="#C5CDD8"/>
-  <g font-size="12.5" fill="#2E3B4E">
-    <text x="96" y="184">Year</text>
-    <text x="96" y="206">Quarter</text>
-    <text x="96" y="228">Quarter of Year</text>
-    <text x="96" y="250">Month</text>
-    <text x="96" y="272">Month of Year</text>
-    <text x="270" y="184">Week · Week of Year …</text>
-    <text x="270" y="206">Date</text>
-    <text x="270" y="228">Day of Year</text>
-    <text x="270" y="250">Day of Month</text>
-    <text x="270" y="272">Day of Week</text>
+  <rect x="80" y="162" width="360" height="160" rx="6" fill="#FFFFFF" stroke="#CFE3D6"/>
+  <g font-size="13">
+    <text x="96" y="190" fill="#7A8797">Categories</text>
+    <text x="190" y="190" font-weight="700" fill="#2D6B43">Time-related columns</text>
   </g>
-  <rect x="80" y="296" width="150" height="26" rx="6" fill="none" stroke="#C8473A" stroke-width="1.5" stroke-dasharray="5 3"/>
-  <text x="155" y="314" font-size="12.5" fill="#A0392E" text-anchor="middle" text-decoration="line-through">Time-related</text>
-  <text x="244" y="314" font-size="12.5" fill="#A0392E">not in the list</text>
+  <line x1="190" y1="200" x2="330" y2="200" stroke="#2D6B43" stroke-width="3"/>
+  <line x1="88" y1="203" x2="432" y2="203" stroke="#E1E6ED"/>
+  <text x="96" y="228" font-size="11" fill="#8A96A5" letter-spacing="0.5">COLUMNS TAGGED AS TIME-RELATED</text>
+  <rect x="96" y="238" width="120" height="26" rx="13" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="156" y="256" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">IsWorkingDay</text>
+  <text x="96" y="296" font-size="11.5" font-style="italic" fill="#8A96A5">Schematic. Older versions: TMDL or external tools only.</text>
 
   <!-- ===================== TMDL ===================== -->
   <rect x="480" y="100" width="580" height="236" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
