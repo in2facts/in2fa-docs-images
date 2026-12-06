@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Period uniqueness: Day of Quarter needs the quarter</title>
+  <desc>A calendar tags Year, Month and Day of Quarter. Day of Quarter 45 in 2025 matches four dates: 14 Feb, 15 May, 14 Aug and 14 Nov. Power BI therefore requires Quarter, or Quarter of Year together with Year, to be tagged first. Either fix narrows Day of Quarter 45 down to one date, 14 Feb 2025.</desc>
+
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/>
+    </marker>
+    <marker id="arrR" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#C8473A"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="590" fill="#FFFFFF"/>
+
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Period uniqueness: Day of Quarter needs the quarter</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">A partial category only points to one period when the calendar also knows the period it counts in.</text>
+
+  <!-- ===================== PROBLEM ===================== -->
+  <rect x="60" y="96" width="1000" height="262" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
+
+  <!-- tagged categories -->
+  <text x="80" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5">TAGGED IN THE CALENDAR</text>
+  <g font-size="14" font-weight="600">
+    <rect x="80" y="138" width="220" height="34" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="96" y="160" fill="#5C4A00">Year</text>
+    <text x="284" y="160" font-size="11" font-weight="400" fill="#8A7A3A" text-anchor="end">complete</text>
+
+    <rect x="80" y="182" width="220" height="34" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="96" y="204" fill="#5C4A00">Month</text>
+    <text x="284" y="204" font-size="11" font-weight="400" fill="#8A7A3A" text-anchor="end">complete</text>
+
+    <rect x="80" y="226" width="220" height="34" rx="6" fill="#FFFFFF" stroke="#C8473A" stroke-width="1.5"/>
+    <text x="96" y="248" fill="#A0392E">Day of Quarter</text>
+    <text x="284" y="248" font-size="11" font-weight="400" fill="#A0392E" text-anchor="end">partial</text>
+
+    <rect x="80" y="270" width="220" height="34" rx="6" fill="none" stroke="#C8473A" stroke-width="1.5" stroke-dasharray="5 3"/>
+    <text x="96" y="292" fill="#A0392E" font-weight="400" font-style="italic">no Quarter category</text>
+  </g>
+  <!-- warning icon -->
+  <g transform="translate(312,232)">
+    <path d="M11,0 L22,20 L0,20 Z" fill="#C8473A"/>
+    <text x="11" y="17" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
+  </g>
+
+  <!-- timeline -->
+  <text x="420" y="124" font-size="11" fill="#8A96A5" letter-spacing="0.5">WHICH DATE IS DAY OF QUARTER 45 IN 2025?</text>
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <rect x="420" y="170" width="152.9" height="30" fill="#E2E6EC" stroke="#FFFFFF"/>
+    <text x="434" y="190" fill="#5B6B7F" text-anchor="start">Q1</text>
+    <rect x="572.9" y="170" width="154.5" height="30" fill="#EEF0F3" stroke="#FFFFFF"/>
+    <text x="587" y="190" fill="#5B6B7F" text-anchor="start">Q2</text>
+    <rect x="727.4" y="170" width="156.3" height="30" fill="#E2E6EC" stroke="#FFFFFF"/>
+    <text x="741" y="190" fill="#5B6B7F" text-anchor="start">Q3</text>
+    <rect x="883.7" y="170" width="156.3" height="30" fill="#EEF0F3" stroke="#FFFFFF"/>
+    <text x="898" y="190" fill="#5B6B7F" text-anchor="start">Q4</text>
+  </g>
+  <!-- pins at day 45 of each quarter -->
+  <g stroke="#C8473A" stroke-width="2">
+    <line x1="495.6" y1="152" x2="495.6" y2="200"/>
+    <line x1="648.5" y1="152" x2="648.5" y2="200"/>
+    <line x1="803" y1="152" x2="803" y2="200"/>
+    <line x1="959.3" y1="152" x2="959.3" y2="200"/>
+  </g>
+  <g fill="#C8473A">
+    <circle cx="495.6" cy="150" r="6"/>
+    <circle cx="648.5" cy="150" r="6"/>
+    <circle cx="803" cy="150" r="6"/>
+    <circle cx="959.3" cy="150" r="6"/>
+  </g>
+  <!-- 45 days counted from each quarter start -->
+  <g stroke="#C8473A" stroke-width="1.8" fill="none">
+    <line x1="421" y1="206" x2="421" y2="222"/>
+    <line x1="421" y1="214" x2="485.6" y2="214" marker-end="url(#arrR)"/>
+    <line x1="573.9" y1="206" x2="573.9" y2="222"/>
+    <line x1="573.9" y1="214" x2="638.5" y2="214" marker-end="url(#arrR)"/>
+    <line x1="728.4" y1="206" x2="728.4" y2="222"/>
+    <line x1="728.4" y1="214" x2="793.0" y2="214" marker-end="url(#arrR)"/>
+    <line x1="884.7" y1="206" x2="884.7" y2="222"/>
+    <line x1="884.7" y1="214" x2="949.3" y2="214" marker-end="url(#arrR)"/>
+  </g>
+  <g font-size="11" fill="#A0392E" text-anchor="middle">
+    <text x="457.8" y="234">day 45</text>
+    <text x="610.7" y="234">day 45</text>
+    <text x="765.2" y="234">day 45</text>
+    <text x="921.5" y="234">day 45</text>
+  </g>
+  <g font-size="13" font-weight="600" fill="#A0392E">
+    <text x="503.6" y="219">14 Feb</text>
+    <text x="656.5" y="219">15 May</text>
+    <text x="811.0" y="219">14 Aug</text>
+    <text x="967.3" y="219">14 Nov</text>
+  </g>
+  <text x="420" y="259" font-size="14" fill="#2E3B4E"><tspan fill="#C8473A" font-weight="700">✗  Not unique:</tspan> day 45 can be counted from the start of any quarter, so it has 4 interpretations.</text>
+
+  <!-- error message -->
+  <rect x="420" y="270" width="620" height="68" rx="8" fill="#FFFFFF" stroke="#C5CDD8"/>
+  <text x="436" y="292" font-size="11" fill="#8A96A5" letter-spacing="0.5">POWER BI'S VALIDATION MESSAGE</text>
+  <text x="436" y="314" font-size="13" fill="#2E3B4E">"The Day of Quarter category requires the Quarter or</text>
+  <text x="436" y="330" font-size="13" fill="#2E3B4E">[Quarter of Year, Year] category to be tagged first."</text>
+
+  <!-- ===================== FIXES ===================== -->
+  <text x="60" y="390" font-size="16" font-weight="700" fill="#1F3A5F">Two ways to make it unique</text>
+
+  <!-- fix 1 -->
+  <rect x="60" y="402" width="490" height="168" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <circle cx="86" cy="428" r="11" fill="#3E8E5A"/>
+  <text x="86" y="433" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="106" y="433" font-size="15" font-weight="700" fill="#2E3B4E">Tag Quarter</text>
+
+  <g text-anchor="middle">
+    <rect x="160" y="446" width="130" height="46" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="225" y="464" font-size="11" fill="#8A7A3A">Quarter</text>
+    <text x="225" y="482" font-size="14" font-weight="700" fill="#5C4A00">Q1 2025</text>
+    <text x="305" y="475" font-size="18" font-weight="700" fill="#5B6B7F">+</text>
+    <rect x="320" y="446" width="130" height="46" rx="6" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.5"/>
+    <text x="385" y="464" font-size="11" fill="#7A8797">Day of Quarter</text>
+    <text x="385" y="482" font-size="14" font-weight="700" fill="#3F4A57">45</text>
+  </g>
+  <line x1="305" y1="496" x2="305" y2="509.2" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="235" y="522" width="140" height="34" rx="6" fill="#1F3A5F"/>
+  <text x="305" y="544" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">14 Feb 2025 ✓</text>
+
+  <!-- fix 2 -->
+  <rect x="570" y="402" width="490" height="168" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <circle cx="596" cy="428" r="11" fill="#3E8E5A"/>
+  <text x="596" y="433" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="616" y="433" font-size="15" font-weight="700" fill="#2E3B4E">Tag Quarter of Year and Year</text>
+
+  <g text-anchor="middle">
+    <rect x="600" y="446" width="110" height="46" rx="6" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.5"/>
+    <text x="655" y="464" font-size="11" fill="#8A7A3A">Year</text>
+    <text x="655" y="482" font-size="14" font-weight="700" fill="#5C4A00">2025</text>
+    <text x="725" y="475" font-size="18" font-weight="700" fill="#5B6B7F">+</text>
+    <rect x="740" y="446" width="130" height="46" rx="6" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.5"/>
+    <text x="805" y="464" font-size="11" fill="#7A8797">Quarter of Year</text>
+    <text x="805" y="482" font-size="14" font-weight="700" fill="#3F4A57">Q1</text>
+    <text x="885" y="475" font-size="18" font-weight="700" fill="#5B6B7F">+</text>
+    <rect x="900" y="446" width="130" height="46" rx="6" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.5"/>
+    <text x="965" y="464" font-size="11" fill="#7A8797">Day of Quarter</text>
+    <text x="965" y="482" font-size="14" font-weight="700" fill="#3F4A57">45</text>
+  </g>
+  <line x1="815" y1="496" x2="815" y2="509.2" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="745" y="522" width="140" height="34" rx="6" fill="#1F3A5F"/>
+  <text x="815" y="544" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">14 Feb 2025 ✓</text>
+</svg>
