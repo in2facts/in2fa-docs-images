@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Lateral shift: DATEADD shifts Year and keeps IsWorkingDay</title>
+  <desc>A table by Year and IsWorkingDay. In 2025, OneYearAgoQuantity and OneYearAgoQuantityTimeRelated both return the 2024 Total Quantity for the same IsWorkingDay value: 540 for False and 1,599 for True. In the cell 2025, False, DATEADD ( -1, YEAR ) changes Year 2025 into 2024 and keeps IsWorkingDay = False, on the Gregorian calendar, where IsWorkingDay isn't in the calendar, and on GregorianWithWorkingDay, where IsWorkingDay is time-related but DATEADD keeps it. Both return 540.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="arrG" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3E8E5A"/></marker>
+  </defs>
+  <rect width="1120" height="600" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Lateral shift: only Year moves</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">DATEADD ( …, -1, YEAR ) shifts the Year filter one year back and keeps every other filter, IsWorkingDay included.</text>
+  <!-- ============ TABLE VISUAL ============ -->
+  <rect x="60" y="96" width="660" height="206" rx="10" fill="#F4F6F9"/>
+  <text x="80" y="120" font-size="11" fill="#8A96A5" letter-spacing="0.5">TABLE VISUAL</text>
+  <rect x="80" y="130" width="620" height="26" fill="#1F3A5F"/>
+  <text x="88" y="147" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Year</text>
+  <text x="148" y="147" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start">IsWorkingDay</text>
+  <text x="348" y="147" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">Total Quantity</text>
+  <text x="498" y="147" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">OneYearAgoQuantity</text>
+  <text x="692" y="147" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="end">OneYearAgoQuantityTimeRelated</text>
+  <rect x="80" y="156" width="620" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="88" y="173" font-size="12.5" fill="#2E3B4E" text-anchor="start">2024</text>
+  <text x="148" y="173" font-size="12.5" fill="#2E3B4E" text-anchor="start">False</text>
+  <rect x="246" y="158" width="108" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="348" y="173" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">540</text>
+  <text x="498" y="173" font-size="12.5" fill="#2E3B4E" text-anchor="end">2,149</text>
+  <text x="692" y="173" font-size="12.5" fill="#2E3B4E" text-anchor="end">2,149</text>
+  <rect x="80" y="182" width="620" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="88" y="199" font-size="12.5" fill="#2E3B4E" text-anchor="start">2024</text>
+  <text x="148" y="199" font-size="12.5" fill="#2E3B4E" text-anchor="start">True</text>
+  <rect x="246" y="184" width="108" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="348" y="199" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">1,599</text>
+  <text x="498" y="199" font-size="12.5" fill="#2E3B4E" text-anchor="end">6,550</text>
+  <text x="692" y="199" font-size="12.5" fill="#2E3B4E" text-anchor="end">6,550</text>
+  <rect x="80" y="208" width="620" height="26" fill="#E8EEF6" stroke="#E1E6ED"/>
+  <text x="88" y="225" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="start">2025</text>
+  <text x="148" y="225" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="start">False</text>
+  <text x="348" y="225" font-size="12.5" font-weight="700" fill="#2E3B4E" text-anchor="end"></text>
+  <rect x="358" y="210" width="146" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="498" y="225" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">540</text>
+  <rect x="508" y="210" width="190" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="692" y="225" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">540</text>
+  <rect x="80" y="234" width="620" height="26" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="88" y="251" font-size="12.5" fill="#2E3B4E" text-anchor="start">2025</text>
+  <text x="148" y="251" font-size="12.5" fill="#2E3B4E" text-anchor="start">True</text>
+  <text x="348" y="251" font-size="12.5" fill="#2E3B4E" text-anchor="end"></text>
+  <rect x="358" y="236" width="146" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="498" y="251" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">1,599</text>
+  <rect x="508" y="236" width="190" height="22" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="692" y="251" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">1,599</text>
+  <path d="M300.0,206 C300.0,221.0 320.0,221.0 355.2,221.0" fill="none" stroke="#3E8E5A" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#arrG)"/>
+  <text x="80" y="284" font-size="12.5" fill="#5B6B7F">In 2025, both measures return the 2024 Total Quantity for the <tspan font-weight="700" fill="#2E3B4E">same IsWorkingDay</tspan> value.</text>
+  <!-- ============ MEASURES ============ -->
+  <rect x="740" y="96" width="320" height="206" rx="10" fill="#F4F6F9"/>
+  <text x="760" y="120" font-size="11" fill="#8A96A5" letter-spacing="0.5">THE MEASURES</text>
+  <g font-size="11.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">
+    <text x="760" y="146" xml:space="preserve" font-weight="700" fill="#1F3A5F">OneYearAgoQuantity =</text>
+    <text x="760" y="163" xml:space="preserve">CALCULATE ( [Total Quantity],</text>
+    <text x="760" y="180" xml:space="preserve">  DATEADD ( 'Gregorian', -1, YEAR ) )</text>
+    <text x="760" y="214" xml:space="preserve" font-weight="700" fill="#1F3A5F">OneYearAgoQuantityTimeRelated =</text>
+    <text x="760" y="231" xml:space="preserve">CALCULATE ( [Total Quantity],</text>
+    <text x="760" y="248" xml:space="preserve">  DATEADD ( 'GregorianWithWorkingDay',</text>
+    <text x="760" y="265" xml:space="preserve">            -1, YEAR ) )</text>
+  </g>
+  <!-- ============ WHAT DATEADD DOES ============ -->
+  <rect x="60" y="320" width="1000" height="230" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="80" y="346" font-size="15" font-weight="700" fill="#2D6B43">What DATEADD does in the cell 2025 · False</text>
+  <text x="330" y="372" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER IN THE CELL</text>
+  <text x="610" y="372" font-size="11" fill="#8A96A5" letter-spacing="0.5">FILTER AFTER THE SHIFT</text>
+  <text x="952" y="372" font-size="11" fill="#8A96A5" letter-spacing="0.5">RESULT</text>
+  <text x="80" y="402" font-size="13.5" font-weight="700" fill="#1F3A5F" font-family="Consolas, Menlo, monospace">'Gregorian'</text>
+  <text x="80" y="422" font-size="12" fill="#5B6B7F">IsWorkingDay isn't in the calendar:</text>
+  <text x="80" y="438" font-size="12" fill="#5B6B7F">a filter-keep column</text>
+  <rect x="330.0" y="384" width="94.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+  <text x="377.0" y="401.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Year = 2025</text>
+  <rect x="330.0" y="416" width="157.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.3"/>
+  <text x="408.5" y="433.5" font-size="12.5" font-weight="600" fill="#3F4A57" text-anchor="middle">IsWorkingDay = False</text>
+  <line x1="501.0" y1="413" x2="554.2" y2="413" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="531.0" y="405" font-size="11.5" font-weight="700" fill="#5B6B7F" text-anchor="middle">−1 year</text>
+  <rect x="610.0" y="384" width="94.0" height="26" rx="13.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+  <text x="657.0" y="401.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Year = 2024</text>
+  <text x="714.0" y="401" font-size="12" fill="#8A520A">shifted</text>
+  <rect x="610.0" y="416" width="157.0" height="26" rx="13.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="688.5" y="433.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">IsWorkingDay = False</text>
+  <text x="777.0" y="433" font-size="12" fill="#2D6B43">kept</text>
+  <line x1="900" y1="413" x2="935.2" y2="413" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="952.0" y="400" width="55.0" height="26" rx="13.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="979.5" y="417.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">540 ✓</text>
+  <line x1="80" y1="452" x2="1040" y2="452" stroke="#CFE3D6"/>
+  <text x="80" y="482" font-size="13.5" font-weight="700" fill="#1F3A5F" font-family="Consolas, Menlo, monospace">'GregorianWithWorkingDay'</text>
+  <text x="80" y="502" font-size="12" fill="#5B6B7F">IsWorkingDay is time-related, but</text>
+  <text x="80" y="518" font-size="12" fill="#5B6B7F">DATEADD keeps time-related filters</text>
+  <rect x="330.0" y="464" width="94.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#9AA3AE" stroke-width="1.3"/>
+  <text x="377.0" y="481.5" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="middle">Year = 2025</text>
+  <rect x="330.0" y="496" width="157.0" height="26" rx="13.0" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="408.5" y="513.5" font-size="12.5" font-weight="600" fill="#3F4A57" text-anchor="middle">IsWorkingDay = False</text>
+  <line x1="501.0" y1="493" x2="554.2" y2="493" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="531.0" y="485" font-size="11.5" font-weight="700" fill="#5B6B7F" text-anchor="middle">−1 year</text>
+  <rect x="610.0" y="464" width="94.0" height="26" rx="13.0" fill="#FCEBD2" stroke="#C27A12" stroke-width="1.3"/>
+  <text x="657.0" y="481.5" font-size="12.5" font-weight="600" fill="#8A520A" text-anchor="middle">Year = 2024</text>
+  <text x="714.0" y="481" font-size="12" fill="#8A520A">shifted</text>
+  <rect x="610.0" y="496" width="157.0" height="26" rx="13.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="688.5" y="513.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">IsWorkingDay = False</text>
+  <text x="777.0" y="513" font-size="12" fill="#2D6B43">kept</text>
+  <line x1="900" y1="493" x2="935.2" y2="493" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <rect x="952.0" y="480" width="55.0" height="26" rx="13.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="979.5" y="497.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">540 ✓</text>
+  <text x="60" y="580" font-size="13" fill="#5B6B7F">Same result on both calendars: DATEADD and SAMEPERIODLASTYEAR shift laterally and keep filters on time-related columns.</text>
+</svg>
