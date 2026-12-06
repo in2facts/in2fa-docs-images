@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="790" viewBox="0 0 1120 790" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>Previous month: shifting dates vs moving along the Month column</title>
-  <desc>A 4-4-5 fiscal calendar with FY25 P02 selected. Classic time intelligence subtracts one calendar month from every date and returns 26 Dec to 22 Jan, which mixes two fiscal periods. Calendar-based time intelligence steps back one value in the sorted Fiscal Month column and returns exactly the rows tagged FY25 P01, 29 Dec to 25 Jan.</desc>
+  <desc>A 4-4-5 fiscal calendar with FY25 P03 (5 weeks) selected. Classic time intelligence subtracts one calendar month from every date and returns 23 Jan to 28 Feb, 37 days that spill into P01 and P03. Calendar-based time intelligence steps back one value in the sorted Fiscal Month column and returns exactly the rows tagged FY25 P02, 26 Jan to 22 Feb, 28 days.</desc>
 
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
@@ -16,31 +16,29 @@
 
   <!-- Title -->
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Previous month: shift the dates, or step back in the Month column?</text>
-  <text x="60" y="74" font-size="15" fill="#5B6B7F">Example: a 4-4-5 fiscal calendar. The current selection is FY25 P02 (26 Jan – 22 Feb 2025).</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Example: a 4-4-5 fiscal calendar. The current selection is FY25 P03 (23 Feb – 29 Mar 2025, 5 weeks).</text>
 
-  <!-- ============ TIMELINE ============ -->
-  <text x="80" y="110" font-size="11" fill="#8A96A5" letter-spacing="0.5">CALENDAR MONTH (what date arithmetic uses)</text>
+  <!-- ============ TIMELINE (1 day = 10 px, 29 Dec 2024 at x=110) ============ -->
+  <text x="110" y="110" font-size="11" fill="#8A96A5" letter-spacing="0.5">CALENDAR MONTH (what date arithmetic uses)</text>
   <g font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="80" y="118" width="100" height="26" fill="#EEF0F3" stroke="#FFFFFF"/>
-    <text x="130" y="136" fill="#5B6B7F">Dec</text>
-    <rect x="180" y="118" width="310" height="26" fill="#E2E6EC" stroke="#FFFFFF"/>
-    <text x="335" y="136" fill="#5B6B7F">Jan 2025</text>
-    <rect x="490" y="118" width="280" height="26" fill="#EEF0F3" stroke="#FFFFFF"/>
-    <text x="630" y="136" fill="#5B6B7F">Feb 2025</text>
-    <rect x="770" y="118" width="290" height="26" fill="#E2E6EC" stroke="#FFFFFF"/>
-    <text x="915" y="136" fill="#5B6B7F">Mar 2025</text>
+    <rect x="110" y="118" width="30" height="26" fill="#EEF0F3" stroke="#FFFFFF"/>
+    <text x="125" y="136" fill="#5B6B7F" font-size="11">Dec</text>
+    <rect x="140" y="118" width="310" height="26" fill="#E2E6EC" stroke="#FFFFFF"/>
+    <text x="295" y="136" fill="#5B6B7F">Jan 2025</text>
+    <rect x="450" y="118" width="280" height="26" fill="#EEF0F3" stroke="#FFFFFF"/>
+    <text x="590" y="136" fill="#5B6B7F">Feb 2025</text>
+    <rect x="730" y="118" width="290" height="26" fill="#E2E6EC" stroke="#FFFFFF"/>
+    <text x="875" y="136" fill="#5B6B7F">Mar 2025</text>
   </g>
 
-  <text x="80" y="170" font-size="11" fill="#8A96A5" letter-spacing="0.5">FISCAL MONTH COLUMN (mapped to the Month category)</text>
+  <text x="110" y="170" font-size="11" fill="#8A96A5" letter-spacing="0.5">FISCAL MONTH COLUMN (mapped to the Month category)</text>
   <g font-size="13" font-weight="600" text-anchor="middle">
-    <rect x="80" y="178" width="70" height="30" fill="#F4F6F9" stroke="#C5CDD8"/>
-    <text x="115" y="198" fill="#7A8797" font-size="12">FY24 P12</text>
-    <rect x="150" y="178" width="280" height="30" fill="#E3F2E8" stroke="#3E8E5A"/>
-    <text x="290" y="198" fill="#2D6B43">FY25 P01 · 29 Dec – 25 Jan</text>
-    <rect x="430" y="178" width="280" height="30" fill="#1F3A5F" stroke="#1F3A5F"/>
-    <text x="570" y="198" fill="#FFFFFF">FY25 P02 · 26 Jan – 22 Feb</text>
-    <rect x="710" y="178" width="350" height="30" fill="#F4F6F9" stroke="#C5CDD8"/>
-    <text x="885" y="198" fill="#5B6B7F">FY25 P03 · 23 Feb – 29 Mar (5 weeks)</text>
+    <rect x="110" y="178" width="280" height="30" fill="#F4F6F9" stroke="#C5CDD8"/>
+    <text x="250" y="198" fill="#5B6B7F">FY25 P01 · 29 Dec – 25 Jan (4 weeks)</text>
+    <rect x="390" y="178" width="280" height="30" fill="#E3F2E8" stroke="#3E8E5A"/>
+    <text x="530" y="198" fill="#2D6B43">FY25 P02 · 26 Jan – 22 Feb (4 weeks)</text>
+    <rect x="670" y="178" width="350" height="30" fill="#1F3A5F" stroke="#1F3A5F"/>
+    <text x="845" y="198" fill="#FFFFFF">FY25 P03 · 23 Feb – 29 Mar (5 weeks)</text>
   </g>
 
   <!-- ============ PANEL 1: CLASSIC ============ -->
@@ -52,29 +50,28 @@
 
   <!-- period guides -->
   <g stroke="#C5CDD8" stroke-dasharray="3 3">
-    <line x1="150" y1="284" x2="150" y2="384"/>
-    <line x1="430" y1="284" x2="430" y2="384"/>
-    <line x1="710" y1="284" x2="710" y2="384"/>
+    <line x1="390" y1="284" x2="390" y2="384"/>
+    <line x1="670" y1="284" x2="670" y2="384"/>
   </g>
 
   <!-- selection -->
-  <rect x="430" y="288" width="280" height="26" rx="4" fill="#1F3A5F"/>
-  <text x="570" y="306" font-size="13" fill="#FFFFFF" text-anchor="middle">Selection · 26 Jan – 22 Feb</text>
+  <rect x="670" y="288" width="350" height="26" rx="4" fill="#1F3A5F"/>
+  <text x="845" y="306" font-size="13" fill="#FFFFFF" text-anchor="middle">Selection · 23 Feb – 29 Mar · 35 days</text>
 
   <!-- shift arrow -->
-  <path d="M520,316 C520,340 270,330 270,348" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
-  <text x="535" y="340" font-size="12" font-style="italic" fill="#5B6B7F">each date − 1 calendar month</text>
+  <path d="M800,316 C800,340 545,330 545,348" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
+  <text x="815" y="340" font-size="12" font-style="italic" fill="#5B6B7F">each date − 1 calendar month</text>
 
-  <!-- result -->
-  <rect x="150" y="352" width="280" height="26" fill="none" stroke="#3E8E5A" stroke-width="1.5" stroke-dasharray="5 3"/>
-  <rect x="120" y="352" width="30" height="26" fill="url(#hatch)" stroke="#C8473A" stroke-width="1.5"/>
-  <rect x="150" y="352" width="250" height="26" fill="#F2B8AF" stroke="#C8473A" stroke-width="1.5"/>
-  <text x="275" y="370" font-size="13" font-weight="600" fill="#7A2A21" text-anchor="middle">26 Dec – 22 Jan</text>
+  <!-- result: 23 Jan (x360) – 28 Feb (x730) -->
+  <rect x="360" y="352" width="30" height="26" fill="url(#hatch)" stroke="#C8473A" stroke-width="1.5"/>
+  <rect x="390" y="352" width="280" height="26" fill="#F2B8AF" stroke="#C8473A" stroke-width="1.5"/>
+  <rect x="670" y="352" width="60" height="26" fill="url(#hatch)" stroke="#C8473A" stroke-width="1.5"/>
+  <text x="530" y="370" font-size="13" font-weight="600" fill="#7A2A21" text-anchor="middle">23 Jan – 28 Feb · 37 days</text>
 
-  <text x="120" y="398" font-size="12" fill="#C8473A">↑ 26–28 Dec belong to FY24 P12</text>
-  <text x="440" y="370" font-size="12" fill="#3E8E5A">← 23–25 Jan of P01 missing</text>
+  <text x="360" y="398" font-size="12" fill="#C8473A">↑ 23–25 Jan belong to P01</text>
+  <text x="670" y="398" font-size="12" fill="#C8473A">↑ 23–28 Feb belong to P03, the selection itself</text>
 
-  <text x="86" y="428" font-size="14" fill="#2E3B4E"><tspan font-weight="700" fill="#C8473A">✗</tspan>  Result: 26 Dec – 22 Jan. It mixes two fiscal periods and misses the last three days of P01.</text>
+  <text x="86" y="428" font-size="14" fill="#2E3B4E"><tspan font-weight="700" fill="#C8473A">✗</tspan>  Result: 23 Jan – 28 Feb, 37 days. It spills into P01 and P03 and is even longer than the 35-day selection.</text>
 
   <!-- ============ PANEL 2: CALENDAR-BASED ============ -->
   <rect x="60" y="458" width="1020" height="200" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
@@ -86,38 +83,37 @@
   <!-- sorted column values -->
   <g font-size="13" font-weight="600" text-anchor="middle">
     <rect x="120" y="515" width="110" height="28" rx="14" fill="#F4F6F9" stroke="#C5CDD8"/>
-    <text x="175" y="534" fill="#7A8797">FY24 P12</text>
+    <text x="175" y="534" fill="#7A8797">FY25 P01</text>
     <rect x="250" y="515" width="110" height="28" rx="14" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.5"/>
-    <text x="305" y="534" fill="#2D6B43">FY25 P01</text>
+    <text x="305" y="534" fill="#2D6B43">FY25 P02</text>
     <rect x="380" y="515" width="110" height="28" rx="14" fill="#1F3A5F"/>
-    <text x="435" y="534" fill="#FFFFFF">FY25 P02</text>
+    <text x="435" y="534" fill="#FFFFFF">FY25 P03</text>
     <rect x="510" y="515" width="110" height="28" rx="14" fill="#F4F6F9" stroke="#C5CDD8"/>
-    <text x="565" y="534" fill="#7A8797">FY25 P03</text>
+    <text x="565" y="534" fill="#7A8797">FY25 P04</text>
   </g>
   <path d="M425,514 C425,500 315,500 315,512" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#arr)"/>
   <text x="650" y="526" font-size="12" fill="#5B6B7F">Values of the Fiscal Month column, in sort order.</text>
-  <text x="650" y="543" font-size="12" fill="#5B6B7F">Step back one value: P02 → P01, then take its rows.</text>
+  <text x="650" y="543" font-size="12" fill="#5B6B7F">Step back one value: P03 → P02, then take its rows.</text>
 
   <!-- period guides -->
   <g stroke="#C5CDD8" stroke-dasharray="3 3">
-    <line x1="150" y1="556" x2="150" y2="602"/>
-    <line x1="430" y1="556" x2="430" y2="602"/>
-    <line x1="710" y1="556" x2="710" y2="602"/>
+    <line x1="390" y1="556" x2="390" y2="602"/>
+    <line x1="670" y1="556" x2="670" y2="602"/>
   </g>
 
-  <rect x="150" y="566" width="280" height="26" rx="4" fill="#3E8E5A"/>
-  <text x="290" y="584" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">rows tagged FY25 P01 · 29 Dec – 25 Jan</text>
-  <rect x="430" y="566" width="280" height="26" rx="4" fill="none" stroke="#1F3A5F" stroke-width="1.5"/>
-  <text x="570" y="584" font-size="13" fill="#1F3A5F" text-anchor="middle">Selection · FY25 P02</text>
+  <rect x="390" y="566" width="280" height="26" rx="4" fill="#3E8E5A"/>
+  <text x="530" y="584" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">rows tagged FY25 P02 · 28 days</text>
+  <rect x="670" y="566" width="350" height="26" rx="4" fill="none" stroke="#1F3A5F" stroke-width="1.5"/>
+  <text x="845" y="584" font-size="13" fill="#1F3A5F" text-anchor="middle">Selection · FY25 P03 · 35 days</text>
 
-  <text x="86" y="636" font-size="14" fill="#2E3B4E"><tspan font-weight="700" fill="#3E8E5A">✓</tspan>  Result: 29 Dec – 25 Jan, exactly the rows your table tags FY25 P01.</text>
+  <text x="86" y="636" font-size="14" fill="#2E3B4E"><tspan font-weight="700" fill="#3E8E5A">✓</tspan>  Result: 26 Jan – 22 Feb, 28 days: exactly the rows your table tags FY25 P02. A 5-week period steps back to a 4-week one.</text>
 
   <!-- ============ AS-IS ============ -->
   <text x="60" y="692" font-size="15" font-weight="700" fill="#1F3A5F">“As-is”: your table decides what a period is</text>
   <g font-size="13" fill="#2E3B4E">
     <rect x="60" y="706" width="320" height="56" rx="8" fill="#F4F6F9"/>
     <text x="76" y="730" font-weight="700">4-4-5 stays 4-4-5</text>
-    <text x="76" y="749">P03 has 5 weeks because the table says so.</text>
+    <text x="76" y="749">P03 has 5 weeks and P02 has 4: the table says so.</text>
 
     <rect x="400" y="706" width="320" height="56" rx="8" fill="#F4F6F9"/>
     <text x="416" y="730" font-weight="700">Week 53 exists</text>
