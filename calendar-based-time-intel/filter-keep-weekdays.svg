@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Filter keep example: a weekday slicer survives year-to-date</title>
+  <desc>A Day of Week slicer selects Monday to Friday. In the Gregorian calendar, Day of Week isn't tagged, so it is a filter-keep column: Sales Amount YTD-G for February 2022 is 168,123 plus 321,676, which is 489,799, weekdays only. In the Weekly calendar, Sales Amount YTD-W on 28 December 2021 is 15,902 plus 18,294, which is 34,196, and Sales Amount PY-W for week 1 of 2023 returns 96,675, the weekday sales of week 1 of 2022. Classic time intelligence on a marked date table would remove the Day of Week filter.</desc>
+  <rect width="1120" height="640" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Filter keep: a weekday slicer survives the time shift</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Calendar functions only clear the filters they need to clear, so the Day of Week slicer still applies to every result.</text>
+  <!-- ============ SLICER ============ -->
+  <rect x="60" y="96" width="1000" height="56" rx="10" fill="#F4F6F9"/>
+  <text x="80" y="129" font-size="13" font-weight="700" fill="#2E3B4E">Slicer  Day of Week</text>
+  <rect x="220.0" y="112" width="60.0" height="24" rx="12.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="250.0" y="128.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">✓ Mon</text>
+  <rect x="288.0" y="112" width="55.0" height="24" rx="12.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="315.5" y="128.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">✓ Tue</text>
+  <rect x="351.0" y="112" width="60.0" height="24" rx="12.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="381.0" y="128.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">✓ Wed</text>
+  <rect x="419.0" y="112" width="56.0" height="24" rx="12.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="447.0" y="128.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">✓ Thu</text>
+  <rect x="483.0" y="112" width="48.0" height="24" rx="12.0" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.3"/>
+  <text x="507.0" y="128.5" font-size="12.5" font-weight="600" fill="#2D6B43" text-anchor="middle">✓ Fri</text>
+  <rect x="539.0" y="112" width="39.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="558.5" y="128.5" font-size="12.5" font-weight="600" fill="#8A96A5" text-anchor="middle">Sat</text>
+  <rect x="586.0" y="112" width="43.0" height="24" rx="12.0" fill="#FFFFFF" stroke="#C5CDD8" stroke-width="1.3"/>
+  <text x="607.5" y="128.5" font-size="12.5" font-weight="600" fill="#8A96A5" text-anchor="middle">Sun</text>
+  <text x="649" y="129" font-size="13" fill="#5B6B7F">Only weekdays are selected.</text>
+  <rect x="60" y="170" width="490" height="350" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="80" y="198" font-size="16" font-weight="700" fill="#1F3A5F">Gregorian calendar</text>
+  <text x="80" y="220" font-size="12" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">CALCULATE ( [Sales Amount], DATESYTD ( 'Gregorian' ) )</text>
+  <rect x="80" y="238" width="420" height="24" fill="#1F3A5F"/>
+  <text x="90" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Year Month</text>
+  <text x="350" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">Sales Amount</text>
+  <text x="490" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">YTD-G</text>
+  <rect x="80" y="262" width="420" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="90" y="278" font-size="12.5" fill="#2E3B4E" text-anchor="start">Jan 2022</text>
+  <rect x="222" y="264" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="350" y="278" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">168,123</text>
+  <text x="490" y="278" font-size="12.5" fill="#2E3B4E" text-anchor="end">168,123</text>
+  <rect x="80" y="286" width="420" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="90" y="302" font-size="12.5" fill="#2E3B4E" text-anchor="start">Feb 2022</text>
+  <rect x="222" y="288" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="350" y="302" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">321,676</text>
+  <rect x="362" y="288" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="490" y="302" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">489,799</text>
+  <text x="80" y="334" font-size="13.5" fill="#2E3B4E">168,123 + 321,676 = <tspan font-weight="700" fill="#2D6B43">489,799</tspan>  <tspan font-size="12.5" fill="#5B6B7F">weekdays only</tspan></text>
+  <rect x="80" y="360" width="450" height="80" rx="8" fill="#FFFFFF" stroke="#CFE3D6"/>
+  <rect x="94.0" y="370" width="170.0" height="22" rx="11.0" fill="#FFFFFF" stroke="#6B7A8C" stroke-width="1.3"/>
+  <text x="179.0" y="385.5" font-size="12.5" font-weight="600" fill="#3F4A57" text-anchor="middle">Day of Week: filter keep</text>
+  <text x="94" y="410" font-size="12.5" fill="#2E3B4E">Day of Week is <tspan font-weight="700">not tagged</tspan> in the Gregorian calendar,</text>
+  <text x="94" y="428" font-size="12.5" fill="#2E3B4E">so it is a <tspan font-weight="700">filter-keep</tspan> column: YTD never touches it.</text>
+  <rect x="570" y="170" width="490" height="350" rx="10" fill="#F5FAF7" stroke="#CFE3D6"/>
+  <text x="590" y="198" font-size="16" font-weight="700" fill="#1F3A5F">Weekly calendar</text>
+  <text x="590" y="220" font-size="12" fill="#2E3B4E" font-family="Consolas, Menlo, monospace">CALCULATE ( [Sales Amount], DATESYTD ( 'Weekly' ) )</text>
+  <rect x="590" y="238" width="420" height="24" fill="#1F3A5F"/>
+  <text x="600" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start">Date</text>
+  <text x="860" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">Sales Amount</text>
+  <text x="1000" y="254" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end">YTD-W</text>
+  <rect x="590" y="262" width="420" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="600" y="278" font-size="12.5" fill="#2E3B4E" text-anchor="start">12/27/2021</text>
+  <rect x="732" y="264" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="860" y="278" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">15,902</text>
+  <text x="1000" y="278" font-size="12.5" fill="#2E3B4E" text-anchor="end">15,902</text>
+  <rect x="590" y="286" width="420" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="600" y="302" font-size="12.5" fill="#2E3B4E" text-anchor="start">12/28/2021</text>
+  <rect x="732" y="288" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="860" y="302" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">18,294</text>
+  <rect x="872" y="288" width="136" height="20" fill="#E3F2E8" stroke="#3E8E5A"/>
+  <text x="1000" y="302" font-size="12.5" font-weight="700" fill="#2D6B43" text-anchor="end">34,196</text>
+  <text x="590" y="334" font-size="13.5" fill="#2E3B4E">15,902 + 18,294 = <tspan font-weight="700" fill="#2D6B43">34,196</tspan>  <tspan font-size="12.5" fill="#5B6B7F">first days of WY 2022</tspan></text>
+  <rect x="590" y="360" width="450" height="80" rx="8" fill="#FFFFFF" stroke="#CFE3D6"/>
+  <rect x="604.0" y="370" width="150.0" height="22" rx="11.0" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="679.0" y="385.5" font-size="12.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Day of Week: tagged</text>
+  <text x="604" y="410" font-size="12.5" fill="#2E3B4E">Day of Week is <tspan font-weight="700">tagged</tspan> in the Weekly calendar, but it is no</text>
+  <text x="604" y="428" font-size="12.5" fill="#2E3B4E">dependency or dependent of Year, so YTD and PY keep it too.</text>
+  <text x="590" y="478" font-size="13" fill="#2E3B4E">Sales Amount PY-W in <tspan font-weight="700">WY 2023 W1</tspan> = <tspan font-weight="700" fill="#2D6B43">96,675</tspan>,</text>
+  <text x="590" y="498" font-size="13" fill="#2E3B4E">the weekday sales of WY 2022 W1.</text>
+  <text x="80" y="478" font-size="13" fill="#2E3B4E">Every result uses the same five days:</text>
+  <text x="80" y="498" font-size="13" fill="#2E3B4E">the slicer filter stays in place after the shift.</text>
+  <!-- ============ CLASSIC ============ -->
+  <rect x="60" y="538" width="1000" height="80" rx="10" fill="#FBF7F6" stroke="#E7D3CF"/>
+  <text x="80" y="566" font-size="15" font-weight="700" fill="#A0392E">✗  Classic time intelligence</text>
+  <text x="80" y="592" font-size="13" fill="#2E3B4E"><tspan font-family="Consolas, Menlo, monospace" font-size="12">DATESYTD ( 'Date'[Date] )</tspan> on a marked date table removes <tspan font-weight="700">all</tspan> filters on the Date table, Day of Week included,</text>
+  <text x="80" y="610" font-size="13" fill="#2E3B4E">so you would have to add the weekday filter back yourself, which gets harder with weekly periods.</text>
+</svg>
