@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="580" viewBox="0 0 1120 580" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Offline validations: what Validate data checks</title>
+  <desc>Four rules checked by Validate data, each with a passing and a failing example: no blank values; one-to-many from a higher to a lower level (Jan without a year belongs to two years); one-to-one on the same level (a fiscal period spanning two calendar months); and one-to-one between primary and associated columns (January belongs to two months).</desc>
+  <rect width="1120" height="580" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Offline validations: what Validate data checks</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">These rules read the table data, so they only run when you select Validate data. A broken rule returns a warning.</text>
+  <rect x="60" y="104" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="86" cy="131" r="11" fill="#1F3A5F"/>
+  <text x="86" y="136" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="106" y="136" font-size="15" font-weight="700" fill="#1F3A5F">No blank values</text>
+  <text x="80" y="160" font-size="13" fill="#2E3B4E">Every column assigned to a category has a value in every row.</text>
+  <text x="80" y="186" font-size="12" font-weight="700" fill="#2D6B43">✓ passes</text>
+  <text x="315" y="186" font-size="12" font-weight="700" fill="#A0392E">✗ warning</text>
+  <g>
+    <rect x="80" y="194" width="210" height="24" fill="#1F3A5F"/>
+    <text x="88" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Date</text>
+    <text x="188" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Year Month</text>
+    <rect x="80" y="218" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="234" font-size="12" fill="#2E3B4E">2025-01-31</text>
+    <text x="188" y="234" font-size="12" fill="#2E3B4E">2025-01</text>
+    <rect x="80" y="242" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="258" font-size="12" fill="#2E3B4E">2025-02-01</text>
+    <text x="188" y="258" font-size="12" fill="#2E3B4E">2025-02</text>
+    <rect x="80" y="266" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="282" font-size="12" fill="#2E3B4E">2025-02-02</text>
+    <text x="188" y="282" font-size="12" fill="#2E3B4E">2025-02</text>
+    <rect x="315" y="194" width="210" height="24" fill="#1F3A5F"/>
+    <text x="323" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Date</text>
+    <text x="423" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Year Month</text>
+    <rect x="315" y="218" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="323" y="234" font-size="12" fill="#2E3B4E">2025-01-31</text>
+    <text x="423" y="234" font-size="12" fill="#2E3B4E">2025-01</text>
+    <rect x="315" y="242" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="323" y="258" font-size="12" fill="#2E3B4E">2025-02-01</text>
+    <rect x="416" y="243" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="423" y="258" font-size="12" font-weight="700" fill="#A0392E" font-style="italic">blank</text>
+    <rect x="315" y="266" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="323" y="282" font-size="12" fill="#2E3B4E">2025-02-02</text>
+    <text x="423" y="282" font-size="12" fill="#2E3B4E">2025-02</text>
+  </g>
+  <text x="315" y="310" font-size="12" font-style="italic" fill="#A0392E">a blank Year Month value</text>
+  <rect x="570" y="104" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="596" cy="131" r="11" fill="#1F3A5F"/>
+  <text x="596" y="136" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="616" y="136" font-size="15" font-weight="700" fill="#1F3A5F">Higher to lower level: one-to-many</text>
+  <text x="590" y="160" font-size="13" fill="#2E3B4E">Each Month value belongs to exactly one Year.</text>
+  <text x="590" y="186" font-size="12" font-weight="700" fill="#2D6B43">✓ passes</text>
+  <text x="825" y="186" font-size="12" font-weight="700" fill="#A0392E">✗ warning</text>
+  <g>
+    <rect x="590" y="194" width="210" height="24" fill="#1F3A5F"/>
+    <text x="598" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Year</text>
+    <text x="698" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <rect x="590" y="218" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="234" font-size="12" fill="#2E3B4E">2025</text>
+    <text x="698" y="234" font-size="12" fill="#2E3B4E">Jan 2025</text>
+    <rect x="590" y="242" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="258" font-size="12" fill="#2E3B4E">2025</text>
+    <text x="698" y="258" font-size="12" fill="#2E3B4E">Feb 2025</text>
+    <rect x="590" y="266" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="282" font-size="12" fill="#2E3B4E">2026</text>
+    <text x="698" y="282" font-size="12" fill="#2E3B4E">Jan 2026</text>
+    <rect x="825" y="194" width="210" height="24" fill="#1F3A5F"/>
+    <text x="833" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Year</text>
+    <text x="933" y="210" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <rect x="825" y="218" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="234" font-size="12" fill="#2E3B4E">2025</text>
+    <rect x="926" y="219" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="933" y="234" font-size="12" font-weight="700" fill="#A0392E">Jan</text>
+    <rect x="825" y="242" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="258" font-size="12" fill="#2E3B4E">2025</text>
+    <text x="933" y="258" font-size="12" fill="#2E3B4E">Feb</text>
+    <rect x="825" y="266" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="282" font-size="12" fill="#2E3B4E">2026</text>
+    <rect x="926" y="267" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="933" y="282" font-size="12" font-weight="700" fill="#A0392E">Jan</text>
+  </g>
+  <text x="825" y="310" font-size="12" font-style="italic" fill="#A0392E">Jan belongs to two years</text>
+  <rect x="60" y="340" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="86" cy="367" r="11" fill="#1F3A5F"/>
+  <text x="86" y="372" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="106" y="372" font-size="15" font-weight="700" fill="#1F3A5F">Same level: one-to-one</text>
+  <text x="80" y="396" font-size="13" fill="#2E3B4E">Each Month matches one Year + Month of Year combination.</text>
+  <text x="80" y="422" font-size="12" font-weight="700" fill="#2D6B43">✓ passes</text>
+  <text x="315" y="422" font-size="12" font-weight="700" fill="#A0392E">✗ warning</text>
+  <g>
+    <rect x="80" y="430" width="210" height="24" fill="#1F3A5F"/>
+    <text x="88" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <text x="188" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Year · Month No.</text>
+    <rect x="80" y="454" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="470" font-size="12" fill="#2E3B4E">Jan 2025</text>
+    <text x="188" y="470" font-size="12" fill="#2E3B4E">2025 · 1</text>
+    <rect x="80" y="478" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="494" font-size="12" fill="#2E3B4E">Feb 2025</text>
+    <text x="188" y="494" font-size="12" fill="#2E3B4E">2025 · 2</text>
+    <rect x="80" y="502" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="88" y="518" font-size="12" fill="#2E3B4E">Mar 2025</text>
+    <text x="188" y="518" font-size="12" fill="#2E3B4E">2025 · 3</text>
+    <rect x="315" y="430" width="210" height="24" fill="#1F3A5F"/>
+    <text x="323" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <text x="423" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Year · Month No.</text>
+    <rect x="315" y="454" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <rect x="316" y="455" width="98" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="323" y="470" font-size="12" font-weight="700" fill="#A0392E">P01 FY25</text>
+    <text x="423" y="470" font-size="12" fill="#2E3B4E">2024 · 12</text>
+    <rect x="315" y="478" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <rect x="316" y="479" width="98" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="323" y="494" font-size="12" font-weight="700" fill="#A0392E">P01 FY25</text>
+    <rect x="416" y="479" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="423" y="494" font-size="12" font-weight="700" fill="#A0392E">2025 · 1</text>
+    <rect x="315" y="502" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="323" y="518" font-size="12" fill="#2E3B4E">P02 FY25</text>
+    <rect x="416" y="503" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="423" y="518" font-size="12" font-weight="700" fill="#A0392E">2025 · 1</text>
+  </g>
+  <text x="315" y="546" font-size="12" font-style="italic" fill="#A0392E">P01 and 2025 · 1 each match twice</text>
+  <rect x="570" y="340" width="490" height="220" rx="10" fill="#F4F6F9"/>
+  <circle cx="596" cy="367" r="11" fill="#1F3A5F"/>
+  <text x="596" y="372" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="616" y="372" font-size="15" font-weight="700" fill="#1F3A5F">Primary and associated: one-to-one</text>
+  <text x="590" y="396" font-size="13" fill="#2E3B4E">Month (primary) and Month Name (associated) match 1:1.</text>
+  <text x="590" y="422" font-size="12" font-weight="700" fill="#2D6B43">✓ passes</text>
+  <text x="825" y="422" font-size="12" font-weight="700" fill="#A0392E">✗ warning</text>
+  <g>
+    <rect x="590" y="430" width="210" height="24" fill="#1F3A5F"/>
+    <text x="598" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <text x="698" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month Name</text>
+    <rect x="590" y="454" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="470" font-size="12" fill="#2E3B4E">2025-01</text>
+    <text x="698" y="470" font-size="12" fill="#2E3B4E">Jan 2025</text>
+    <rect x="590" y="478" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="494" font-size="12" fill="#2E3B4E">2025-02</text>
+    <text x="698" y="494" font-size="12" fill="#2E3B4E">Feb 2025</text>
+    <rect x="590" y="502" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="598" y="518" font-size="12" fill="#2E3B4E">2026-01</text>
+    <text x="698" y="518" font-size="12" fill="#2E3B4E">Jan 2026</text>
+    <rect x="825" y="430" width="210" height="24" fill="#1F3A5F"/>
+    <text x="833" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month</text>
+    <text x="933" y="446" font-size="11.5" font-weight="700" fill="#FFFFFF">Month Name</text>
+    <rect x="825" y="454" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="470" font-size="12" fill="#2E3B4E">2025-01</text>
+    <rect x="926" y="455" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="933" y="470" font-size="12" font-weight="700" fill="#A0392E">January</text>
+    <rect x="825" y="478" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="494" font-size="12" fill="#2E3B4E">2025-02</text>
+    <text x="933" y="494" font-size="12" fill="#2E3B4E">February</text>
+    <rect x="825" y="502" width="210" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
+    <text x="833" y="518" font-size="12" fill="#2E3B4E">2026-01</text>
+    <rect x="926" y="503" width="108" height="22" fill="#FBE3E0" stroke="#C8473A"/>
+    <text x="933" y="518" font-size="12" font-weight="700" fill="#A0392E">January</text>
+  </g>
+  <text x="825" y="546" font-size="12" font-style="italic" fill="#A0392E">January belongs to two months</text>
+</svg>
