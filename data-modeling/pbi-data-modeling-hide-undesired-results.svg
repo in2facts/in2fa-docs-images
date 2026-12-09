@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Rolling 12 months</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Hide undesired results</text>
+  <rect x="462" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">After the last sale, the R12m keeps returning values. Multiplying by DIVIDE ( _Rev, _Rev ) turns them into BLANK.</text>
+
+  <!-- ==================== LEFT: table ==================== -->
+  <rect x="60" y="170" width="520" height="390" fill="#FFFFFF"/>
+  <text x="76" y="197" font-size="14" font-weight="700" fill="#141421">Sales 2008</text>
+  <text x="564" y="197" font-size="11" fill="#A9AAAA" text-anchor="end">sample model</text>
+  <rect x="76" y="208" width="488" height="28" fill="#141421"/>
+  <g font-size="12" font-weight="700" fill="#F6F6F6">
+    <text x="88" y="227">Month</text>
+    <text x="270" y="227" text-anchor="end">Revenue MTD</text>
+    <text x="410" y="227" text-anchor="end">R12m</text>
+    <text x="552" y="227" text-anchor="end">R12m <tspan fill="#F39454">× trick</tspan></text>
+  </g>
+  <rect x="160" y="380" width="120" height="24" fill="#C9DCE7" fill-opacity="0.7"/>
+  <rect x="160" y="404" width="120" height="120" fill="#FBD3B8" fill-opacity="0.55"/>
+  <rect x="300" y="404" width="120" height="120" fill="none" stroke="#F39454" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="440" y="404" width="124" height="120" fill="#F6F6F6"/>
+  <g stroke="#EDEDED" stroke-width="1">
+    <line x1="76" y1="260" x2="564" y2="260"/>
+    <line x1="76" y1="284" x2="564" y2="284"/>
+    <line x1="76" y1="308" x2="564" y2="308"/>
+    <line x1="76" y1="332" x2="564" y2="332"/>
+    <line x1="76" y1="356" x2="564" y2="356"/>
+    <line x1="76" y1="380" x2="564" y2="380"/>
+    <line x1="76" y1="404" x2="564" y2="404"/>
+    <line x1="76" y1="428" x2="564" y2="428"/>
+    <line x1="76" y1="452" x2="564" y2="452"/>
+    <line x1="76" y1="476" x2="564" y2="476"/>
+    <line x1="76" y1="500" x2="564" y2="500"/>
+  </g>
+  <text x="88" y="252.5" font-size="13" fill="#141421">Jan-2008</text>
+  <text x="270" y="252.5" font-size="13" fill="#141421" text-anchor="end">1.340.245</text>
+  <text x="410" y="252.5" font-size="13" fill="#141421" text-anchor="end">10.692.440</text>
+  <text x="552" y="252.5" font-size="13" fill="#141421" text-anchor="end">10.692.440</text>
+  <text x="88" y="276.5" font-size="13" fill="#141421">Feb-2008</text>
+  <text x="270" y="276.5" font-size="13" fill="#141421" text-anchor="end">1.462.480</text>
+  <text x="410" y="276.5" font-size="13" fill="#141421" text-anchor="end">11.665.830</text>
+  <text x="552" y="276.5" font-size="13" fill="#141421" text-anchor="end">11.665.830</text>
+  <text x="88" y="300.5" font-size="13" fill="#141421">Mar-2008</text>
+  <text x="270" y="300.5" font-size="13" fill="#141421" text-anchor="end">1.480.905</text>
+  <text x="410" y="300.5" font-size="13" fill="#141421" text-anchor="end">12.661.160</text>
+  <text x="552" y="300.5" font-size="13" fill="#141421" text-anchor="end">12.661.160</text>
+  <text x="88" y="324.5" font-size="13" fill="#141421">Apr-2008</text>
+  <text x="270" y="324.5" font-size="13" fill="#141421" text-anchor="end">1.608.751</text>
+  <text x="410" y="324.5" font-size="13" fill="#141421" text-anchor="end">13.763.511</text>
+  <text x="552" y="324.5" font-size="13" fill="#141421" text-anchor="end">13.763.511</text>
+  <text x="88" y="348.5" font-size="13" fill="#141421">May-2008</text>
+  <text x="270" y="348.5" font-size="13" fill="#141421" text-anchor="end">1.878.318</text>
+  <text x="410" y="348.5" font-size="13" fill="#141421" text-anchor="end">15.079.056</text>
+  <text x="552" y="348.5" font-size="13" fill="#141421" text-anchor="end">15.079.056</text>
+  <text x="88" y="372.5" font-size="13" fill="#141421">Jun-2008</text>
+  <text x="270" y="372.5" font-size="13" fill="#141421" text-anchor="end">1.949.361</text>
+  <text x="410" y="372.5" font-size="13" fill="#141421" text-anchor="end">16.473.618</text>
+  <text x="552" y="372.5" font-size="13" fill="#141421" text-anchor="end">16.473.618</text>
+  <text x="88" y="396.5" font-size="13" fill="#141421">Jul-2008</text>
+  <text x="270" y="396.5" font-size="13" fill="#141421" text-anchor="end">50.841</text>
+  <text x="410" y="396.5" font-size="13" fill="#141421" text-anchor="end">15.637.790</text>
+  <text x="552" y="396.5" font-size="13" fill="#141421" text-anchor="end">15.637.790</text>
+  <text x="88" y="420.5" font-size="13" fill="#141421">Aug-2008</text>
+  <text x="270" y="420.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="410" y="420.5" font-size="13" fill="#F39454" font-weight="700" text-anchor="end">14.790.376</text>
+  <text x="552" y="420.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="88" y="444.5" font-size="13" fill="#141421">Sep-2008</text>
+  <text x="270" y="444.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="410" y="444.5" font-size="13" fill="#F39454" font-weight="700" text-anchor="end">13.780.118</text>
+  <text x="552" y="444.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="88" y="468.5" font-size="13" fill="#141421">Oct-2008</text>
+  <text x="270" y="468.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="410" y="468.5" font-size="13" fill="#F39454" font-weight="700" text-anchor="end">12.699.669</text>
+  <text x="552" y="468.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="88" y="492.5" font-size="13" fill="#141421">Nov-2008</text>
+  <text x="270" y="492.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="410" y="492.5" font-size="13" fill="#F39454" font-weight="700" text-anchor="end">11.502.688</text>
+  <text x="552" y="492.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="88" y="516.5" font-size="13" fill="#141421">Dec-2008</text>
+  <text x="270" y="516.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="410" y="516.5" font-size="13" fill="#F39454" font-weight="700" text-anchor="end">9.770.900</text>
+  <text x="552" y="516.5" font-size="13" fill="#A9AAAA" text-anchor="end">(blank)</text>
+  <text x="76" y="550" font-size="12" fill="#70706F">Last sale in Jul-2008. From Aug-2008 on, the R12m is <tspan fill="#F39454" font-weight="700">undesired</tspan>.</text>
+
+  <!-- ==================== RIGHT: chart ==================== -->
+  <rect x="620" y="170" width="520" height="390" fill="#FFFFFF"/>
+  <text x="636" y="197" font-size="14" font-weight="700" fill="#141421">Revenue (R12m) in a line chart</text>
+  <rect x="636" y="208" width="488" height="28" fill="#141421"/>
+  <text x="648" y="227" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#F6F6F6">_Result = <tspan fill="#F39454">CALCULATE</tspan> ( ... ) * <tspan fill="#F39454">DIVIDE</tspan> ( _Rev, _Rev )</text>
+  <line x1="666" y1="443.3" x2="1124" y2="443.3" stroke="#EDEDED" stroke-width="1"/>
+  <text x="660" y="447.3" font-size="10" fill="#A9AAAA" text-anchor="end">10M</text>
+  <line x1="666" y1="396.7" x2="1124" y2="396.7" stroke="#EDEDED" stroke-width="1"/>
+  <text x="660" y="400.7" font-size="10" fill="#A9AAAA" text-anchor="end">12M</text>
+  <line x1="666" y1="350.0" x2="1124" y2="350.0" stroke="#EDEDED" stroke-width="1"/>
+  <text x="660" y="354.0" font-size="10" fill="#A9AAAA" text-anchor="end">14M</text>
+  <line x1="666" y1="303.3" x2="1124" y2="303.3" stroke="#EDEDED" stroke-width="1"/>
+  <text x="660" y="307.3" font-size="10" fill="#A9AAAA" text-anchor="end">16M</text>
+  <line x1="666" y1="490" x2="1124" y2="490" stroke="#141421" stroke-width="1"/>
+  <rect x="937" y="262" width="188" height="228" fill="#FBD3B8" fill-opacity="0.35"/>
+  <text x="1031.0" y="278" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle">no revenue anymore</text>
+  <polyline points="680,427.2 719,404.5 758,381.2 797,355.5 836,324.8 875,292.3 914,311.8" fill="none" stroke="#141421" stroke-width="2.5"/>
+  <polyline points="914,311.8 953,331.6 992,355.1 1031,380.3 1070,408.3 1109,448.7" fill="none" stroke="#F39454" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="680" cy="427.2" r="4" fill="#141421"/>
+  <text x="680" y="508" font-size="11" fill="#141421" text-anchor="middle">Jan</text>
+  <circle cx="719" cy="404.5" r="4" fill="#141421"/>
+  <text x="719" y="508" font-size="11" fill="#141421" text-anchor="middle">Feb</text>
+  <circle cx="758" cy="381.2" r="4" fill="#141421"/>
+  <text x="758" y="508" font-size="11" fill="#141421" text-anchor="middle">Mar</text>
+  <circle cx="797" cy="355.5" r="4" fill="#141421"/>
+  <text x="797" y="508" font-size="11" fill="#141421" text-anchor="middle">Apr</text>
+  <circle cx="836" cy="324.8" r="4" fill="#141421"/>
+  <text x="836" y="508" font-size="11" fill="#141421" text-anchor="middle">May</text>
+  <circle cx="875" cy="292.3" r="4" fill="#141421"/>
+  <text x="875" y="508" font-size="11" fill="#141421" text-anchor="middle">Jun</text>
+  <circle cx="914" cy="311.8" r="4" fill="#141421"/>
+  <text x="914" y="508" font-size="11" fill="#141421" text-anchor="middle">Jul</text>
+  <circle cx="953" cy="331.6" r="5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <path d="M949 327.6 L957 335.6 M957 327.6 L949 335.6" stroke="#F39454" stroke-width="1.5"/>
+  <text x="953" y="508" font-size="11" fill="#141421" text-anchor="middle">Aug</text>
+  <circle cx="992" cy="355.1" r="5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <path d="M988 351.1 L996 359.1 M996 351.1 L988 359.1" stroke="#F39454" stroke-width="1.5"/>
+  <text x="992" y="508" font-size="11" fill="#141421" text-anchor="middle">Sep</text>
+  <circle cx="1031" cy="380.3" r="5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <path d="M1027 376.3 L1035 384.3 M1035 376.3 L1027 384.3" stroke="#F39454" stroke-width="1.5"/>
+  <text x="1031" y="508" font-size="11" fill="#141421" text-anchor="middle">Oct</text>
+  <circle cx="1070" cy="408.3" r="5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <path d="M1066 404.3 L1074 412.3 M1074 404.3 L1066 412.3" stroke="#F39454" stroke-width="1.5"/>
+  <text x="1070" y="508" font-size="11" fill="#141421" text-anchor="middle">Nov</text>
+  <circle cx="1109" cy="448.7" r="5" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <path d="M1105 444.7 L1113 452.7 M1113 444.7 L1105 452.7" stroke="#F39454" stroke-width="1.5"/>
+  <text x="1109" y="508" font-size="11" fill="#141421" text-anchor="middle">Dec</text>
+  <text x="636" y="550" font-size="12" fill="#70706F"><tspan fill="#141421" font-weight="700">━</tspan> kept with the trick<tspan dx="18" fill="#F39454" font-weight="700">✕</tspan> removed by the trick</text>
+
+  <!-- ==================== Explanation ==================== -->
+  <use href="#brand-arrow" x="60" y="582"/>
+  <text x="86" y="598" font-size="17" font-weight="700" fill="#141421">Revenue in the month: × 1</text>
+  <text x="60" y="622" font-size="14" fill="#141421">Jul-2008: × 50.841 / 50.841 = × 1,</text>
+  <text x="60" y="640" font-size="14" fill="#141421">so the R12m survives the multiplication unchanged.</text>
+
+  <use href="#brand-arrow" x="620" y="582"/>
+  <text x="646" y="598" font-size="17" font-weight="700" fill="#141421">No revenue in the month: × BLANK</text>
+  <text x="620" y="622" font-size="14" fill="#141421">Aug to Dec-2008: × BLANK / BLANK = × BLANK = BLANK,</text>
+  <text x="620" y="640" font-size="14" fill="#141421">so the row disappears from the table and the dot from the chart.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="664" x2="1140" y2="664" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="698" font-size="20" fill="#141421">Multiply by <tspan font-weight="700">DIVIDE ( _Rev, _Rev )</tspan>: 1 with revenue, BLANK without.</text>
+  <text x="1140" y="697" font-size="14" fill="#70706F" text-anchor="end">Next: Optimized version</text>
+</svg>
