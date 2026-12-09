@@ -14,12 +14,12 @@
   <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
   <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Four years, not one</text>
   <rect x="398" y="106" width="22" height="6" fill="#F39454"/>
-  <text x="60" y="140" font-size="16" fill="#70706F">Customers per band have no correct column total: the sum of the years double counts, the Total bands on four years.</text>
+  <text x="60" y="140" font-size="16" fill="#70706F">Two customers who buy the same every year. Neither the sum of the years nor the Total gives a correct column total.</text>
 
   <!-- ==================== LEFT: matrix ==================== -->
   <rect x="60" y="170" width="660" height="300" fill="#FFFFFF"/>
   <text x="76" y="197" font-size="14" font-weight="700" fill="#141421">Customers (#) per band and year</text>
-  <text x="704" y="197" font-size="11" fill="#A9AAAA" text-anchor="end">sample model</text>
+  <text x="704" y="197" font-size="11" fill="#A9AAAA" text-anchor="end">customers A and B</text>
   <rect x="76" y="210" width="628" height="30" fill="#141421"/>
   <rect x="604" y="210" width="100" height="30" fill="#F39454"/>
   <rect x="604" y="240" width="100" height="180" fill="#FBD3B8" fill-opacity="0.5"/>
@@ -32,58 +32,58 @@
     <text x="692" y="230" text-anchor="end" fill="#141421">Total</text>
   </g>
   <line x1="76" y1="270" x2="704" y2="270" stroke="#EDEDED" stroke-width="1"/>
-  <text x="88" y="260" font-size="13" fill="#141421">VERY LOW</text>
-  <text x="250" y="260" font-size="13" fill="#141421" text-anchor="end"></text>
-  <text x="330" y="260" font-size="13" fill="#141421" text-anchor="end"></text>
-  <text x="410" y="260" font-size="13" fill="#141421" text-anchor="end">4.425</text>
-  <text x="480" y="260" font-size="13" fill="#141421" text-anchor="end">5.906</text>
-  <text x="580" y="260" font-size="13" fill="#70706F" text-anchor="end">10.331</text>
-  <text x="612" y="260" font-size="10" fill="#70706F">▼</text>
-  <text x="692" y="260" font-size="13" font-weight="700" fill="#141421" text-anchor="end">9.315</text>
+  <rect x="88" y="250" width="10" height="10" fill="#E6E6E6" stroke="#A9AAAA" stroke-width="0.5"/>
+  <text x="106" y="260" font-size="13" fill="#141421">VERY LOW</text>
+  <text x="250" y="260" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="330" y="260" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="410" y="260" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="480" y="260" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="580" y="260" font-size="13" fill="#70706F" text-anchor="end">4</text>
+  <text x="692" y="260" font-size="13" font-weight="700" fill="#F39454" text-anchor="end"></text>
   <line x1="76" y1="300" x2="704" y2="300" stroke="#EDEDED" stroke-width="1"/>
-  <text x="88" y="290" font-size="13" fill="#141421">LOW</text>
-  <text x="250" y="290" font-size="13" fill="#141421" text-anchor="end">113</text>
-  <text x="330" y="290" font-size="13" fill="#141421" text-anchor="end">401</text>
-  <text x="410" y="290" font-size="13" fill="#141421" text-anchor="end">1.190</text>
-  <text x="480" y="290" font-size="13" fill="#141421" text-anchor="end">1.673</text>
-  <text x="580" y="290" font-size="13" fill="#70706F" text-anchor="end">3.377</text>
-  <text x="612" y="290" font-size="10" fill="#70706F">▼</text>
-  <text x="692" y="290" font-size="13" font-weight="700" fill="#141421" text-anchor="end">1.473</text>
+  <rect x="88" y="280" width="10" height="10" fill="#C9DCE7" stroke="#A9AAAA" stroke-width="0.5"/>
+  <text x="106" y="290" font-size="13" fill="#141421">LOW</text>
+  <text x="250" y="290" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="330" y="290" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="410" y="290" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="480" y="290" font-size="13" fill="#141421" text-anchor="end">1</text>
+  <text x="580" y="290" font-size="13" fill="#70706F" text-anchor="end">4</text>
+  <text x="692" y="290" font-size="13" font-weight="700" fill="#F39454" text-anchor="end"></text>
   <line x1="76" y1="330" x2="704" y2="330" stroke="#EDEDED" stroke-width="1"/>
-  <text x="88" y="320" font-size="13" fill="#141421">MEDIUM</text>
+  <rect x="88" y="310" width="10" height="10" fill="#A9AAAA" stroke="#A9AAAA" stroke-width="0.5"/>
+  <text x="106" y="320" font-size="13" fill="#141421">MEDIUM</text>
   <text x="250" y="320" font-size="13" fill="#141421" text-anchor="end"></text>
-  <text x="330" y="320" font-size="13" fill="#141421" text-anchor="end">146</text>
-  <text x="410" y="320" font-size="13" fill="#141421" text-anchor="end">888</text>
-  <text x="480" y="320" font-size="13" fill="#141421" text-anchor="end">1.396</text>
-  <text x="580" y="320" font-size="13" fill="#70706F" text-anchor="end">2.430</text>
-  <text x="612" y="320" font-size="10" fill="#70706F">▼</text>
-  <text x="692" y="320" font-size="13" font-weight="700" fill="#141421" text-anchor="end">1.776</text>
+  <text x="330" y="320" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="410" y="320" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="480" y="320" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="580" y="320" font-size="13" fill="#70706F" text-anchor="end"></text>
+  <text x="692" y="320" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">1</text>
   <line x1="76" y1="360" x2="704" y2="360" stroke="#EDEDED" stroke-width="1"/>
-  <text x="88" y="350" font-size="13" fill="#141421">HIGH</text>
+  <rect x="88" y="340" width="10" height="10" fill="#70706F" stroke="#A9AAAA" stroke-width="0.5"/>
+  <text x="106" y="350" font-size="13" fill="#141421">HIGH</text>
   <text x="250" y="350" font-size="13" fill="#141421" text-anchor="end"></text>
-  <text x="330" y="350" font-size="13" fill="#141421" text-anchor="end">1.083</text>
-  <text x="410" y="350" font-size="13" fill="#141421" text-anchor="end">2.305</text>
-  <text x="480" y="350" font-size="13" fill="#141421" text-anchor="end">2.086</text>
-  <text x="580" y="350" font-size="13" fill="#70706F" text-anchor="end">5.474</text>
-  <text x="612" y="350" font-size="10" fill="#70706F">▼</text>
-  <text x="692" y="350" font-size="13" font-weight="700" fill="#141421" text-anchor="end">1.804</text>
+  <text x="330" y="350" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="410" y="350" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="480" y="350" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="580" y="350" font-size="13" fill="#70706F" text-anchor="end"></text>
+  <text x="692" y="350" font-size="13" font-weight="700" fill="#F39454" text-anchor="end"></text>
   <line x1="76" y1="390" x2="704" y2="390" stroke="#EDEDED" stroke-width="1"/>
-  <text x="88" y="380" font-size="13" fill="#141421">VERY HIGH</text>
-  <text x="250" y="380" font-size="13" fill="#141421" text-anchor="end">900</text>
-  <text x="330" y="380" font-size="13" fill="#141421" text-anchor="end">1.047</text>
-  <text x="410" y="380" font-size="13" fill="#141421" text-anchor="end">501</text>
-  <text x="480" y="380" font-size="13" fill="#141421" text-anchor="end">316</text>
-  <text x="580" y="380" font-size="13" fill="#70706F" text-anchor="end">2.764</text>
-  <text x="612" y="380" font-size="10" fill="#F39454">▲</text>
-  <text x="692" y="380" font-size="13" font-weight="700" fill="#141421" text-anchor="end">4.116</text>
+  <rect x="88" y="370" width="10" height="10" fill="#141421" stroke="#A9AAAA" stroke-width="0.5"/>
+  <text x="106" y="380" font-size="13" fill="#141421">VERY HIGH</text>
+  <text x="250" y="380" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="330" y="380" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="410" y="380" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="480" y="380" font-size="13" fill="#141421" text-anchor="end"></text>
+  <text x="580" y="380" font-size="13" fill="#70706F" text-anchor="end"></text>
+  <text x="692" y="380" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">1</text>
   <line x1="76" y1="390" x2="704" y2="390" stroke="#141421" stroke-width="1.5"/>
   <text x="88" y="410" font-size="13" font-weight="700" fill="#141421">Total</text>
-  <text x="250" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">1.013</text>
-  <text x="330" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">2.677</text>
-  <text x="410" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">9.309</text>
-  <text x="480" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">11.377</text>
-  <text x="580" y="410" font-size="13" font-weight="700" fill="#70706F" text-anchor="end">24.376</text>
-  <text x="692" y="410" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">18.484</text>
+  <text x="250" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">2</text>
+  <text x="330" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">2</text>
+  <text x="410" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">2</text>
+  <text x="480" y="410" font-size="13" font-weight="700" fill="#141421" text-anchor="end">2</text>
+  <text x="580" y="410" font-size="13" font-weight="700" fill="#70706F" text-anchor="end">8</text>
+  <text x="692" y="410" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">2</text>
   <text x="76" y="444" font-size="12" fill="#70706F">Each year: customers banded on the revenue of that year.</text>
   <text x="76" y="460" font-size="12" fill="#70706F">Total: banded on the revenue of 2005 to 2008 together.</text>
   <text x="540" y="442" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle">✗ expected,</text>
@@ -91,43 +91,72 @@
   <text x="654" y="442" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle">✗ not asked,</text>
   <text x="654" y="458" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle">do not show</text>
 
-  <!-- ==================== RIGHT: one customer ==================== -->
+  <!-- ==================== RIGHT: two customers ==================== -->
   <rect x="740" y="170" width="400" height="300" fill="#FFFFFF"/>
-  <text x="756" y="197" font-size="14" font-weight="700" fill="#141421">One customer, three bands</text>
-  <text x="1124" y="197" font-size="11" fill="#A9AAAA" text-anchor="end">customer 11091</text>
-  <line x1="876.0" y1="222" x2="876.0" y2="408" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="876.0" y="218" font-size="10" fill="#A9AAAA" text-anchor="middle">500</text>
-  <line x1="996.0" y1="222" x2="996.0" y2="408" stroke="#A9AAAA" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="996.0" y="218" font-size="10" fill="#A9AAAA" text-anchor="middle">1.000</text>
-  <text x="756" y="248" font-size="13" font-weight="400" fill="#141421">2007<tspan dx="10" font-weight="700">€ 436</tspan></text>
-  <rect x="1034" y="234" width="90" height="20" fill="#141421"/>
-  <text x="1079" y="248" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">VERY LOW</text>
-  <rect x="756" y="258" width="104.7" height="14" fill="#141421"/>
-  <text x="756" y="306" font-size="13" font-weight="400" fill="#141421">2008<tspan dx="10" font-weight="700">€ 753</tspan></text>
-  <rect x="1034" y="292" width="90" height="20" fill="#141421"/>
-  <text x="1079" y="306" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">LOW</text>
-  <rect x="756" y="316" width="180.7" height="14" fill="#141421"/>
-  <line x1="756" y1="344" x2="1124" y2="344" stroke="#D7D8D8" stroke-width="1"/>
-  <text x="756" y="364" font-size="13" font-weight="700" fill="#141421">2005 to 2008<tspan dx="10" font-weight="700">€ 1.189</tspan></text>
-  <rect x="1034" y="350" width="90" height="20" fill="#F39454"/>
-  <text x="1079" y="364" font-size="11" font-weight="700" fill="#141421" text-anchor="middle">MEDIUM</text>
-  <rect x="756" y="374" width="285.4" height="14" fill="#F39454"/>
-  <text x="756" y="436" font-size="12" fill="#141421">Counted in VERY LOW (2007) and in LOW (2008),</text>
-  <text x="756" y="452" font-size="12" fill="#141421">but only once, in <tspan font-weight="700" fill="#F39454">MEDIUM</tspan>, in the Total.</text>
+  <text x="756" y="197" font-size="14" font-weight="700" fill="#141421">Revenue of the two customers</text>
+  <rect x="756" y="210" width="368" height="30" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6">
+    <text x="768" y="230">Year</text>
+    <text x="934" y="230" text-anchor="end">Customer A</text>
+    <text x="1112" y="230" text-anchor="end">Customer B</text>
+  </g>
+  <line x1="756" y1="270" x2="1124" y2="270" stroke="#EDEDED" stroke-width="1"/>
+  <text x="768" y="260" font-size="13" fill="#141421">2005</text>
+  <text x="852" y="260" font-size="13" fill="#141421" text-anchor="end">€ 400</text>
+  <rect x="862" y="247" width="72" height="18" fill="#E6E6E6"/>
+  <text x="898" y="260" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>
+  <text x="1030" y="260" font-size="13" fill="#141421" text-anchor="end">€ 800</text>
+  <rect x="1040" y="247" width="72" height="18" fill="#C9DCE7"/>
+  <text x="1076" y="260" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>
+  <line x1="756" y1="300" x2="1124" y2="300" stroke="#EDEDED" stroke-width="1"/>
+  <text x="768" y="290" font-size="13" fill="#141421">2006</text>
+  <text x="852" y="290" font-size="13" fill="#141421" text-anchor="end">€ 400</text>
+  <rect x="862" y="277" width="72" height="18" fill="#E6E6E6"/>
+  <text x="898" y="290" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>
+  <text x="1030" y="290" font-size="13" fill="#141421" text-anchor="end">€ 800</text>
+  <rect x="1040" y="277" width="72" height="18" fill="#C9DCE7"/>
+  <text x="1076" y="290" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>
+  <line x1="756" y1="330" x2="1124" y2="330" stroke="#EDEDED" stroke-width="1"/>
+  <text x="768" y="320" font-size="13" fill="#141421">2007</text>
+  <text x="852" y="320" font-size="13" fill="#141421" text-anchor="end">€ 400</text>
+  <rect x="862" y="307" width="72" height="18" fill="#E6E6E6"/>
+  <text x="898" y="320" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>
+  <text x="1030" y="320" font-size="13" fill="#141421" text-anchor="end">€ 800</text>
+  <rect x="1040" y="307" width="72" height="18" fill="#C9DCE7"/>
+  <text x="1076" y="320" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>
+  <line x1="756" y1="360" x2="1124" y2="360" stroke="#EDEDED" stroke-width="1"/>
+  <text x="768" y="350" font-size="13" fill="#141421">2008</text>
+  <text x="852" y="350" font-size="13" fill="#141421" text-anchor="end">€ 400</text>
+  <rect x="862" y="337" width="72" height="18" fill="#E6E6E6"/>
+  <text x="898" y="350" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>
+  <text x="1030" y="350" font-size="13" fill="#141421" text-anchor="end">€ 800</text>
+  <rect x="1040" y="337" width="72" height="18" fill="#C9DCE7"/>
+  <text x="1076" y="350" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>
+  <line x1="756" y1="360" x2="1124" y2="360" stroke="#141421" stroke-width="1.5"/>
+  <rect x="756" y="361" width="368" height="40" fill="#FBD3B8" fill-opacity="0.5"/>
+  <text x="768" y="386" font-size="13" font-weight="700" fill="#141421">4 years</text>
+  <text x="852" y="386" font-size="13" font-weight="700" fill="#141421" text-anchor="end">€ 1.600</text>
+  <rect x="862" y="373" width="72" height="18" fill="#A9AAAA" stroke="#F39454" stroke-width="2"/>
+  <text x="898" y="386" font-size="9" font-weight="700" fill="#141421" text-anchor="middle">MEDIUM</text>
+  <text x="1030" y="386" font-size="13" font-weight="700" fill="#141421" text-anchor="end">€ 3.200</text>
+  <rect x="1040" y="373" width="72" height="18" fill="#141421" stroke="#F39454" stroke-width="2"/>
+  <text x="1076" y="386" font-size="9" font-weight="700" fill="#F6F6F6" text-anchor="middle">VERY HIGH</text>
+  <text x="756" y="436" font-size="12" fill="#141421">A is VERY LOW and B is LOW in every year, but in the Total</text>
+  <text x="756" y="452" font-size="12" fill="#141421">A is <tspan font-weight="700" fill="#F39454">MEDIUM</tspan> and B is <tspan font-weight="700" fill="#F39454">VERY HIGH</tspan>: bands they never had.</text>
 
   <!-- ==================== Explanation ==================== -->
   <use href="#brand-arrow" x="60" y="490"/>
   <text x="86" y="506" font-size="17" font-weight="700" fill="#141421">Sum of years: expected, but wrong</text>
-  <text x="60" y="530" font-size="14" fill="#141421">A customer who bought in several years is counted in every year:</text>
-  <text x="60" y="548" font-size="14" fill="#141421">24.376 counts for only 18.484 different customers.</text>
+  <text x="60" y="530" font-size="14" fill="#141421">Both customers bought in each of the four years, so each one</text>
+  <text x="60" y="548" font-size="14" fill="#141421">is counted 4 times: 8 customers instead of 2.</text>
 
   <use href="#brand-arrow" x="620" y="490"/>
   <text x="646" y="506" font-size="17" font-weight="700" fill="#141421">Total: a question nobody asked</text>
-  <text x="620" y="530" font-size="14" fill="#141421">It bands customers on four years of revenue, while the business</text>
-  <text x="620" y="548" font-size="14" fill="#141421">asks for bands per year. So it should not be shown.</text>
+  <text x="620" y="530" font-size="14" fill="#141421">It bands on four years of revenue, while the business asks for</text>
+  <text x="620" y="548" font-size="14" fill="#141421">bands per year. So it should not be shown.</text>
 
   <!-- ==================== Key message ==================== -->
   <line x1="60" y1="572" x2="1140" y2="572" stroke="#D7D8D8" stroke-width="1"/>
   <text x="60" y="606" font-size="20" fill="#141421">Bands are <tspan font-weight="700">per year</tspan>: switch off the column total of the matrix.</text>
-  <text x="1140" y="605" font-size="14" fill="#70706F" text-anchor="end">Sample model, 2005 to 2008</text>
+  <text x="1140" y="605" font-size="14" fill="#70706F" text-anchor="end">Two customers, 2005 to 2008</text>
 </svg>
