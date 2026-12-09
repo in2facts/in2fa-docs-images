@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="600" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Dynamic banding</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">The SalesBand table</text>
+  <rect x="420" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">Five bands, each with a minimum and a maximum sales. The table is disconnected: it has no relationship.</text>
+  <!-- ==================== LEFT: table ==================== -->
+  <rect x="60" y="170" width="480" height="280" fill="#FFFFFF"/>
+  <text x="76" y="197" font-size="14" font-weight="700" fill="#141421">SalesBand</text>
+  <text x="524" y="197" font-size="11" fill="#A9AAAA" text-anchor="end">disconnected table</text>
+  <rect x="76" y="210" width="448" height="32" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6">
+    <text x="88" y="231">BandCode</text><text x="190" y="231">Band</text>
+    <text x="400" y="231" text-anchor="end">MinSales</text><text x="512" y="231" text-anchor="end">MaxSales</text>
+  </g>  <rect x="178" y="251" width="12" height="12" fill="#E6E6E6" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="88" y="266" font-size="14" fill="#141421">1</text><text x="198" y="266" font-size="14" font-weight="700" fill="#141421">VERY LOW</text>  <text x="400" y="266" font-size="14" fill="#141421" text-anchor="end">1</text><text x="512" y="266" font-size="14" fill="#141421" text-anchor="end">500</text>  <line x1="76" y1="278" x2="524" y2="278" stroke="#EDEDED" stroke-width="1"/>  <rect x="178" y="287" width="12" height="12" fill="#C9DCE7" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="88" y="302" font-size="14" fill="#141421">2</text><text x="198" y="302" font-size="14" font-weight="700" fill="#141421">LOW</text>  <text x="400" y="302" font-size="14" fill="#141421" text-anchor="end">500</text><text x="512" y="302" font-size="14" fill="#141421" text-anchor="end">1.000</text>  <line x1="76" y1="314" x2="524" y2="314" stroke="#EDEDED" stroke-width="1"/>  <rect x="178" y="323" width="12" height="12" fill="#A9AAAA" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="88" y="338" font-size="14" fill="#141421">3</text><text x="198" y="338" font-size="14" font-weight="700" fill="#141421">MEDIUM</text>  <text x="400" y="338" font-size="14" fill="#141421" text-anchor="end">1.000</text><text x="512" y="338" font-size="14" fill="#141421" text-anchor="end">2.000</text>  <line x1="76" y1="350" x2="524" y2="350" stroke="#EDEDED" stroke-width="1"/>  <rect x="178" y="359" width="12" height="12" fill="#70706F" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="88" y="374" font-size="14" fill="#141421">4</text><text x="198" y="374" font-size="14" font-weight="700" fill="#141421">HIGH</text>  <text x="400" y="374" font-size="14" fill="#141421" text-anchor="end">2.000</text><text x="512" y="374" font-size="14" fill="#141421" text-anchor="end">3.000</text>  <line x1="76" y1="386" x2="524" y2="386" stroke="#EDEDED" stroke-width="1"/>  <rect x="178" y="395" width="12" height="12" fill="#141421" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="88" y="410" font-size="14" fill="#141421">5</text><text x="198" y="410" font-size="14" font-weight="700" fill="#141421">VERY HIGH</text>  <text x="400" y="410" font-size="14" fill="#141421" text-anchor="end">3.000</text><text x="512" y="410" font-size="14" fill="#141421" text-anchor="end">9.999.999</text>  <text x="76" y="436" font-size="12" fill="#70706F">Change the bands by changing the rows: no calculated columns needed.</text>
+  <!-- ==================== RIGHT: band scale ==================== -->
+  <rect x="580" y="170" width="560" height="280" fill="#FFFFFF"/>
+  <text x="596" y="197" font-size="14" font-weight="700" fill="#141421">Revenue of a customer</text>  <rect x="610.0" y="250" width="70.0" height="40" fill="#E6E6E6"/>  <text x="645.0" y="275" font-size="11" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>  <rect x="680.0" y="250" width="70.0" height="40" fill="#C9DCE7"/>  <text x="715.0" y="275" font-size="11" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>  <rect x="750.0" y="250" width="140.0" height="40" fill="#A9AAAA"/>  <text x="820.0" y="275" font-size="11" font-weight="700" fill="#141421" text-anchor="middle">MEDIUM</text>  <rect x="890.0" y="250" width="140.0" height="40" fill="#70706F"/>  <text x="960.0" y="275" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">HIGH</text>  <rect x="1030.0" y="250" width="84.00000000000001" height="40" fill="#141421"/>  <text x="1072.0" y="275" font-size="11" font-weight="700" fill="#F6F6F6" text-anchor="middle">VERY HIGH</text>  <path d="M1114.0 250 L1128.0 270 L1114.0 290 Z" fill="#141421"/>  <line x1="610.0" y1="290" x2="610.0" y2="298" stroke="#141421" stroke-width="1"/>  <text x="610.0" y="312" font-size="11" fill="#141421" text-anchor="middle">1</text>  <line x1="680.0" y1="290" x2="680.0" y2="298" stroke="#141421" stroke-width="1"/>  <text x="680.0" y="312" font-size="11" fill="#141421" text-anchor="middle">500</text>  <line x1="750.0" y1="290" x2="750.0" y2="298" stroke="#141421" stroke-width="1"/>  <text x="750.0" y="312" font-size="11" fill="#141421" text-anchor="middle">1.000</text>  <line x1="890.0" y1="290" x2="890.0" y2="298" stroke="#141421" stroke-width="1"/>  <text x="890.0" y="312" font-size="11" fill="#141421" text-anchor="middle">2.000</text>  <line x1="1030.0" y1="290" x2="1030.0" y2="298" stroke="#141421" stroke-width="1"/>  <text x="1030.0" y="312" font-size="11" fill="#141421" text-anchor="middle">3.000</text>  <line x1="750.0" y1="236" x2="750.0" y2="250" stroke="#F39454" stroke-width="2"/>  <circle cx="750.0" cy="232" r="5" fill="#F39454"/>  <text x="760.0" y="228" font-size="12" font-weight="700" fill="#F39454">revenue 1.000 → MEDIUM</text>  <rect x="596" y="340" width="528" height="34" fill="#141421"/>
+  <text x="610" y="362" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#F6F6F6">[Revenue] <tspan fill="#F39454">&gt;=</tspan> MinSales <tspan fill="#F39454">&amp;&amp;</tspan> [Revenue] <tspan fill="#F39454">&lt;</tspan> MaxSales</text>
+  <text x="596" y="400" font-size="13" fill="#141421">MinSales is <tspan font-weight="700">in</tspan> the band, MaxSales is <tspan font-weight="700">out</tspan>:</text>
+  <text x="596" y="418" font-size="13" fill="#141421">every revenue lands in exactly one band.</text>
+  <!-- ==================== Explanation ==================== -->
+  <use href="#brand-arrow" x="60" y="472"/>
+  <text x="86" y="488" font-size="17" font-weight="700" fill="#141421">Disconnected table</text>
+  <text x="60" y="512" font-size="14" fill="#141421">No relationship with Sales or Customers. The selected band is only</text>
+  <text x="60" y="530" font-size="14" fill="#141421">read by the measure, via VALUES ( SalesBand[MinSales] ) and [MaxSales].</text>
+
+  <use href="#brand-arrow" x="620" y="472"/>
+  <text x="646" y="488" font-size="17" font-weight="700" fill="#141421">Lower bound in, upper bound out</text>
+  <text x="620" y="512" font-size="14" fill="#141421">With &gt;= MinSales and &lt; MaxSales the bands never overlap,</text>
+  <text x="620" y="530" font-size="14" fill="#141421">so a revenue of exactly 1.000 is MEDIUM, not LOW.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="554" x2="1140" y2="554" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="588" font-size="20" fill="#141421">One row per band: the bands are <tspan font-weight="700">data</tspan>, not code.</text>
+  <text x="1140" y="587" font-size="14" fill="#70706F" text-anchor="end">Next: Customers (#)</text>
+</svg>

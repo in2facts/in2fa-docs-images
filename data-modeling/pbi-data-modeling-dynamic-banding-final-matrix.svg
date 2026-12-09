@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="620" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Dynamic banding</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Grand Total with SUMX</text>
+  <rect x="476" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">SUMX iterates the bands and adds up their customers, so the Total row gets a value for every year.</text>
+  <!-- ==================== LEFT: matrix ==================== -->
+  <rect x="60" y="170" width="540" height="300" fill="#FFFFFF"/>
+  <text x="76" y="197" font-size="14" font-weight="700" fill="#141421">Customers (#) per band and year</text>
+  <rect x="76" y="210" width="508" height="32" fill="#141421"/>
+  <g font-size="13" font-weight="700" fill="#F6F6F6">
+    <text x="88" y="231">Band</text>
+    <text x="320" y="231" text-anchor="end">2005</text><text x="408" y="231" text-anchor="end">2006</text>
+    <text x="496" y="231" text-anchor="end">2007</text><text x="572" y="231" text-anchor="end">2008</text>
+  </g>  <rect x="428" y="242" width="80" height="180" fill="#FBD3B8" fill-opacity="0.45"/>  <line x1="76" y1="272" x2="584" y2="272" stroke="#EDEDED" stroke-width="1"/>  <rect x="88" y="252" width="10" height="10" fill="#E6E6E6" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="106" y="262" font-size="13" fill="#141421">VERY LOW</text>  <text x="320" y="262" font-size="13" fill="#141421" text-anchor="end"></text>  <text x="408" y="262" font-size="13" fill="#141421" text-anchor="end"></text>  <text x="496" y="262" font-size="13" fill="#141421" text-anchor="end">4.425</text>  <text x="572" y="262" font-size="13" fill="#141421" text-anchor="end">5.906</text>  <line x1="76" y1="302" x2="584" y2="302" stroke="#EDEDED" stroke-width="1"/>  <rect x="88" y="282" width="10" height="10" fill="#C9DCE7" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="106" y="292" font-size="13" fill="#141421">LOW</text>  <text x="320" y="292" font-size="13" fill="#141421" text-anchor="end">113</text>  <text x="408" y="292" font-size="13" fill="#141421" text-anchor="end">401</text>  <text x="496" y="292" font-size="13" fill="#141421" text-anchor="end">1.190</text>  <text x="572" y="292" font-size="13" fill="#141421" text-anchor="end">1.673</text>  <line x1="76" y1="332" x2="584" y2="332" stroke="#EDEDED" stroke-width="1"/>  <rect x="88" y="312" width="10" height="10" fill="#A9AAAA" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="106" y="322" font-size="13" fill="#141421">MEDIUM</text>  <text x="320" y="322" font-size="13" fill="#141421" text-anchor="end"></text>  <text x="408" y="322" font-size="13" fill="#141421" text-anchor="end">146</text>  <text x="496" y="322" font-size="13" fill="#141421" text-anchor="end">888</text>  <text x="572" y="322" font-size="13" fill="#141421" text-anchor="end">1.396</text>  <line x1="76" y1="362" x2="584" y2="362" stroke="#EDEDED" stroke-width="1"/>  <rect x="88" y="342" width="10" height="10" fill="#70706F" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="106" y="352" font-size="13" fill="#141421">HIGH</text>  <text x="320" y="352" font-size="13" fill="#141421" text-anchor="end"></text>  <text x="408" y="352" font-size="13" fill="#141421" text-anchor="end">1.083</text>  <text x="496" y="352" font-size="13" fill="#141421" text-anchor="end">2.305</text>  <text x="572" y="352" font-size="13" fill="#141421" text-anchor="end">2.086</text>  <line x1="76" y1="392" x2="584" y2="392" stroke="#EDEDED" stroke-width="1"/>  <rect x="88" y="372" width="10" height="10" fill="#141421" stroke="#A9AAAA" stroke-width="0.5"/>  <text x="106" y="382" font-size="13" fill="#141421">VERY HIGH</text>  <text x="320" y="382" font-size="13" fill="#141421" text-anchor="end">900</text>  <text x="408" y="382" font-size="13" fill="#141421" text-anchor="end">1.047</text>  <text x="496" y="382" font-size="13" fill="#141421" text-anchor="end">501</text>  <text x="572" y="382" font-size="13" fill="#141421" text-anchor="end">316</text>  <line x1="76" y1="392" x2="584" y2="392" stroke="#141421" stroke-width="1.5"/>  <text x="88" y="412" font-size="13" font-weight="700" fill="#141421">Total</text>  <text x="320" y="412" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">1.013</text>  <text x="408" y="412" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">2.677</text>  <text x="496" y="412" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">9.309</text>  <text x="572" y="412" font-size="13" font-weight="700" fill="#F39454" text-anchor="end">11.377</text>  <text x="76" y="452" font-size="12" fill="#70706F">2007: 4.425 + 1.190 + 888 + 2.305 + 501 = <tspan font-weight="700" fill="#F39454">9.309</tspan></text>
+  <!-- ==================== RIGHT ==================== -->
+  <rect x="640" y="170" width="500" height="300" fill="#FFFFFF"/>  <text x="656" y="197" font-size="14" font-weight="700" fill="#141421">How SUMX fills the Total of 2007</text>
+  <rect x="656" y="210" width="468" height="52" fill="#141421"/>
+  <text x="668" y="231" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#F6F6F6"><tspan fill="#C9DCE7">Customers (#)</tspan> = <tspan fill="#F39454">SUMX</tspan> ( <tspan fill="#F39454">VALUES</tspan> ( SalesBand[Band] ),</text>
+  <text xml:space="preserve" x="668" y="251" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#F6F6F6">                  [Customers (#) (internal)] )</text>
+  <text x="656" y="284" font-size="12" fill="#70706F">one band at a time, result kept in RAM</text>  <rect x="656" y="296" width="90" height="20" fill="#E6E6E6"/>  <text x="701" y="310" font-size="10" font-weight="700" fill="#141421" text-anchor="middle">VERY LOW</text>  <text x="762" y="311" font-size="12" fill="#70706F">→ [Customers (#) (internal)]</text>  <text x="1000" y="311" font-size="14" fill="#141421" text-anchor="end">4.425</text>  <rect x="656" y="320" width="90" height="20" fill="#C9DCE7"/>  <text x="701" y="334" font-size="10" font-weight="700" fill="#141421" text-anchor="middle">LOW</text>  <text x="762" y="335" font-size="12" fill="#70706F">→ [Customers (#) (internal)]</text>  <text x="1000" y="335" font-size="14" fill="#141421" text-anchor="end">+ 1.190</text>  <rect x="656" y="344" width="90" height="20" fill="#A9AAAA"/>  <text x="701" y="358" font-size="10" font-weight="700" fill="#141421" text-anchor="middle">MEDIUM</text>  <text x="762" y="359" font-size="12" fill="#70706F">→ [Customers (#) (internal)]</text>  <text x="1000" y="359" font-size="14" fill="#141421" text-anchor="end">+ 888</text>  <rect x="656" y="368" width="90" height="20" fill="#70706F"/>  <text x="701" y="382" font-size="10" font-weight="700" fill="#F6F6F6" text-anchor="middle">HIGH</text>  <text x="762" y="383" font-size="12" fill="#70706F">→ [Customers (#) (internal)]</text>  <text x="1000" y="383" font-size="14" fill="#141421" text-anchor="end">+ 2.305</text>  <rect x="656" y="392" width="90" height="20" fill="#141421"/>  <text x="701" y="406" font-size="10" font-weight="700" fill="#F6F6F6" text-anchor="middle">VERY HIGH</text>  <text x="762" y="407" font-size="12" fill="#70706F">→ [Customers (#) (internal)]</text>  <text x="1000" y="407" font-size="14" fill="#141421" text-anchor="end">+ 501</text>  <line x1="900" y1="420" x2="1000" y2="420" stroke="#141421" stroke-width="1.5"/>  <text x="762" y="442" font-size="13" font-weight="700" fill="#141421">SUM</text>  <text x="1000" y="442" font-size="16" font-weight="700" fill="#F39454" text-anchor="end">9.309</text>
+  <!-- ==================== Explanation ==================== -->
+  <use href="#brand-arrow" x="60" y="492"/>
+  <text x="86" y="508" font-size="17" font-weight="700" fill="#141421">Iterate the bands</text>
+  <text x="60" y="532" font-size="14" fill="#141421">SUMX puts one band at a time in the filter context, so the</text>
+  <text x="60" y="550" font-size="14" fill="#141421">internal measure passes HASONEVALUE for each of the five bands.</text>
+
+  <use href="#brand-arrow" x="620" y="492"/>
+  <text x="646" y="508" font-size="17" font-weight="700" fill="#141421">Sum per year is correct</text>
+  <text x="620" y="532" font-size="14" fill="#141421">A customer has one revenue per year and so lands in exactly one</text>
+  <text x="620" y="550" font-size="14" fill="#141421">band: the five counts add up to the customers of that year.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="574" x2="1140" y2="574" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="608" font-size="20" fill="#141421"><tspan font-weight="700">SUMX</tspan> over the bands: a value on every Total of a year.</text>
+  <text x="1140" y="607" font-size="14" fill="#70706F" text-anchor="end">Next: no Grand Total for the columns</text>
+</svg>
