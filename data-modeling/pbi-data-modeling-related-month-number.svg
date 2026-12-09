@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="arrow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#F39454"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="740" fill="#F6F6F6"/>
+
+  <!-- Header -->
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421">Rolling 12 months average</text>
+  <text x="1140" y="56" font-size="14" fill="#141421" text-anchor="end">Data modeling</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="500" lengthAdjust="spacing">Month number with RELATED</text>
+  <rect x="568" y="106" width="22" height="6" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" fill="#70706F">The Sales table has no month column. RELATED fetches it from OrderDate, for every sales row.</text>
+
+  <!-- ==================== LEFT: OrderDate (one side) ==================== -->
+  <text x="60" y="200" font-size="20" font-weight="700" fill="#141421">OrderDate <tspan font-size="14" font-weight="400" fill="#70706F">the one side</tspan></text>
+
+  <rect x="60" y="230" width="340" height="36" fill="#141421"/>
+  <g font-size="14" font-weight="700" fill="#F6F6F6">
+    <text x="76" y="253">FullDate</text>
+    <text x="388" y="253" text-anchor="end">MonthNumber</text>
+  </g>
+  <rect x="60" y="266" width="340" height="102" fill="#FFFFFF"/>
+  <rect x="60" y="300" width="340" height="34" fill="#F39454" fill-opacity="0.18"/>
+  <g stroke="#D7D8D8" stroke-width="1">
+    <line x1="60" y1="300" x2="400" y2="300"/><line x1="60" y1="334" x2="400" y2="334"/>
+  </g>
+  <g font-size="15" fill="#141421">
+    <text x="76" y="288">05-Aug-2024</text><text x="388" y="288" text-anchor="end">8</text>
+    <text x="76" y="322" font-weight="700">06-Aug-2024</text><text x="388" y="322" text-anchor="end" font-weight="700">8</text>
+    <text x="76" y="356">07-Aug-2024</text><text x="388" y="356" text-anchor="end">8</text>
+  </g>
+  <rect x="290" y="300" width="110" height="34" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="290" y="390" font-size="13" font-weight="700" fill="#F39454">one value!</text>
+  <text x="60" y="390" font-size="12" fill="#70706F">one row per day</text>
+
+  <!-- relationship 1 -> * -->
+  <line x1="402" y1="248" x2="538" y2="248" stroke="#70706F" stroke-width="1.5"/>
+  <text x="410" y="240" font-size="14" font-weight="700" fill="#141421">1</text>
+  <text x="526" y="242" font-size="16" font-weight="700" fill="#141421"><tspan font-family="Consolas, 'Courier New', monospace">*</tspan></text>
+
+  <!-- RELATED lookup: many -> one -->
+  <path d="M538 447 C470 447, 470 317, 404 317" fill="none" stroke="#F39454" stroke-width="2.5" marker-end="url(#arrow-head)"/>
+  <text x="458" y="420" font-size="13" font-weight="700" fill="#F39454" text-anchor="middle">RELATED</text>
+  <text x="458" y="436" font-size="12" fill="#70706F" text-anchor="middle">many → 1</text>
+
+  <!-- ==================== RIGHT: Sales (many side) ==================== -->
+  <text x="540" y="200" font-size="20" font-weight="700" fill="#141421">Sales <tspan font-size="14" font-weight="400" fill="#70706F">the many side</tspan></text>
+  <text x="1140" y="200" font-size="13" font-weight="700" fill="#141421" text-anchor="end"><tspan fill="#70706F" font-weight="400">new </tspan>calculated column</text>
+  <line x1="1124" y1="208" x2="1124" y2="226" stroke="#70706F" stroke-width="1"/>
+
+  <rect x="540" y="230" width="600" height="36" fill="#141421"/>
+  <rect x="940" y="230" width="200" height="36" fill="#70706F"/>
+  <g font-size="14" font-weight="700" fill="#F6F6F6">
+    <text x="556" y="253">OrderID</text>
+    <text x="670" y="253">OrderDate</text>
+    <text x="916" y="253" text-anchor="end">Revenue</text>
+    <text x="1124" y="253" text-anchor="end">Month Nbr</text>
+  </g>
+  <rect x="540" y="266" width="600" height="232" fill="#FFFFFF"/>
+  <rect x="940" y="266" width="200" height="136" fill="#C9DCE7" fill-opacity="0.6"/>
+  <rect x="940" y="430" width="200" height="68" fill="#C9DCE7" fill-opacity="0.6"/>
+  <rect x="540" y="430" width="600" height="34" fill="#F39454" fill-opacity="0.18"/>
+  <g stroke="#D7D8D8" stroke-width="1">
+    <line x1="540" y1="300" x2="1140" y2="300"/><line x1="540" y1="334" x2="1140" y2="334"/>
+    <line x1="540" y1="368" x2="1140" y2="368"/><line x1="540" y1="402" x2="1140" y2="402"/>
+    <line x1="540" y1="430" x2="1140" y2="430"/><line x1="540" y1="464" x2="1140" y2="464"/>
+  </g>
+  <g font-size="15" fill="#141421">
+    <text x="556" y="288">SO-1001</text><text x="670" y="288">14-Mar-2024</text><text x="916" y="288" text-anchor="end">€ 4.200</text><text x="1124" y="288" text-anchor="end">3</text>
+    <text x="556" y="322">SO-1002</text><text x="670" y="322">28-Mar-2024</text><text x="916" y="322" text-anchor="end">€ 8.300</text><text x="1124" y="322" text-anchor="end">3</text>
+    <text x="556" y="356">SO-1003</text><text x="670" y="356">30-Apr-2024</text><text x="916" y="356" text-anchor="end">€ 0</text><text x="1124" y="356" text-anchor="end">4</text>
+    <text x="556" y="390">SO-1004</text><text x="670" y="390">31-May-2024</text><text x="916" y="390" text-anchor="end">€ 0</text><text x="1124" y="390" text-anchor="end">5</text>
+    <text x="556" y="456" font-weight="700">SO-1005</text><text x="670" y="456" font-weight="700">06-Aug-2024</text><text x="916" y="456" text-anchor="end" font-weight="700">€ 9.100</text><text x="1124" y="456" text-anchor="end" font-weight="700">8</text>
+    <text x="556" y="490">SO-1006</text><text x="670" y="490">21-Aug-2024</text><text x="916" y="490" text-anchor="end">€ 5.100</text><text x="1124" y="490" text-anchor="end">8</text>
+  </g>
+  <!-- gap: no rows for the blank months -->
+  <rect x="541" y="403" width="598" height="26" fill="#F6F6F6"/>
+  <line x1="556" y1="416" x2="640" y2="416" stroke="#A9AAAA" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="670" y="421" font-size="13" fill="#A9AAAA">Jun and Jul-2024: store closed, no rows</text>
+  <line x1="1040" y1="416" x2="1124" y2="416" stroke="#A9AAAA" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <rect x="540" y="430" width="600" height="34" fill="none" stroke="#F39454" stroke-width="2"/>
+
+  <text x="540" y="520" font-size="13" fill="#70706F">Current row: OrderDate 06-Aug-2024 → MonthNumber 8</text>
+  <text x="1140" y="520" font-size="13" fill="#70706F" text-anchor="end">Filled row by row, stored in the model</text>
+
+  <!-- ==================== Code ==================== -->
+  <rect x="60" y="540" width="1080" height="40" fill="#141421"/>
+  <text x="80" y="566" font-family="Consolas, 'Courier New', monospace" font-size="16" fill="#F6F6F6">Month Nbr = <tspan fill="#F39454">RELATED</tspan> ( <tspan fill="#C9DCE7">OrderDate[MonthNumber]</tspan> )   <tspan fill="#70706F">-- calculated column in the Sales table</tspan></text>
+
+  <!-- ==================== Explanation ==================== -->
+  <use href="#brand-arrow" x="60" y="598"/>
+  <text x="86" y="614" font-size="17" font-weight="700" fill="#141421">RELATED ( &lt;ColumnName&gt; )</text>
+  <text x="60" y="638" font-size="14" fill="#141421">Follows many-to-one relationships, needs a row context</text>
+  <text x="60" y="656" font-size="14" fill="#141421">and returns a single value of any type.</text>
+
+  <use href="#brand-arrow" x="650" y="598"/>
+  <text x="676" y="614" font-size="17" font-weight="700" fill="#141421">Ready to count months</text>
+  <text x="650" y="638" font-size="14" fill="#141421">DISTINCTCOUNT ( Sales[Month Nbr] ) counts the months with rows:</text>
+  <text x="650" y="656" font-size="14" fill="#141421">zero months (4, 5) count, blank months (6, 7) have no rows.</text>
+
+  <!-- ==================== Key message ==================== -->
+  <line x1="60" y1="678" x2="1140" y2="678" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="714" font-size="20" fill="#141421">One month number from OrderDate, <tspan font-weight="700">for every row</tspan> of Sales.</text>
+  <text x="1140" y="713" font-size="14" fill="#70706F" text-anchor="end">Next: Months (#) (R12m)</text>
+</svg>
