@@ -20,7 +20,7 @@
   <text x="106" y="136" font-size="15" font-weight="700" fill="#1F3A5F">Live connected or composite models</text>
   <rect x="410" y="118" width="120" height="24" rx="12" fill="#FBE3E0" stroke="#C8473A"/>
   <text x="470" y="135" font-size="12" font-weight="700" fill="#A0392E" text-anchor="middle">✗ Not supported</text>
-  <text x="80" y="160" font-size="13" fill="#2E3B4E">You can't use calendars in these models.</text>
+  <text x="80" y="160" font-size="13" fill="#2E3B4E">You can't use local calendars in these models.</text>
 
   <g text-anchor="middle">
     <rect x="80" y="180" width="140" height="84" rx="6" fill="#E3F2E8" stroke="#3E8E5A" stroke-width="1.5"/>
