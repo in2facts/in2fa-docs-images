@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="640" viewBox="0 0 1120 640" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Is the filter on a column kept or cleared by a time shift?</title>
+  <desc>Decision tree for one filtered column of the Date table. If the column is not tagged in any calendar of the Date table, its filter is kept by every shift; clear it with REMOVEFILTERS. If it is tagged and the shift is hierarchical (PARALLELPERIOD, TOTALYTD and others), the filter is cleared; the shifted category and the categories above it get the new period; keep a filter with VALUES. If the shift is lateral (DATEADD, SAMEPERIODLASTYEAR) and the column belongs to the shifted category or a category above or below it, the filter is cleared and shifted; otherwise it is kept.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+  <rect width="1120" height="640" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Is the filter on a column kept or cleared?</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Follow one filtered column of the Date table through a time shift.</text>
+  <rect x="170.0" y="100.0" width="380" height="44" rx="22.0" fill="#1F3A5F"/>
+  <text x="360" y="127" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">A filter on a column of the Date table</text>
+  <path d="M360,144 L360,176" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <path d="M360,176.0 L525.0,224 L360,272.0 L195.0,224 Z" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="360" y="220.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">Tagged in any calendar</text>
+  <text x="360" y="237.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">of the Date table?</text>
+  <path d="M525,224 L640,224" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="545" y="215" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">No</text>
+  <rect x="640" y="209" width="120" height="30" rx="15" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.4"/>
+  <text x="700.0" y="229" font-size="14" font-weight="700" fill="#1D5E3A" text-anchor="middle">✓ kept</text>
+  <text x="776" y="216" font-size="12.5" fill="#5B6B7F">filter-keep column</text>
+  <text x="776" y="233" font-size="12.5" fill="#5B6B7F">clear it with <tspan font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E">REMOVEFILTERS ( 'Date'[Column] )</tspan></text>
+  <path d="M360,272 L360,314" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="370" y="298" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">Yes</text>
+  <path d="M360,314.0 L525.0,362 L360,410.0 L195.0,362 Z" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="360" y="358.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">Lateral or</text>
+  <text x="360" y="375.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">hierarchical shift?</text>
+  <path d="M525,362 L640,362" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="545" y="353" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">Hierarchical</text>
+  <rect x="640" y="347" width="120" height="30" rx="15" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.4"/>
+  <text x="700.0" y="367" font-size="14" font-weight="700" fill="#8A1F1B" text-anchor="middle">✕ cleared</text>
+  <text x="776" y="354" font-size="12.5" fill="#5B6B7F">the shifted category and above get the new period</text>
+  <text x="776" y="371" font-size="12.5" fill="#5B6B7F">keep it with <tspan font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E">VALUES ( 'Date'[Column] )</tspan></text>
+  <path d="M360,410 L360,452" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="370" y="436" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">Lateral</text>
+  <path d="M360,452.0 L525.0,500 L360,548.0 L195.0,500 Z" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="360" y="496.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">Shifted category, or a</text>
+  <text x="360" y="513.5" font-size="13.5" font-weight="700" fill="#5C4A00" text-anchor="middle">category above or below it?</text>
+  <path d="M525,500 L640,500" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="545" y="491" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">Yes</text>
+  <rect x="640" y="485" width="180" height="30" rx="15" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.4"/>
+  <text x="730.0" y="505" font-size="14" font-weight="700" fill="#5C4A00" text-anchor="middle">↺ cleared + shifted</text>
+  <text x="836" y="492" font-size="12.5" fill="#5B6B7F">Month of Year 8 → 5</text>
+  <text x="836" y="509" font-size="12.5" fill="#5B6B7F">when shifting one quarter back</text>
+  <path d="M360,548 L360,590" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#arr)"/>
+  <text x="370" y="574" font-size="12.5" font-weight="700" fill="#5B6B7F" text-anchor="start">No</text>
+  <rect x="300" y="590" width="120" height="30" rx="15" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.4"/>
+  <text x="360.0" y="610" font-size="14" font-weight="700" fill="#1D5E3A" text-anchor="middle">✓ kept</text>
+  <text x="436" y="601" font-size="12.5" fill="#5B6B7F">time-related columns, other categories, other calendars</text>
+</svg>
