@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Filter-keep and filter-clear: lateral versus hierarchical shift</title>
+  <desc>For each kind of column, whether a lateral shift (DATEADD, SAMEPERIODLASTYEAR) or a hierarchical shift (PARALLELPERIOD, TOTALYTD and others) keeps or clears its filter. The shifted category, the categories above it and, for a lateral shift, the categories below it are cleared and then shifted. A hierarchical shift clears the categories below the shifted one. Time-related columns, and columns tagged in another calendar on the same Date table are kept by a lateral shift and cleared by a hierarchical shift. Columns not tagged in any calendar are kept by both. Remedies: REMOVEFILTERS to clear a filter-keep column, VALUES to keep a filter on a tagged column, one calendar per visual, and check the tags because the Date table itself is not cleared.</desc>
+  <rect width="1120" height="650" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Which filters survive a time shift?</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">It depends on how the column is tagged, and on the kind of shift.</text>
+  <path d="M70,96 H1050 A10,10 0 0 1 1060,106 V152 H60 V106 A10,10 0 0 1 70,96 Z" fill="#1F3A5F"/>
+  <text x="80" y="129" font-size="14" font-weight="700" fill="#FFFFFF">Column</text>
+  <text x="715.0" y="120" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Lateral shift</text>
+  <text x="715.0" y="140" font-size="11.5" fill="#C9D6E8" font-family="Consolas, Menlo, monospace" text-anchor="middle">DATEADD · SAMEPERIODLASTYEAR</text>
+  <text x="945.0" y="120" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Hierarchical shift</text>
+  <text x="945.0" y="140" font-size="11.5" fill="#C9D6E8" font-family="Consolas, Menlo, monospace" text-anchor="middle">PARALLELPERIOD · TOTALYTD · …</text>
+  <rect x="60" y="152" width="1000" height="54" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <rect x="72" y="158" width="96" height="42" rx="6" fill="#F4F6F9"/>
+  <rect x="83" y="164" width="74" height="13" rx="6.5" fill="#1F3A5F"/>
+  <text x="120.0" y="173.5" font-size="8.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Year</text>
+  <rect x="83" y="181" width="74" height="13" rx="6.5" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.2"/>
+  <text x="120" y="190.5" font-size="8.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Quarter (shift)</text>
+  <line x1="120" y1="177" x2="120" y2="181" stroke="#9DB2CF" stroke-width="1.3"/>
+  <text x="184" y="175" font-size="14" font-weight="700" fill="#1F3A5F">Shifted category and categories above it</text>
+  <text x="184" y="193" font-size="12" fill="#5B6B7F">Year, when shifting by QUARTER</text>
+  <rect x="640.0" y="166" width="150" height="26" rx="13" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="715.0" y="183.5" font-size="13" font-weight="600" fill="#5C4A00" text-anchor="middle">↺  cleared + shifted</text>
+  <rect x="870.0" y="166" width="150" height="26" rx="13" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="945.0" y="183.5" font-size="13" font-weight="600" fill="#5C4A00" text-anchor="middle">↺  cleared + shifted</text>
+  <rect x="60" y="206" width="1000" height="54" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <rect x="72" y="212" width="96" height="42" rx="6" fill="#F4F6F9"/>
+  <rect x="83" y="218" width="74" height="13" rx="6.5" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.2"/>
+  <text x="120" y="227.5" font-size="8.5" font-weight="600" fill="#5C4A00" text-anchor="middle">Quarter (shift)</text>
+  <rect x="83" y="235" width="74" height="13" rx="6.5" fill="#1F3A5F"/>
+  <text x="120.0" y="244.5" font-size="8.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Month of Year</text>
+  <line x1="120" y1="231" x2="120" y2="235" stroke="#9DB2CF" stroke-width="1.3"/>
+  <text x="184" y="229" font-size="14" font-weight="700" fill="#1F3A5F">Categories below the shifted one</text>
+  <text x="184" y="247" font-size="12" fill="#5B6B7F">Month of Year, when shifting by QUARTER</text>
+  <rect x="640.0" y="220" width="150" height="26" rx="13" fill="#FFF3C4" stroke="#E0B100" stroke-width="1.3"/>
+  <text x="715.0" y="237.5" font-size="13" font-weight="600" fill="#5C4A00" text-anchor="middle">↺  cleared + shifted</text>
+  <rect x="893.0" y="220" width="104" height="26" rx="13" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.3"/>
+  <text x="945.0" y="237.5" font-size="13" font-weight="600" fill="#8A1F1B" text-anchor="middle">✕  cleared</text>
+  <rect x="60" y="260" width="1000" height="54" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <rect x="72" y="266" width="96" height="42" rx="6" fill="#F4F6F9"/>
+  <rect x="80" y="269" width="80" height="36" rx="4" fill="#FFFFFF" stroke="#9DB2CF"/>
+  <path d="M84,269 H156 A4,4 0 0 1 160,273 V280 H80 V273 A4,4 0 0 1 84,269 Z" fill="#9DB2CF"/>
+  <text x="120.0" y="277.5" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">same calendar</text>
+  <rect x="87" y="286" width="66" height="13" rx="6.5" fill="#FFFFFF" stroke="#1F3A5F" stroke-width="1.3" stroke-dasharray="3 2"/>
+  <text x="120.0" y="295.5" font-size="8.5" font-weight="600" fill="#1F3A5F" text-anchor="middle">IsWorkingDay</text>
+  <text x="184" y="283" font-size="14" font-weight="700" fill="#1F3A5F">Time-related column in the same calendar</text>
+  <text x="184" y="301" font-size="12" fill="#5B6B7F">IsWorkingDay in GregorianWithWorkingDay</text>
+  <rect x="663.0" y="274" width="104" height="26" rx="13" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="715.0" y="291.5" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">✓  kept</text>
+  <rect x="893.0" y="274" width="104" height="26" rx="13" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.3"/>
+  <text x="945.0" y="291.5" font-size="13" font-weight="600" fill="#8A1F1B" text-anchor="middle">✕  cleared</text>
+  <rect x="60" y="314" width="1000" height="54" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <rect x="72" y="320" width="96" height="42" rx="6" fill="#F4F6F9"/>
+  <rect x="78" y="323" width="22" height="36" rx="4" fill="#FFFFFF" stroke="#9DB2CF"/>
+  <path d="M82,323 H96 A4,4 0 0 1 100,327 V334 H78 V327 A4,4 0 0 1 82,323 Z" fill="#9DB2CF"/>
+  <text x="89.0" y="331.5" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">G</text>
+  <rect x="83" y="340" width="12" height="5" rx="2.5" fill="#E1E6ED"/>
+  <rect x="83" y="349" width="12" height="5" rx="2.5" fill="#E1E6ED"/>
+  <rect x="104" y="323" width="58" height="36" rx="4" fill="#FFFFFF" stroke="#9DB2CF"/>
+  <path d="M108,323 H158 A4,4 0 0 1 162,327 V334 H104 V327 A4,4 0 0 1 108,323 Z" fill="#9DB2CF"/>
+  <text x="133.0" y="331.5" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">Weekly</text>
+  <rect x="106" y="340" width="54" height="13" rx="6.5" fill="#1F3A5F"/>
+  <text x="133.0" y="349.5" font-size="8.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">Day of Week</text>
+  <text x="184" y="337" font-size="14" font-weight="700" fill="#1F3A5F">Column tagged in another calendar of the Date table</text>
+  <text x="184" y="355" font-size="12" fill="#5B6B7F">Day of Week tagged in Weekly, YTD on Gregorian</text>
+  <rect x="663.0" y="328" width="104" height="26" rx="13" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="715.0" y="345.5" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">✓  kept</text>
+  <rect x="893.0" y="328" width="104" height="26" rx="13" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.3"/>
+  <text x="945.0" y="345.5" font-size="13" font-weight="600" fill="#8A1F1B" text-anchor="middle">✕  cleared</text>
+  <rect x="60" y="368" width="1000" height="54" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <rect x="72" y="374" width="96" height="42" rx="6" fill="#F4F6F9"/>
+  <rect x="78" y="377" width="22" height="36" rx="4" fill="#FFFFFF" stroke="#9DB2CF"/>
+  <path d="M82,377 H96 A4,4 0 0 1 100,381 V388 H78 V381 A4,4 0 0 1 82,377 Z" fill="#9DB2CF"/>
+  <text x="89.0" y="385.5" font-size="7" font-weight="700" fill="#FFFFFF" text-anchor="middle">G</text>
+  <rect x="83" y="394" width="12" height="5" rx="2.5" fill="#E1E6ED"/>
+  <rect x="83" y="403" width="12" height="5" rx="2.5" fill="#E1E6ED"/>
+  <rect x="104" y="388" width="60" height="13" rx="6.5" fill="#1F3A5F"/>
+  <text x="134.0" y="397.5" font-size="8.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">IsWorkingDay</text>
+  <text x="184" y="391" font-size="14" font-weight="700" fill="#1F3A5F">Column not tagged in any calendar (filter-keep)</text>
+  <text x="184" y="409" font-size="12" fill="#5B6B7F">IsWorkingDay with the Gregorian calendar</text>
+  <rect x="663.0" y="382" width="104" height="26" rx="13" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="715.0" y="399.5" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">✓  kept</text>
+  <rect x="893.0" y="382" width="104" height="26" rx="13" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="945.0" y="399.5" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">✓  kept</text>
+  <line x1="600" y1="152" x2="600" y2="422" stroke="#E1E6ED"/>
+  <line x1="830" y1="152" x2="830" y2="422" stroke="#E1E6ED"/>
+  <rect x="60" y="96" width="1000" height="326" rx="10" fill="none" stroke="#C5CDD8"/>
+  <text x="60" y="456" font-size="11" fill="#8A96A5" letter-spacing="0.5">OTHER ISSUES AND THEIR REMEDY</text>
+  <rect x="60" y="470" width="235" height="150" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <text x="76" y="498" font-size="14" font-weight="700" fill="#1F3A5F">Clear a filter-keep column</text>
+  <text x="76" y="522" font-size="12.5" fill="#5B6B7F">Untagged columns keep their</text>
+  <text x="76" y="539" font-size="12.5" fill="#5B6B7F">filter in every shift.</text>
+  <rect x="76" y="560" width="203" height="44" rx="6" fill="#FFFFFF" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="88" y="578" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace" xml:space="preserve">REMOVEFILTERS (</text>
+  <text x="88" y="594" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace" xml:space="preserve">  'Date'[Column] )</text>
+  <rect x="315" y="470" width="235" height="150" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <text x="331" y="498" font-size="14" font-weight="700" fill="#1F3A5F">Keep a tagged column's filter</text>
+  <text x="331" y="522" font-size="12.5" fill="#5B6B7F">A hierarchical shift clears it,</text>
+  <text x="331" y="539" font-size="12.5" fill="#5B6B7F">e.g. a weekday slicer in YTD.</text>
+  <rect x="331" y="560" width="203" height="44" rx="6" fill="#FFFFFF" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="343" y="578" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace" xml:space="preserve">VALUES (</text>
+  <text x="343" y="594" font-size="12.5" fill="#2E3B4E" font-family="Consolas, Menlo, monospace" xml:space="preserve">  'Date'[Column] )</text>
+  <rect x="570" y="470" width="235" height="150" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <text x="586" y="498" font-size="14" font-weight="700" fill="#1F3A5F">Several calendars in one visual</text>
+  <text x="586" y="522" font-size="12.5" fill="#5B6B7F">Clearing runs on every</text>
+  <text x="586" y="539" font-size="12.5" fill="#5B6B7F">calendar of the Date table.</text>
+  <rect x="586" y="560" width="203" height="44" rx="6" fill="#FFFFFF" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="687.5" y="587" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">One calendar per visual</text>
+  <rect x="825" y="470" width="235" height="150" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <text x="841" y="498" font-size="14" font-weight="700" fill="#1F3A5F">Classical time-intel habits</text>
+  <text x="841" y="522" font-size="12.5" fill="#5B6B7F">The Date table is not cleared;</text>
+  <text x="841" y="539" font-size="12.5" fill="#5B6B7F">only tagged columns are.</text>
+  <rect x="841" y="560" width="203" height="44" rx="6" fill="#FFFFFF" stroke="#3C9D63" stroke-width="1.3"/>
+  <text x="942.5" y="587" font-size="13" font-weight="600" fill="#1D5E3A" text-anchor="middle">Check the tags first</text>
+</svg>
