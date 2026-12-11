@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="370" viewBox="0 0 1000 370" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>A calendar category with its primary and associated columns</title>
+  <desc>The Month category has the primary column Year Month and the associated columns Month Name Year and Month Key. A slicer on Month Name Year = January 2025 puts the Month category in context. DATEADD with -1 MONTH steps back one value in the primary column Year Month, 2025-01 becomes 2024-12, and clears the associated columns.</desc>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  <marker id="arrb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2F6DB5"/></marker></defs>
+  <rect width="1000" height="370" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#1F3A5F" text-anchor="start">One category, several columns</text>
+  <text x="40" y="68" font-size="14" font-weight="400" fill="#5B6B7F" text-anchor="start">Filter on any column of a category: time intelligence always calculates with the primary column.</text>
+  <rect x="40" y="126" width="190" height="96" rx="8" fill="#F4F6F9" stroke="#C9D2DE"/>
+  <text x="54" y="150" font-size="12.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Slicer: Month Name Year</text>
+  <rect x="54" y="164" width="14" height="14" rx="3" fill="#FFFFFF" stroke="#9AA8BA"/>
+  <text x="76" y="176" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">December 2024</text>
+  <rect x="54" y="190" width="14" height="14" rx="3" fill="#2F6DB5" stroke="#2F6DB5"/>
+  <path d="M57,197 l3,3 l5,-6" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  <text x="76" y="202" font-size="13" font-weight="700" fill="#2E3B4E" text-anchor="start">January 2025</text>
+  <rect x="302" y="103" width="370" height="164" rx="10" fill="#DDE3EA"/>
+  <rect x="300" y="100" width="370" height="164" rx="10" fill="#FFFFFF" stroke="#9AA8BA" stroke-width="1.3"/>
+  <path d="M310,100 H660 A10,10 0 0 1 670,110 V140 H300 V110 A10,10 0 0 1 310,100 Z" fill="#1F3A5F"/>
+  <text x="316" y="127" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start">Category: Month</text>
+  <text x="654" y="127" font-size="12" font-weight="400" fill="#C9D6E8" text-anchor="end">calendar Gregorian</text>
+  <rect x="306" y="146" width="358" height="34" rx="5" fill="#DCE8F7"/>
+  <rect x="316" y="153" width="78" height="20" rx="10" fill="#2F6DB5"/>
+  <text x="355" y="167" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Primary</text>
+  <text x="408" y="168" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">Year Month</text>
+  <text x="654" y="168" font-family="Consolas, Menlo, monospace" font-size="13" fill="#1F3A5F" text-anchor="end" xml:space="preserve">2025-01</text>
+  <rect x="306" y="186" width="358" height="34" rx="5" fill="#FFF4D6"/>
+  <rect x="316" y="193" width="78" height="20" rx="10" fill="#E8ECF1"/>
+  <text x="355" y="207" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="middle">Associated</text>
+  <text x="408" y="208" font-size="14" font-weight="400" fill="#2E3B4E" text-anchor="start">Month Name Year</text>
+  <text x="654" y="208" font-family="Consolas, Menlo, monospace" font-size="13" fill="#2E3B4E" text-anchor="end" xml:space="preserve">January 2025</text>
+  <rect x="316" y="233" width="78" height="20" rx="10" fill="#E8ECF1"/>
+  <text x="355" y="247" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="middle">Associated</text>
+  <text x="408" y="248" font-size="14" font-weight="400" fill="#2E3B4E" text-anchor="start">Month Key</text>
+  <text x="654" y="248" font-family="Consolas, Menlo, monospace" font-size="13" fill="#2E3B4E" text-anchor="end" xml:space="preserve">202501</text>
+  <path d="M230,202.0 H296" stroke="#5B6B7F" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+  <text x="265.0" y="194.0" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="middle">filter</text>
+  <path d="M674,202.0 C710,202.0 710,162.0 678,162.0" stroke="#2F6DB5" stroke-width="1.8" fill="none" marker-end="url(#arrb)"/>
+  <text x="710" y="186.0" font-size="12" font-weight="700" fill="#2F6DB5" text-anchor="start">uses</text>
+  <rect x="770" y="100" width="190" height="178" rx="10" fill="#E3F4E8" stroke="#A9D3B6"/>
+  <text x="786" y="126" font-size="13" font-weight="700" fill="#1D5E3A" text-anchor="start">Time shift</text>
+  <text x="786" y="152" font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E" text-anchor="start" xml:space="preserve">DATEADD (</text>
+  <text x="798" y="170" font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E" text-anchor="start" xml:space="preserve">'Gregorian',</text>
+  <text x="798" y="188" font-family="Consolas, Menlo, monospace" font-size="12" fill="#2E3B4E" text-anchor="start" xml:space="preserve">-1, MONTH )</text>
+  <text x="786" y="218" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Year Month</text>
+  <text x="786" y="242" font-family="Consolas, Menlo, monospace" font-size="14" fill="#5B6B7F" text-anchor="start" xml:space="preserve">2025-01</text>
+  <path d="M854,237 h30" stroke="#1D5E3A" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+  <text x="892" y="242" font-family="Consolas, Menlo, monospace" font-size="15" font-weight="700" fill="#1D5E3A" text-anchor="start" xml:space="preserve">2024-12</text>
+  <text x="786" y="264" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">associated columns: cleared</text>
+  <path d="M700,148.0 L764,148.0" stroke="none"/>
+  <path d="M746,162.0 C730,162.0 740,162.0 764,162.0" stroke="#5B6B7F" stroke-width="1.8" fill="none" marker-end="url(#arr)"/>
+  <rect x="40" y="302" width="920" height="64" rx="8" fill="#F4F6F9"/>
+  <text x="56" y="324" font-size="12.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Each category has exactly one primary column. Associated columns describe the same period in another form, e.g. a label for the</text>
+  <text x="56" y="344" font-size="12.5" font-weight="400" fill="#2E3B4E" text-anchor="start">report or a key for a relationship. A filter on any of them puts the category in context; the calculation steps through the primary column.</text>
+</svg>
