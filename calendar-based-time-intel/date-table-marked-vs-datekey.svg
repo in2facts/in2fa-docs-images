@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="922" viewBox="0 0 1400 922" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="944" viewBox="0 0 1400 944" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>Marked date table versus unmarked date table with an integer key</title>
   <desc>Left: a Date table marked as a date table on its Date column, which is of Date type, unique and complete, related to Sales[Order Date]. Classic time intelligence adds REMOVEFILTERS ( 'Date' ) implicitly. Right: an unmarked Date Demo table related to Sales[Order DateKey] on an integer DateKey. No REMOVEFILTERS is added, so every time-intelligence measure needs REMOVEFILTERS ( 'Date Demo' ) on the whole table. Both return the same values, for example a year to date of 1,559,647 for June 2022.</desc>
-  <rect width="1400" height="922" fill="#FFFFFF"/>
+  <rect width="1400" height="944" fill="#FFFFFF"/>
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F" text-anchor="start">Two ways to make classic time intelligence work</text>
   <text x="60" y="74" font-size="15" font-weight="400" fill="#5B6B7F" text-anchor="start">Marking the date table adds REMOVEFILTERS ( 'Date' ) implicitly; on an unmarked table with an integer key you add it yourself.</text>
-  <rect x="60" y="100" width="630" height="768" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <rect x="60" y="100" width="630" height="790" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
   <path d="M70,100 H680 A10,10 0 0 1 690,110 V154 H60 V110 A10,10 0 0 1 70,100 Z" fill="#1F3A5F"/>
   <text x="80" y="124" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Marked as a date table</text>
   <text x="80" y="144" font-size="13" font-weight="400" fill="#C9D6E8" text-anchor="start">relationship on the Date column</text>
-  <rect x="730" y="100" width="630" height="768" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <rect x="730" y="100" width="630" height="790" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
   <path d="M740,100 H1350 A10,10 0 0 1 1360,110 V154 H730 V110 A10,10 0 0 1 740,100 Z" fill="#1F3A5F"/>
   <text x="750" y="124" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Not marked</text>
   <text x="750" y="144" font-size="13" font-weight="400" fill="#C9D6E8" text-anchor="start">relationship on an integer DateKey column</text>
@@ -117,12 +117,13 @@
   <text x="100" y="753" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Year 2022, June: Sales Amount (ytd) = 1,559,647</text>
   <rect x="754" y="728" width="582" height="40" rx="8" fill="#E3F4E8"/>
   <text x="770" y="753" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Year 2022, June: Sales Amount (ytd) = 1,559,647</text>
-  <rect x="754" y="780" width="582" height="64" rx="8" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.5"/>
+  <rect x="754" y="780" width="582" height="86" rx="8" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.5"/>
   <path d="M776,794 l11,20 h-22 z" fill="#D9534F"/>
   <text x="776" y="811" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
   <text x="798" y="806" font-size="14.5" font-weight="700" fill="#8A1F1B" text-anchor="start">Without REMOVEFILTERS: no time intelligence!</text>
-  <text x="798" y="828" font-size="13" font-weight="400" fill="#8A1F1B" text-anchor="start">Year and Month survive: (ytd) June 2022 = 294,883, June only</text>
+  <text x="798" y="828" font-size="13" font-weight="400" fill="#8A1F1B" text-anchor="start">Year and Month survive and are combined with the dates (AND):</text>
+  <text x="798" y="850" font-size="13" fill="#8A1F1B">Month = Jun <tspan font-weight="800">AND</tspan> 1 Jan – 30 Jun 2022 → June only: (ytd) = 294,883</text>
   <circle cx="710" cy="748" r="15" fill="#1D5E3A"/>
   <text x="710" y="753" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">=</text>
-  <text x="60" y="898" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">A third set-up also adds REMOVEFILTERS implicitly: not marked, but the relationship is on a unique column of Date type, e.g. Date[Date] to Sales[Order Date].</text>
+  <text x="60" y="920" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">A third set-up also adds REMOVEFILTERS implicitly: not marked, but the relationship is on a unique column of Date type, e.g. Date[Date] to Sales[Order Date].</text>
 </svg>
