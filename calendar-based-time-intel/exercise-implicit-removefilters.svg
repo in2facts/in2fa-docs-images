@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="582" viewBox="0 0 1120 582" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>Without REMOVEFILTERS, the filters on Year and Month survive the time shift</title>
-  <desc>Matrix on the unmarked Date Demo table for 2022. The year-to-date without REMOVEFILTERS equals the month itself (Feb 412,482 instead of 662,710; Jun 294,883 instead of 1,559,647) and the same period last year without REMOVEFILTERS is blank (Jun: blank instead of 93,672). With REMOVEFILTERS on the whole Date Demo table the values are correct. The difference measure is not 0. After marking Date Demo as a date table, both versions match and the difference is 0.</desc>
+  <desc>Matrix on the unmarked Date Demo table for 2022. The report filters on Year and Month are combined with the dates of the function (AND): the year-to-date without REMOVEFILTERS equals the month itself (Feb 412,482 instead of 662,710; Jun 294,883 instead of 1,559,647) and the same period last year without REMOVEFILTERS is blank (Jun: blank instead of 93,672). With REMOVEFILTERS on the whole Date Demo table the values are correct. The difference measure is not 0. After marking Date Demo as a date table, both versions match and the difference is 0.</desc>
   <rect width="1120" height="582" fill="#FFFFFF"/>
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Without REMOVEFILTERS, Year and Month survive the shift</text>
-  <text x="60" y="74" font-size="15" fill="#5B6B7F">Matrix on the unmarked Date Demo table, related to Sales on an integer key. Wrong values in red.</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Report filters on other columns are combined with the dates of the function (<tspan font-weight="700" fill="#1F3A5F">AND</tspan>). Wrong values in red.</text>
   <path d="M68,100 H1032 A8,8 0 0 1 1040,108 V150 H60 V108 A8,8 0 0 1 68,100 Z" fill="#1F3A5F"/>
   <text x="72" y="130" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">Year</text>
   <text x="142" y="130" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">Month</text>
@@ -80,20 +80,20 @@
   <rect x="60.0" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
   <rect x="60.0" y="394" width="6" height="128" rx="3" fill="#D9534F"/>
   <text x="82.0" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">(ytd) no removefilters: the month</text>
-  <text x="82.0" y="452" font-size="13" fill="#5B6B7F">Month = Feb survives and meets</text>
-  <text x="82.0" y="472" font-size="13" fill="#5B6B7F">1 Jan – 28 Feb: only Feb is left.</text>
+  <text x="82.0" y="452" font-size="13" fill="#5B6B7F">Month = Jun <tspan font-weight="700" fill="#1F3A5F">AND</tspan> 1 Jan – 30 Jun 2022</text>
+  <text x="82.0" y="472" font-size="13" fill="#5B6B7F">leaves only June.</text>
   <text x="82.0" y="492" font-size="13" fill="#5B6B7F">Plausible, so the most dangerous.</text>
   <rect x="393.3333333333333" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
   <rect x="393.3333333333333" y="394" width="6" height="128" rx="3" fill="#D9534F"/>
   <text x="415.3333333333333" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">(sply) no removefilters: blank</text>
-  <text x="415.3333333333333" y="452" font-size="13" fill="#5B6B7F">Year = 2022 survives and meets</text>
-  <text x="415.3333333333333" y="472" font-size="13" fill="#5B6B7F">the dates of 2021: nothing is left.</text>
+  <text x="415.3333333333333" y="452" font-size="13" fill="#5B6B7F">Year = 2022 <tspan font-weight="700" fill="#1F3A5F">AND</tspan> June 2021</text>
+  <text x="415.3333333333333" y="472" font-size="13" fill="#5B6B7F">leaves nothing.</text>
   <text x="415.3333333333333" y="492" font-size="13" fill="#5B6B7F">Jan – Mar are blank in both: no 2021 sales.</text>
   <rect x="726.6666666666666" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
   <rect x="726.6666666666666" y="394" width="6" height="128" rx="3" fill="#3C9D63"/>
-  <text x="748.6666666666666" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">Mark Date Demo as a date table</text>
-  <text x="748.6666666666666" y="452" font-size="13" fill="#5B6B7F">Power BI adds REMOVEFILTERS itself:</text>
-  <text x="748.6666666666666" y="472" font-size="13" fill="#5B6B7F">both versions match, Δ = 0.</text>
-  <text x="748.6666666666666" y="492" font-size="13" fill="#5B6B7F">Unmark it to see the errors again.</text>
+  <text x="748.6666666666666" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">REMOVEFILTERS or mark as date table</text>
+  <text x="748.6666666666666" y="452" font-size="13" fill="#5B6B7F">Clears Year and Month first:</text>
+  <text x="748.6666666666666" y="472" font-size="13" fill="#5B6B7F">only the dates of the function remain.</text>
+  <text x="748.6666666666666" y="492" font-size="13" fill="#5B6B7F">Both versions match, Δ = 0.</text>
   <text x="60" y="556" font-size="13" fill="#5B6B7F">Measures with REMOVEFILTERS use REMOVEFILTERS ( 'Date Demo' ) on the whole table. Year 2022; April and May left out.</text>
 </svg>
