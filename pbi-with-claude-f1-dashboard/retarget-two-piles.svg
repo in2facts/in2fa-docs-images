@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <title>Retarget what exists: a reference your model has under another name is a generator edit; one your model does not have is model work</title>
+  <rect width="1200" height="720" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f8f5b"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f2955a"/></marker>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · RETARGET WHAT EXISTS · TWO PILES, OPPOSITE TREATMENTS</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Every dangling reference goes in one of two piles, and only one is a generator edit</text>
+    <rect x="60" y="104" width="380" height="404" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">WHAT PBIR_LINT HANDS YOU</text>
+    <rect x="84" y="148" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="148" width="5" height="40" fill="#2f8f5b"/>
+    <text x="98" y="164" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.table</text>
+    <text x="98" y="180" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Team.Team Name</text>
+    <rect x="84" y="194" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="194" width="5" height="40" fill="#2f8f5b"/>
+    <text x="98" y="210" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.object</text>
+    <text x="98" y="226" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Qualifying Result.Qualifying Position</text>
+    <rect x="84" y="240" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="240" width="5" height="40" fill="#d9712f"/>
+    <text x="98" y="256" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.object</text>
+    <text x="98" y="272" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Session Result.Rank Drivers by Points (pos)</text>
+    <rect x="84" y="286" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="286" width="5" height="40" fill="#d9712f"/>
+    <text x="98" y="302" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.object</text>
+    <text x="98" y="318" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Session Result.Points Δ RoR (pts)</text>
+    <rect x="84" y="332" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="332" width="5" height="40" fill="#d9712f"/>
+    <text x="98" y="348" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.object</text>
+    <text x="98" y="364" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Session Result.Team (txt)</text>
+    <rect x="84" y="378" width="332" height="40" rx="5" fill="#fafafa" stroke="#e3e4e6"/>
+    <rect x="84" y="378" width="5" height="40" fill="#d9712f"/>
+    <text x="98" y="394" font-family="Consolas, 'Courier New', monospace" font-size="11.5" font-weight="700" fill="#c0392b">ERROR ref.object</text>
+    <text x="98" y="410" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Session Result.Driver Card (svg)</text>
+    <text x="98" y="432" font-size="15" fill="#9a9da6">⋮</text>
+    <text x="84" y="460" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#c0392b">17 error(s), 0 warning(s)</text>
+    <text x="84" y="480" font-size="12" fill="#6e6e6e">The example run. Yours depends on your names.</text>
+    <path d="M444 250 C 480 250, 470 196, 506 196" fill="none" stroke="#2f8f5b" stroke-width="2.5" marker-end="url(#ag)"/>
+    <path d="M444 360 C 480 360, 470 404, 506 404" fill="none" stroke="#f2955a" stroke-width="2.5" marker-end="url(#ao)"/>
+    <rect x="516" y="104" width="624" height="190" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="540" y="134" font-size="13" letter-spacing="1" fill="#2f8f5b" font-weight="700">PILE 1 · YOUR MODEL HAS IT UNDER ANOTHER NAME</text>
+    <text x="540" y="160" font-size="14" fill="#151722"><tspan font-weight="700">Repoint the reference</tspan> in <tspan font-family="Consolas, 'Courier New', monospace">build_report.py</tspan>. A generator edit.</text>
+    <rect x="540" y="176" width="576" height="66" rx="6" fill="#151722"/>
+    <text x="556" y="200" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#e8a3a3">- pcol("Qualifying Result", "Qualifying Position")</text>
+    <text x="556" y="224" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9fd6b5">+ pcol("Qualifying Result", "Position")</text>
+    <text x="540" y="268" font-size="12.5" fill="#6e6e6e">Same for a Team table you called something else. The model stays exactly as it is:</text>
+    <text x="540" y="284" font-size="12.5" fill="#6e6e6e">the model is yours, and the report is the thing adapting to it.</text>
+    <rect x="516" y="312" width="624" height="200" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="2"/>
+    <text x="540" y="342" font-size="13" letter-spacing="1" fill="#d9712f" font-weight="700">PILE 2 · YOUR MODEL DOES NOT HAVE IT AT ALL</text>
+    <text x="540" y="368" font-size="14" fill="#151722"><tspan font-weight="700">Leave the reference alone and list it.</tspan> This is model work.</text>
+    <rect x="540" y="380" width="115" height="28" rx="14" fill="#fdf1e8" stroke="#f2955a"/>
+    <text x="597.5" y="399" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722" text-anchor="middle">Rank … (pos)</text>
+    <rect x="665" y="380" width="160" height="28" rx="14" fill="#fdf1e8" stroke="#f2955a"/>
+    <text x="745.0" y="399" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722" text-anchor="middle">Points Δ RoR (pts)</text>
+    <rect x="835" y="380" width="100" height="28" rx="14" fill="#fdf1e8" stroke="#f2955a"/>
+    <text x="885.0" y="399" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722" text-anchor="middle">Team (txt)</text>
+    <rect x="540" y="416" width="183" height="28" rx="14" fill="#fdf1e8" stroke="#f2955a"/>
+    <text x="631.5" y="435" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722" text-anchor="middle">Points By Round (txt)</text>
+    <rect x="733" y="416" width="206" height="28" rx="14" fill="#fdf1e8" stroke="#f2955a"/>
+    <text x="836.0" y="435" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722" text-anchor="middle">Average Qualifying (pos)</text>
+    <rect x="949" y="416" width="150" height="28" rx="14" fill="#ffffff" stroke="#9a9da6" stroke-dasharray="4 3"/>
+    <text x="1024.0" y="435" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e" text-anchor="middle">3 × (svg) · ch. 1.7</text>
+    <text x="540" y="486" font-size="12.5" fill="#6e6e6e">The six are built in the next section; the cards in 1.7. Renaming them in the generator would</text>
+    <text x="540" y="500" font-size="12.5" fill="#6e6e6e">only move the blank rectangle somewhere else.</text>
+    <rect x="60" y="524" width="1080" height="40" rx="8" fill="#f9ebe9" stroke="#c0392b" stroke-width="1.5"/>
+    <text x="84" y="549" font-size="14" fill="#c0392b"><tspan font-weight="700">Do not invent a name.</tspan> A measure called <tspan font-family="Consolas, 'Courier New', monospace">Rank Drivers by Points (pos)</tspan> that returns 1 passes every check in this repository.</text>
+    <rect x="60" y="580" width="1080" height="74" rx="10" fill="#151722"/>
+    <text x="84" y="610" font-size="16" fill="#ffffff"><tspan font-weight="700">Change the generator, never the model.</tspan></text>
+    <text x="84" y="636" font-size="14" fill="#d9dadb">Run pbir_lint again: the count drops, and what is left is a shopping list of measures.</text>
+    <text x="600" y="688" font-size="13" fill="#6e6e6e" text-anchor="middle">Built to the same naming conventions, your model may need no repointing at all. An empty pile 1 is the expected case.</text>
+  </g>
+</svg>

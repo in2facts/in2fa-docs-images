@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <title>An alternative model that is still right: different CSV files and table names, the same star shape and the same four decisions</title>
+  <rect width="1200" height="780" fill="#f6f6f6"/>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.5 · AN ALTERNATIVE THAT IS STILL RIGHT</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Different CSVs, different names, the same shape</text>
+
+    <!-- ================= LEFT: the CSVs ================= -->
+    <rect x="60" y="104" width="340" height="456" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">YOUR EXPORTER WROTE, FOR EXAMPLE</text>
+    <text x="84" y="158" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">powerbi/data/</text>
+
+    <g font-size="12.5" fill="#6e6e6e" text-anchor="end">
+      <text x="376" y="196">→ Race</text>
+      <text x="376" y="240">→ Driver</text>
+      <text x="376" y="284">→ Constructor</text>
+      <text x="376" y="328" fill="#d9712f" font-weight="700">→ Result</text>
+      <text x="376" y="372" fill="#d9712f" font-weight="700">→ Result</text>
+      <text x="376" y="416">→ Qualifying</text>
+      <text x="376" y="460" font-style="italic">not imported</text>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#151722">
+      <text x="84" y="196">Race.csv</text>
+      <text x="84" y="240">Driver.csv</text>
+      <text x="84" y="284">Constructor.csv</text>
+      <text x="84" y="328">Race Result.csv</text>
+      <text x="84" y="372">Sprint Result.csv</text>
+      <text x="84" y="416">Qualifying.csv</text>
+      <text x="84" y="460" fill="#9a9da6" text-decoration="line-through">Driver Standings.csv</text>
+    </g>
+    <g font-size="11.5" fill="#9a9da6">
+      <text x="84" y="213">with the circuit columns in it</text>
+      <text x="84" y="301">the reference calls it Team</text>
+      <text x="84" y="389">two files, where the reference has one</text>
+      <text x="84" y="477">the model computes standings itself</text>
+    </g>
+    <line x1="84" y1="498" x2="376" y2="498" stroke="#eceef1"/>
+    <text x="84" y="524" font-size="13" fill="#151722">Seven files, not six, and other names.</text>
+    <text x="84" y="544" font-size="13" fill="#151722">Nothing here needs re-exporting.</text>
+
+    <!-- ================= RIGHT: the model ================= -->
+    <rect x="420" y="104" width="720" height="456" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <text x="444" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">YOUR MODEL: THE SAME SHAPE AS THE REFERENCE</text>
+
+    <!-- relationships -->
+    <g stroke="#9a9da6" stroke-width="2" fill="none">
+      <line x1="540" y1="230" x2="565" y2="300"/>
+      <line x1="715" y1="230" x2="640" y2="300"/>
+      <line x1="745" y1="230" x2="880" y2="300"/>
+      <line x1="800" y1="177" x2="900" y2="177"/>
+      <line x1="610" y1="458" x2="600" y2="358"/>
+      <line x1="610" y1="458" x2="860" y2="358"/>
+      <line x1="850" y1="458" x2="660" y2="358"/>
+      <line x1="850" y1="458" x2="930" y2="358"/>
+    </g>
+
+    <!-- dimensions -->
+    <g font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <rect x="470" y="152" width="120" height="50" rx="8" fill="#252d3b"/><text x="530" y="182">Session</text>
+      <rect x="660" y="152" width="140" height="50" rx="8" fill="#252d3b"/><text x="730" y="182">Race</text>
+      <rect x="900" y="152" width="150" height="50" rx="8" fill="#252d3b"/><text x="975" y="182">Calendar</text>
+      <rect x="540" y="458" width="140" height="50" rx="8" fill="#252d3b"/><text x="610" y="488">Driver</text>
+      <rect x="770" y="458" width="160" height="50" rx="8" fill="#252d3b"/><text x="850" y="488">Constructor</text>
+    </g>
+    <g font-size="11.5" fill="#6e6e6e" text-anchor="middle">
+      <text x="530" y="220">race or sprint</text>
+      <text x="730" y="220">+ circuit attributes</text>
+      <text x="975" y="220">snowflaked off the race, as in the reference</text>
+    </g>
+
+    <!-- facts -->
+    <rect x="480" y="300" width="220" height="58" rx="8" fill="#f2955a"/>
+    <text x="590" y="326" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">Result</text>
+    <text x="590" y="346" font-size="12" fill="#151722" text-anchor="middle">race + sprint, appended</text>
+    <rect x="800" y="300" width="220" height="58" rx="8" fill="#f2955a"/>
+    <text x="910" y="326" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">Qualifying</text>
+    <text x="910" y="346" font-size="12" fill="#151722" text-anchor="middle">its own fact</text>
+
+    <!-- left out -->
+    <rect x="964" y="458" width="152" height="50" rx="8" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="1040" y="488" font-size="13" fill="#9a9da6" text-anchor="middle" text-decoration="line-through">Driver Standings</text>
+    <text x="1040" y="526" font-size="11.5" fill="#9a9da6" text-anchor="middle">left out on purpose</text>
+
+    <!-- legend -->
+    <g font-size="12" fill="#6e6e6e">
+      <rect x="444" y="530" width="14" height="14" rx="3" fill="#f2955a"/><text x="464" y="542">fact</text>
+      <rect x="510" y="530" width="14" height="14" rx="3" fill="#252d3b"/><text x="530" y="542">dimension</text>
+    </g>
+
+    <!-- ================= the four decisions ================= -->
+    <text x="60" y="598" font-size="13" letter-spacing="1" fill="#6e6e6e">THE FOUR DECISIONS, MADE THE SAME WAY</text>
+    <g>
+      <rect x="60" y="612" width="255" height="74" rx="8" fill="#151722"/>
+      <text x="80" y="640" font-size="15" font-weight="700" fill="#ffffff">1 · One results fact</text>
+      <text x="80" y="664" font-size="13" fill="#d9dadb">two files, appended on the way in</text>
+      <rect x="335" y="612" width="255" height="74" rx="8" fill="#151722"/>
+      <text x="355" y="640" font-size="15" font-weight="700" fill="#ffffff">2 · Qualifying separate</text>
+      <text x="355" y="664" font-size="13" fill="#d9dadb">a different shape: times, no points</text>
+      <rect x="610" y="612" width="255" height="74" rx="8" fill="#151722"/>
+      <text x="630" y="640" font-size="15" font-weight="700" fill="#ffffff">3 · Circuit on the race</text>
+      <text x="630" y="664" font-size="13" fill="#d9dadb">no separate circuit table</text>
+      <rect x="885" y="612" width="255" height="74" rx="8" fill="#151722"/>
+      <text x="905" y="640" font-size="15" font-weight="700" fill="#ffffff">4 · Standings left out</text>
+      <text x="905" y="664" font-size="13" fill="#d9dadb">no second source of truth</text>
+    </g>
+
+    <text x="600" y="728" font-size="16" fill="#151722" text-anchor="middle">Read every table name on this page as <tspan font-weight="700">“whichever of your tables holds this”</tspan>.</text>
+    <text x="600" y="754" font-size="14" fill="#6e6e6e" text-anchor="middle">A model like this that passes all three checks is a success, not a near miss.</text>
+  </g>
+</svg>

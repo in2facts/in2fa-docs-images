@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <title>Tracing a number: Lando Norris's 423 points in 2025, read off the page, found in the CSVs, and matching the API standings</title>
+  <rect width="1200" height="720" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ahO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f2955a"/>
+    </marker>
+    <marker id="ahW" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+  </defs>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.4 · A NUMBER TRACES BACK TO ITS SOURCE</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">An example: Lando Norris, 423 points in 2025</text>
+
+    <!-- ===== 1 the page ===== -->
+    <text x="60" y="110" font-size="13" letter-spacing="1" fill="#6e6e6e">1 · READ IT OFF YOUR PAGE</text>
+    <rect x="60" y="122" width="480" height="210" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="166" font-size="26" font-weight="700" fill="#151722">2025 season</text>
+    <text x="84" y="194" font-size="14" fill="#5b6270">After round 24 of 24, Abu Dhabi Grand Prix · season complete</text>
+    <rect x="84" y="212" width="432" height="34" rx="6" fill="#f3f4f6"/>
+    <g font-size="12" letter-spacing="1" fill="#5b6270" font-weight="700">
+      <text x="128" y="234" text-anchor="end">POS</text>
+      <text x="150" y="234">DRIVER</text>
+      <text x="502" y="234" text-anchor="end">POINTS</text>
+    </g>
+    <text x="128" y="282" font-size="17" fill="#151722" text-anchor="end">1</text>
+    <rect x="150" y="266" width="5" height="20" rx="2" fill="#ff8000"/>
+    <text x="164" y="282" font-size="17" fill="#151722">Lando Norris <tspan font-size="13" fill="#6e6e6e">McLaren</tspan></text>
+    <text x="502" y="282" font-size="18" font-weight="700" fill="#151722" text-anchor="end">423</text>
+    <line x1="84" y1="302" x2="516" y2="302" stroke="#eceef1" stroke-width="1"/>
+    <ellipse cx="486" cy="276" rx="30" ry="19" fill="none" stroke="#f2955a" stroke-width="2.5"/>
+
+    <!-- excel tip -->
+    <rect x="60" y="352" width="480" height="168" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="382" font-size="13" letter-spacing="1" fill="#6e6e6e">2 · FIND IT IN YOUR CSVs, FOR EXAMPLE IN EXCEL</text>
+    <g font-size="15" fill="#151722">
+      <text x="84" y="412">Open the file with the race results.</text>
+      <text x="84" y="438">Filter the driver to <tspan font-family="Consolas, 'Courier New', monospace" font-size="14">norris</tspan> and the race key to 2025.</text>
+      <text x="84" y="464">Select the points cells: the status bar at the</text>
+      <text x="84" y="490">bottom of the window shows <tspan font-weight="700">Sum: 423</tspan>.</text>
+    </g>
+
+    <!-- ===== the CSV ===== -->
+    <rect x="600" y="122" width="540" height="398" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="624" y="154" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700" fill="#151722">powerbi/data/Session Result.csv</text>
+    <text x="624" y="178" font-size="13" fill="#6e6e6e">filtered to Driver Id <tspan font-family="Consolas, 'Courier New', monospace">norris</tspan>, Race Key 2025-01 to 2025-24</text>
+    <rect x="624" y="192" width="492" height="28" rx="4" fill="#f3f4f6"/>
+    <g font-size="12" font-weight="700" fill="#5b6270">
+      <text x="636" y="211">Race Key</text>
+      <text x="756" y="211">Session Key</text>
+      <text x="886" y="211">Driver Id</text>
+      <text x="1104" y="211" text-anchor="end">Points</text>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722">
+      <text x="636" y="244">2025-01</text><text x="756" y="244">race</text><text x="886" y="244">norris</text><text x="1104" y="244" text-anchor="end">25</text>
+      <text x="636" y="270">2025-02</text><text x="756" y="270">race</text><text x="886" y="270">norris</text><text x="1104" y="270" text-anchor="end">18</text>
+      <text x="636" y="296">2025-02</text><text x="756" y="296">sprint</text><text x="886" y="296">norris</text><text x="1104" y="296" text-anchor="end">1</text>
+      <text x="636" y="322">2025-03</text><text x="756" y="322">race</text><text x="886" y="322">norris</text><text x="1104" y="322" text-anchor="end">18</text>
+      <text x="636" y="346" fill="#9a9da6">⋮</text><text x="756" y="346" fill="#9a9da6">⋮</text><text x="886" y="346" fill="#9a9da6">⋮</text><text x="1104" y="346" text-anchor="end" fill="#9a9da6">⋮</text>
+      <text x="636" y="370">2025-23</text><text x="756" y="370">sprint</text><text x="886" y="370">norris</text><text x="1104" y="370" text-anchor="end">6</text>
+      <text x="636" y="396">2025-24</text><text x="756" y="396">race</text><text x="886" y="396">norris</text><text x="1104" y="396" text-anchor="end">15</text>
+    </g>
+    <line x1="624" y1="414" x2="1116" y2="414" stroke="#151722" stroke-width="1.5"/>
+    <text x="636" y="446" font-size="15" font-weight="700" fill="#151722">Σ Points <tspan font-weight="400" fill="#6e6e6e">30 rows: 24 races, 6 sprints</tspan></text>
+    <text x="1104" y="448" font-size="22" font-weight="700" fill="#d9712f" text-anchor="end">423</text>
+    <ellipse cx="1087" cy="441" rx="30" ry="19" fill="none" stroke="#f2955a" stroke-width="2.5"/>
+    <text x="624" y="496" font-size="12.5" fill="#6e6e6e">File and column names are from one generated copy. Yours may differ.</text>
+
+    <!-- arrow page -> csv -->
+    <path d="M518 276 C580 276 560 300 594 300" fill="none" stroke="#f2955a" stroke-width="2.5" marker-end="url(#ahO)"/>
+
+    <!-- ===== the chain ===== -->
+    <rect x="60" y="546" width="1080" height="102" rx="10" fill="#151722"/>
+    <g font-size="16" font-weight="700" text-anchor="middle">
+      <rect x="96" y="564" width="260" height="38" rx="19" fill="#252d3b" stroke="#6e737e"/>
+      <text x="226" y="589" fill="#ffffff">API standings · <tspan fill="#f2955a">423</tspan></text>
+      <rect x="470" y="564" width="260" height="38" rx="19" fill="#252d3b" stroke="#6e737e"/>
+      <text x="600" y="589" fill="#ffffff">your CSVs · <tspan fill="#f2955a">423</tspan></text>
+      <rect x="844" y="564" width="260" height="38" rx="19" fill="#f2955a"/>
+      <text x="974" y="589" fill="#151722">your page · 423  ✓</text>
+    </g>
+    <line x1="362" y1="583" x2="462" y2="583" stroke="#9a9da6" stroke-width="2" marker-end="url(#ahW)"/>
+    <line x1="736" y1="583" x2="836" y2="583" stroke="#9a9da6" stroke-width="2" marker-end="url(#ahW)"/>
+    <g font-size="13" fill="#d9dadb" text-anchor="middle">
+      <text x="413" y="630">the data chapter proved this</text>
+      <text x="787" y="630">you are proving this</text>
+    </g>
+
+    <text x="600" y="692" font-size="16" fill="#151722" text-anchor="middle">The same number three times, so every figure on the page traces back to the source. <tspan font-weight="700">One lookup.</tspan></text>
+  </g>
+</svg>

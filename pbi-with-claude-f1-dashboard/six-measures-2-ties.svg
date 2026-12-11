@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <title>Rank … by Points (pos): A tie needs a rule, and it should be one you chose</title>
+  <rect width="1200" height="540" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · THE SIX MEASURES · 2 OF 6 · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">Rank … by Points (pos)</tspan></text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">A tie needs a rule, and it should be one you chose</text>
+    <rect x="60" y="104" width="1080" height="280" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" font-weight="700" letter-spacing="1" fill="#6e6e6e">THE SAME FOUR DRIVERS, THREE RULES</text>
+    <text x="84" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e">RANKX(..., Dense)  ·  RANKX(..., Skip)  ·  points first, then wins</text>
+    <text x="84" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="344" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Points</text>
+    <text x="444" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Wins</text>
+    <text x="644" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Dense</text>
+    <text x="784" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Skip</text>
+    <text x="1084" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Wins break a tie</text>
+    <line x1="84" y1="194" x2="1084" y2="194" stroke="#e3e4e6"/>
+    <text x="84" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Antonelli</text>
+    <text x="344" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">242</text>
+    <text x="444" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">6</text>
+    <text x="644" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">1</text>
+    <text x="784" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">1</text>
+    <text x="1084" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">1</text>
+    <text x="84" y="245" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="start">Russell</text>
+    <text x="344" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">183</text>
+    <text x="444" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">2</text>
+    <text x="644" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">2</text>
+    <text x="784" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">2</text>
+    <text x="1084" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">2</text>
+    <text x="84" y="272" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="start">Hamilton</text>
+    <text x="344" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">183</text>
+    <text x="444" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">1</text>
+    <text x="644" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">2</text>
+    <text x="784" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">2</text>
+    <text x="1084" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#d9712f" text-anchor="end">3</text>
+    <text x="84" y="299" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Norris</text>
+    <text x="344" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">159</text>
+    <text x="444" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">2</text>
+    <text x="644" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">3</text>
+    <text x="784" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">4</text>
+    <text x="1084" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">4</text>
+    <text x="84" y="368" font-size="13" font-weight="700" fill="#151722">The reference model uses Dense. A rehearsal agent added the wins tie-break unasked, and said so.</text>
+    <rect x="60" y="404" width="1080" height="80" rx="10" fill="#151722"/>
+    <text x="84" y="434" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Why  </tspan>None of the three is wrong. One you did not ask for and were not told about is.</text>
+    <text x="84" y="464" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#9fd6b5">Spot it  </tspan>2026: Russell and Hamilton, 183 pts each. Is Hamilton 2nd or 3rd, and who decided?</text>
+    <text x="600" y="516" font-size="13" fill="#6e6e6e" text-anchor="middle">Season = 2026, from the reference data. The same applies to Rank Teams; the data has no team tie.</text>
+  </g>
+</svg>

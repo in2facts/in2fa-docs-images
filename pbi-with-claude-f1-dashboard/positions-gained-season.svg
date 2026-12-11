@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 790" width="1200" height="790">
+  <title>Exercise 1: one prompt adds "Most positions gained, season" (Fernando Alonso, +36), the three rules behind it, and how to trace it</title>
+  <rect width="1200" height="790" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ahO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f2955a"/>
+    </marker>
+  </defs>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.4 · LAB: EXERCISE 1, AN EXAMPLE</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">One prompt, one new statistic, and the rules hidden inside it</text>
+
+    <!-- ===== prompt ===== -->
+    <rect x="60" y="104" width="460" height="166" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <rect x="84" y="120" width="190" height="24" rx="4" fill="#f2955a"/>
+    <text x="179" y="137" font-size="12" font-weight="700" letter-spacing="1" fill="#151722" text-anchor="middle">▶ PASTE INTO CLAUDE CODE</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722">
+      <text x="84" y="174">Add a statistic to the Results section</text>
+      <text x="84" y="196">showing which driver gained the most</text>
+      <text x="84" y="218">positions between their grid slot and</text>
+      <text x="84" y="240">their finish, across the season.</text>
+    </g>
+
+    <line x1="528" y1="187" x2="590" y2="187" stroke="#f2955a" stroke-width="3" marker-end="url(#ahO)"/>
+
+    <!-- ===== page excerpt ===== -->
+    <text x="600" y="124" font-size="14" font-weight="700" fill="#151722">Season highlights</text>
+    <g opacity="0.45">
+      <rect x="600" y="138" width="230" height="132" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="1.5"/>
+      <text x="618" y="166" font-size="11" letter-spacing="0.6" fill="#6e6e6e">BIGGEST POSITION GAIN</text>
+      <text x="618" y="202" font-size="26" font-weight="700" fill="#151722">+15</text>
+      <rect x="618" y="216" width="4" height="16" rx="1.5" fill="#3671C6"/>
+      <text x="628" y="229" font-size="13" fill="#151722">Isack Hadjar <tspan font-size="11.5" fill="#6e6e6e">· P21 → P6 · R10</tspan></text>
+    </g>
+    <rect x="846" y="138" width="294" height="132" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <rect x="1086" y="126" width="46" height="22" rx="11" fill="#f2955a"/>
+    <text x="1109" y="141" font-size="12" font-weight="700" fill="#151722" text-anchor="middle">new</text>
+    <text x="864" y="166" font-size="11" letter-spacing="0.6" fill="#6e6e6e">MOST POSITIONS GAINED, SEASON</text>
+    <text x="864" y="202" font-size="26" font-weight="700" fill="#151722">+36</text>
+    <rect x="864" y="216" width="4" height="16" rx="1.5" fill="#229971"/>
+    <text x="874" y="229" font-size="13" fill="#151722">Fernando Alonso <tspan font-size="11.5" fill="#6e6e6e">· net over 8</tspan></text>
+    <text x="874" y="248" font-size="11.5" fill="#6e6e6e">classified finishes</text>
+
+    <!-- ===== three decisions ===== -->
+    <text x="60" y="308" font-size="13" letter-spacing="1" fill="#6e6e6e">THREE DECISIONS THE PROMPT NEVER MADE, AS THIS COPY'S CODE MADE THEM</text>
+    <g>
+      <rect x="60" y="322" width="346" height="64" rx="8" fill="#151722"/>
+      <text x="84" y="350" font-size="16" font-weight="700" fill="#ffffff">1 · Net change</text>
+      <text x="84" y="372" font-size="13.5" fill="#d9dadb">a lost place counts against a gained one</text>
+      <rect x="427" y="322" width="346" height="64" rx="8" fill="#151722"/>
+      <text x="451" y="350" font-size="16" font-weight="700" fill="#ffffff">2 · Races only</text>
+      <text x="451" y="372" font-size="13.5" fill="#d9dadb">sprint results are left out</text>
+      <rect x="794" y="322" width="346" height="64" rx="8" fill="#151722"/>
+      <text x="818" y="350" font-size="16" font-weight="700" fill="#ffffff">3 · Classified finishes only</text>
+      <text x="818" y="372" font-size="13.5" fill="#d9dadb">a retirement is not counted at all</text>
+    </g>
+
+    <!-- ===== trace ===== -->
+    <rect x="60" y="410" width="640" height="320" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="440" font-size="13" letter-spacing="1" fill="#6e6e6e">TRACE IT: FERNANDO ALONSO, 2026 RACES, FROM THE CSV</text>
+    <rect x="84" y="452" width="592" height="26" rx="4" fill="#f3f4f6"/>
+    <g font-size="12" font-weight="700" fill="#5b6270">
+      <text x="104" y="470" text-anchor="end">Rd</text>
+      <text x="120" y="470">Grand Prix</text>
+      <text x="440" y="470" text-anchor="end">Grid</text>
+      <text x="530" y="470" text-anchor="end">Finish</text>
+      <text x="664" y="470" text-anchor="end">Grid − finish</text>
+    </g>
+    <g font-size="14" fill="#151722">
+      <text x="104" y="500" text-anchor="end">3</text><text x="120" y="500">Japanese Grand Prix</text><text x="440" y="500" text-anchor="end">21</text><text x="530" y="500" text-anchor="end">18</text><text x="664" y="500" text-anchor="end">+3</text>
+      <text x="104" y="522" text-anchor="end">4</text><text x="120" y="522">Miami Grand Prix</text><text x="440" y="522" text-anchor="end">17</text><text x="530" y="522" text-anchor="end">15</text><text x="664" y="522" text-anchor="end">+2</text>
+      <text x="104" y="544" text-anchor="end">6</text><text x="120" y="544">Monaco Grand Prix</text><text x="440" y="544" text-anchor="end">21</text><text x="530" y="544" text-anchor="end">10</text><text x="664" y="544" text-anchor="end">+11</text>
+      <text x="104" y="566" text-anchor="end">8</text><text x="120" y="566">Austrian Grand Prix</text><text x="440" y="566" text-anchor="end">21</text><text x="530" y="566" text-anchor="end">18</text><text x="664" y="566" text-anchor="end">+3</text>
+      <text x="104" y="588" text-anchor="end">9</text><text x="120" y="588">British Grand Prix</text><text x="440" y="588" text-anchor="end">21</text><text x="530" y="588" text-anchor="end">18</text><text x="664" y="588" text-anchor="end">+3</text>
+      <text x="104" y="610" text-anchor="end">10</text><text x="120" y="610">Belgian Grand Prix</text><text x="440" y="610" text-anchor="end">22</text><text x="530" y="610" text-anchor="end">19</text><text x="664" y="610" text-anchor="end">+3</text>
+      <text x="104" y="632" text-anchor="end">11</text><text x="120" y="632">Hungarian Grand Prix</text><text x="440" y="632" text-anchor="end">16</text><text x="530" y="632" text-anchor="end">14</text><text x="664" y="632" text-anchor="end">+2</text>
+      <text x="104" y="654" text-anchor="end">12</text><text x="120" y="654">Dutch Grand Prix</text><text x="440" y="654" text-anchor="end">18</text><text x="530" y="654" text-anchor="end">9</text><text x="664" y="654" text-anchor="end">+9</text>
+    </g>
+    <line x1="84" y1="668" x2="676" y2="668" stroke="#151722" stroke-width="1.5"/>
+    <text x="120" y="698" font-size="15" font-weight="700" fill="#151722">8 classified finishes</text>
+    <text x="664" y="700" font-size="22" font-weight="700" fill="#d9712f" text-anchor="end">+36</text>
+    <text x="120" y="720" font-size="12.5" fill="#6e6e6e">Rounds 1, 2, 5 and 7: retired, so not counted (rule 3).</text>
+
+    <!-- ===== rules move the number ===== -->
+    <rect x="720" y="410" width="420" height="320" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <text x="744" y="440" font-size="13" letter-spacing="1" fill="#6e6e6e">CHANGE ONE RULE, AND THE NUMBER MOVES</text>
+    <g font-size="15" fill="#151722">
+      <rect x="744" y="456" width="372" height="38" rx="6" fill="#fdf0e8"/>
+      <text x="760" y="481" font-weight="700">As built: the three rules above</text><text x="1100" y="481" text-anchor="end" font-weight="700" fill="#d9712f">+36</text>
+      <text x="760" y="524">Count sprints too</text><text x="1100" y="524" text-anchor="end">+46</text>
+      <line x1="744" y1="540" x2="1116" y2="540" stroke="#eceef1"/>
+      <text x="760" y="566">Count retirements too</text><text x="1100" y="566" text-anchor="end">+38</text>
+      <line x1="744" y1="582" x2="1116" y2="582" stroke="#eceef1"/>
+      <text x="760" y="608">Gains only, losses ignored</text><text x="1100" y="608" text-anchor="end">+36</text>
+    </g>
+    <text x="744" y="650" font-size="14" fill="#151722">Alonso leads under every rule; the figure does not hold.</text>
+    <text x="744" y="674" font-size="14" fill="#151722">So ask the agent which rules its code used <tspan font-weight="700">before</tspan></text>
+    <text x="744" y="698" font-size="14" fill="#151722">you trace it, or your pivot will not match the page.</text>
+
+    <text x="600" y="764" font-size="15" fill="#151722" text-anchor="middle"><tspan font-weight="700">Done when</tspan> build.py still reconciles, the figure is on the page, and your pivot total matches it.</text>
+  </g>
+</svg>

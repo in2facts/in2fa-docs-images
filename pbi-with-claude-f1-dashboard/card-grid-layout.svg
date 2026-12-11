@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 888" width="1200" height="888">
+  <title>card_grid: you state columns and rows; the tile size comes from the space the grid is given; the rank measure sets the order</title>
+  <rect width="1200" height="888" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.7 · THE DRIVERS PAGE · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">card_grid()</tspan></text>
+    <text x="40" y="76" font-size="22" font-weight="700" fill="#151722">You state 4 columns and 6 rows. The grid works out the rest.</text>
+    <rect x="64" y="128" width="768.0" height="432.0" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <rect x="64" y="128" width="100.80000000000001" height="432.0" fill="#151722"/>
+    <text x="114.4" y="344.0" font-size="12" fill="#9a9da6" text-anchor="middle">sidebar</text>
+    <rect x="164.8" y="128" width="667.2" height="41.6" fill="#eeeff1"/>
+    <text x="176.8" y="154" font-size="13" font-weight="700" fill="#151722">Drivers</text>
+    <text x="244.8" y="154" font-size="11" fill="#6e6e6e">header and season slicer</text>
+    <rect x="164.8" y="169.6" width="667.2" height="390.40000000000003" fill="none" stroke="#f2955a" stroke-width="2.5" stroke-dasharray="6 4"/>
+    <rect x="168.8" y="173.6" width="158.8" height="57.1" rx="5" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="178.8" y="208.1" font-size="16" font-weight="700" fill="#2f8f5b">P1</text>
+    <rect x="335.6" y="173.6" width="158.8" height="57.1" rx="5" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="345.6" y="208.1" font-size="16" font-weight="700" fill="#2f8f5b">P2</text>
+    <rect x="502.4" y="173.6" width="158.8" height="57.1" rx="5" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="512.4" y="208.1" font-size="16" font-weight="700" fill="#2f8f5b">P3</text>
+    <rect x="669.2" y="173.6" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="208.1" font-size="16" font-weight="700" fill="#9a9da6">P4</text>
+    <rect x="168.8" y="238.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="178.8" y="273.2" font-size="16" font-weight="700" fill="#9a9da6">P5</text>
+    <rect x="335.6" y="238.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="345.6" y="273.2" font-size="16" font-weight="700" fill="#9a9da6">P6</text>
+    <rect x="502.4" y="238.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="512.4" y="273.2" font-size="16" font-weight="700" fill="#9a9da6">P7</text>
+    <rect x="669.2" y="238.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="273.2" font-size="16" font-weight="700" fill="#9a9da6">P8</text>
+    <rect x="168.8" y="303.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="178.8" y="338.3" font-size="16" font-weight="700" fill="#9a9da6">P9</text>
+    <rect x="335.6" y="303.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="345.6" y="338.3" font-size="16" font-weight="700" fill="#9a9da6">P10</text>
+    <rect x="502.4" y="303.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="512.4" y="338.3" font-size="16" font-weight="700" fill="#9a9da6">P11</text>
+    <rect x="669.2" y="303.7" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="338.3" font-size="16" font-weight="700" fill="#9a9da6">P12</text>
+    <rect x="168.8" y="368.8" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="178.8" y="403.3" font-size="16" font-weight="700" fill="#9a9da6">P13</text>
+    <rect x="335.6" y="368.8" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="345.6" y="403.3" font-size="16" font-weight="700" fill="#9a9da6">P14</text>
+    <rect x="502.4" y="368.8" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="512.4" y="403.3" font-size="16" font-weight="700" fill="#9a9da6">P15</text>
+    <rect x="669.2" y="368.8" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="403.3" font-size="16" font-weight="700" fill="#9a9da6">P16</text>
+    <rect x="168.8" y="433.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="178.8" y="468.4" font-size="16" font-weight="700" fill="#9a9da6">P17</text>
+    <rect x="335.6" y="433.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="345.6" y="468.4" font-size="16" font-weight="700" fill="#9a9da6">P18</text>
+    <rect x="502.4" y="433.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="512.4" y="468.4" font-size="16" font-weight="700" fill="#9a9da6">P19</text>
+    <rect x="669.2" y="433.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="468.4" font-size="16" font-weight="700" fill="#9a9da6">P20</text>
+    <rect x="168.8" y="498.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="178.8" y="533.5" font-size="16" font-weight="700" fill="#9a9da6">P21</text>
+    <rect x="335.6" y="498.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="345.6" y="533.5" font-size="16" font-weight="700" fill="#9a9da6">P22</text>
+    <rect x="502.4" y="498.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="512.4" y="533.5" font-size="16" font-weight="700" fill="#9a9da6">P23</text>
+    <rect x="669.2" y="498.9" width="158.8" height="57.1" rx="5" fill="#f3f4f6" stroke="#d9dadb" stroke-width="1"/>
+    <text x="679.2" y="533.5" font-size="16" font-weight="700" fill="#9a9da6">P24</text>
+    <path d="M295.6 202.1 h16 m-5 -4 l5 4 l-5 4" fill="none" stroke="#2b7bb9" stroke-width="2"/>
+    <path d="M462.4 202.1 h16 m-5 -4 l5 4 l-5 4" fill="none" stroke="#2b7bb9" stroke-width="2"/>
+    <path d="M629.2 202.1 h16 m-5 -4 l5 4 l-5 4" fill="none" stroke="#2b7bb9" stroke-width="2"/>
+    <path d="M164.8 582.0 H832.0" stroke="#d9712f" stroke-width="1.5"/>
+    <path d="M164.8 576.0 v12 M832.0 576.0 v12" stroke="#d9712f" stroke-width="1.5"/>
+    <text x="498.40000000000003" y="602.0" font-size="13" fill="#d9712f" text-anchor="middle"><tspan font-family="Consolas, 'Courier New', monospace">CW = 1920 − 252 = 1668</tspan></text>
+    <path d="M64 582.0 H164.8" stroke="#9a9da6" stroke-width="1.5"/>
+    <path d="M64 576.0 v12" stroke="#9a9da6" stroke-width="1.5"/>
+    <text x="114.4" y="602.0" font-size="13" fill="#6e6e6e" text-anchor="middle"><tspan font-family="Consolas, 'Courier New', monospace">CX = 252</tspan></text>
+    <path d="M48 169.6 V560.0" stroke="#d9712f" stroke-width="1.5"/>
+    <path d="M42 169.6 h12 M42 560.0 h12" stroke="#d9712f" stroke-width="1.5"/>
+    <text transform="translate(40 364.8) rotate(-90)" font-size="13" fill="#d9712f" text-anchor="middle" font-family="Consolas, 'Courier New', monospace">H − BODY_Y = 976</text>
+    <path d="M48 128 V169.6" stroke="#9a9da6" stroke-width="1.5"/>
+    <path d="M42 128 h12" stroke="#9a9da6" stroke-width="1.5"/>
+    <text transform="translate(40 148.8) rotate(-90)" font-size="11" fill="#6e6e6e" text-anchor="middle" font-family="Consolas, 'Courier New', monospace">104</text>
+    <rect x="665.2" y="494.9" width="166.8" height="65.1" fill="none" stroke="#151722" stroke-width="2"/>
+    <rect x="862.0" y="128" width="298.0" height="98" rx="8" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="878.0" y="154" font-size="14" font-weight="700" fill="#2f8f5b">You state: 4, 6</text>
+    <text x="878.0" y="176" font-size="13" fill="#151722">Columns and rows: 24 tiles.</text>
+    <text x="878.0" y="195" font-size="13" fill="#151722">In the JSON: <tspan font-family="Consolas, monospace">columnCount 4L,</tspan></text>
+    <text x="878.0" y="214" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">rowCount 6L</tspan></text>
+    <rect x="862.0" y="240" width="298.0" height="98" rx="8" fill="#ffffff" stroke="#d9712f" stroke-width="2"/>
+    <text x="878.0" y="266" font-size="14" font-weight="700" fill="#d9712f">Computed: the space</text>
+    <text x="878.0" y="288" font-size="13" fill="#151722">The grid gets the content area,</text>
+    <text x="878.0" y="307" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">1668 × 976</tspan>, right of the sidebar</text>
+    <text x="878.0" y="326" font-size="13" fill="#151722">and under the header.</text>
+    <rect x="862.0" y="352" width="298.0" height="98" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2"/>
+    <text x="878.0" y="378" font-size="14" font-weight="700" fill="#151722">Computed: one tile</text>
+    <text x="878.0" y="400" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">1668 / 4 = 417</tspan> wide,</text>
+    <text x="878.0" y="419" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">976 / 6 ≈ 163</tspan> high. Draw the card</text>
+    <text x="878.0" y="438" font-size="13" fill="#151722">at that shape, or it is cropped.</text>
+    <rect x="862.0" y="464" width="298.0" height="98" rx="8" fill="#ffffff" stroke="#2b7bb9" stroke-width="2"/>
+    <text x="878.0" y="490" font-size="14" font-weight="700" fill="#2b7bb9">The order: your rank</text>
+    <text x="878.0" y="512" font-size="13" fill="#151722">Sorted by <tspan font-family="Consolas, monospace">Rank Drivers by</tspan></text>
+    <text x="878.0" y="531" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">Points (pos)</tspan>, ascending: P1 first,</text>
+    <text x="878.0" y="550" font-size="13" fill="#151722">left to right, then down.</text>
+    <rect x="40" y="624.0" width="1120" height="152" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="60" y="652.0" font-size="12" font-weight="700" letter-spacing="1" fill="#6e6e6e">IN powerbi/build_report.py, page_drivers()</text>
+    <text x="60" y="684.0" font-family="Consolas, 'Courier New', monospace" font-size="14.5" fill="#151722" xml:space="preserve">card_grid("v30DriverCards", <tspan fill="#d9712f" font-weight="700">CX, BODY_Y, CW, H - BODY_Y</tspan>, 2000, 50,</text>
+    <text x="60" y="708.0" font-family="Consolas, 'Courier New', monospace" font-size="14.5" fill="#151722" xml:space="preserve">          "Driver", "Driver Code", "Session Result", "Driver Card (svg)", <tspan fill="#2f8f5b" font-weight="700">4, 6</tspan>,</text>
+    <text x="60" y="732.0" font-family="Consolas, 'Courier New', monospace" font-size="14.5" fill="#151722" xml:space="preserve">          sort=sort_by(meas("Session Result", <tspan fill="#2b7bb9" font-weight="700">"Rank Drivers by Points (pos)"</tspan>)))</text>
+    <text x="60" y="760.0" font-size="13" fill="#6e6e6e">One tile per <tspan font-family="Consolas, 'Courier New', monospace">Driver Code</tspan>, each drawn by <tspan font-family="Consolas, 'Courier New', monospace">Driver Card (svg)</tspan>. <tspan font-family="Consolas, 'Courier New', monospace">2000, 50</tspan> are the layer and the tab order.</text>
+    <rect x="40" y="796.0" width="1120" height="64" rx="10" fill="#151722"/>
+    <text x="64" y="824.0" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Change the 4, 6 and every tile changes shape. </tspan>The card measure keeps the shape it was drawn at.</text>
+    <text x="64" y="846.0" font-size="14" fill="#d9dadb">The two no longer match, and pbir_lint says so as card.aspect. Exercise 1 asks you to predict the new tile size first.</text>
+  </g>
+</svg>

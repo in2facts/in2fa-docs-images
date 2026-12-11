@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <title>Lab 3: the Network tab of a self-contained page lists only the document; anything else is something that breaks offline</title>
+  <rect width="1200" height="700" fill="#f6f6f6"/>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.4 · LAB 3</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Self-contained: the page fetches nothing but itself</text>
+
+    <!-- how -->
+    <g font-size="15" fill="#151722">
+      <rect x="60" y="98" width="46" height="30" rx="5" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5"/>
+      <text x="83" y="119" text-anchor="middle" font-weight="700">F12</text>
+      <text x="118" y="119">open the panel</text>
+      <text x="232" y="119" fill="#9a9da6">→</text>
+      <rect x="254" y="98" width="86" height="30" rx="5" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5"/>
+      <text x="297" y="119" text-anchor="middle" font-weight="700">Network</text>
+      <text x="352" y="119">tab</text>
+      <text x="386" y="119" fill="#9a9da6">→</text>
+      <rect x="408" y="98" width="40" height="30" rx="5" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5"/>
+      <text x="428" y="119" text-anchor="middle" font-weight="700">F5</text>
+      <text x="460" y="119">reload, and read the list: everything the page fetched.</text>
+    </g>
+
+    <!-- ================= LEFT: good ================= -->
+    <rect x="60" y="148" width="530" height="380" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="84" y="182" font-size="18" font-weight="700" fill="#2f8f5b">✓  Self-contained</text>
+    <text x="566" y="182" font-size="14" fill="#6e6e6e" text-anchor="end">what you want to see</text>
+
+    <rect x="84" y="198" width="482" height="214" rx="6" fill="#ffffff" stroke="#d9dadb" stroke-width="1.5"/>
+    <g font-size="12" fill="#6e6e6e">
+      <text x="100" y="220">Elements</text><text x="168" y="220">Console</text>
+      <text x="232" y="220" font-weight="700" fill="#151722">Network</text>
+    </g>
+    <rect x="232" y="225" width="52" height="2.5" fill="#f2955a"/>
+    <rect x="85" y="234" width="480" height="26" fill="#f3f4f6"/>
+    <g font-size="12" font-weight="700" fill="#5b6270">
+      <text x="100" y="252">Name</text><text x="352" y="252">Type</text><text x="550" y="252" text-anchor="end">Size</text>
+    </g>
+    <rect x="85" y="262" width="480" height="28" fill="#eaf4ef"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722">
+      <text x="100" y="281">f1-dashboard.html</text><text x="352" y="281">document</text><text x="550" y="281" text-anchor="end">102 kB</text>
+    </g>
+    <text x="325" y="346" font-size="13" font-style="italic" fill="#9a9da6" text-anchor="middle">(nothing else)</text>
+    <line x1="85" y1="386" x2="565" y2="386" stroke="#d9dadb" stroke-width="1"/>
+    <text x="100" y="403" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#2f8f5b">1 request</tspan></text>
+
+    <text x="84" y="446" font-size="15" fill="#151722">The document itself, and nothing else:</text>
+    <text x="84" y="470" font-size="15" fill="#151722">data, styling, fonts and code are all inside the file.</text>
+    <text x="84" y="504" font-size="15" font-weight="700" fill="#2f8f5b">Email it. It still opens offline, and when the API is gone.</text>
+
+    <!-- ================= RIGHT: bad ================= -->
+    <rect x="610" y="148" width="530" height="380" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+    <text x="634" y="182" font-size="18" font-weight="700" fill="#c0392b">✗  Not self-contained</text>
+    <text x="1116" y="182" font-size="14" fill="#6e6e6e" text-anchor="end">what fails the check</text>
+
+    <rect x="634" y="198" width="482" height="214" rx="6" fill="#ffffff" stroke="#d9dadb" stroke-width="1.5"/>
+    <g font-size="12" fill="#6e6e6e">
+      <text x="650" y="220">Elements</text><text x="718" y="220">Console</text>
+      <text x="782" y="220" font-weight="700" fill="#151722">Network</text>
+    </g>
+    <rect x="782" y="225" width="52" height="2.5" fill="#f2955a"/>
+    <rect x="635" y="234" width="480" height="26" fill="#f3f4f6"/>
+    <g font-size="12" font-weight="700" fill="#5b6270">
+      <text x="650" y="252">Name</text><text x="902" y="252">Type</text><text x="1100" y="252" text-anchor="end">Size</text>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722">
+      <text x="650" y="281">f1-dashboard.html</text><text x="902" y="281">document</text><text x="1100" y="281" text-anchor="end">31 kB</text>
+      <rect x="635" y="292" width="480" height="28" fill="#f9ebe9"/>
+      <text x="650" y="311">fonts.googleapis.com/css2…</text><text x="902" y="311">stylesheet</text><text x="1100" y="311" text-anchor="end">1 kB</text>
+      <rect x="635" y="322" width="480" height="28" fill="#f9ebe9"/>
+      <text x="650" y="341">fonts.gstatic.com/…woff2</text><text x="902" y="341">font</text><text x="1100" y="341" text-anchor="end">48 kB</text>
+      <rect x="635" y="352" width="480" height="28" fill="#f9ebe9"/>
+      <text x="650" y="371">api.jolpi.ca/ergast/f1/…</text><text x="902" y="371">fetch</text><text x="1100" y="371" text-anchor="end">74 kB</text>
+    </g>
+    <line x1="635" y1="386" x2="1115" y2="386" stroke="#d9dadb" stroke-width="1"/>
+    <text x="650" y="403" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#c0392b">4 requests</tspan></text>
+
+    <text x="634" y="446" font-size="15" fill="#151722">Every extra row is something fetched from elsewhere</text>
+    <text x="634" y="470" font-size="15" fill="#151722">each time the page opens: a font, a library, the data.</text>
+    <text x="634" y="504" font-size="15" font-weight="700" fill="#c0392b">Offline, or once the API moves, it breaks, quietly.</text>
+
+    <!-- bottom -->
+    <rect x="60" y="552" width="1080" height="84" rx="10" fill="#151722"/>
+    <text x="84" y="586" font-size="16" fill="#ffffff"><tspan font-weight="700">The check:</tspan> one row, the document itself. Anything else, ask your agent to bake it in at build time,</text>
+    <text x="84" y="614" font-size="16" fill="#ffffff">as the prompt said: <tspan font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#f2955a">“so the page makes no requests to the internet”</tspan>.</text>
+
+    <text x="600" y="672" font-size="14" fill="#6e6e6e" text-anchor="middle">The right-hand list is an illustration of a failing page, not output from yours.</text>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 308" width="570" height="308">
+  <title>Race and sprint results in one fact table, against two fact tables</title>
+  <rect width="570" height="308" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(20,20)">
+      <rect width="530" height="268" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+      <text x="20" y="32" font-size="17" font-weight="700" fill="#151722">Race and sprint results: one fact</text>
+      <line x1="265" y1="50" x2="265" y2="250" stroke="#eceef1" stroke-width="1.5"/>
+      <text x="20" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#2f8f5b">✓ CHOSEN</text>
+      <text x="285" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#9a9da6">ALTERNATIVE</text>
+
+      <rect x="20" y="80" width="225" height="38" rx="6" fill="#f2955a"/>
+      <text x="132" y="104" font-size="14" font-weight="700" fill="#151722" text-anchor="middle">Session Result</text>
+      <rect x="20" y="126" width="225" height="30" rx="6" fill="#252d3b"/>
+      <text x="132" y="146" font-size="12.5" fill="#ffffff" text-anchor="middle">Session: race · sprint</text>
+      <text x="20" y="194" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722">SUM([Points])</text>
+      <text x="20" y="236" font-size="13" font-weight="700" fill="#2f8f5b">one sum, written once</text>
+
+      <rect x="285" y="80" width="108" height="38" rx="6" fill="#f2955a"/>
+      <text x="339" y="104" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">Race Result</text>
+      <rect x="401" y="80" width="109" height="38" rx="6" fill="#f2955a"/>
+      <text x="455" y="104" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">Sprint Result</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">
+        <text x="285" y="158">  SUM('Race Result'[Points])</text>
+        <text x="285" y="178">+ SUM('Sprint Result'[Points])</text>
+      </g>
+      <text x="285" y="228" font-size="13" font-weight="700" fill="#c0392b">an addition inside every</text>
+      <text x="285" y="246" font-size="13" font-weight="700" fill="#c0392b">points calculation, forever</text>
+    </g>
+  </g>
+</svg>

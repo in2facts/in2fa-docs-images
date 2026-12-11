@@ -15,27 +15,33 @@
       <text x="830" y="58">OUT · powerbi/data/</text>
     </g>
 
+    <!-- upstream: where data/ came from -->
+    <rect x="60" y="70" width="286" height="48" rx="8" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="78" y="92" font-size="14" fill="#151722" font-family="Consolas, 'Courier New', monospace">Jolpica API <tspan fill="#9a9da6">→</tspan> <tspan font-weight="700">fetch.py</tspan></text>
+    <text x="78" y="111" font-size="13" fill="#6e6e6e">already run for you · do not re-run</text>
+    <line x1="203" y1="120" x2="203" y2="134" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+
     <!-- IN: one nested file per season -->
-    <rect x="76" y="94" width="270" height="330" rx="8" fill="#ffffff" stroke="#c8dce8" stroke-width="2"/>
-    <text x="96" y="122" font-size="14" fill="#6e6e6e" font-family="Consolas, 'Courier New', monospace">raw-2025.json</text>
-    <rect x="60" y="134" width="270" height="330" rx="8" fill="#c8dce8"/>
+    <rect x="76" y="138" width="270" height="288" rx="8" fill="#ffffff" stroke="#c8dce8" stroke-width="2"/>
+    <text x="96" y="166" font-size="14" fill="#6e6e6e" font-family="Consolas, 'Courier New', monospace">raw-2025.json</text>
+    <rect x="60" y="178" width="270" height="288" rx="8" fill="#c8dce8"/>
     <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722">
-      <text x="80" y="164" font-weight="700">raw-2026.json</text>
-      <text x="80" y="196">tables</text>
+      <text x="80" y="208" font-weight="700">raw-2026.json</text>
+      <text x="80" y="240">tables</text>
       <g fill="#3b4150">
-        <text x="80" y="222">├ schedule</text>
-        <text x="80" y="246">├ results</text>
-        <text x="80" y="270">│  └ Races › Results</text>
-        <text x="80" y="294">├ sprint</text>
-        <text x="80" y="318">│  └ Races › SprintResults</text>
-        <text x="80" y="342">├ qualifying</text>
-        <text x="80" y="366">├ drivers · constructors</text>
-        <text x="80" y="390">└ driver/constructor standings</text>
+        <text x="80" y="266">├ schedule</text>
+        <text x="80" y="290">├ results</text>
+        <text x="80" y="314">│  └ Races › Results</text>
+        <text x="80" y="338">├ sprint</text>
+        <text x="80" y="362">│  └ Races › SprintResults</text>
+        <text x="80" y="386">├ qualifying</text>
+        <text x="80" y="410">├ drivers · constructors</text>
+        <text x="80" y="434">└ driver/constructor standings</text>
       </g>
     </g>
-    <text x="80" y="446" font-size="14" fill="#6e6e6e">frozen, deeply nested</text>
+    <text x="80" y="490" font-size="14" fill="#6e6e6e">frozen, deeply nested</text>
 
-    <line x1="338" y1="200" x2="392" y2="200" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+    <line x1="338" y1="230" x2="392" y2="230" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
 
     <!-- the flattener -->
     <rect x="400" y="94" width="370" height="212" rx="8" fill="#151722"/>

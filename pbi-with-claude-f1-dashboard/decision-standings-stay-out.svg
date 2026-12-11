@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 308" width="570" height="308">
+  <title>Standings left out of the model, against importing them as a second source of truth</title>
+  <rect width="570" height="308" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(20,20)">
+      <rect width="530" height="268" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+      <text x="20" y="32" font-size="17" font-weight="700" fill="#151722">Standings stay out of the model</text>
+      <line x1="265" y1="50" x2="265" y2="250" stroke="#eceef1" stroke-width="1.5"/>
+      <text x="20" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#2f8f5b">✓ CHOSEN</text>
+      <text x="285" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#9a9da6">ALTERNATIVE: IMPORT THEM</text>
+
+      <!-- chosen -->
+      <rect x="20" y="80" width="225" height="38" rx="6" fill="#ffffff" stroke="#9a9da6" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <text x="132" y="104" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#9a9da6" text-anchor="middle" text-decoration="line-through">Driver Standings.csv</text>
+      <text x="132" y="136" font-size="11.5" font-style="italic" fill="#9a9da6" text-anchor="middle">not imported</text>
+      <rect x="20" y="148" width="225" height="38" rx="6" fill="#f2955a"/>
+      <text x="132" y="172" font-size="13" font-weight="700" fill="#151722" text-anchor="middle">Session Result</text>
+      <text x="20" y="208" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">SUM([Points])  → 423</text>
+      <text x="20" y="246" font-size="13" font-weight="700" fill="#2f8f5b">one source of truth</text>
+
+      <!-- alternative -->
+      <rect x="285" y="80" width="108" height="38" rx="6" fill="#f2955a"/>
+      <text x="339" y="104" font-size="12.5" font-weight="700" fill="#151722" text-anchor="middle">Session Result</text>
+      <rect x="401" y="80" width="109" height="38" rx="6" fill="#252d3b"/>
+      <text x="455" y="104" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">Standings</text>
+      <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">
+        <text x="285" y="150" xml:space="preserve">SUM([Points])     → 423</text>
+        <text x="285" y="172" xml:space="preserve">Standings[Points] → 423</text>
+      </g>
+      <text x="285" y="204" font-size="12" fill="#6e6e6e">the same number, twice: which one</text>
+      <text x="285" y="222" font-size="12" fill="#6e6e6e">wins the day they disagree?</text>
+      <text x="285" y="246" font-size="13" font-weight="700" fill="#c0392b">a second source of truth</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <title>build_report.py: three layers in one Python file, one command, a complete PBIR report, and the checks it runs on itself</title>
+  <rect width="1200" height="760" fill="#f6f6f6"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#151722"/></marker></defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · THE GENERATOR · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">powerbi/build_report.py</tspan></text>
+    <text x="60" y="78" font-size="24" font-weight="700" fill="#151722">One Python file describes the whole report. One command writes it.</text>
+    <rect x="60" y="104" width="440" height="430" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <rect x="60" y="104" width="440" height="34" rx="10" fill="#151722"/><rect x="60" y="124" width="440" height="14" fill="#151722"/>
+    <circle cx="80" cy="121" r="5" fill="#ff5f57"/>
+    <circle cx="96" cy="121" r="5" fill="#febc2e"/>
+    <circle cx="112" cy="121" r="5" fill="#28c840"/>
+    <text x="138" y="126" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#ffffff">build_report.py · about 900 lines</text>
+    <rect x="76" y="154" width="408" height="118" rx="8" fill="#fafafa" stroke="#f2955a" stroke-width="2"/>
+    <rect x="76" y="154" width="8" height="118" rx="4" fill="#f2955a"/>
+    <text x="98" y="178" font-size="14" font-weight="800" letter-spacing="1" fill="#f2955a">3 · PAGES</text>
+    <text x="98" y="202" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">PAGES</text>
+    <text x="468" y="202" font-size="11.5" fill="#6e6e6e" text-anchor="end">the six pages, in sidebar order</text>
+    <text x="98" y="224" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">page_schedule()  …  page_teams()</text>
+    <text x="468" y="224" font-size="11.5" fill="#6e6e6e" text-anchor="end">one builder per page</text>
+    <text x="98" y="246" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">BUILDERS</text>
+    <text x="468" y="246" font-size="11.5" fill="#6e6e6e" text-anchor="end">page id → builder</text>
+    <text x="468" y="178" font-size="11.5" font-weight="700" fill="#f2955a" text-anchor="end">you edit here</text>
+    <rect x="76" y="280" width="408" height="118" rx="8" fill="#fafafa" stroke="#3a7bd5" stroke-width="2"/>
+    <rect x="76" y="280" width="8" height="118" rx="4" fill="#3a7bd5"/>
+    <text x="98" y="304" font-size="14" font-weight="800" letter-spacing="1" fill="#3a7bd5">2 · VISUALS</text>
+    <text x="98" y="328" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">sidebar()  header()</text>
+    <text x="468" y="328" font-size="11.5" fill="#6e6e6e" text-anchor="end">chrome, repeated on every page</text>
+    <text x="98" y="350" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">table()  matrix()  card_grid()</text>
+    <text x="468" y="350" font-size="11.5" fill="#6e6e6e" text-anchor="end">the content visuals</text>
+    <text x="98" y="372" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">season_slicer()  country_slicer()</text>
+    <text x="468" y="372" font-size="11.5" fill="#6e6e6e" text-anchor="end">slicers, latest season set</text>
+    <text x="468" y="304" font-size="11.5" font-weight="700" fill="#3a7bd5" text-anchor="end">copy a shape, never invent one</text>
+    <rect x="76" y="406" width="408" height="118" rx="8" fill="#fafafa" stroke="#2f8f5b" stroke-width="2"/>
+    <rect x="76" y="406" width="8" height="118" rx="4" fill="#2f8f5b"/>
+    <text x="98" y="430" font-size="14" font-weight="800" letter-spacing="1" fill="#2f8f5b">1 · FIELDS</text>
+    <text x="98" y="454" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">pmeas("Session Result", "Points (pts)")</text>
+    <text x="468" y="454" font-size="11.5" fill="#6e6e6e" text-anchor="end">a measure</text>
+    <text x="98" y="476" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">pcol("Driver", "Driver Name")</text>
+    <text x="468" y="476" font-size="11.5" fill="#6e6e6e" text-anchor="end">a column</text>
+    <text x="98" y="498" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">eq_filter()  sort_by()</text>
+    <text x="468" y="498" font-size="11.5" fill="#6e6e6e" text-anchor="end">filters and sort order</text>
+    <text x="468" y="430" font-size="11.5" font-weight="700" fill="#2f8f5b" text-anchor="end">retarget here when names differ</text>
+    <rect x="520" y="268" width="150" height="104" rx="10" fill="#151722"/>
+    <text x="595" y="292" font-size="11" font-weight="700" letter-spacing="1.5" fill="#f2955a" text-anchor="middle">ONE COMMAND</text>
+    <text x="595" y="316" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#ffffff" text-anchor="middle">python</text>
+    <text x="595" y="334" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#ffffff" text-anchor="middle">powerbi/</text>
+    <text x="595" y="352" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#ffffff" text-anchor="middle">build_report.py</text>
+    <line x1="502" y1="320" x2="516" y2="320" stroke="#151722" stroke-width="2.5" marker-end="url(#ah)"/>
+    <line x1="672" y1="320" x2="696" y2="320" stroke="#151722" stroke-width="2.5" marker-end="url(#ah)"/>
+    <rect x="700" y="104" width="440" height="430" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="720" y="132" font-size="13" font-weight="700" letter-spacing="1" fill="#6e6e6e">WHAT IT WRITES</text>
+    <text x="720" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#151722">Ultimate F1 Dashboard.Report/definition/pages/</text>
+    <path d="M730 170 V180 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 172 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="184" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg01Schedule/</text>
+    <text x="1120" y="184" font-size="11.5" fill="#6e6e6e" text-anchor="end">race cards</text>
+    <path d="M730 200 V210 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 202 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="214" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg02Results/</text>
+    <text x="1120" y="214" font-size="11.5" fill="#6e6e6e" text-anchor="end">winners, poles, points grid</text>
+    <path d="M730 230 V240 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 232 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="244" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg03DriverStandings/</text>
+    <text x="1120" y="244" font-size="11.5" fill="#6e6e6e" text-anchor="end">standings table</text>
+    <path d="M730 260 V270 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 262 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="274" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg04ConstructorStandings/</text>
+    <text x="1120" y="274" font-size="11.5" fill="#6e6e6e" text-anchor="end">team standings</text>
+    <path d="M730 290 V300 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 292 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="304" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg05Drivers/</text>
+    <text x="1120" y="304" font-size="11.5" fill="#6e6e6e" text-anchor="end">driver cards</text>
+    <path d="M730 320 V330 H742" fill="none" stroke="#c4c6cc" stroke-width="1.5"/>
+    <path d="M746 322 h7 l2 3 h9 v11 h-18 z" fill="#f2c97a" stroke="#c99a3a"/>
+    <text x="772" y="334" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#151722">pg06Teams/</text>
+    <text x="1120" y="334" font-size="11.5" fill="#6e6e6e" text-anchor="end">team cards</text>
+    <text x="746" y="364" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#6e6e6e">each with page.json and visuals/…/visual.json</text>
+    <text x="746" y="386" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#6e6e6e">pages.json: the page order</text>
+    <rect x="720" y="434" width="400" height="76" rx="8" fill="#151722"/>
+    <text x="736" y="460" font-size="11" font-weight="700" letter-spacing="1.5" fill="#f2955a">THE LAST LINE IT PRINTS</text>
+    <text x="736" y="488" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#9fd6b5">6 pages, 94 visuals, 101 JSON files checked, 0 invalid</text>
+    <text x="60" y="560" font-size="13" font-weight="700" letter-spacing="1" fill="#6e6e6e">WHAT IT CHECKS ON ITSELF</text>
+    <rect x="60.0" y="574" width="258.0" height="64" rx="8" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="74.0" y="600" font-size="13" font-weight="700" fill="#151722">✓ Refuses while Desktop is open</text>
+    <text x="92.0" y="620" font-size="12" fill="#6e6e6e">no half-written report</text>
+    <rect x="334.0" y="574" width="258.0" height="64" rx="8" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="348.0" y="600" font-size="13" font-weight="700" fill="#151722">✓ Rebuilds pages/ from scratch</text>
+    <text x="366.0" y="620" font-size="12" fill="#6e6e6e">a removed visual really disappears</text>
+    <rect x="608.0" y="574" width="258.0" height="64" rx="8" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="622.0" y="600" font-size="13" font-weight="700" fill="#151722">✓ Stops on a duplicate visual name</text>
+    <text x="640.0" y="620" font-size="12" fill="#6e6e6e">before anything reaches Desktop</text>
+    <rect x="882.0" y="574" width="258.0" height="64" rx="8" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="896.0" y="600" font-size="13" font-weight="700" fill="#151722">✓ Parses every JSON file it wrote</text>
+    <text x="914.0" y="620" font-size="12" fill="#6e6e6e">malformed output never ships</text>
+    <rect x="60" y="666" width="1080" height="70" rx="10" fill="#151722"/>
+    <text x="84" y="694" font-size="15" fill="#ffffff"><tspan font-weight="700">What it cannot check: whether a single visual shows a number.</tspan></text>
+    <text x="84" y="718" font-size="13.5" fill="#d9dadb">It writes JSON and knows nothing about your model. That is what <tspan font-family="Consolas, 'Courier New', monospace" fill="#f2955a">pbir_lint</tspan> is for, and then your own eyes in Desktop.</text>
+  </g>
+</svg>

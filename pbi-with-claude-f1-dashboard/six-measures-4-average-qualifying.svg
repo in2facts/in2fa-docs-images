@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <title>Average Qualifying (pos): Average qualifying must average qualifying, not the starting grid</title>
+  <rect width="1200" height="540" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · THE SIX MEASURES · 4 OF 6 · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">Average Qualifying (pos)</tspan></text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Average qualifying must average qualifying, not the starting grid</text>
+    <rect x="60" y="104" width="520" height="280" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" font-weight="700" letter-spacing="1" fill="#c0392b">✗ WRONG</text>
+    <text x="84" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e">AVERAGE('Session Result'[Grid Position])</text>
+    <text x="84" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="384" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Average (pos)</text>
+    <line x1="84" y1="194" x2="556" y2="194" stroke="#e3e4e6"/>
+    <text x="84" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Stroll</text>
+    <text x="384" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">15.14</text>
+    <text x="84" y="245" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Albon</text>
+    <text x="384" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">12.33</text>
+    <text x="84" y="272" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Hamilton</text>
+    <text x="384" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">9.60</text>
+    <text x="84" y="368" font-size="13" font-weight="700" fill="#c0392b">Where the car started, race and sprint</text>
+    <rect x="620" y="104" width="520" height="280" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="644" y="134" font-size="13" font-weight="700" letter-spacing="1" fill="#2f8f5b">✓ RIGHT</text>
+    <text x="644" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e">AVERAGE('Qualifying Result'[Qualifying Position])</text>
+    <text x="644" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="944" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Average (pos)</text>
+    <line x1="644" y1="194" x2="1116" y2="194" stroke="#e3e4e6"/>
+    <text x="644" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Stroll</text>
+    <text x="944" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">15.96</text>
+    <text x="644" y="245" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Albon</text>
+    <text x="944" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">12.92</text>
+    <text x="644" y="272" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Hamilton</text>
+    <text x="944" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">9.04</text>
+    <text x="644" y="368" font-size="13" font-weight="700" fill="#2f8f5b">Where the driver qualified</text>
+    <rect x="60" y="404" width="1080" height="80" rx="10" fill="#151722"/>
+    <text x="84" y="434" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Why  </tspan>Penalties move the grid both ways, and sprints add a grid of their own.</text>
+    <text x="84" y="464" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#9fd6b5">Spot it  </tspan>Open the measure: it must read Qualifying Result. The numbers are close, which is the trap.</text>
+    <text x="600" y="516" font-size="13" fill="#6e6e6e" text-anchor="middle">Season = 2025. Figures from the course's reference data.</text>
+  </g>
+</svg>

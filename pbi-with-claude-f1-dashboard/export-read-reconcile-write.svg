@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 904" width="1200" height="904">
+  <title>Reading export_csv.py: the lines where it reads the season files, reconciles the points against the published standings, and writes the CSVs</title>
+  <rect width="1200" height="904" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">READING export_csv.py: THREE PLACES TO FIND</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Where it reads, where it reconciles, where it writes</text>
+    <text x="60" y="104" font-size="14" fill="#6e6e6e">The lines below are from one generated copy, in the order they run. Yours will use other names and line numbers; the three places will be there.</text>
+    <!-- band 1: Where it reads -->
+    <rect x="60" y="128" width="280" height="148" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="94" cy="160" r="16" fill="#151722"/>
+    <text x="94" y="166" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="120" y="166" font-size="18" font-weight="700" fill="#151722">Where it reads</text>
+    <text x="80" y="198" font-size="13.5" fill="#6e6e6e">Every season file in data/,</text>
+    <text x="80" y="217" font-size="13.5" fill="#6e6e6e">found by a pattern.</text>
+    <text x="80" y="258" font-size="12" letter-spacing="1" fill="#6e6e6e">SEARCH FOR</text>
+    <text x="316" y="259" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#d9712f" text-anchor="end">raw-</text>
+    <rect x="360" y="128" width="780" height="148" rx="10" fill="#151722"/>
+    <line x1="420" y1="140" x2="420" y2="264" stroke="#2e3646" stroke-width="1"/>
+    <text x="412" y="160" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">34</text>
+    <text x="430" y="160" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">DATA_DIR = os.path.join(HERE, <tspan fill="#f6b88f">"data"</tspan>)</text>
+    <text x="1120" y="160" font-size="12.5" fill="#f2955a" text-anchor="end">← the input folder</text>
+    <text x="412" y="178" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="198" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">326</text>
+    <text x="430" y="198" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">raws = sorted(glob.glob(os.path.join(DATA_DIR, <tspan fill="#f6b88f">"raw-*.json"</tspan>)))</text>
+    <text x="1120" y="198" font-size="12.5" fill="#f2955a" text-anchor="end">← every season, by pattern</text>
+    <text x="412" y="216" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="236" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">335</text>
+    <text x="430" y="236" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">with io.open(path, encoding=<tspan fill="#f6b88f">"utf-8"</tspan>) as fh:</text>
+    <text x="412" y="258" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">336</text>
+    <text x="430" y="258" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">    raw = json.load(fh)</text>
+    <text x="1120" y="258" font-size="12.5" fill="#f2955a" text-anchor="end">← one season, parsed</text>
+    <!-- band 2: Where it reconciles -->
+    <rect x="60" y="298" width="280" height="322" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <circle cx="94" cy="330" r="16" fill="#f2955a"/>
+    <text x="94" y="336" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+    <text x="120" y="336" font-size="18" font-weight="700" fill="#151722">Where it reconciles</text>
+    <text x="80" y="368" font-size="13.5" fill="#6e6e6e">Its own points total against</text>
+    <text x="80" y="387" font-size="13.5" fill="#6e6e6e">the published standings, per</text>
+    <text x="80" y="406" font-size="13.5" fill="#6e6e6e">driver and team. Any mismatch</text>
+    <text x="80" y="425" font-size="13.5" fill="#6e6e6e">stops the run before a single</text>
+    <text x="80" y="444" font-size="13.5" fill="#6e6e6e">file is written.</text>
+    <text x="80" y="602" font-size="12" letter-spacing="1" fill="#6e6e6e">SEARCH FOR</text>
+    <text x="316" y="603" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#d9712f" text-anchor="end">standings</text>
+    <rect x="360" y="298" width="780" height="322" rx="10" fill="#151722"/>
+    <line x1="420" y1="310" x2="420" y2="608" stroke="#2e3646" stroke-width="1"/>
+    <text x="412" y="330" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">242</text>
+    <text x="430" y="330" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">official = {ident(e): num(e[<tspan fill="#f6b88f">"points"</tspan>]) for e in published[entries]}</text>
+    <text x="1120" y="330" font-size="12.5" fill="#f2955a" text-anchor="end">← the published total</text>
+    <text x="412" y="348" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="368" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">244</text>
+    <text x="430" y="368" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">for r in rows:</text>
+    <text x="1120" y="368" font-size="12.5" fill="#f2955a" text-anchor="end">← its own total, summed from the results</text>
+    <text x="412" y="390" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">245</text>
+    <text x="430" y="390" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">    computed[r[column]] = computed.get(r[column], 0) + r[<tspan fill="#f6b88f">"Points"</tspan>]</text>
+    <text x="412" y="408" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="428" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">247</text>
+    <text x="430" y="428" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">bad = sorted(k for k in ids if abs(official.get(k, 0) - computed.get(k, 0)) &gt; 1e-9)</text>
+    <text x="412" y="446" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="466" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">361</text>
+    <text x="430" y="466" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">for raw in seasons:</text>
+    <text x="412" y="488" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">362</text>
+    <text x="430" y="488" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">    reconcile(raw, tables, problems)</text>
+    <text x="1120" y="488" font-size="12.5" fill="#f2955a" text-anchor="end">← for every season</text>
+    <text x="412" y="506" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="526" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">365</text>
+    <text x="430" y="526" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">if problems:</text>
+    <text x="1120" y="526" font-size="12.5" fill="#f2955a" text-anchor="end">← any mismatch?</text>
+    <text x="412" y="544" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="564" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">370</text>
+    <text x="430" y="564" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">    sys.exit(1)</text>
+    <text x="1120" y="564" font-size="12.5" fill="#f2955a" text-anchor="end">← stop: nothing written</text>
+    <text x="412" y="582" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="602" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">373</text>
+    <text x="430" y="602" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">write_all(tables)</text>
+    <text x="1120" y="602" font-size="12.5" fill="#f2955a" text-anchor="end">← reached only if all passed</text>
+    <!-- band 3: Where it writes -->
+    <rect x="60" y="642" width="280" height="186" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="94" cy="674" r="16" fill="#151722"/>
+    <text x="94" y="680" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="120" y="680" font-size="18" font-weight="700" fill="#151722">Where it writes</text>
+    <text x="80" y="712" font-size="13.5" fill="#6e6e6e">Six CSVs in powerbi/data/,</text>
+    <text x="80" y="731" font-size="13.5" fill="#6e6e6e">every season in each file.</text>
+    <text x="80" y="810" font-size="12" letter-spacing="1" fill="#6e6e6e">SEARCH FOR</text>
+    <text x="316" y="811" font-family="Consolas, 'Courier New', monospace" font-size="18" font-weight="700" fill="#d9712f" text-anchor="end">powerbi</text>
+    <rect x="360" y="642" width="780" height="186" rx="10" fill="#151722"/>
+    <line x1="420" y1="654" x2="420" y2="816" stroke="#2e3646" stroke-width="1"/>
+    <text x="412" y="674" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">35</text>
+    <text x="430" y="674" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">OUT_DIR = os.path.join(HERE, <tspan fill="#f6b88f">"powerbi"</tspan>, <tspan fill="#f6b88f">"data"</tspan>)</text>
+    <text x="1120" y="674" font-size="12.5" fill="#f2955a" text-anchor="end">← the output folder</text>
+    <text x="412" y="692" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="712" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">307</text>
+    <text x="430" y="712" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">final = os.path.join(OUT_DIR, name + <tspan fill="#f6b88f">".csv"</tspan>)</text>
+    <text x="1120" y="712" font-size="12.5" fill="#f2955a" text-anchor="end">← one CSV per table</text>
+    <text x="412" y="730" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="750" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">311</text>
+    <text x="430" y="750" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">with io.open(tmp, <tspan fill="#f6b88f">"w"</tspan>, encoding=<tspan fill="#f6b88f">"utf-8"</tspan>, newline=<tspan fill="#f6b88f">""</tspan>) as fh:</text>
+    <text x="1120" y="750" font-size="12.5" fill="#f2955a" text-anchor="end">← UTF-8, no BOM</text>
+    <text x="412" y="772" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">312</text>
+    <text x="430" y="772" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">    w = csv.DictWriter(fh, fieldnames=COLUMNS[name], lineterminator=<tspan fill="#f6b88f">"\n"</tspan>)</text>
+    <text x="1120" y="772" font-size="12.5" fill="#f2955a" text-anchor="end">← \n endings</text>
+    <text x="412" y="790" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">⋮</text>
+    <text x="412" y="810" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e737e" text-anchor="end">321</text>
+    <text x="430" y="810" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#e8e9ec" xml:space="preserve">os.replace(tmp, final)</text>
+    <text x="1120" y="810" font-size="12.5" fill="#f2955a" text-anchor="end">← replace the old file</text>
+    <text x="600" y="874" font-size="17" fill="#151722" text-anchor="middle">Check the order in yours: <tspan font-weight="700">reconcile first, write last.</tspan> Line 373 runs only if line 365 found no problems.</text>
+  </g>
+</svg>

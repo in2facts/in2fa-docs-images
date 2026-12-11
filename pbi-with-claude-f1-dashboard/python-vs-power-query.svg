@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
-  <title>Why Python and not Power Query: three reasons, and the counter-argument</title>
-  <rect width="1200" height="700" fill="#f6f6f6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780">
+  <title>Why Python and not Power Query: three points for Python, two for Power Query, and a trade either way</title>
+  <rect width="1200" height="780" fill="#f6f6f6"/>
+  <defs>
+    <g id="win">
+      <circle r="11" fill="#2f8f5b"/>
+      <path d="M-5 0 L-1.5 3.5 L5 -3.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
 
   <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
     <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">WHY PYTHON AND NOT POWER QUERY</text>
-    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">A trade, not a rule. Three reasons it went this way here.</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">A trade, not a rule: three points for Python, two for Power Query</text>
 
     <!-- column headers -->
     <rect x="400" y="104" width="360" height="40" rx="8" fill="#151722"/>
@@ -12,54 +18,80 @@
     <rect x="780" y="104" width="360" height="40" rx="8" fill="#d9dadb"/>
     <text x="960" y="130" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">Power Query  ·  M in the model</text>
 
+    <text x="60" y="130" font-size="13" letter-spacing="1" fill="#6e6e6e">WHERE PYTHON WINS</text>
+
     <!-- row 1 -->
-    <circle cx="80" cy="196" r="18" fill="#f2955a"/>
-    <text x="80" y="202" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">1</text>
+    <circle cx="80" cy="196" r="18" fill="#151722"/>
+    <text x="80" y="202" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
     <text x="110" y="191" font-size="17" font-weight="700" fill="#151722">Deeply nested data</text>
     <text x="110" y="213" font-size="14" fill="#6e6e6e">one object per season, results inside rounds</text>
-    <rect x="400" y="160" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2"/>
+    <rect x="400" y="160" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2.5"/>
+    <use href="#win" x="740" y="180"/>
     <text x="420" y="192" font-size="15" fill="#151722">Flattening is ordinary code: a loop per</text>
     <text x="420" y="214" font-size="15" fill="#151722">table, still readable six months later.</text>
     <rect x="780" y="160" width="360" height="76" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
-    <text x="800" y="192" font-size="15" fill="#151722">A wall of <tspan font-family="Consolas, 'Courier New', monospace" font-size="14">Table.ExpandRecordColumn</tspan></text>
-    <text x="800" y="214" font-size="15" fill="#151722">per table. Writable, not readable later.</text>
+    <text x="800" y="192" font-size="15" fill="#6e6e6e">A wall of <tspan font-family="Consolas, 'Courier New', monospace" font-size="14">Table.ExpandRecordColumn</tspan></text>
+    <text x="800" y="214" font-size="15" fill="#6e6e6e">per table. Writable, not readable later.</text>
 
     <!-- row 2 -->
-    <circle cx="80" cy="292" r="18" fill="#f2955a"/>
-    <text x="80" y="298" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+    <circle cx="80" cy="292" r="18" fill="#151722"/>
+    <text x="80" y="298" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
     <text x="110" y="287" font-size="17" font-weight="700" fill="#151722">It checks its own output</text>
     <text x="110" y="309" font-size="14" fill="#6e6e6e">the reason this chapter exists</text>
-    <rect x="400" y="256" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2"/>
+    <rect x="400" y="256" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2.5"/>
+    <use href="#win" x="740" y="276"/>
     <text x="420" y="288" font-size="15" fill="#151722">Adds up its own rows, compares them with</text>
     <text x="420" y="310" font-size="15" fill="#151722">the API's standings, refuses before writing.</text>
     <rect x="780" y="256" width="360" height="76" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
-    <text x="800" y="288" font-size="15" fill="#151722">A refresh that succeeds says nothing</text>
-    <text x="800" y="310" font-size="15" fill="#151722">about whether the totals add up.</text>
+    <text x="800" y="288" font-size="15" fill="#6e6e6e">A refresh that succeeds says nothing</text>
+    <text x="800" y="310" font-size="15" fill="#6e6e6e">about whether the totals add up.</text>
 
     <!-- row 3 -->
-    <circle cx="80" cy="388" r="18" fill="#f2955a"/>
-    <text x="80" y="394" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">3</text>
+    <circle cx="80" cy="388" r="18" fill="#151722"/>
+    <text x="80" y="394" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
     <text x="110" y="383" font-size="17" font-weight="700" fill="#151722">The change stays reviewable</text>
     <text x="110" y="405" font-size="14" fill="#6e6e6e">what moved between two versions?</text>
-    <rect x="400" y="352" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2"/>
+    <rect x="400" y="352" width="360" height="76" rx="8" fill="#ffffff" stroke="#151722" stroke-width="2.5"/>
+    <use href="#win" x="740" y="372"/>
     <text x="420" y="384" font-size="15" fill="#151722"><tspan font-family="Consolas, 'Courier New', monospace" font-size="14">git diff</tspan> shows, line by line, what</text>
     <text x="420" y="406" font-size="15" fill="#151722">changed in the transformation.</text>
     <rect x="780" y="352" width="360" height="76" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
-    <text x="800" y="384" font-size="15" fill="#151722">Inside a .pbix or .pbip: one line of altered</text>
-    <text x="800" y="406" font-size="15" fill="#151722">query text, no way to tell what moved.</text>
+    <text x="800" y="384" font-size="15" fill="#6e6e6e">Inside a .pbix or .pbip: one line of altered</text>
+    <text x="800" y="406" font-size="15" fill="#6e6e6e">query text, no way to tell what moved.</text>
 
-    <!-- the counter-argument -->
-    <rect x="60" y="460" width="1080" height="150" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="3"/>
-    <text x="84" y="494" font-size="13" letter-spacing="1" fill="#151722">THE COUNTER-ARGUMENT IS REAL, AND WORTH STATING PROPERLY</text>
-    <rect x="84" y="512" width="500" height="74" rx="8" fill="#f6f6f6"/>
-    <text x="104" y="542" font-size="16" font-weight="700" fill="#151722">One file instead of two</text>
-    <text x="104" y="566" font-size="15" fill="#151722">The transformation lives in the model it feeds.</text>
-    <rect x="616" y="512" width="500" height="74" rx="8" fill="#f6f6f6"/>
-    <text x="636" y="542" font-size="16" font-weight="700" fill="#151722">No Python where it refreshes</text>
-    <text x="636" y="566" font-size="15" fill="#151722">Nothing extra on the machine that runs the refresh.</text>
+    <!-- divider -->
+    <line x1="60" y1="456" x2="1140" y2="456" stroke="#f2955a" stroke-width="2" stroke-dasharray="6 5"/>
+    <rect x="60" y="444" width="350" height="24" fill="#f6f6f6"/>
+    <text x="60" y="462" font-size="13" letter-spacing="1" fill="#d9712f" font-weight="700">WHERE POWER QUERY WINS</text>
+
+    <!-- row 4 -->
+    <circle cx="80" cy="520" r="18" fill="#f2955a"/>
+    <text x="80" y="526" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">4</text>
+    <text x="110" y="515" font-size="17" font-weight="700" fill="#151722">One place for everything</text>
+    <text x="110" y="537" font-size="14" fill="#6e6e6e">how many pieces must stay in step?</text>
+    <rect x="400" y="484" width="360" height="76" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="420" y="516" font-size="15" fill="#6e6e6e">Three pieces: <tspan font-family="Consolas, 'Courier New', monospace" font-size="14">export_csv.py</tspan>, its CSVs</text>
+    <text x="420" y="538" font-size="15" fill="#6e6e6e">and the model. They can drift apart.</text>
+    <rect x="780" y="484" width="360" height="76" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <use href="#win" x="1120" y="504"/>
+    <text x="800" y="516" font-size="15" fill="#151722">The transformation lives in the model</text>
+    <text x="800" y="538" font-size="15" fill="#151722">it feeds. One project holds it all.</text>
+
+    <!-- row 5 -->
+    <circle cx="80" cy="616" r="18" fill="#f2955a"/>
+    <text x="80" y="622" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">5</text>
+    <text x="110" y="611" font-size="17" font-weight="700" fill="#151722">Refreshing the data</text>
+    <text x="110" y="633" font-size="14" fill="#6e6e6e">what does the refreshing machine need?</text>
+    <rect x="400" y="580" width="360" height="76" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="420" y="612" font-size="15" fill="#6e6e6e">Python installed, and the export run</text>
+    <text x="420" y="634" font-size="15" fill="#6e6e6e">first. A Service refresh cannot run it.</text>
+    <rect x="780" y="580" width="360" height="76" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <use href="#win" x="1120" y="600"/>
+    <text x="800" y="612" font-size="15" fill="#151722">Nothing extra. Refresh runs the M, in</text>
+    <text x="800" y="634" font-size="15" fill="#151722">Desktop or on a Service schedule.</text>
 
     <!-- the point -->
-    <text x="600" y="648" font-size="18" font-weight="700" fill="#151722" text-anchor="middle">If those matter more to you, the trade goes the other way, and you would be right.</text>
-    <text x="600" y="674" font-size="15" fill="#6e6e6e" text-anchor="middle">What transfers is noticing that a trade was being made at all.</text>
+    <text x="600" y="708" font-size="18" font-weight="700" fill="#151722" text-anchor="middle">If 4 and 5 matter more to you, the trade goes the other way, and you would be right.</text>
+    <text x="600" y="738" font-size="15" fill="#6e6e6e" text-anchor="middle">What transfers is noticing that a trade was being made at all.</text>
   </g>
 </svg>

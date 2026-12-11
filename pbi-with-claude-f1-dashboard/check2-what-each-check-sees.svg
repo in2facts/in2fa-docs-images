@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730">
+  <title>Validating without Desktop: what tmdl_lint, the model loader and Desktop each check</title>
+  <rect width="1200" height="730" fill="#f6f6f6"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/></marker></defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.5 · VALIDATING WITHOUT DESKTOP</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Three checks, three different questions. Check 2 is the one that saves the afternoon.</text>
+    <rect x="60" y="104" width="320" height="446" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="98" cy="138" r="15" fill="#151722"/>
+    <text x="98" y="144" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="122" y="144" font-size="18" font-weight="700" fill="#151722" font-family="Consolas, 'Courier New', monospace">tmdl_lint</text>
+    <text x="84" y="174" font-size="12.5" fill="#6e6e6e">reads the model files as text</text>
+    <text x="84" y="226" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">ASKS</text>
+    <text x="84" y="250" font-size="16" font-weight="700" fill="#151722">Does it follow the conventions?</text>
+    <text x="84" y="286" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">SEES</text>
+    <text x="84" y="306" font-size="13" fill="#151722">names, display folders, where</text>
+    <text x="84" y="324" font-size="13" fill="#151722">measures sit, which columns are hidden</text>
+    <text x="84" y="378" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">BLIND TO</text>
+    <text x="84" y="398" font-size="13" fill="#c0392b">whether Power BI can load it,</text>
+    <text x="84" y="416" font-size="13" fill="#c0392b">and the DAX arithmetic</text>
+    <text x="84" y="452" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">COST</text>
+    <text x="84" y="472" font-size="13" fill="#151722">about a second, no Desktop</text>
+    <rect x="84" y="494" width="272" height="34" rx="6" fill="#f6f6f6"/>
+    <rect x="84" y="494" width="4" height="34" fill="#f39454"/>
+    <text x="98" y="516" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#151722">0 error(s), 0 warning(s)</text>
+    <line x1="386" y1="327" x2="434" y2="327" stroke="#9a9da6" stroke-width="2.5" marker-end="url(#ah)"/>
+    <rect x="440" y="104" width="320" height="446" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="3"/>
+    <rect x="636" y="92" width="110" height="24" rx="12" fill="#f2955a"/>
+    <text x="691" y="109" font-size="12" font-weight="700" fill="#151722" text-anchor="middle">this section</text>
+    <circle cx="478" cy="138" r="15" fill="#f2955a"/>
+    <text x="478" y="144" font-size="15" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+    <text x="502" y="144" font-size="18" font-weight="700" fill="#151722">the model loader</text>
+    <text x="464" y="174" font-size="12.5" fill="#6e6e6e">Power BI Modeling MCP server: loads</text>
+    <text x="464" y="191" font-size="12.5" fill="#6e6e6e">the folder the way Power BI does</text>
+    <text x="464" y="226" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">ASKS</text>
+    <text x="464" y="250" font-size="16" font-weight="700" fill="#151722">Would Power BI load it?</text>
+    <text x="464" y="286" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">SEES</text>
+    <text x="464" y="306" font-size="13" fill="#151722">the tables, measures and relationships</text>
+    <text x="464" y="324" font-size="13" fill="#151722">it found, or the file and line where</text>
+    <text x="464" y="342" font-size="13" fill="#151722">it gave up</text>
+    <text x="464" y="378" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">BLIND TO</text>
+    <text x="464" y="398" font-size="13" fill="#c0392b">the DAX arithmetic: a measure on a</text>
+    <text x="464" y="416" font-size="13" fill="#c0392b">column that is gone still loads</text>
+    <text x="464" y="452" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">COST</text>
+    <text x="464" y="472" font-size="13" fill="#151722">seconds; ask Claude in plain English</text>
+    <rect x="464" y="494" width="272" height="34" rx="6" fill="#f6f6f6"/>
+    <rect x="464" y="494" width="4" height="34" fill="#f39454"/>
+    <text x="478" y="516" font-family="Consolas, 'Courier New', monospace" font-size="11.5" fill="#151722">7 tables, 13 measures, 8 relationships</text>
+    <line x1="766" y1="327" x2="814" y2="327" stroke="#9a9da6" stroke-width="2.5" marker-end="url(#ah)"/>
+    <rect x="820" y="104" width="320" height="446" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="858" cy="138" r="15" fill="#151722"/>
+    <text x="858" y="144" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="882" y="144" font-size="18" font-weight="700" fill="#151722">Desktop</text>
+    <text x="844" y="174" font-size="12.5" fill="#6e6e6e">opens, refreshes and calculates</text>
+    <text x="844" y="226" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">ASKS</text>
+    <text x="844" y="250" font-size="16" font-weight="700" fill="#151722">Is the number right?</text>
+    <text x="844" y="286" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">SEES</text>
+    <text x="844" y="306" font-size="13" fill="#151722">the arithmetic: one named driver's</text>
+    <text x="844" y="324" font-size="13" fill="#151722">number in a named season</text>
+    <text x="844" y="378" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">BLIND TO</text>
+    <text x="844" y="398" font-size="13" fill="#c0392b">the conventions: names and folders</text>
+    <text x="844" y="416" font-size="13" fill="#c0392b">are check 1's job</text>
+    <text x="844" y="452" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">COST</text>
+    <text x="844" y="472" font-size="13" fill="#151722">one cold start, once, at the end</text>
+    <rect x="844" y="494" width="272" height="34" rx="6" fill="#f6f6f6"/>
+    <rect x="844" y="494" width="4" height="34" fill="#f39454"/>
+    <text x="858" y="516" font-family="inherit" font-size="11.5" fill="#151722">the number matches the source</text>
+    <text x="440" y="570" font-size="12.5" fill="#6e6e6e" text-anchor="middle">cheap and fast</text>
+    <line x1="500" y1="566" x2="700" y2="566" stroke="#9a9da6" stroke-width="1.5" marker-end="url(#ah)"/>
+    <text x="760" y="570" font-size="12.5" fill="#6e6e6e" text-anchor="middle">slow and final</text>
+    <rect x="60" y="590" width="1080" height="80" rx="10" fill="#151722"/>
+    <text x="84" y="622" font-size="16" fill="#ffffff"><tspan font-weight="700">The gap check 2 closes:</tspan> tmdl_lint will happily report zero errors on a file Desktop refuses to open.</text>
+    <text x="84" y="650" font-size="14" fill="#d9dadb">A broken model fails check 2 with the file and the line, in seconds, instead of at the end of a cold start.</text>
+    <text x="600" y="704" font-size="13" fill="#6e6e6e" text-anchor="middle">Check 2 needs a one-time setup: say yes to the trust prompt, sign in with /mcp until it says connected. Decline it and nothing complains: the check is simply not there.</text>
+  </g>
+</svg>

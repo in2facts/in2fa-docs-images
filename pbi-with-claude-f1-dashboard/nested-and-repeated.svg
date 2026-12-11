@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+  <title>Deeply nested, heavily repeated: eight levels down to one lap time, and one driver's record copied 31 times in raw-2026.json</title>
+  <rect width="1200" height="700" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+  </defs>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">WHAT data/raw-2026.json LOOKS LIKE</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Deeply nested, heavily repeated: a real example</text>
+
+    <!-- LEFT: deeply nested -->
+    <rect x="60" y="100" width="520" height="390" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">DEEPLY NESTED</text>
+    <text x="84" y="158" font-size="18" font-weight="700" fill="#151722">Eight levels down to one lap time</text>
+
+    <g font-size="12" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <circle cx="96" cy="190" r="11" fill="#9a9da6"/><text x="96" y="194">1</text>
+      <circle cx="96" cy="220" r="11" fill="#9a9da6"/><text x="96" y="224">2</text>
+      <circle cx="96" cy="250" r="11" fill="#9a9da6"/><text x="96" y="254">3</text>
+      <circle cx="96" cy="280" r="11" fill="#9a9da6"/><text x="96" y="284">4</text>
+      <circle cx="96" cy="310" r="11" fill="#9a9da6"/><text x="96" y="314">5</text>
+      <circle cx="96" cy="340" r="11" fill="#9a9da6"/><text x="96" y="344">6</text>
+      <circle cx="96" cy="370" r="11" fill="#9a9da6"/><text x="96" y="374">7</text>
+      <circle cx="96" cy="400" r="11" fill="#9a9da6"/><text x="96" y="404">8</text>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#151722">
+      <text x="124" y="195">tables</text>
+      <text x="146" y="225"><tspan fill="#9a9da6">└ </tspan>results</text>
+      <text x="168" y="255"><tspan fill="#9a9da6">└ </tspan>Races</text>
+      <text x="190" y="285"><tspan fill="#9a9da6">└ </tspan>[round 1]</text>
+      <text x="212" y="315"><tspan fill="#9a9da6">└ </tspan>Results</text>
+      <text x="234" y="345"><tspan fill="#9a9da6">└ </tspan>[George Russell]</text>
+      <text x="256" y="375"><tspan fill="#9a9da6">└ </tspan>FastestLap</text>
+      <text x="278" y="405"><tspan fill="#9a9da6">└ </tspan>Time</text>
+      <text x="300" y="435"><tspan fill="#9a9da6">└ </tspan>time: <tspan fill="#d9712f" font-weight="700">"1:22.670"</tspan></text>
+    </g>
+    <text x="84" y="472" font-size="14" fill="#6e6e6e">The deepest path in the file goes nine levels.</text>
+
+    <!-- RIGHT: heavily repeated -->
+    <rect x="620" y="100" width="520" height="390" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="644" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">HEAVILY REPEATED</text>
+    <text x="644" y="158" font-size="18" font-weight="700" fill="#151722">One driver's record, copied 31 times</text>
+
+    <rect x="644" y="176" width="472" height="62" rx="6" fill="#f6f6f6" stroke="#d9dadb"/>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722">
+      <text x="658" y="200">"Driver": { "driverId": "russell", "code": "RUS",</text>
+      <text x="658" y="222">  "givenName": "George", "familyName": "Russell", … }</text>
+    </g>
+
+    <g font-size="14" fill="#151722">
+      <text x="644" y="276">race results</text>
+      <text x="644" y="306">qualifying</text>
+      <text x="644" y="336">sprints</text>
+      <text x="644" y="366">standings</text>
+      <text x="644" y="396">driver list</text>
+    </g>
+    <g fill="#f2955a">
+      <!-- race results: 12 -->
+      <rect x="760" y="263" width="16" height="16" rx="3"/><rect x="780" y="263" width="16" height="16" rx="3"/><rect x="800" y="263" width="16" height="16" rx="3"/><rect x="820" y="263" width="16" height="16" rx="3"/><rect x="840" y="263" width="16" height="16" rx="3"/><rect x="860" y="263" width="16" height="16" rx="3"/><rect x="880" y="263" width="16" height="16" rx="3"/><rect x="900" y="263" width="16" height="16" rx="3"/><rect x="920" y="263" width="16" height="16" rx="3"/><rect x="940" y="263" width="16" height="16" rx="3"/><rect x="960" y="263" width="16" height="16" rx="3"/><rect x="980" y="263" width="16" height="16" rx="3"/>
+      <!-- qualifying: 12 -->
+      <rect x="760" y="293" width="16" height="16" rx="3"/><rect x="780" y="293" width="16" height="16" rx="3"/><rect x="800" y="293" width="16" height="16" rx="3"/><rect x="820" y="293" width="16" height="16" rx="3"/><rect x="840" y="293" width="16" height="16" rx="3"/><rect x="860" y="293" width="16" height="16" rx="3"/><rect x="880" y="293" width="16" height="16" rx="3"/><rect x="900" y="293" width="16" height="16" rx="3"/><rect x="920" y="293" width="16" height="16" rx="3"/><rect x="940" y="293" width="16" height="16" rx="3"/><rect x="960" y="293" width="16" height="16" rx="3"/><rect x="980" y="293" width="16" height="16" rx="3"/>
+      <!-- sprints: 5 -->
+      <rect x="760" y="323" width="16" height="16" rx="3"/><rect x="780" y="323" width="16" height="16" rx="3"/><rect x="800" y="323" width="16" height="16" rx="3"/><rect x="820" y="323" width="16" height="16" rx="3"/><rect x="840" y="323" width="16" height="16" rx="3"/>
+      <!-- standings: 1, driver list: 1 -->
+      <rect x="760" y="353" width="16" height="16" rx="3"/>
+      <rect x="760" y="383" width="16" height="16" rx="3"/>
+    </g>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#6e6e6e" text-anchor="end">
+      <text x="1116" y="276">12</text><text x="1116" y="306">12</text><text x="1116" y="336">5</text><text x="1116" y="366">1</text><text x="1116" y="396">1</text>
+    </g>
+    <line x1="644" y1="414" x2="1116" y2="414" stroke="#d9dadb" stroke-width="1.5"/>
+    <text x="644" y="440" font-size="15" font-weight="700" fill="#151722">= 31 copies of the same record</text>
+    <text x="1116" y="440" font-family="Consolas, 'Courier New', monospace" font-size="15" font-weight="700" fill="#151722" text-anchor="end">31</text>
+    <text x="644" y="472" font-size="14" fill="#6e6e6e">Mercedes: 62 copies. Round 1's circuit: in 3 tables.</text>
+
+    <!-- what the exporter makes of it -->
+    <line x1="320" y1="494" x2="320" y2="526" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+    <line x1="880" y1="494" x2="880" y2="526" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+    <text x="60" y="552" font-size="13" letter-spacing="1" fill="#6e6e6e">WHAT export_csv.py MAKES OF IT</text>
+    <rect x="60" y="566" width="520" height="54" rx="8" fill="#151722"/>
+    <text x="84" y="599" font-size="16" fill="#ffffff"><tspan font-weight="700">Flattened into rows:</tspan> one result, one row</text>
+    <rect x="620" y="566" width="520" height="54" rx="8" fill="#d9dadb"/>
+    <text x="644" y="599" font-size="16" fill="#151722"><tspan font-weight="700">Stored once:</tspan> Russell is one row in Driver.csv</text>
+
+    <text x="600" y="664" font-size="17" fill="#151722" text-anchor="middle">The results then carry only his key, <tspan font-family="Consolas, 'Courier New', monospace" font-weight="700">russell</tspan>, not 8 copied fields.</text>
+  </g>
+</svg>

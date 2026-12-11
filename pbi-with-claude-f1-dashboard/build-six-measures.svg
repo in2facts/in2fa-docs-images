@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520">
+  <title>The six measures the report tables need, where each lives, and what is left after them</title>
+  <rect width="1200" height="520" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · BUILD THE SIX MEASURES THE TABLES NEED</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Six measures, each on the fact its numbers come from</text>
+    <rect x="60" y="104" width="344" height="116" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="84" cy="130" r="12" fill="#151722"/>
+    <text x="84" y="135" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="106" y="135" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Rank Drivers by Points (pos)</text>
+    <text x="80" y="160" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Session Result</tspan>  ·  folder 07 Ranks</text>
+    <text x="80" y="186" font-size="13" fill="#151722">Driver Standings: Pos column</text>
+    <text x="80" y="204" font-size="13" fill="#151722" font-weight="400">and the table's sort order</text>
+    <rect x="428" y="104" width="344" height="116" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="452" cy="130" r="12" fill="#151722"/>
+    <text x="452" y="135" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="474" y="135" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Rank Teams by Points (pos)</text>
+    <text x="448" y="160" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Session Result</tspan>  ·  folder 07 Ranks</text>
+    <text x="448" y="186" font-size="13" fill="#151722">Constructor Standings: Pos column</text>
+    <text x="448" y="204" font-size="13" fill="#151722" font-weight="400">and the table's sort order</text>
+    <rect x="796" y="104" width="344" height="116" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2"/>
+    <circle cx="820" cy="130" r="12" fill="#151722"/>
+    <text x="820" y="135" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="842" y="135" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Points Δ RoR (pts)</text>
+    <text x="816" y="160" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Session Result</tspan>  ·  folder 05 Variances</text>
+    <text x="816" y="186" font-size="13" fill="#d9712f">points gained in the latest round</text>
+    <text x="816" y="204" font-size="13" fill="#d9712f" font-weight="700">BLANK, not 0, for no result</text>
+    <rect x="60" y="236" width="344" height="116" rx="8" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="84" cy="262" r="12" fill="#151722"/>
+    <text x="84" y="267" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="106" y="267" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Average Qualifying (pos)</text>
+    <text x="80" y="292" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Qualifying Result</tspan>  ·  folder 02 Aggregations</text>
+    <text x="80" y="318" font-size="13" fill="#151722">Driver Standings, last column</text>
+    <text x="80" y="336" font-size="13" fill="#151722" font-weight="400">on the qualifying fact</text>
+    <rect x="428" y="236" width="344" height="116" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2"/>
+    <circle cx="452" cy="262" r="12" fill="#151722"/>
+    <text x="452" y="267" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+    <text x="474" y="267" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Team (txt)</text>
+    <text x="448" y="292" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Session Result</tspan>  ·  folder 09 Technical</text>
+    <text x="448" y="318" font-size="13" fill="#d9712f">the driver's latest team: one row</text>
+    <text x="448" y="336" font-size="13" fill="#d9712f" font-weight="700">per driver, even after a switch</text>
+    <rect x="796" y="236" width="344" height="116" rx="8" fill="#ffffff" stroke="#f2955a" stroke-width="2"/>
+    <circle cx="820" cy="262" r="12" fill="#151722"/>
+    <text x="820" y="267" font-size="12.5" font-weight="700" fill="#ffffff" text-anchor="middle">6</text>
+    <text x="842" y="267" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#151722">Points By Round (txt)</text>
+    <text x="816" y="292" font-size="12" fill="#6e6e6e"><tspan font-weight="700" fill="#151722">Session Result</tspan>  ·  folder 09 Technical</text>
+    <text x="816" y="318" font-size="13" fill="#d9712f">the points-by-round grid: points,</text>
+    <text x="816" y="336" font-size="13" fill="#d9712f" font-weight="700">or DNF / DSQ / DNS</text>
+    <rect x="60" y="376" width="1080" height="74" rx="10" fill="#151722"/>
+    <text x="84" y="406" font-size="16" fill="#ffffff"><tspan font-family="Consolas, 'Courier New', monospace" font-weight="700" fill="#ffffff">3 error(s)</tspan>  <tspan font-weight="700">left, and they are the gate: Race, Driver and Team Card (svg).</tspan></text>
+    <text x="84" y="432" font-size="14" fill="#d9dadb">Already have one under your own name? Say so, check it against the ask, and do not add a second.</text>
+    <text x="600" y="486" font-size="13" fill="#6e6e6e" text-anchor="middle">Orange: the three measures shown in images 3, 5 and 6 below. Names and folders from the course's reference model; yours may differ.</text>
+  </g>
+</svg>

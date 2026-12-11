@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  <title>Why you can believe the checks: each linter has a test suite that breaks a working project on purpose and checks that the linter notices</title>
+  <rect width="1200" height="660" fill="#f6f6f6"/>
+
+  <defs>
+    <marker id="arrowOrange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#f2955a"/>
+    </marker>
+    <marker id="arrowGrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a9b9c"/>
+    </marker>
+  </defs>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">WHY YOU CAN BELIEVE THE CHECKS</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Not because of who wrote them. Because they come with proof.</text>
+
+    <!-- the question shift -->
+    <text x="60" y="124" font-size="13" letter-spacing="1" fill="#6e6e6e">THE QUESTION</text>
+    <text x="200" y="126" font-size="19" fill="#9a9b9c">Who wrote the checks?</text>
+    <line x1="198" y1="119" x2="392" y2="119" stroke="#9a9b9c" stroke-width="2"/>
+    <line x1="416" y1="119" x2="486" y2="119" stroke="#f2955a" stroke-width="3" marker-end="url(#arrowOrange)"/>
+    <text x="504" y="126" font-size="19" font-weight="700" fill="#151722">Why should you believe them?</text>
+
+    <!-- the test loop -->
+    <text x="60" y="178" font-size="13" letter-spacing="1" fill="#6e6e6e">WHAT EACH TEST SUITE (scripts/test_*.py) DOES, ONCE PER FAULT</text>
+
+    <!-- 1 working project -->
+    <rect x="60" y="196" width="240" height="150" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="94" cy="230" r="17" fill="#151722"/>
+    <text x="94" y="236" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="122" y="236" font-size="18" font-weight="700" fill="#151722">A working project</text>
+    <text x="80" y="274" font-size="14" fill="#6e6e6e">A fresh copy of the finished</text>
+    <text x="80" y="294" font-size="14" fill="#6e6e6e">model and report, unbroken.</text>
+
+    <line x1="306" y1="271" x2="342" y2="271" stroke="#9a9b9c" stroke-width="3" marker-end="url(#arrowGrey)"/>
+
+    <!-- 2 break it -->
+    <rect x="350" y="196" width="300" height="150" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="3"/>
+    <circle cx="384" cy="230" r="17" fill="#f2955a"/>
+    <text x="384" y="236" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+    <text x="412" y="236" font-size="18" font-weight="700" fill="#151722">Break it one specific way</text>
+    <text x="370" y="272" font-size="13" fill="#6e6e6e">for example:</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722">
+      <text x="370" y="294">a measure on a dimension table</text>
+      <text x="370" y="314">field well named Categories</text>
+      <text x="370" y="334">a date table not marked as one</text>
+    </g>
+
+    <line x1="656" y1="271" x2="692" y2="271" stroke="#9a9b9c" stroke-width="3" marker-end="url(#arrowGrey)"/>
+
+    <!-- 3 run the linter -->
+    <rect x="700" y="196" width="200" height="150" rx="10" fill="#252d3b"/>
+    <circle cx="734" cy="230" r="17" fill="#ffffff"/>
+    <text x="734" y="236" font-size="17" font-weight="700" fill="#151722" text-anchor="middle">3</text>
+    <text x="762" y="236" font-size="18" font-weight="700" fill="#ffffff">Run the linter</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ffffff">
+      <text x="720" y="282">tmdl_lint</text>
+      <text x="720" y="304">pbir_lint</text>
+    </g>
+
+    <line x1="906" y1="271" x2="942" y2="271" stroke="#9a9b9c" stroke-width="3" marker-end="url(#arrowGrey)"/>
+
+    <!-- 4 did it notice -->
+    <rect x="950" y="196" width="190" height="150" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <circle cx="984" cy="230" r="17" fill="#151722"/>
+    <text x="984" y="236" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+    <text x="1012" y="236" font-size="18" font-weight="700" fill="#151722">Noticed?</text>
+    <circle cx="990" cy="292" r="20" fill="#f2955a"/>
+    <path d="M980,292 L987,299 L1000,285" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1022" y="299" font-size="20" font-weight="700" fill="#151722">caught</text>
+
+    <!-- repeat loop -->
+    <path d="M1045,352 C1045,392 1010,398 960,398 L240,398 C190,398 180,392 180,352" fill="none" stroke="#9a9b9c" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowGrey)"/>
+    <text x="600" y="390" font-size="14" fill="#6e6e6e" text-anchor="middle">a fresh copy for the next fault</text>
+
+    <!-- results -->
+    <text x="60" y="446" font-size="13" letter-spacing="1" fill="#6e6e6e">THE RESULT, ONE TEST SUITE PER LINTER</text>
+    <rect x="60" y="462" width="530" height="92" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="494" font-size="16" font-weight="700" fill="#151722">test_tmdl_lint.py <tspan font-weight="400" fill="#6e6e6e">· tests tmdl_lint, the semantic model</tspan></text>
+    <text x="84" y="532" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#151722">12 caught, 0 missed, baseline clean</text>
+
+    <rect x="610" y="462" width="530" height="92" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="634" y="494" font-size="16" font-weight="700" fill="#151722">test_pbir_lint.py <tspan font-weight="400" fill="#6e6e6e">· tests pbir_lint, the report</tspan></text>
+    <text x="634" y="532" font-family="Consolas, 'Courier New', monospace" font-size="18" fill="#151722">21 caught, 0 missed, baseline clean</text>
+
+    <!-- the two halves -->
+    <text x="60" y="598" font-size="16" fill="#151722"><tspan font-weight="700">33 faults caught</tspan> — every one a real mistake made while building this course.</text>
+    <text x="60" y="626" font-size="16" fill="#151722"><tspan font-weight="700">Baseline clean</tspan> — the unbroken project passes, so the rules are not shouting at everything.</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <title>Team (txt): Team as a column splits a mid-season switcher across two rows</title>
+  <rect width="1200" height="540" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · THE SIX MEASURES · 5 OF 6 · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">Team (txt)</tspan></text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Team as a column splits a mid-season switcher across two rows</text>
+    <rect x="60" y="104" width="520" height="280" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" font-weight="700" letter-spacing="1" fill="#c0392b">✗ WRONG</text>
+    <text x="84" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e">pcol("Team", "Team Name")</text>
+    <text x="84" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="224" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Team</text>
+    <text x="524" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Points (pts)</text>
+    <line x1="84" y1="194" x2="556" y2="194" stroke="#e3e4e6"/>
+    <text x="84" y="218" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="start">Tsunoda</text>
+    <text x="224" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Red Bull</text>
+    <text x="524" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">30</text>
+    <text x="84" y="245" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="start">Tsunoda</text>
+    <text x="224" y="245" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">RB F1 Team</text>
+    <text x="524" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">3</text>
+    <text x="84" y="272" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="start">Lawson</text>
+    <text x="224" y="272" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">RB F1 Team</text>
+    <text x="524" y="272" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">38</text>
+    <text x="84" y="299" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="start">Lawson</text>
+    <text x="224" y="299" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Red Bull</text>
+    <text x="524" y="299" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">0</text>
+    <text x="84" y="368" font-size="13" font-weight="700" fill="#c0392b">Correct arithmetic, useless standings</text>
+    <rect x="620" y="104" width="520" height="280" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="644" y="134" font-size="13" font-weight="700" letter-spacing="1" fill="#2f8f5b">✓ RIGHT</text>
+    <text x="644" y="156" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#6e6e6e">pmeas("Session Result", "Team (txt)", "Team")</text>
+    <text x="644" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="784" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="start">Team</text>
+    <text x="1084" y="186" font-size="12" font-weight="700" fill="#9a9da6" text-anchor="end">Points (pts)</text>
+    <line x1="644" y1="194" x2="1116" y2="194" stroke="#e3e4e6"/>
+    <text x="644" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Tsunoda</text>
+    <text x="784" y="218" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Red Bull</text>
+    <text x="1084" y="218" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">33</text>
+    <text x="644" y="245" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">Lawson</text>
+    <text x="784" y="245" font-size="13.5" font-weight="400" fill="#151722" text-anchor="start">RB F1 Team</text>
+    <text x="1084" y="245" font-family="Consolas, 'Courier New', monospace" font-size="13.5" font-weight="400" fill="#151722" text-anchor="end">38</text>
+    <text x="644" y="368" font-size="13" font-weight="700" fill="#2f8f5b">One row per driver: the latest team, the full total</text>
+    <rect x="60" y="404" width="1080" height="80" rx="10" fill="#151722"/>
+    <text x="84" y="434" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Why  </tspan>A column groups the rows by team. A measure answers once per driver row: the latest team.</text>
+    <text x="84" y="464" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#9fd6b5">Spot it  </tspan>Season 2025: Tsunoda and Lawson swapped seats after round 2. One row each, 33 and 38.</text>
+    <text x="600" y="516" font-size="13" fill="#6e6e6e" text-anchor="middle">Season = 2025. Figures from the course's reference data.</text>
+  </g>
+</svg>

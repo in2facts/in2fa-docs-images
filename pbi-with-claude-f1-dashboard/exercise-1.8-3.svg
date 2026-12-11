@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+  <title>Chapter 1.8 · Exercise 3: Find something the checking tools do not catch</title>
+  <rect width="1200" height="400" fill="#f6f6f6"/>
+  <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9a9b9c"/></marker></defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.8 · EXERCISE 3</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Find something the checking tools do not catch</text>
+    <text x="60" y="112" font-size="13" letter-spacing="1" fill="#6e6e6e">THE STEPS, IN ORDER</text>
+    <rect class="card" x="60.0" y="140" width="520.0" height="150" rx="10" fill="#d9dadb" stroke="#c4c5c6" stroke-width="1"/>
+    <circle cx="320.0" cy="180" r="20" fill="#ffffff"/>
+    <text x="320.0" y="187" font-size="19" font-weight="700" fill="#151722" text-anchor="middle">1</text>
+    <text class="lbl" data-w="504" x="320.0" y="232" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">Find a gap</text>
+    <line x1="584.0" y1="215.0" x2="614.0" y2="215.0" stroke="#9a9b9c" stroke-width="3" marker-end="url(#arr)"/>
+    <rect class="card" x="620.0" y="140" width="520.0" height="150" rx="10" fill="#d9dadb" stroke="#c4c5c6" stroke-width="1"/>
+    <circle cx="880.0" cy="180" r="20" fill="#ffffff"/>
+    <text x="880.0" y="187" font-size="19" font-weight="700" fill="#151722" text-anchor="middle">2</text>
+    <text class="lbl" data-w="504" x="880.0" y="232" font-size="16" font-weight="700" fill="#151722" text-anchor="middle">State the rule precisely</text>
+    <rect x="60" y="338" width="22" height="22" rx="5" fill="#252d3b"/>
+    <text x="92" y="355" font-size="15" fill="#151722">PowerShell</text>
+    <rect x="214" y="338" width="22" height="22" rx="5" fill="#f2955a"/>
+    <text x="246" y="355" font-size="15" fill="#151722">Claude Code</text>
+    <rect x="376" y="338" width="22" height="22" rx="5" fill="#d9dadb" stroke="#c4c5c6"/>
+    <text x="408" y="355" font-size="15" fill="#151722">You: read, decide or check</text>
+  </g>
+</svg>

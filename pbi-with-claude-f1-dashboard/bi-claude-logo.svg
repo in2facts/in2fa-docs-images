@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380">
+  <title>BI - Claude Code - Terminal: course logo</title>
+  <rect width="800" height="380" fill="#d6d6d6"/>
+  <g transform="translate(120 230) skewX(-22)">
+    <rect x="108" y="-150" width="104" height="150" fill="#ffffff"/>
+    <text x="0" y="0" font-family="'Segoe UI', Gilroy, Helvetica, Arial, sans-serif" font-size="214" font-weight="900" fill="#111111">B</text>
+    <rect x="216" y="-150" width="34" height="150" fill="#e00000"/>
+    <path d="M249 -150.0 L560 -141.7 L249 -133.3 Z" fill="#e00000"/>
+    <path d="M249 -133.3 L542 -125.0 L249 -116.7 Z" fill="#e00000"/>
+    <path d="M249 -116.7 L524 -108.3 L249 -100.0 Z" fill="#e00000"/>
+    <path d="M249 -100.0 L506 -91.7 L249 -83.3 Z" fill="#e00000"/>
+    <path d="M249 -83.3 L488 -75.0 L249 -66.7 Z" fill="#e00000"/>
+    <path d="M249 -66.7 L470 -58.3 L249 -50.0 Z" fill="#e00000"/>
+    <path d="M249 -50.0 L452 -41.7 L249 -33.3 Z" fill="#e00000"/>
+    <path d="M249 -33.3 L434 -25.0 L249 -16.7 Z" fill="#e00000"/>
+    <path d="M249 -16.7 L416 -8.3 L249 0.0 Z" fill="#e00000"/>
+  </g>
+  <g transform="translate(400 304) skewX(-14)">
+    <text x="0" y="0" font-family="'Segoe UI', Gilroy, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="#111111" text-anchor="middle">Claude Code - Terminal</text>
+  </g>
+</svg>

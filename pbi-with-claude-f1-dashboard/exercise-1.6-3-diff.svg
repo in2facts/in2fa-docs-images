@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 988" width="1200" height="988">
+  <title>git diff after exercise 3: four edits in three hunks, with exercise 1's line running into the new function</title>
+  <rect width="1200" height="988" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · EXERCISE 3 · READ THE DIFF</text>
+    <text x="40" y="76" font-size="22" font-weight="700" fill="#151722">Four edits, three hunks: exercise 1&#8217;s line runs straight into the new function</text>
+    <rect x="40" y="112" width="790" height="736" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <rect x="40" y="112" width="790" height="36" rx="10" fill="#151722"/>
+    <rect x="40" y="138" width="790" height="10" fill="#151722"/>
+    <text x="58" y="135" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ffffff"><tspan fill="#f2955a">PS&gt;</tspan> git diff powerbi/build_report.py</text>
+    <text x="54" y="170" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2b7bb9" xml:space="preserve">@@ -72,6 +72,7 @@ PAGES = [</text>
+    <text x="54" y="189" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     ("pg04ConstructorStandings", "Constructor Standings"),</text>
+    <text x="54" y="208" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     ("pg05Drivers", "Drivers"),</text>
+    <text x="54" y="227" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     ("pg06Teams", "Teams"),</text>
+    <rect x="42" y="232" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="246" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+    ("pg07DriverStandingsAlt", "Driver Standings (alt)"),</text>
+    <text x="54" y="265" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve"> ]</text>
+    <text x="54" y="296" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2b7bb9" xml:space="preserve">@@ -739,6 +740,31 @@ def page_driver_standings():</text>
+    <text x="54" y="315" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Qualifying Result", "Poles (#)"),</text>
+    <text x="54" y="334" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Session Result", "Average Finish (pos)"),</text>
+    <text x="54" y="353" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Qualifying Result", "Average Qualifying (pos)"),</text>
+    <rect x="42" y="358" width="786" height="19" fill="#fdf1e8"/>
+    <text x="54" y="372" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#d9712f" xml:space="preserve">+            pmeas("Session Result", "Distinct Races (#)"),</text>
+    <rect x="42" y="377" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="391" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        ], sort=sort_by(meas("Session Result", "Rank Drivers by Points (pos)"))),</text>
+    <rect x="42" y="396" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="410" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+    ]</text>
+    <rect x="42" y="415" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="429" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+</text>
+    <rect x="42" y="434" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="448" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+</text>
+    <rect x="42" y="453" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="467" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+def page_driver_standings_alt():</text>
+    <rect x="42" y="472" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="486" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+    return sidebar("pg07DriverStandingsAlt") + header(</text>
+    <rect x="42" y="491" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="505" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        "Driver Standings (alt)",</text>
+    <rect x="42" y="510" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="524" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        "Championship order, with one measure swapped.",</text>
+    <rect x="42" y="529" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="543" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+    ) + [</text>
+    <rect x="42" y="548" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="562" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        season_slicer(),</text>
+    <rect x="42" y="567" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="581" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        country_slicer(),</text>
+    <rect x="42" y="586" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="600" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+        table("v30Standings", CX, BODY_Y, CW, H - BODY_Y, 2000, 50, [</text>
+    <rect x="42" y="605" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="619" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+            pmeas("Session Result", "Rank Drivers by Points (pos)", "Pos"),</text>
+    <text x="54" y="638" font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-style="italic" fill="#9a9da6" xml:space="preserve">             … ten more column lines, copied unchanged …</text>
+    <rect x="42" y="643" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="657" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#2f8f5b" xml:space="preserve">+            pmeas("Qualifying Result", "Qualifying Results (#)"),</text>
+    <text x="54" y="676" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">         ], sort=sort_by(meas("Session Result", "Rank Drivers by Points (pos)"))),</text>
+    <text x="54" y="695" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     ]</text>
+    <text x="54" y="726" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2b7bb9" xml:space="preserve">@@ -794,6 +820,7 @@ BUILDERS = {</text>
+    <text x="54" y="745" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     "pg04ConstructorStandings": page_constructor_standings,</text>
+    <text x="54" y="764" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     "pg05Drivers": page_drivers,</text>
+    <text x="54" y="783" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     "pg06Teams": page_teams,</text>
+    <rect x="42" y="788" width="786" height="19" fill="#eaf4ef"/>
+    <text x="54" y="802" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="400" fill="#2f8f5b" xml:space="preserve">+    "pg07DriverStandingsAlt": page_driver_standings_alt,</text>
+    <text x="54" y="821" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve"> }</text>
+    <path d="M852 232 h8 V251 h-8" fill="none" stroke="#2f8f5b" stroke-width="2.5"/>
+    <circle cx="882" cy="242" r="12" fill="#2f8f5b"/>
+    <text x="882" y="247" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="902" y="247" font-size="15" font-weight="700" fill="#2f8f5b">Tuple in PAGES</text>
+    <text x="902" y="268" font-size="13" fill="#151722">One line: the page exists.</text>
+    <path d="M852 358 h8 V377 h-8" fill="none" stroke="#d9712f" stroke-width="2.5"/>
+    <text x="872" y="373" font-size="15" font-weight="700" fill="#d9712f">Exercise 1&#8217;s column</text>
+    <text x="872" y="394" font-size="13" fill="#151722">Still uncommitted, so it is</text>
+    <text x="872" y="413" font-size="13" fill="#151722">in this diff too.</text>
+    <path d="M852 377 h8 V700 h-8" fill="none" stroke="#2f8f5b" stroke-width="2.5"/>
+    <circle cx="882" cy="496.5" r="12" fill="#2f8f5b"/>
+    <text x="882" y="501.5" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="902" y="501.5" font-size="15" font-weight="700" fill="#2f8f5b">Builder function</text>
+    <text x="902" y="522.5" font-size="13" fill="#151722">One whole function. git shows it</text>
+    <text x="902" y="541.5" font-size="13" fill="#151722">from the old table&#8217;s closing</text>
+    <text x="902" y="560.5" font-size="13" fill="#151722">brackets, and the new function&#8217;s</text>
+    <text x="902" y="579.5" font-size="13" fill="#151722">own last two lines as unchanged.</text>
+    <text x="902" y="598.5" font-size="13" fill="#151722">Same code, aligned differently.</text>
+    <text x="902" y="617.5" font-size="13" fill="#151722"></text>
+    <text x="902" y="636.5" font-size="13" fill="#151722">Read the column list for the</text>
+    <text x="902" y="655.5" font-size="13" fill="#151722"><tspan font-weight="700">one swapped measure</tspan>, and the</text>
+    <text x="902" y="674.5" font-size="13" fill="#151722"><tspan font-family="Consolas, monospace">sidebar()</tspan> id: it must be pg07.</text>
+    <path d="M852 788 h8 V807 h-8" fill="none" stroke="#2f8f5b" stroke-width="2.5"/>
+    <circle cx="882" cy="798" r="12" fill="#2f8f5b"/>
+    <text x="882" y="803" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="902" y="803" font-size="15" font-weight="700" fill="#2f8f5b">BUILDERS entry</text>
+    <text x="902" y="824" font-size="13" fill="#151722">Same id as the tuple.</text>
+    <rect x="40" y="870" width="1120" height="76" rx="10" fill="#151722"/>
+    <text x="64" y="901" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Count the edits, not the @@ lines. </tspan>Three <tspan font-family="Consolas, 'Courier New', monospace">@@</tspan> hunks hold four groups of <tspan font-family="Consolas, 'Courier New', monospace">+</tspan> lines:</text>
+    <text x="64" y="926" font-size="14" fill="#d9dadb">the three edits of this exercise, and exercise 1&#8217;s one line just above the function, because the two are neighbours in the file.</text>
+    <text x="600.0" y="974" font-size="13" fill="#6e6e6e" text-anchor="middle">Your subtitle and swapped measure will differ. Grey italic line: ten column lines shortened for the picture; git prints them all.</text>
+  </g>
+</svg>

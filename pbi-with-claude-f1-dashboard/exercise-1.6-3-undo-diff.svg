@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 578" width="1200" height="578">
+  <title>git diff after removing the seventh page: one hunk, one added line, exercise 1's column</title>
+  <rect width="1200" height="578" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="40" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · EXERCISE 3 · AFTER THE UNDO</text>
+    <text x="40" y="76" font-size="22" font-weight="700" fill="#151722">Back to one hunk and one <tspan font-family="Consolas, 'Courier New', monospace">+</tspan> line: exercise 1&#8217;s column, and no pg07 anywhere</text>
+    <rect x="40" y="106" width="700" height="212" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <rect x="40" y="106" width="700" height="36" rx="10" fill="#151722"/>
+    <rect x="40" y="132" width="700" height="10" fill="#151722"/>
+    <text x="58" y="129" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#ffffff"><tspan fill="#f2955a">PS&gt;</tspan> git diff powerbi/build_report.py</text>
+    <text x="54" y="168" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#2b7bb9" xml:space="preserve">@@ -739,6 +739,7 @@ def page_driver_standings():</text>
+    <text x="54" y="188" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Qualifying Result", "Poles (#)"),</text>
+    <text x="54" y="208" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Session Result", "Average Finish (pos)"),</text>
+    <text x="54" y="228" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">             pmeas("Qualifying Result", "Average Qualifying (pos)"),</text>
+    <rect x="42" y="234" width="696" height="20" fill="#fdf1e8"/>
+    <text x="54" y="248" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#d9712f" xml:space="preserve">+            pmeas("Session Result", "Distinct Races (#)"),</text>
+    <text x="54" y="268" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">         ], sort=sort_by(meas("Session Result", "Rank Drivers by Points (pos)"))),</text>
+    <text x="54" y="288" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#6e6e6e" xml:space="preserve">     ]</text>
+    <text x="40" y="344" font-size="14" font-weight="700" fill="#d9712f">✓ The one line left is exercise 1&#8217;s column.</text>
+    <text x="40" y="366" font-size="13.5" fill="#151722">Still uncommitted, and it should be: it goes into this chapter&#8217;s commit.</text>
+    <text x="40" y="396" font-size="14" font-weight="700" fill="#151722">✓ One <tspan font-family="Consolas, 'Courier New', monospace" fill="#2b7bb9">@@</tspan>, not three.</text>
+    <text x="40" y="418" font-size="13.5" fill="#151722">A hunk at <tspan font-family="Consolas, 'Courier New', monospace" xml:space="preserve">@@ -72</tspan> or <tspan font-family="Consolas, 'Courier New', monospace" xml:space="preserve">@@ -794</tspan> means the tuple or the <tspan font-family="Consolas, 'Courier New', monospace">BUILDERS</tspan> entry is still there.</text>
+    <rect x="764" y="106" width="396" height="332" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="786" y="136" font-size="13" font-weight="700" letter-spacing="1" fill="#2f8f5b">GONE FROM THE DIFF</text>
+    <text x="786" y="158" font-size="13" fill="#6e6e6e">The three edits of exercise 3, undone by prompt</text>
+    <circle cx="798" cy="196" r="12" fill="#d9dadb"/>
+    <text x="798" y="201" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="820" y="201" font-size="15" font-weight="700" fill="#6e6e6e">Tuple in PAGES</text>
+    <text x="820" y="225" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9a9da6" xml:space="preserve">("pg07DriverStandingsAlt", …)</text>
+    <line x1="818" y1="221" x2="1030.8" y2="221" stroke="#c0392b" stroke-width="2"/>
+    <circle cx="798" cy="256" r="12" fill="#d9dadb"/>
+    <text x="798" y="261" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+    <text x="820" y="261" font-size="15" font-weight="700" fill="#6e6e6e">Builder function</text>
+    <text x="820" y="285" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9a9da6" xml:space="preserve">def page_driver_standings_alt():</text>
+    <line x1="818" y1="281" x2="1052.4" y2="281" stroke="#c0392b" stroke-width="2"/>
+    <circle cx="798" cy="316" r="12" fill="#d9dadb"/>
+    <text x="798" y="321" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+    <text x="820" y="321" font-size="15" font-weight="700" fill="#6e6e6e">BUILDERS entry</text>
+    <text x="820" y="345" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#9a9da6" xml:space="preserve">"pg07DriverStandingsAlt": …</text>
+    <line x1="818" y1="341" x2="1016.4" y2="341" stroke="#c0392b" stroke-width="2"/>
+    <text x="786" y="392" font-size="13.5" fill="#151722">Nothing in the diff should mention <tspan font-family="Consolas, 'Courier New', monospace" font-weight="700">pg07</tspan>.</text>
+    <text x="786" y="414" font-size="13.5" fill="#151722">An empty <tspan font-family="Consolas, 'Courier New', monospace">+</tspan> line is a leftover blank line: ask for it to go.</text>
+    <rect x="40" y="458" width="1120" height="64" rx="10" fill="#151722"/>
+    <text x="64" y="486" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Why by prompt, not git checkout: </tspan>both exercises changed the same file, and neither is committed.</text>
+    <text x="64" y="508" font-size="14" fill="#d9dadb">A checkout restores the whole file and takes exercise 1&#8217;s column with it. The prompt removes only what exercise 3 added.</text>
+    <text x="600.0" y="566" font-size="13" fill="#6e6e6e" text-anchor="middle">Your exercise 1 column will differ. Line numbers depend on where the agent put it.</text>
+  </g>
+</svg>

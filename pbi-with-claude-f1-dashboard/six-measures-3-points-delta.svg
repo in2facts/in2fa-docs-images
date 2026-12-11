@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+  <title>Points Δ RoR (pts): the right answer and two faults, side by side for the same five drivers</title>
+  <rect width="1200" height="540" fill="#f6f6f6"/>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.6 · THE SIX MEASURES · 3 OF 6 · <tspan font-family="Consolas, 'Courier New', monospace" letter-spacing="0">Points Δ RoR (pts)</tspan></text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Points gained in the latest round: the right answer and two faults, side by side</text>
+    <rect x="60" y="100" width="1080" height="290" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="130" font-size="13" font-weight="700" fill="#9a9da6" text-anchor="start">Driver</text>
+    <text x="204" y="130" font-size="13" font-weight="700" fill="#9a9da6" text-anchor="start">In round 12</text>
+    <text x="454" y="130" font-size="13" font-weight="700" fill="#9a9da6" text-anchor="end">Points (pts)</text>
+    <text x="454" y="148" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#6e6e6e" text-anchor="end">season total</text>
+    <text x="614" y="130" font-size="13" font-weight="700" fill="#2f8f5b" text-anchor="end">✓ Right</text>
+    <text x="614" y="148" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#6e6e6e" text-anchor="end">points in round 12</text>
+    <text x="874" y="130" font-size="13" font-weight="700" fill="#c0392b" text-anchor="end">✗ Fault 1</text>
+    <text x="874" y="148" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#6e6e6e" text-anchor="end">After − Before, Before BLANK</text>
+    <text x="1084" y="130" font-size="13" font-weight="700" fill="#c0392b" text-anchor="end">✗ Fault 2</text>
+    <text x="1084" y="148" font-family="Consolas, 'Courier New', monospace" font-size="11" fill="#6e6e6e" text-anchor="end">right value + 0</text>
+    <line x1="84" y1="160" x2="1116" y2="160" stroke="#e3e4e6"/>
+    <text x="84" y="190" font-size="14" font-weight="700" fill="#151722">Antonelli</text>
+    <text x="204" y="190" font-size="13" fill="#6e6e6e">raced, scored 23</text>
+    <text x="454" y="190" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722" text-anchor="end">242</text>
+    <text x="614" y="190" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">23</text>
+    <text x="850" y="190" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">242 − ∅ = 242</text>
+    <text x="874" y="190" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="1060" y="190" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">23</text>
+    <text x="1084" y="190" font-size="15" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <rect x="76" y="202" width="1048" height="32" fill="#fafafa"/>
+    <text x="84" y="222" font-size="14" font-weight="700" fill="#151722">Russell</text>
+    <text x="204" y="222" font-size="13" fill="#6e6e6e">raced, scored 23</text>
+    <text x="454" y="222" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722" text-anchor="end">183</text>
+    <text x="614" y="222" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">23</text>
+    <text x="850" y="222" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">183 − ∅ = 183</text>
+    <text x="874" y="222" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="1060" y="222" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">23</text>
+    <text x="1084" y="222" font-size="15" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <text x="84" y="254" font-size="14" font-weight="700" fill="#151722">Norris</text>
+    <text x="204" y="254" font-size="13" fill="#6e6e6e">raced, scored 31</text>
+    <text x="454" y="254" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722" text-anchor="end">159</text>
+    <text x="614" y="254" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">31</text>
+    <text x="850" y="254" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">159 − ∅ = 159</text>
+    <text x="874" y="254" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="1060" y="254" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">31</text>
+    <text x="1084" y="254" font-size="15" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <rect x="76" y="266" width="1048" height="32" fill="#fafafa"/>
+    <text x="84" y="286" font-size="14" font-weight="700" fill="#151722">Albon</text>
+    <text x="204" y="286" font-size="13" fill="#6e6e6e">raced, scored 0</text>
+    <text x="454" y="286" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722" text-anchor="end">5</text>
+    <text x="614" y="286" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">0</text>
+    <text x="850" y="286" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">5 − ∅ = 5</text>
+    <text x="874" y="286" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="1060" y="286" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#2f8f5b" text-anchor="end">0</text>
+    <text x="1084" y="286" font-size="15" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <text x="84" y="318" font-size="14" font-weight="700" fill="#151722">Hadjar</text>
+    <text x="204" y="318" font-size="13" fill="#6e6e6e">did not take part</text>
+    <text x="454" y="318" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722" text-anchor="end">68</text>
+    <rect x="568" y="303" width="46" height="20" rx="3" fill="none" stroke="#2f8f5b" stroke-dasharray="4 3"/>
+    <text x="560" y="318" font-size="12" fill="#2f8f5b" text-anchor="end">empty</text>
+    <text x="850" y="318" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">68 − ∅ = 68</text>
+    <text x="874" y="318" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="1060" y="318" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" fill="#c0392b" text-anchor="end">0</text>
+    <text x="1084" y="318" font-size="15" font-weight="700" fill="#c0392b" text-anchor="end">✗</text>
+    <text x="84" y="362" font-size="13.5" font-weight="700" fill="#c0392b">Fault 1 is wrong on every row: each Δ is the season total.  Fault 2 is wrong only for Hadjar: he reads 0, exactly like Albon, who raced.</text>
+    <rect x="60" y="404" width="1080" height="80" rx="10" fill="#151722"/>
+    <text x="84" y="434" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#f2955a">Why  </tspan>A blank Before is subtracted as 0, so Δ = total. And + 0 makes "not there" look like "raced, scored 0".</text>
+    <text x="84" y="464" font-size="15" fill="#ffffff"><tspan font-weight="700" fill="#9fd6b5">Spot it  </tspan>Δ must equal the last column of the Results grid. Δ equal to the season total is Fault 1.</text>
+    <text x="600" y="516" font-size="13" fill="#6e6e6e" text-anchor="middle">∅ = Before (the total up to round 11) came back BLANK inside the measure. Season 2026, round 12, sprint and race; reference data.</text>
+  </g>
+</svg>

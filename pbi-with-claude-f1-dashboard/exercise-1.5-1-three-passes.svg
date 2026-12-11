@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <title>Exercise 1 in three passes: the wrong case in YTD hid the wrong folder until the name was fixed</title>
+  <rect width="1200" height="720" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/></marker>
+    <g id="fld"><path d="M0 -9 h5 l1.5 2 h6.5 v9 h-13 z" fill="#f2c97a" stroke="#c99a3a" stroke-width="1"/></g>
+    <g id="calc"><rect x="0" y="-10" width="10" height="12" rx="1.5" fill="none" stroke="#d9712f" stroke-width="1.5"/><line x1="2.5" y1="-6.5" x2="7.5" y2="-6.5" stroke="#d9712f" stroke-width="1.3"/><circle cx="3" cy="-2.5" r="0.9" fill="#d9712f"/><circle cx="7" cy="-2.5" r="0.9" fill="#d9712f"/><circle cx="3" cy="0" r="0.9" fill="#d9712f"/><circle cx="7" cy="0" r="0.9" fill="#d9712f"/></g>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.5 · EXERCISE 1 · WHAT EACH PASS REVEALS</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">One fix uncovers the next: the wrong case in YTD hid the wrong folder</text>
+    <rect x="60" y="104" width="320" height="440" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="138" font-size="17" font-weight="700" fill="#151722">Pass 1 · wrong on purpose</text>
+    <text x="84" y="170" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">THE MEASURE</text>
+    <rect x="84" y="180" width="272" height="62" rx="6" fill="#fafafa" stroke="#e3e4e6"/>
+    <use href="#fld" x="98" y="204"/>
+    <text x="118" y="204" font-size="13" fill="#151722">01 Base Measures</text>
+    <use href="#calc" x="118" y="229"/>
+    <text x="136" y="229" font-size="13" fill="#151722">Points (pts) <tspan font-weight="700" fill="#c0392b">(YTD)</tspan></text>
+    <text x="84" y="280" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">WHAT TMDL_LINT SEES</text>
+    <rect x="84" y="294" width="272" height="80" rx="6" fill="#f9ebe9" stroke="#c0392b" stroke-width="1.5"/>
+    <text x="98" y="318" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">measure.timecase</text>
+    <text x="342" y="318" font-size="12" font-weight="700" fill="#c0392b" text-anchor="end">WARN</text>
+    <text x="98" y="342" font-size="12.5" fill="#c0392b">'YTD' should be lower case</text>
+    <rect x="84" y="390" width="272" height="80" rx="6" fill="#ffffff" stroke="#f2955a" stroke-width="1.5" stroke-dasharray="6 4"/>
+    <text x="98" y="414" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">folder.mismatch</text>
+    <text x="342" y="414" font-size="12" font-weight="700" fill="#d9712f" text-anchor="end">blind</text>
+    <text x="98" y="438" font-size="12.5" fill="#d9712f">silent: 'YTD' matches no</text>
+    <text x="98" y="456" font-size="12.5" fill="#d9712f">qualifier it knows</text>
+    <text x="84" y="506" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">RESULT</text>
+    <text x="84" y="528" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#d9712f">0 error(s), 1 warning(s)</text>
+    <line x1="386" y1="334" x2="434" y2="334" stroke="#9a9da6" stroke-width="2.5" marker-end="url(#ah)"/>
+    <text x="410.0" y="360" font-size="12" font-weight="700" fill="#6e6e6e" text-anchor="middle">rename</text>
+    <text x="410.0" y="375" font-size="12" font-weight="700" fill="#6e6e6e" text-anchor="middle">only</text>
+    <rect x="440" y="104" width="320" height="440" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="464" y="138" font-size="17" font-weight="700" fill="#151722">Pass 2 · fix the name only</text>
+    <text x="464" y="170" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">THE MEASURE</text>
+    <rect x="464" y="180" width="272" height="62" rx="6" fill="#fafafa" stroke="#e3e4e6"/>
+    <use href="#fld" x="478" y="204"/>
+    <text x="498" y="204" font-size="13" fill="#151722">01 Base Measures</text>
+    <use href="#calc" x="498" y="229"/>
+    <text x="516" y="229" font-size="13" fill="#151722">Points (pts) <tspan font-weight="700" fill="#151722">(ytd)</tspan></text>
+    <text x="464" y="280" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">WHAT TMDL_LINT SEES</text>
+    <rect x="464" y="294" width="272" height="80" rx="6" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="478" y="318" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">measure.timecase</text>
+    <text x="722" y="318" font-size="12" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <text x="478" y="342" font-size="12.5" fill="#2f8f5b">passes</text>
+    <rect x="464" y="390" width="272" height="80" rx="6" fill="#f9ebe9" stroke="#c0392b" stroke-width="1.5"/>
+    <text x="478" y="414" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">folder.mismatch</text>
+    <text x="722" y="414" font-size="12" font-weight="700" fill="#c0392b" text-anchor="end">WARN</text>
+    <text x="478" y="438" font-size="12.5" fill="#c0392b">name implies</text>
+    <text x="478" y="456" font-size="12.5" fill="#c0392b">'03 Time Intelligence'</text>
+    <text x="464" y="506" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">RESULT</text>
+    <text x="464" y="528" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#d9712f">0 error(s), 1 warning(s)</text>
+    <line x1="766" y1="334" x2="814" y2="334" stroke="#9a9da6" stroke-width="2.5" marker-end="url(#ah)"/>
+    <text x="790.0" y="360" font-size="12" font-weight="700" fill="#6e6e6e" text-anchor="middle">move</text>
+    <text x="790.0" y="375" font-size="12" font-weight="700" fill="#6e6e6e" text-anchor="middle">only</text>
+    <rect x="820" y="104" width="320" height="440" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="844" y="138" font-size="17" font-weight="700" fill="#151722">Pass 3 · move the folder</text>
+    <text x="844" y="170" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">THE MEASURE</text>
+    <rect x="844" y="180" width="272" height="62" rx="6" fill="#fafafa" stroke="#e3e4e6"/>
+    <use href="#fld" x="858" y="204"/>
+    <text x="878" y="204" font-size="13" fill="#151722">03 Time Intelligence</text>
+    <use href="#calc" x="878" y="229"/>
+    <text x="896" y="229" font-size="13" fill="#151722">Points (pts) <tspan font-weight="700" fill="#151722">(ytd)</tspan></text>
+    <text x="844" y="280" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">WHAT TMDL_LINT SEES</text>
+    <rect x="844" y="294" width="272" height="80" rx="6" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="858" y="318" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">measure.timecase</text>
+    <text x="1102" y="318" font-size="12" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <text x="858" y="342" font-size="12.5" fill="#2f8f5b">passes</text>
+    <rect x="844" y="390" width="272" height="80" rx="6" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+    <text x="858" y="414" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#151722">folder.mismatch</text>
+    <text x="1102" y="414" font-size="12" font-weight="700" fill="#2f8f5b" text-anchor="end">✓</text>
+    <text x="858" y="438" font-size="12.5" fill="#2f8f5b">passes</text>
+    <text x="844" y="506" font-size="11.5" letter-spacing="1" font-weight="700" fill="#9a9da6">RESULT</text>
+    <text x="844" y="528" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700" fill="#2f8f5b">0 error(s), 0 warning(s)</text>
+    <text x="600" y="572" font-size="13" fill="#d9712f" text-anchor="middle">The folder was wrong all along. In pass 1 the folder rule could not tell, because it reads the qualifier from the name.</text>
+    <rect x="60" y="592" width="1080" height="74" rx="10" fill="#151722"/>
+    <text x="84" y="622" font-size="16" fill="#ffffff"><tspan font-weight="700">A misspelling did not just break one rule, it blinded another.</tspan></text>
+    <text x="84" y="648" font-size="14" fill="#d9dadb">Fix one thing at a time and run the check again: each pass shows you what the last one was hiding.</text>
+    <text x="600" y="696" font-size="13" fill="#6e6e6e" text-anchor="middle">Fix the name and the folder together, and the lint goes straight to clean: you never see the second warning appear.</text>
+  </g>
+</svg>

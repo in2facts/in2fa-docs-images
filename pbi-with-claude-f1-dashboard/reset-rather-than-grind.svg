@@ -74,7 +74,7 @@
     <text x="644" y="538" font-size="15" fill="#151722">That deletes the chapter you just finished. Commit instead.</text>
 
     <!-- the point -->
-    <text x="600" y="594" font-size="18" font-weight="700" fill="#151722" text-anchor="middle">Every chapter has a checkpoint. Using one is the design, not a failure.</text>
+    <text x="600" y="594" font-size="18" font-weight="700" fill="#151722" text-anchor="middle">Every stage of the build ends in a checkpoint. Using one is the design, not a failure.</text>
     <text x="600" y="620" font-size="15" fill="#6e6e6e" text-anchor="middle">The checkpoints exist so nobody loses an afternoon to a morning.</text>
   </g>
 </svg>

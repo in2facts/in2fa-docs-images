@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <title>Exercise 2: a count on the Driver dimension ignores filters that arrive through the facts; the same count on the fact table does not</title>
+  <rect width="1200" height="720" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#f2955a"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#c0392b"/></marker>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.5 · EXERCISE 2 · WHY IT IS AN ERROR, NOT A WARNING</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">A count on a dimension ignores every filter that arrives through the facts</text>
+    <rect x="60" y="104" width="380" height="456" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">WHERE EACH MEASURE LIVES</text>
+    <rect x="180" y="158" width="140" height="44" rx="8" fill="#252d3b"/>
+    <text x="250" y="186" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Team</text>
+    <rect x="194" y="210" width="112" height="24" rx="12" fill="#f2955a"/>
+    <text x="250" y="227" font-size="12" font-weight="700" fill="#151722" text-anchor="middle">pick a team</text>
+    <rect x="140" y="300" width="220" height="74" rx="8" fill="#f2955a"/>
+    <text x="250" y="326" font-size="15" font-weight="700" fill="#151722" text-anchor="middle">Session Result</text>
+    <rect x="156" y="338" width="188" height="26" rx="5" fill="#eaf4ef" stroke="#2f8f5b"/>
+    <text x="250" y="356" font-size="12.5" font-weight="700" fill="#2f8f5b" text-anchor="middle">✓ Distinct Drivers (#)</text>
+    <line x1="250" y1="238" x2="250" y2="294" stroke="#f2955a" stroke-width="3" marker-end="url(#ao)"/>
+    <text x="260" y="272" font-size="11.5" fill="#d9712f">reaches the fact</text>
+    <rect x="140" y="454" width="220" height="74" rx="8" fill="#252d3b"/>
+    <text x="250" y="480" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Driver</text>
+    <rect x="156" y="492" width="188" height="26" rx="5" fill="#f9ebe9" stroke="#c0392b"/>
+    <text x="250" y="510" font-size="12.5" font-weight="700" fill="#c0392b" text-anchor="middle">✗ Drivers (#)</text>
+    <line x1="250" y1="380" x2="250" y2="446" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+    <circle cx="250" cy="412" r="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+    <path d="M246 408 l8 8 M254 408 l-8 8" stroke="#c0392b" stroke-width="2"/>
+    <text x="268" y="416" font-size="11.5" fill="#c0392b">does not travel back</text>
+    <text x="250" y="548" font-size="11.5" fill="#6e6e6e" text-anchor="middle">a count on Driver never sees the team filter</text>
+    <rect x="460" y="104" width="680" height="456" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="484" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">THE SAME QUESTION, TWO ANSWERS</text>
+    <rect x="484" y="148" width="132" height="24" rx="12" fill="#f2955a"/>
+    <text x="550" y="165" font-size="12" font-weight="700" fill="#151722" text-anchor="middle">Season = 2025</text>
+    <text x="628" y="165" font-size="12.5" fill="#6e6e6e">how many drivers did each team run?</text>
+    <rect x="484" y="186" width="632" height="46" fill="#f3f4f6"/>
+    <text x="500" y="214" font-size="13" font-weight="700" fill="#151722">Team</text>
+    <text x="860" y="206" font-size="13" font-weight="700" fill="#c0392b" text-anchor="end">Drivers (#)</text>
+    <text x="860" y="223" font-size="11" fill="#c0392b" text-anchor="end">on Driver</text>
+    <text x="1080" y="206" font-size="13" font-weight="700" fill="#2f8f5b" text-anchor="end">Distinct Drivers (#)</text>
+    <text x="1080" y="223" font-size="11" fill="#2f8f5b" text-anchor="end">on Session Result</text>
+    <text x="500" y="262" font-size="13.5" fill="#151722">McLaren</text>
+    <text x="860" y="262" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">24</text>
+    <text x="1080" y="262" font-size="13.5" font-weight="700" fill="#2f8f5b" text-anchor="end">2</text>
+    <line x1="484" y1="274" x2="1116" y2="274" stroke="#eceef1"/>
+    <text x="500" y="296" font-size="13.5" fill="#151722">Red Bull</text>
+    <text x="590" y="296" font-size="11.5" fill="#6e6e6e">Verstappen, Lawson, Tsunoda</text>
+    <text x="860" y="296" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">24</text>
+    <text x="1080" y="296" font-size="13.5" font-weight="700" fill="#2f8f5b" text-anchor="end">3</text>
+    <line x1="484" y1="308" x2="1116" y2="308" stroke="#eceef1"/>
+    <text x="500" y="330" font-size="13.5" fill="#151722">Williams</text>
+    <text x="860" y="330" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">24</text>
+    <text x="1080" y="330" font-size="13.5" font-weight="700" fill="#2f8f5b" text-anchor="end">2</text>
+    <line x1="484" y1="342" x2="1116" y2="342" stroke="#eceef1"/>
+    <text x="500" y="364" font-size="13" fill="#9a9da6">⋮</text>
+    <line x1="484" y1="376" x2="1116" y2="376" stroke="#eceef1"/>
+    <text x="500" y="400" font-size="13.5" font-weight="700" fill="#151722">Total</text>
+    <text x="860" y="400" font-size="13.5" font-weight="700" fill="#c0392b" text-anchor="end">24</text>
+    <text x="1080" y="400" font-size="13.5" font-weight="700" fill="#2f8f5b" text-anchor="end">21</text>
+    <rect x="484" y="440" width="306" height="100" rx="6" fill="#f9ebe9"/>
+    <text x="500" y="464" font-size="12.5" font-weight="700" fill="#c0392b">the number does not move:</text>
+    <text x="500" y="482" font-size="12.5" font-weight="400" fill="#c0392b">every row counts all 24 drivers in the</text>
+    <text x="500" y="500" font-size="12.5" font-weight="400" fill="#c0392b">table, from both seasons, whatever the</text>
+    <text x="500" y="518" font-size="12.5" font-weight="400" fill="#c0392b">team or season</text>
+    <rect x="810" y="440" width="306" height="100" rx="6" fill="#eaf4ef"/>
+    <text x="826" y="464" font-size="12.5" font-weight="700" fill="#2f8f5b">drivers who appeared:</text>
+    <text x="826" y="482" font-size="12.5" font-weight="400" fill="#2f8f5b">it follows the team and the season,</text>
+    <text x="826" y="500" font-size="12.5" font-weight="400" fill="#2f8f5b">which is what anyone reading the</text>
+    <text x="826" y="518" font-size="12.5" font-weight="400" fill="#2f8f5b">name will assume it means</text>
+    <rect x="60" y="584" width="1080" height="74" rx="10" fill="#151722"/>
+    <text x="84" y="614" font-size="16" fill="#ffffff"><tspan font-family="Consolas, 'Courier New', monospace" font-weight="700" fill="#f2955a">ERROR dim.hasmeasures</tspan>  <tspan font-weight="700">answers a different question from the one it appears to ask.</tspan></text>
+    <text x="84" y="640" font-size="14" fill="#d9dadb">The gate is 0 error(s), so it stops you. Move it to the fact table: Distinct Drivers (#), in 02 Aggregations.</text>
+    <text x="600" y="690" font-size="13" fill="#6e6e6e" text-anchor="middle">Counts from the course's reference data. Exercise 1 was warnings you could argue with; this one is an error.</text>
+  </g>
+</svg>

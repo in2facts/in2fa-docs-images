@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 366" width="570" height="366">
+  <title>The date table built in Power Query, against a DAX calculated table</title>
+  <rect width="570" height="366" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+  </defs>
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <g transform="translate(20,20)">
+      <rect width="530" height="326" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+      <text x="20" y="32" font-size="17" font-weight="700" fill="#151722">The date table in Power Query</text>
+      <line x1="265" y1="50" x2="265" y2="308" stroke="#eceef1" stroke-width="1.5"/>
+      <text x="20" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#2f8f5b">✓ CHOSEN</text>
+      <text x="285" y="66" font-size="12" font-weight="700" letter-spacing="1" fill="#9a9da6">ALTERNATIVE: DAX</text>
+
+      <rect x="20" y="82" width="225" height="36" rx="6" fill="#252d3b"/>
+      <text x="132" y="105" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">Power Query (M)</text>
+      <line x1="132" y1="120" x2="132" y2="138" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+      <rect x="20" y="142" width="225" height="44" rx="6" fill="#eaf4ef" stroke="#2f8f5b" stroke-width="1.5"/>
+      <text x="132" y="169" font-size="13" font-weight="700" fill="#151722" text-anchor="middle">Calendar: filled on load</text>
+      <text x="20" y="214" font-size="12.5" font-weight="700" fill="#2f8f5b">loaded and compressed with the</text>
+      <text x="20" y="231" font-size="12.5" font-weight="700" fill="#2f8f5b">data, like any imported table</text>
+      <text x="20" y="290" font-size="12" fill="#6e6e6e">spans the race dates, so a new</text>
+      <text x="20" y="308" font-size="12" fill="#6e6e6e">season extends it automatically</text>
+
+      <rect x="285" y="82" width="225" height="36" rx="6" fill="#f3f4f6" stroke="#d9dadb"/>
+      <text x="397" y="105" font-family="Consolas, 'Courier New', monospace" font-size="13" fill="#151722" text-anchor="middle">CALENDAR(...)</text>
+      <line x1="397" y1="120" x2="397" y2="138" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+      <rect x="285" y="142" width="225" height="44" rx="6" fill="#f9ebe9" stroke="#c0392b" stroke-width="1.5"/>
+      <text x="397" y="161" font-size="12.5" font-weight="700" fill="#c0392b" text-anchor="middle">empty until the whole</text>
+      <text x="397" y="178" font-size="12.5" font-weight="700" fill="#c0392b" text-anchor="middle">model refreshes</text>
+      <text x="285" y="214" font-size="12.5" font-weight="700" fill="#c0392b">built inside the model, only after</text>
+      <text x="285" y="231" font-size="12.5" font-weight="700" fill="#c0392b">the tables it depends on are</text>
+      <text x="285" y="248" font-size="12.5" font-weight="700" fill="#c0392b">loaded: extra refresh work</text>
+      <text x="285" y="270" font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#c0392b">WARN table.calculated</text>
+      <text x="285" y="290" font-size="12" fill="#6e6e6e">a nonsense range on first open,</text>
+      <text x="285" y="308" font-size="12" fill="#6e6e6e">which looks like a modelling error</text>
+    </g>
+  </g>
+</svg>

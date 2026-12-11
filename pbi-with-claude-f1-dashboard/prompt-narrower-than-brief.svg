@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 730" width="1200" height="730">
+  <title>The 1.4 prompt is narrower than the brief, on purpose: the round selector is dropped, and the prompt says so</title>
+  <rect width="1200" height="730" fill="#f6f6f6"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a9da6"/>
+    </marker>
+    <marker id="ahO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#f2955a"/>
+    </marker>
+  </defs>
+
+  <g font-family="Gilroy, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="60" y="44" font-size="15" letter-spacing="1" fill="#6e6e6e">CHAPTER 1.4 · THE PROMPT AND THE BRIEF</text>
+    <text x="60" y="76" font-size="22" font-weight="700" fill="#151722">Narrower than the brief, on purpose, and said out loud</text>
+
+    <!-- ===== the brief ===== -->
+    <rect x="60" y="104" width="500" height="196" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">THE BRIEF · <tspan font-family="Consolas, 'Courier New', monospace">SPEC.md</tspan></text>
+    <text x="84" y="166" font-size="15" font-style="italic" fill="#151722">“Make it a single HTML file with <tspan font-weight="700">basic filtering</tspan></text>
+    <text x="84" y="188" font-size="15" font-style="italic" fill="#151722"><tspan font-weight="700">by season/round</tspan>, so I can open it locally and</text>
+    <text x="84" y="210" font-size="15" font-style="italic" fill="#151722">share it.”</text>
+    <g font-size="15" font-weight="700">
+      <rect x="84" y="236" width="196" height="40" rx="20" fill="#151722"/>
+      <text x="182" y="261" fill="#ffffff" text-anchor="middle">Season filter</text>
+      <rect x="296" y="236" width="196" height="40" rx="20" fill="#151722"/>
+      <text x="394" y="261" fill="#ffffff" text-anchor="middle">Round selector</text>
+    </g>
+
+    <!-- arrow -->
+    <line x1="568" y1="256" x2="632" y2="256" stroke="#f2955a" stroke-width="3" marker-end="url(#ahO)"/>
+    <text x="600" y="240" font-size="13" font-weight="700" fill="#d9712f" text-anchor="middle">narrowed</text>
+
+    <!-- ===== the prompt ===== -->
+    <rect x="640" y="104" width="500" height="196" rx="10" fill="#ffffff" stroke="#f2955a" stroke-width="2.5"/>
+    <text x="664" y="134" font-size="13" letter-spacing="1" fill="#6e6e6e">YOUR PROMPT · CHAPTER 1.4</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#151722">
+      <text x="664" y="166">…six sections and a season filter</text>
+      <text x="664" y="188"><tspan font-weight="700" fill="#d9712f">only: leave out the round selector</tspan></text>
+      <text x="664" y="210"><tspan font-weight="700" fill="#d9712f">SPEC.md asks for.</tspan> Bake the data in…</text>
+    </g>
+    <g font-size="15" font-weight="700">
+      <rect x="664" y="236" width="196" height="40" rx="20" fill="#151722"/>
+      <text x="762" y="261" fill="#ffffff" text-anchor="middle">Season filter</text>
+      <rect x="876" y="236" width="196" height="40" rx="20" fill="#ffffff" stroke="#9a9da6" stroke-width="2" stroke-dasharray="6 4"/>
+      <text x="974" y="261" fill="#9a9da6" text-anchor="middle" text-decoration="line-through">Round selector</text>
+    </g>
+
+    <!-- ===== why ===== -->
+    <rect x="60" y="320" width="1080" height="70" rx="10" fill="#ffffff" stroke="#d9dadb" stroke-width="2"/>
+    <text x="84" y="350" font-size="15" fill="#151722"><tspan font-weight="700">Why drop it?</tspan> A round selector is worthwhile interface, but it teaches nothing this chapter is about:</text>
+    <text x="84" y="372" font-size="15" fill="#151722">twenty minutes for no lesson. The finished dashboard from 1.2 has one, so yours is deliberately smaller.</text>
+
+    <!-- ===== stated vs unstated ===== -->
+    <text x="60" y="426" font-size="13" letter-spacing="1" fill="#6e6e6e">WHY THE PROMPT SAYS SO OUT LOUD</text>
+
+    <!-- unstated -->
+    <rect x="60" y="440" width="530" height="226" rx="10" fill="#ffffff" stroke="#c0392b" stroke-width="2"/>
+    <text x="84" y="472" font-size="18" font-weight="700" fill="#c0392b">✗  Left unstated</text>
+    <rect x="84" y="488" width="482" height="44" rx="6" fill="#f6f6f6"/>
+    <text x="100" y="516" font-size="14" fill="#6e6e6e">Prompt:  <tspan font-family="Consolas, 'Courier New', monospace" fill="#151722">“…six sections and a season filter.”</tspan></text>
+    <line x1="325" y1="534" x2="325" y2="550" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+    <rect x="84" y="554" width="482" height="44" rx="6" fill="#f6f6f6"/>
+    <text x="100" y="582" font-size="14" fill="#6e6e6e">Page:  <tspan font-size="15" fill="#151722">no round selector</tspan></text>
+    <text x="84" y="628" font-size="16" font-weight="700" fill="#151722">Your intent, or its mistake? You cannot tell.</text>
+    <text x="84" y="650" font-size="13.5" fill="#6e6e6e">An unstated decision looks exactly like an oversight.</text>
+
+    <!-- stated -->
+    <rect x="610" y="440" width="530" height="226" rx="10" fill="#ffffff" stroke="#2f8f5b" stroke-width="2"/>
+    <text x="634" y="472" font-size="18" font-weight="700" fill="#2f8f5b">✓  Stated in the prompt</text>
+    <rect x="634" y="488" width="482" height="44" rx="6" fill="#f6f6f6"/>
+    <text x="650" y="516" font-size="14" fill="#6e6e6e">Prompt:  <tspan font-family="Consolas, 'Courier New', monospace" fill="#151722">“…leave out the round selector”</tspan></text>
+    <line x1="875" y1="534" x2="875" y2="550" stroke="#9a9da6" stroke-width="2" marker-end="url(#ah)"/>
+    <rect x="634" y="554" width="482" height="44" rx="6" fill="#eaf4ef"/>
+    <text x="650" y="582" font-size="14" fill="#6e6e6e">Agent:  <tspan font-style="italic" fill="#151722">“No round selector, as you asked, although SPEC.md has one.”</tspan></text>
+    <text x="634" y="628" font-size="16" font-weight="700" fill="#151722">It noticed the conflict and told you which side it took.</text>
+    <text x="634" y="650" font-size="13.5" fill="#6e6e6e">A missing feature is now visibly your choice, not its mistake.</text>
+
+    <!-- footer -->
+    <text x="600" y="706" font-size="16" fill="#151722" text-anchor="middle">If yours builds a round selector anyway, it chose the document over your words. <tspan font-weight="700">Did it tell you?</tspan></text>
+  </g>
+</svg>
