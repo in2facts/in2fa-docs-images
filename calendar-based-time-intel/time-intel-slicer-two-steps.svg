@@ -167,6 +167,7 @@
   <path d="M684,297.0 L696,304.0 L684,311.0 z" fill="#1F3A5F"/>
   <path d="M1040,304.0 H1092" stroke="#1F3A5F" stroke-width="2.5"/>
   <path d="M1090,297.0 L1102,304.0 L1090,311.0 z" fill="#1F3A5F"/>
+  <text x="1066.0" y="294.0" font-size="11.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">returns</text>
   <text x="300" y="352" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only working days are visible.</text>
   <text x="706" y="352" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only the last visible date is used:</text>
   <text x="706" y="370" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">29 Dec, the end date of the range.</text>
@@ -326,6 +327,7 @@
   <path d="M684,541.0 L696,548.0 L684,555.0 z" fill="#1F3A5F"/>
   <path d="M1040,548.0 H1092" stroke="#1F3A5F" stroke-width="2.5"/>
   <path d="M1090,541.0 L1102,548.0 L1090,555.0 z" fill="#1F3A5F"/>
+  <text x="1066.0" y="538.0" font-size="11.5" font-weight="700" fill="#1F3A5F" text-anchor="middle">returns</text>
   <text x="300" y="596" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only working days are visible.</text>
   <text x="706" y="596" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Each visible date is shifted one by one.</text>
   <text x="706" y="614" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sat 7 and Sun 8 Jan are not visible.</text>
@@ -513,57 +515,69 @@
   <text x="1432" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,825,473</text>
   <text x="706" y="970" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2024: after the leap day, Saturdays drop out too</text>
   <text x="1112" y="970" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">= calendar-based time intelligence, IsWorkingDay not tagged</text>
-  <text x="60" y="1028" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation</text>
-  <rect x="60" y="1042" width="420" height="146" rx="8" fill="#1F2A3A"/>
+  <text x="60" y="1028" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation, and when [Sales Amount] is calculated</text>
+  <rect x="60" y="1042" width="360" height="146" rx="8" fill="#1F2A3A"/>
   <text x="76" y="1068" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
-  <text x="76" y="1087" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
+  <text x="76" y="1087" font-family="Consolas, Menlo, monospace" font-size="13" fill="#A8DDB5" xml:space="preserve">    [Sales Amount],</text>
+  <circle cx="400" cy="1083" r="9" fill="#A8DDB5"/>
+  <text x="400" y="1087" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">5</text>
   <text x="76" y="1106" font-family="Consolas, Menlo, monospace" font-size="13" fill="#9CC3F0" xml:space="preserve">    SAMEPERIODLASTYEAR ( 'Date'[Date] ),</text>
-  <circle cx="456" cy="1102" r="9" fill="#9CC3F0"/>
-  <text x="456" y="1106" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
+  <circle cx="400" cy="1102" r="9" fill="#9CC3F0"/>
+  <text x="400" y="1106" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
   <text x="76" y="1125" font-family="Consolas, Menlo, monospace" font-size="13" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date' )</text>
-  <circle cx="456" cy="1121" r="9" fill="#F5C96B"/>
-  <text x="456" y="1125" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
+  <circle cx="400" cy="1121" r="9" fill="#F5C96B"/>
+  <text x="400" y="1125" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
   <text x="76" y="1144" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">)</text>
-  <text x="76" y="1178" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS is added automatically on a marked date table</text>
-  <rect x="500.0" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="500.0" y="1042" width="6" height="146" rx="3" fill="#2F6DB5"/>
-  <circle cx="528.0" cy="1066" r="11" fill="#2F6DB5"/>
-  <text x="528.0" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-  <text x="546.0" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate the filters</text>
-  <text x="518.0" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">the filter arguments, in the</text>
-  <text x="518.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">original context: SPLY still sees</text>
-  <text x="518.0" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer and shifts the</text>
-  <text x="518.0" y="1154" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 working days</text>
-  <rect x="666.5" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="692.5" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
-  <rect x="742.5" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="742.5" y="1042" width="6" height="146" rx="3" fill="#9AA8BA"/>
-  <circle cx="770.5" cy="1066" r="11" fill="#9AA8BA"/>
-  <text x="770.5" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="788.5" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the original context</text>
-  <text x="760.5" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still holding the slicer:</text>
-  <text x="760.5" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
-  <text x="760.5" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
-  <rect x="985.0" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="985.0" y="1042" width="6" height="146" rx="3" fill="#D9A21B"/>
-  <circle cx="1013.0" cy="1066" r="11" fill="#D9A21B"/>
-  <text x="1013.0" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-  <text x="1031.0" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the modifiers</text>
-  <text x="1003.0" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
-  <text x="1003.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on Date,</text>
-  <text x="1003.0" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer included</text>
-  <rect x="1151.5" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1177.5" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
-  <rect x="1227.5" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="1227.5" y="1042" width="6" height="146" rx="3" fill="#3C9D63"/>
-  <circle cx="1255.5" cy="1066" r="11" fill="#3C9D63"/>
-  <text x="1255.5" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="1273.5" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the shifted dates</text>
-  <text x="1245.5" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">then evaluate [Sales Amount]</text>
-  <text x="1245.5" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the new context:</text>
-  <text x="1245.5" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">no slicer any more</text>
-  <rect x="1394.0" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1420.0" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <text x="76" y="1178" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS: added by Mark as date table</text>
+  <rect x="440.0" y="1042" width="193.6" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8" stroke-width="1"/>
+  <rect x="440.0" y="1042" width="6" height="146" rx="3" fill="#2F6DB5"/>
+  <circle cx="466.0" cy="1066" r="11" fill="#2F6DB5"/>
+  <text x="466.0" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="483.0" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate filters</text>
+  <text x="456.0" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">in the original context:</text>
+  <text x="456.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">SPLY still sees the</text>
+  <text x="456.0" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">slicer and returns</text>
+  <text x="456.0" y="1154" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the shifted dates</text>
+  <rect x="571.6" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="597.6" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
+  <rect x="645.6" y="1042" width="193.6" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8" stroke-width="1"/>
+  <rect x="645.6" y="1042" width="6" height="146" rx="3" fill="#9AA8BA"/>
+  <circle cx="671.6" cy="1066" r="11" fill="#9AA8BA"/>
+  <text x="671.6" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="688.6" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the context</text>
+  <text x="661.6" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still with the slicer:</text>
+  <text x="661.6" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
+  <text x="661.6" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
+  <rect x="851.2" y="1042" width="193.6" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8" stroke-width="1"/>
+  <rect x="851.2" y="1042" width="6" height="146" rx="3" fill="#D9A21B"/>
+  <circle cx="877.2" cy="1066" r="11" fill="#D9A21B"/>
+  <text x="877.2" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="894.2" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply modifiers</text>
+  <text x="867.2" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
+  <text x="867.2" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on</text>
+  <text x="867.2" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Date, the slicer too</text>
+  <rect x="982.8" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1008.8" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="1056.8" y="1042" width="193.6" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8" stroke-width="1"/>
+  <rect x="1056.8" y="1042" width="6" height="146" rx="3" fill="#3C9D63"/>
+  <circle cx="1082.8" cy="1066" r="11" fill="#3C9D63"/>
+  <text x="1082.8" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="1099.8" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply new dates</text>
+  <text x="1072.8" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">only the dates from 1</text>
+  <text x="1072.8" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">count; all other</text>
+  <text x="1072.8" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">dates stay out</text>
+  <rect x="1188.3999999999999" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1214.3999999999999" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="1262.4" y="1042" width="193.6" height="146" rx="8" fill="#E3F4E8" stroke="#3C9D63" stroke-width="1.6"/>
+  <rect x="1262.4" y="1042" width="6" height="146" rx="3" fill="#1D5E3A"/>
+  <circle cx="1288.4" cy="1066" r="11" fill="#1D5E3A"/>
+  <text x="1288.4" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="1305.4" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Calculate</text>
+  <text x="1278.4" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">[Sales Amount]</text>
+  <text x="1278.4" y="1118" font-size="12.5" font-weight="400" fill="#1D5E3A" text-anchor="start">is evaluated only now,</text>
+  <text x="1278.4" y="1136" font-size="12.5" font-weight="400" fill="#1D5E3A" text-anchor="start">in the new context</text>
+  <rect x="1388.0" y="1162" width="58" height="18" rx="9" fill="#1D5E3A"/>
+  <text x="1417.0" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Result</text>
   <rect x="60" y="1212" width="16" height="16" rx="3" fill="#2F6DB5"/>
   <text x="84" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">visible in the filter context</text>
   <rect x="305.4" y="1212" width="16" height="16" rx="3" fill="#F1F3F6" stroke="#D5DBE3"/>
