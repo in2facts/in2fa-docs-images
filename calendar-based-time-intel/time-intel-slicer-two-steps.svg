@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="1246" viewBox="0 0 1516 1246" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="1282" viewBox="0 0 1516 1282" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>How classic time intelligence uses a slicer in two steps</title>
-  <desc>Step 1: the function reads the dates visible in the filter context, so a slicer on IsWorkingDay decides which dates go in. Step 2: CALCULATE adds REMOVEFILTERS on the Date table and applies the new dates, so the slicer no longer filters the result. TOTALYTD with working days selected in 2023 ends on the last working day, 29 December, but the result includes the weekends: 2,407,089 instead of 1,825,473. SAMEPERIODLASTYEAR shifts the working days 2 to 13 January 2023 to the same calendar dates in 2022, which include Sundays and miss the Fridays. DATESYTD builds a new range up to the last visible date, so the weekends are included; SAMEPERIODLASTYEAR maps each visible date one by one, so dates whose counterpart was not visible are never produced. Removing the slicer never adds dates. A third row compares three possible results: classic (1,951,054), the slicer kept after the shift (Sundays drop out, Fridays still missing, 1,951,054 because there are no Sunday sales), and shifting the whole period before applying the slicer (the 2022 working days, 2,413,207).</desc>
-  <rect width="1516" height="1246" fill="#FFFFFF"/>
+  <desc>Step 1: the function reads the dates visible in the filter context, so a slicer on IsWorkingDay decides which dates go in. Step 2: CALCULATE adds REMOVEFILTERS on the Date table and applies the new dates, so the slicer no longer filters the result. TOTALYTD with working days selected in 2023 ends on the last working day, 29 December, but the result includes the weekends: 2,407,089 instead of 1,825,473. SAMEPERIODLASTYEAR shifts the working days 2 to 13 January 2023 to the same calendar dates in 2022, which include Sundays and miss the Fridays. DATESYTD builds a new range up to the last visible date, so the weekends are included; SAMEPERIODLASTYEAR maps each visible date one by one, so dates whose counterpart was not visible are never produced. Removing the slicer never adds dates. A third row compares three possible results: classic (1,951,054), the slicer kept after the shift (Sundays drop out, Fridays still missing, 1,951,054 because there are no Sunday sales), and shifting the whole period before applying the slicer (the 2022 working days, 2,413,207). In 2024 the first two differ (1,588,289 and 1,174,976): after the leap day the working days are shifted to Saturdays, which the slicer drops; the expected value is 1,825,473.</desc>
+  <rect width="1516" height="1282" fill="#FFFFFF"/>
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F" text-anchor="start">How classic time intelligence uses a slicer: two steps</text>
   <text x="60" y="74" font-size="15" font-weight="400" fill="#5B6B7F" text-anchor="start">The slicer decides which dates go into the function, but it is removed before the result is calculated.</text>
   <text x="60" y="96" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start">Removing the slicer never adds dates: only the dates returned by the function can be in the result.</text>
@@ -27,6 +27,8 @@
   <rect x="1112" y="142" width="320" height="52" rx="8" fill="#1F3A5F"/>
   <text x="1126" y="164" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Step 2 · filter</text>
   <text x="1126" y="183" font-size="12.5" font-weight="400" fill="#C9D6E8" text-anchor="start">REMOVEFILTERS ( 'Date' ) + the new dates</text>
+  <rect x="1112" y="200" width="320" height="26" rx="6" fill="#FFF1D6" stroke="#E5B85C"/>
+  <text x="1124" y="218" font-size="12.5" font-weight="700" fill="#8A5A00" text-anchor="start">REMOVEFILTERS: added by Mark as date table</text>
   <rect x="60" y="244" width="1396" height="224" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
   <text x="78" y="278" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">TOTALYTD</text>
   <text x="78" y="300" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">DATESYTD, ...</text>
@@ -337,10 +339,11 @@
   <path d="M1112,650 H1432" stroke="#D5DBE3"/>
   <text x="1112" y="672" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="">Sales Amount (sply): 1,951,054</text>
   <text x="1112" y="694" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
-  <rect x="60" y="732" width="1396" height="216" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <rect x="60" y="732" width="1396" height="252" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
   <text x="78" y="766" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Three possible results</text>
   <text x="78" y="788" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">SAMEPERIODLASTYEAR,</text>
-  <text x="78" y="806" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 with TRUE selected</text>
+  <text x="78" y="806" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">TRUE selected,</text>
+  <text x="78" y="824" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">years 2023 and 2024</text>
   <text x="300" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Classic: slicer removed</text>
   <text x="300" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
   <rect x="300" y="784" width="21" height="40" rx="4" fill="#FFF1D6"/>
@@ -387,8 +390,15 @@
   <text x="609.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
   <text x="300" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sun – Thu: Sundays in, Fridays missing</text>
   <path d="M300,888 H620" stroke="#D5DBE3"/>
-  <text x="300" y="910" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
-  <text x="300" y="932" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
+  <text x="300" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">Sales Amount (sply)</text>
+  <text x="515" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2023</text>
+  <text x="620" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2024</text>
+  <text x="300" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Result</text>
+  <text x="515" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="end">1,951,054</text>
+  <text x="620" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="end">1,588,289</text>
+  <text x="300" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected</text>
+  <text x="515" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">2,413,207</text>
+  <text x="620" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,825,473</text>
   <text x="706" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Slicer kept after the shift</text>
   <text x="706" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
   <rect x="706" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
@@ -436,8 +446,15 @@
   <text x="706" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Thu: the Sundays drop out, Fridays</text>
   <text x="706" y="870" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">still missing (no Sunday sales in this data)</text>
   <path d="M706,888 H1026" stroke="#D5DBE3"/>
-  <text x="706" y="910" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
-  <text x="706" y="932" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
+  <text x="706" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">Sales Amount (sply)</text>
+  <text x="921" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2023</text>
+  <text x="1026" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2024</text>
+  <text x="706" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Result</text>
+  <text x="921" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="end">1,951,054</text>
+  <text x="1026" y="928" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="end">1,174,976</text>
+  <text x="706" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected</text>
+  <text x="921" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">2,413,207</text>
+  <text x="1026" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,825,473</text>
   <text x="1112" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Shift the period, then apply the slicer</text>
   <text x="1112" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
   <rect x="1112" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
@@ -485,68 +502,77 @@
   <text x="1112" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Fri: all working days of 2022,</text>
   <text x="1112" y="870" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Fri 7 Jan included</text>
   <path d="M1112,888 H1432" stroke="#D5DBE3"/>
-  <text x="1112" y="910" font-size="14" font-weight="700" fill="#1D5E3A" text-anchor="start">Sales Amount (sply): 2,413,207  = expected</text>
-  <text x="1112" y="936" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">= calendar-based time intelligence, IsWorkingDay not tagged</text>
-  <text x="60" y="992" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation</text>
-  <rect x="60" y="1006" width="420" height="146" rx="8" fill="#1F2A3A"/>
-  <text x="76" y="1032" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
-  <text x="76" y="1051" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
-  <text x="76" y="1070" font-family="Consolas, Menlo, monospace" font-size="13" fill="#9CC3F0" xml:space="preserve">    SAMEPERIODLASTYEAR ( 'Date'[Date] ),</text>
-  <circle cx="456" cy="1066" r="9" fill="#9CC3F0"/>
-  <text x="456" y="1070" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
-  <text x="76" y="1089" font-family="Consolas, Menlo, monospace" font-size="13" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date' )</text>
-  <circle cx="456" cy="1085" r="9" fill="#F5C96B"/>
-  <text x="456" y="1089" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
-  <text x="76" y="1108" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">)</text>
-  <text x="76" y="1142" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS is added automatically on a marked date table</text>
-  <rect x="500.0" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="500.0" y="1006" width="6" height="146" rx="3" fill="#2F6DB5"/>
-  <circle cx="528.0" cy="1030" r="11" fill="#2F6DB5"/>
-  <text x="528.0" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-  <text x="546.0" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate the filters</text>
-  <text x="518.0" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">the filter arguments, in the</text>
-  <text x="518.0" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">original context: SPLY still sees</text>
-  <text x="518.0" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer and shifts the</text>
-  <text x="518.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 working days</text>
-  <rect x="666.5" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="692.5" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
-  <rect x="742.5" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="742.5" y="1006" width="6" height="146" rx="3" fill="#9AA8BA"/>
-  <circle cx="770.5" cy="1030" r="11" fill="#9AA8BA"/>
-  <text x="770.5" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="788.5" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the original context</text>
-  <text x="760.5" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still holding the slicer:</text>
-  <text x="760.5" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
-  <text x="760.5" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
-  <rect x="985.0" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="985.0" y="1006" width="6" height="146" rx="3" fill="#D9A21B"/>
-  <circle cx="1013.0" cy="1030" r="11" fill="#D9A21B"/>
-  <text x="1013.0" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-  <text x="1031.0" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the modifiers</text>
-  <text x="1003.0" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
-  <text x="1003.0" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on Date,</text>
-  <text x="1003.0" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer included</text>
-  <rect x="1151.5" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1177.5" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
-  <rect x="1227.5" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="1227.5" y="1006" width="6" height="146" rx="3" fill="#3C9D63"/>
-  <circle cx="1255.5" cy="1030" r="11" fill="#3C9D63"/>
-  <text x="1255.5" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="1273.5" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the shifted dates</text>
-  <text x="1245.5" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">then evaluate [Sales Amount]</text>
-  <text x="1245.5" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the new context:</text>
-  <text x="1245.5" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">no slicer any more</text>
-  <rect x="1394.0" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1420.0" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
-  <rect x="60" y="1176" width="16" height="16" rx="3" fill="#2F6DB5"/>
-  <text x="84" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">visible in the filter context</text>
-  <rect x="305.4" y="1176" width="16" height="16" rx="3" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="329.4" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">filtered out</text>
-  <rect x="438.59999999999997" y="1176" width="16" height="16" rx="3" fill="#E3F4E8"/>
-  <text x="462.59999999999997" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result</text>
-  <rect x="578.4" y="1176" width="16" height="16" rx="3" fill="#FFF1D6"/>
-  <text x="602.4" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result, although the slicer excluded it</text>
-  <rect x="936.0" y="1176" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="960.0" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">working day not in the result</text>
-  <text x="60" y="1222" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Values: Date Demo marked as a date table, slicer on Date Demo[IsWorkingDay], year 2023: Sales Amount for the whole year, the day strips show two weeks only. A slicer on another table is not removed in step 2.</text>
+  <text x="1112" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">Sales Amount (sply)</text>
+  <text x="1327" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2023</text>
+  <text x="1432" y="908" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="end">2024</text>
+  <text x="1112" y="928" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Result</text>
+  <text x="1327" y="928" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">2,413,207</text>
+  <text x="1432" y="928" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,825,473</text>
+  <text x="1112" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">= expected</text>
+  <text x="1327" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">2,413,207</text>
+  <text x="1432" y="948" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,825,473</text>
+  <text x="706" y="970" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2024: after the leap day, Saturdays drop out too</text>
+  <text x="1112" y="970" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">= calendar-based time intelligence, IsWorkingDay not tagged</text>
+  <text x="60" y="1028" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation</text>
+  <rect x="60" y="1042" width="420" height="146" rx="8" fill="#1F2A3A"/>
+  <text x="76" y="1068" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
+  <text x="76" y="1087" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
+  <text x="76" y="1106" font-family="Consolas, Menlo, monospace" font-size="13" fill="#9CC3F0" xml:space="preserve">    SAMEPERIODLASTYEAR ( 'Date'[Date] ),</text>
+  <circle cx="456" cy="1102" r="9" fill="#9CC3F0"/>
+  <text x="456" y="1106" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
+  <text x="76" y="1125" font-family="Consolas, Menlo, monospace" font-size="13" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date' )</text>
+  <circle cx="456" cy="1121" r="9" fill="#F5C96B"/>
+  <text x="456" y="1125" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
+  <text x="76" y="1144" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">)</text>
+  <text x="76" y="1178" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS is added automatically on a marked date table</text>
+  <rect x="500.0" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="500.0" y="1042" width="6" height="146" rx="3" fill="#2F6DB5"/>
+  <circle cx="528.0" cy="1066" r="11" fill="#2F6DB5"/>
+  <text x="528.0" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="546.0" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate the filters</text>
+  <text x="518.0" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">the filter arguments, in the</text>
+  <text x="518.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">original context: SPLY still sees</text>
+  <text x="518.0" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer and shifts the</text>
+  <text x="518.0" y="1154" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 working days</text>
+  <rect x="666.5" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="692.5" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
+  <rect x="742.5" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="742.5" y="1042" width="6" height="146" rx="3" fill="#9AA8BA"/>
+  <circle cx="770.5" cy="1066" r="11" fill="#9AA8BA"/>
+  <text x="770.5" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="788.5" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the original context</text>
+  <text x="760.5" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still holding the slicer:</text>
+  <text x="760.5" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
+  <text x="760.5" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
+  <rect x="985.0" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="985.0" y="1042" width="6" height="146" rx="3" fill="#D9A21B"/>
+  <circle cx="1013.0" cy="1066" r="11" fill="#D9A21B"/>
+  <text x="1013.0" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1031.0" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the modifiers</text>
+  <text x="1003.0" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
+  <text x="1003.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on Date,</text>
+  <text x="1003.0" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer included</text>
+  <rect x="1151.5" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1177.5" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="1227.5" y="1042" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="1227.5" y="1042" width="6" height="146" rx="3" fill="#3C9D63"/>
+  <circle cx="1255.5" cy="1066" r="11" fill="#3C9D63"/>
+  <text x="1255.5" y="1070.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="1273.5" y="1071" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the shifted dates</text>
+  <text x="1245.5" y="1098" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">then evaluate [Sales Amount]</text>
+  <text x="1245.5" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the new context:</text>
+  <text x="1245.5" y="1136" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">no slicer any more</text>
+  <rect x="1394.0" y="1162" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1420.0" y="1175" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="60" y="1212" width="16" height="16" rx="3" fill="#2F6DB5"/>
+  <text x="84" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">visible in the filter context</text>
+  <rect x="305.4" y="1212" width="16" height="16" rx="3" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="329.4" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">filtered out</text>
+  <rect x="438.59999999999997" y="1212" width="16" height="16" rx="3" fill="#E3F4E8"/>
+  <text x="462.59999999999997" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result</text>
+  <rect x="578.4" y="1212" width="16" height="16" rx="3" fill="#FFF1D6"/>
+  <text x="602.4" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result, although the slicer excluded it</text>
+  <rect x="936.0" y="1212" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="960.0" y="1225" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">working day not in the result</text>
+  <text x="60" y="1258" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Values: Date Demo marked as a date table, slicer on Date Demo[IsWorkingDay], year 2023 (third row also 2024): Sales Amount for the whole year, the day strips show two weeks only. A slicer on another table is not removed in step 2.</text>
 </svg>
