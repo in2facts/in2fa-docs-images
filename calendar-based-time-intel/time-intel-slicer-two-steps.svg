@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="1202" viewBox="0 0 1516 1202" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1516" height="1246" viewBox="0 0 1516 1246" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>How classic time intelligence uses a slicer in two steps</title>
   <desc>Step 1: the function reads the dates visible in the filter context, so a slicer on IsWorkingDay decides which dates go in. Step 2: CALCULATE adds REMOVEFILTERS on the Date table and applies the new dates, so the slicer no longer filters the result. TOTALYTD with working days selected in 2023 ends on the last working day, 29 December, but the result includes the weekends: 2,407,089 instead of 1,825,473. SAMEPERIODLASTYEAR shifts the working days 2 to 13 January 2023 to the same calendar dates in 2022, which include Sundays and miss the Fridays. DATESYTD builds a new range up to the last visible date, so the weekends are included; SAMEPERIODLASTYEAR maps each visible date one by one, so dates whose counterpart was not visible are never produced. Removing the slicer never adds dates. A third row compares three possible results: classic (1,951,054), the slicer kept after the shift (Sundays drop out, Fridays still missing, 1,951,054 because there are no Sunday sales), and shifting the whole period before applying the slicer (the 2022 working days, 2,413,207).</desc>
-  <rect width="1516" height="1202" fill="#FFFFFF"/>
+  <rect width="1516" height="1246" fill="#FFFFFF"/>
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F" text-anchor="start">How classic time intelligence uses a slicer: two steps</text>
   <text x="60" y="74" font-size="15" font-weight="400" fill="#5B6B7F" text-anchor="start">The slicer decides which dates go into the function, but it is removed before the result is calculated.</text>
   <text x="60" y="96" font-size="15" font-weight="700" fill="#1F3A5F" text-anchor="start">Removing the slicer never adds dates: only the dates returned by the function can be in the result.</text>
@@ -27,7 +27,7 @@
   <rect x="1112" y="142" width="320" height="52" rx="8" fill="#1F3A5F"/>
   <text x="1126" y="164" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Step 2 · filter</text>
   <text x="1126" y="183" font-size="12.5" font-weight="400" fill="#C9D6E8" text-anchor="start">REMOVEFILTERS ( 'Date' ) + the new dates</text>
-  <rect x="60" y="244" width="1396" height="202" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <rect x="60" y="244" width="1396" height="224" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
   <text x="78" y="278" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">TOTALYTD</text>
   <text x="78" y="300" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">DATESYTD, ...</text>
   <text x="78" y="326" font-size="13.5" font-weight="700" fill="#2F6DB5" text-anchor="start">builds a range</text>
@@ -176,373 +176,377 @@
   <text x="706" y="428" font-size="14" font-weight="400" fill="#5B6B7F" text-anchor="">Sales Amount: none, only dates</text>
   <path d="M1112,406 H1432" stroke="#D5DBE3"/>
   <text x="1112" y="428" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="">Sales Amount (ytd): 2,407,089</text>
-  <rect x="60" y="466" width="1396" height="202" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
-  <text x="78" y="500" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">SAMEPERIODLASTYEAR</text>
-  <text x="78" y="522" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">DATEADD, ...</text>
-  <text x="78" y="548" font-size="13.5" font-weight="700" fill="#2F6DB5" text-anchor="start">maps date by date</text>
-  <text x="300" y="494" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2023</text>
-  <text x="706" y="494" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2023</text>
-  <text x="1112" y="494" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022: one weekday earlier</text>
-  <rect x="300" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="310.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="310.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
-  <rect x="323" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="333.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-  <text x="333.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <rect x="346" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="356.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="356.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
-  <rect x="369" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="379.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-  <text x="379.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <rect x="392" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="402.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-  <text x="402.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
-  <rect x="415" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="425.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">7</text>
-  <text x="425.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="438" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="448.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="448.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="461" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="471.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
-  <text x="471.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
-  <rect x="484" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="494.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
-  <text x="494.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <rect x="507" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="517.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text>
-  <text x="517.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
-  <rect x="530" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="540.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
-  <text x="540.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <rect x="553" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="563.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">13</text>
-  <text x="563.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
-  <rect x="576" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="586.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">14</text>
-  <text x="586.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="599" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="609.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="609.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="706" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="716.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="716.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
-  <path d="M716.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="729" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="739.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-  <text x="739.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <path d="M739.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="752" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="762.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="762.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
-  <path d="M762.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="775" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="785.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-  <text x="785.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <path d="M785.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="798" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="808.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-  <text x="808.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
-  <path d="M808.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="821" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="831.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">7</text>
-  <text x="831.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="844" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="854.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="854.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="867" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="877.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
-  <text x="877.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
-  <path d="M877.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="890" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="900.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
-  <text x="900.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <path d="M900.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="913" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="923.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text>
-  <text x="923.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
-  <path d="M923.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="936" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="946.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
-  <text x="946.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
-  <path d="M946.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="959" y="506" width="21" height="40" rx="4" fill="#2F6DB5"/>
-  <text x="969.5" y="522" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">13</text>
-  <text x="969.5" y="538" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
-  <path d="M969.5,550 l-6,9 h12 z" fill="#1F3A5F"/>
-  <rect x="982" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="992.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">14</text>
-  <text x="992.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1005" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1015.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="1015.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1112" y="506" width="21" height="40" rx="4" fill="#FFF1D6"/>
-  <text x="1122.5" y="522" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">2</text>
-  <text x="1122.5" y="538" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
-  <rect x="1135" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1145.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
-  <text x="1145.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="1158" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1168.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
-  <text x="1168.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1181" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1191.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
-  <text x="1191.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="1204" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1214.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
-  <text x="1214.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1227" y="506" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="1237.5" y="522" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
-  <text x="1237.5" y="538" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="1250" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1260.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="1260.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1273" y="506" width="21" height="40" rx="4" fill="#FFF1D6"/>
-  <text x="1283.5" y="522" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">9</text>
-  <text x="1283.5" y="538" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
-  <rect x="1296" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1306.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
-  <text x="1306.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="1319" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1329.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
-  <text x="1329.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1342" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1352.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
-  <text x="1352.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="1365" y="506" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1375.5" y="522" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
-  <text x="1375.5" y="538" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1388" y="506" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="1398.5" y="522" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
-  <text x="1398.5" y="538" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="1411" y="506" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1421.5" y="522" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="1421.5" y="538" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <path d="M634,526.0 H686" stroke="#1F3A5F" stroke-width="2.5"/>
-  <path d="M684,519.0 L696,526.0 L684,533.0 z" fill="#1F3A5F"/>
-  <path d="M1040,526.0 H1092" stroke="#1F3A5F" stroke-width="2.5"/>
-  <path d="M1090,519.0 L1102,526.0 L1090,533.0 z" fill="#1F3A5F"/>
-  <text x="300" y="574" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only working days are visible.</text>
-  <text x="706" y="574" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Each visible date is shifted one by one.</text>
-  <text x="706" y="592" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sat 7 and Sun 8 Jan are not visible.</text>
-  <text x="1112" y="574" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only the shifted dates: Sundays in,</text>
-  <text x="1112" y="592" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Fri 7 and Sat 8 Jan never produced.</text>
-  <text x="1112" y="614" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Not the working days of 2022</text>
-  <path d="M300,628 H620" stroke="#D5DBE3"/>
-  <text x="300" y="650" font-size="14" font-weight="700" fill="#2F6DB5" text-anchor="">Sales Amount: 1,825,473</text>
-  <path d="M706,628 H1026" stroke="#D5DBE3"/>
-  <text x="706" y="650" font-size="14" font-weight="400" fill="#5B6B7F" text-anchor="">Sales Amount: none, only dates</text>
-  <path d="M1112,628 H1432" stroke="#D5DBE3"/>
-  <text x="1112" y="650" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="">Sales Amount (sply): 1,951,054</text>
-  <rect x="60" y="688" width="1396" height="216" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
-  <text x="78" y="722" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Three possible results</text>
-  <text x="78" y="744" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">SAMEPERIODLASTYEAR,</text>
-  <text x="78" y="762" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 with TRUE selected</text>
-  <text x="300" y="712" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Classic: slicer removed</text>
-  <text x="300" y="730" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
-  <rect x="300" y="740" width="21" height="40" rx="4" fill="#FFF1D6"/>
-  <text x="310.5" y="756" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">2</text>
-  <text x="310.5" y="772" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
-  <rect x="323" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="333.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
-  <text x="333.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="346" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="356.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
-  <text x="356.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="369" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="379.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
-  <text x="379.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="392" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="402.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
-  <text x="402.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="415" y="740" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="425.5" y="756" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
-  <text x="425.5" y="772" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="438" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="448.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="448.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="461" y="740" width="21" height="40" rx="4" fill="#FFF1D6"/>
-  <text x="471.5" y="756" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">9</text>
-  <text x="471.5" y="772" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
-  <rect x="484" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="494.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
-  <text x="494.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="507" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="517.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
-  <text x="517.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="530" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="540.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
-  <text x="540.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="553" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="563.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
-  <text x="563.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="576" y="740" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="586.5" y="756" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
-  <text x="586.5" y="772" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="599" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="609.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="609.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <text x="300" y="808" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sun – Thu: Sundays in, Fridays missing</text>
-  <path d="M300,844 H620" stroke="#D5DBE3"/>
-  <text x="300" y="866" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
-  <text x="706" y="712" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Slicer kept after the shift</text>
-  <text x="706" y="730" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
-  <rect x="706" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="716.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">2</text>
-  <text x="716.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="729" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="739.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
-  <text x="739.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="752" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="762.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
-  <text x="762.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="775" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="785.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
-  <text x="785.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="798" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="808.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
-  <text x="808.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="821" y="740" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="831.5" y="756" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
-  <text x="831.5" y="772" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="844" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="854.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="854.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="867" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="877.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">9</text>
-  <text x="877.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="890" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="900.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
-  <text x="900.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="913" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="923.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
-  <text x="923.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="936" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="946.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
-  <text x="946.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="959" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="969.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
-  <text x="969.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="982" y="740" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="992.5" y="756" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
-  <text x="992.5" y="772" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
-  <rect x="1005" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1015.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="1015.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <text x="706" y="808" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Thu: the Sundays drop out, Fridays</text>
-  <text x="706" y="826" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">still missing (no Sunday sales in this data)</text>
-  <path d="M706,844 H1026" stroke="#D5DBE3"/>
-  <text x="706" y="866" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
-  <text x="1112" y="712" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Shift the period, then apply the slicer</text>
-  <text x="1112" y="730" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
-  <rect x="1112" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1122.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">2</text>
-  <text x="1122.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1135" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1145.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
-  <text x="1145.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="1158" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1168.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
-  <text x="1168.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1181" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1191.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
-  <text x="1191.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="1204" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1214.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
-  <text x="1214.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1227" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1237.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">7</text>
-  <text x="1237.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">F</text>
-  <rect x="1250" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1260.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
-  <text x="1260.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1273" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1283.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">9</text>
-  <text x="1283.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <rect x="1296" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1306.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
-  <text x="1306.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
-  <rect x="1319" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1329.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
-  <text x="1329.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1342" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1352.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
-  <text x="1352.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
-  <rect x="1365" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1375.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
-  <text x="1375.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
-  <rect x="1388" y="740" width="21" height="40" rx="4" fill="#E3F4E8"/>
-  <text x="1398.5" y="756" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">14</text>
-  <text x="1398.5" y="772" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">F</text>
-  <rect x="1411" y="740" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="1421.5" y="756" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
-  <text x="1421.5" y="772" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
-  <text x="1112" y="808" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Fri: all working days of 2022,</text>
-  <text x="1112" y="826" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Fri 7 Jan included</text>
-  <path d="M1112,844 H1432" stroke="#D5DBE3"/>
-  <text x="1112" y="866" font-size="14" font-weight="700" fill="#1D5E3A" text-anchor="start">Sales Amount (sply): 2,413,207</text>
-  <text x="706" y="892" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">= calendar-based time intelligence, IsWorkingDay not tagged</text>
-  <text x="60" y="948" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation</text>
-  <rect x="60" y="962" width="420" height="146" rx="8" fill="#1F2A3A"/>
-  <text x="76" y="988" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
-  <text x="76" y="1007" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
-  <text x="76" y="1026" font-family="Consolas, Menlo, monospace" font-size="13" fill="#9CC3F0" xml:space="preserve">    SAMEPERIODLASTYEAR ( 'Date'[Date] ),</text>
-  <circle cx="456" cy="1022" r="9" fill="#9CC3F0"/>
-  <text x="456" y="1026" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
-  <text x="76" y="1045" font-family="Consolas, Menlo, monospace" font-size="13" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date' )</text>
-  <circle cx="456" cy="1041" r="9" fill="#F5C96B"/>
-  <text x="456" y="1045" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
-  <text x="76" y="1064" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">)</text>
-  <text x="76" y="1098" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS is added automatically on a marked date table</text>
-  <rect x="500.0" y="962" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="500.0" y="962" width="6" height="146" rx="3" fill="#2F6DB5"/>
-  <circle cx="528.0" cy="986" r="11" fill="#2F6DB5"/>
-  <text x="528.0" y="990.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-  <text x="546.0" y="991" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate the filters</text>
-  <text x="518.0" y="1018" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">the filter arguments, in the</text>
-  <text x="518.0" y="1038" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">original context: SPLY still sees</text>
-  <text x="518.0" y="1056" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer and shifts the</text>
-  <text x="518.0" y="1074" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 working days</text>
-  <rect x="666.5" y="1082" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="692.5" y="1095" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
-  <rect x="742.5" y="962" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="742.5" y="962" width="6" height="146" rx="3" fill="#9AA8BA"/>
-  <circle cx="770.5" cy="986" r="11" fill="#9AA8BA"/>
-  <text x="770.5" y="990.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-  <text x="788.5" y="991" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the original context</text>
-  <text x="760.5" y="1018" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still holding the slicer:</text>
-  <text x="760.5" y="1038" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
-  <text x="760.5" y="1056" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
-  <rect x="985.0" y="962" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="985.0" y="962" width="6" height="146" rx="3" fill="#D9A21B"/>
-  <circle cx="1013.0" cy="986" r="11" fill="#D9A21B"/>
-  <text x="1013.0" y="990.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-  <text x="1031.0" y="991" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the modifiers</text>
-  <text x="1003.0" y="1018" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
-  <text x="1003.0" y="1038" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on Date,</text>
-  <text x="1003.0" y="1056" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer included</text>
-  <rect x="1151.5" y="1082" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1177.5" y="1095" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
-  <rect x="1227.5" y="962" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
-  <rect x="1227.5" y="962" width="6" height="146" rx="3" fill="#3C9D63"/>
-  <circle cx="1255.5" cy="986" r="11" fill="#3C9D63"/>
-  <text x="1255.5" y="990.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="1273.5" y="991" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the shifted dates</text>
-  <text x="1245.5" y="1018" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">then evaluate [Sales Amount]</text>
-  <text x="1245.5" y="1038" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the new context:</text>
-  <text x="1245.5" y="1056" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">no slicer any more</text>
-  <rect x="1394.0" y="1082" width="52" height="18" rx="9" fill="#1F3A5F"/>
-  <text x="1420.0" y="1095" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
-  <rect x="60" y="1132" width="16" height="16" rx="3" fill="#2F6DB5"/>
-  <text x="84" y="1145" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">visible in the filter context</text>
-  <rect x="305.4" y="1132" width="16" height="16" rx="3" fill="#F1F3F6" stroke="#D5DBE3"/>
-  <text x="329.4" y="1145" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">filtered out</text>
-  <rect x="438.59999999999997" y="1132" width="16" height="16" rx="3" fill="#E3F4E8"/>
-  <text x="462.59999999999997" y="1145" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result</text>
-  <rect x="578.4" y="1132" width="16" height="16" rx="3" fill="#FFF1D6"/>
-  <text x="602.4" y="1145" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result, although the slicer excluded it</text>
-  <rect x="936.0" y="1132" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
-  <text x="960.0" y="1145" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">working day not in the result</text>
-  <text x="60" y="1178" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Values: Date Demo marked as a date table, slicer on Date Demo[IsWorkingDay], year 2023: Sales Amount for the whole year, the day strips show two weeks only. A slicer on another table is not removed in step 2.</text>
+  <text x="1112" y="450" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2023): 1,825,473</text>
+  <rect x="60" y="488" width="1396" height="224" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <text x="78" y="522" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">SAMEPERIODLASTYEAR</text>
+  <text x="78" y="544" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">DATEADD, ...</text>
+  <text x="78" y="570" font-size="13.5" font-weight="700" fill="#2F6DB5" text-anchor="start">maps date by date</text>
+  <text x="300" y="516" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2023</text>
+  <text x="706" y="516" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2023</text>
+  <text x="1112" y="516" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022: one weekday earlier</text>
+  <rect x="300" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="310.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="310.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
+  <rect x="323" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="333.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="333.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <rect x="346" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="356.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="356.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
+  <rect x="369" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="379.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="379.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <rect x="392" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="402.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="402.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
+  <rect x="415" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="425.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">7</text>
+  <text x="425.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="438" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="448.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="448.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="461" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="471.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+  <text x="471.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
+  <rect x="484" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="494.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
+  <text x="494.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <rect x="507" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="517.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text>
+  <text x="517.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
+  <rect x="530" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="540.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
+  <text x="540.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <rect x="553" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="563.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">13</text>
+  <text x="563.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
+  <rect x="576" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="586.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">14</text>
+  <text x="586.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="599" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="609.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="609.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="706" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="716.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="716.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
+  <path d="M716.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="729" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="739.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="739.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <path d="M739.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="752" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="762.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="762.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
+  <path d="M762.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="775" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="785.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="785.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <path d="M785.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="798" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="808.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="808.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
+  <path d="M808.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="821" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="831.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">7</text>
+  <text x="831.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="844" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="854.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="854.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="867" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="877.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
+  <text x="877.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">M</text>
+  <path d="M877.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="890" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="900.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
+  <text x="900.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <path d="M900.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="913" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="923.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text>
+  <text x="923.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">W</text>
+  <path d="M923.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="936" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="946.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
+  <text x="946.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">T</text>
+  <path d="M946.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="959" y="528" width="21" height="40" rx="4" fill="#2F6DB5"/>
+  <text x="969.5" y="544" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">13</text>
+  <text x="969.5" y="560" font-size="10" font-weight="400" fill="#FFFFFF" text-anchor="middle">F</text>
+  <path d="M969.5,572 l-6,9 h12 z" fill="#1F3A5F"/>
+  <rect x="982" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="992.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">14</text>
+  <text x="992.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1005" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1015.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="1015.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1112" y="528" width="21" height="40" rx="4" fill="#FFF1D6"/>
+  <text x="1122.5" y="544" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">2</text>
+  <text x="1122.5" y="560" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
+  <rect x="1135" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1145.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
+  <text x="1145.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="1158" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1168.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
+  <text x="1168.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1181" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1191.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
+  <text x="1191.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="1204" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1214.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
+  <text x="1214.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1227" y="528" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="1237.5" y="544" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
+  <text x="1237.5" y="560" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="1250" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1260.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="1260.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1273" y="528" width="21" height="40" rx="4" fill="#FFF1D6"/>
+  <text x="1283.5" y="544" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">9</text>
+  <text x="1283.5" y="560" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
+  <rect x="1296" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1306.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
+  <text x="1306.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="1319" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1329.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
+  <text x="1329.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1342" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1352.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
+  <text x="1352.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="1365" y="528" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1375.5" y="544" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
+  <text x="1375.5" y="560" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1388" y="528" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="1398.5" y="544" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
+  <text x="1398.5" y="560" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="1411" y="528" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1421.5" y="544" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="1421.5" y="560" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <path d="M634,548.0 H686" stroke="#1F3A5F" stroke-width="2.5"/>
+  <path d="M684,541.0 L696,548.0 L684,555.0 z" fill="#1F3A5F"/>
+  <path d="M1040,548.0 H1092" stroke="#1F3A5F" stroke-width="2.5"/>
+  <path d="M1090,541.0 L1102,548.0 L1090,555.0 z" fill="#1F3A5F"/>
+  <text x="300" y="596" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only working days are visible.</text>
+  <text x="706" y="596" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Each visible date is shifted one by one.</text>
+  <text x="706" y="614" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sat 7 and Sun 8 Jan are not visible.</text>
+  <text x="1112" y="596" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Only the shifted dates: Sundays in,</text>
+  <text x="1112" y="614" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Fri 7 and Sat 8 Jan never produced.</text>
+  <text x="1112" y="636" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Not the working days of 2022</text>
+  <path d="M300,650 H620" stroke="#D5DBE3"/>
+  <text x="300" y="672" font-size="14" font-weight="700" fill="#2F6DB5" text-anchor="">Sales Amount: 1,825,473</text>
+  <path d="M706,650 H1026" stroke="#D5DBE3"/>
+  <text x="706" y="672" font-size="14" font-weight="400" fill="#5B6B7F" text-anchor="">Sales Amount: none, only dates</text>
+  <path d="M1112,650 H1432" stroke="#D5DBE3"/>
+  <text x="1112" y="672" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="">Sales Amount (sply): 1,951,054</text>
+  <text x="1112" y="694" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
+  <rect x="60" y="732" width="1396" height="216" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <text x="78" y="766" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Three possible results</text>
+  <text x="78" y="788" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">SAMEPERIODLASTYEAR,</text>
+  <text x="78" y="806" font-size="13" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 with TRUE selected</text>
+  <text x="300" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Classic: slicer removed</text>
+  <text x="300" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
+  <rect x="300" y="784" width="21" height="40" rx="4" fill="#FFF1D6"/>
+  <text x="310.5" y="800" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">2</text>
+  <text x="310.5" y="816" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
+  <rect x="323" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="333.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
+  <text x="333.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="346" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="356.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
+  <text x="356.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="369" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="379.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
+  <text x="379.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="392" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="402.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
+  <text x="402.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="415" y="784" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="425.5" y="800" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
+  <text x="425.5" y="816" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="438" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="448.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="448.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="461" y="784" width="21" height="40" rx="4" fill="#FFF1D6"/>
+  <text x="471.5" y="800" font-size="11" font-weight="700" fill="#8A5A00" text-anchor="middle">9</text>
+  <text x="471.5" y="816" font-size="10" font-weight="400" fill="#8A5A00" text-anchor="middle">S</text>
+  <rect x="484" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="494.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
+  <text x="494.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="507" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="517.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
+  <text x="517.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="530" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="540.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
+  <text x="540.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="553" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="563.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
+  <text x="563.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="576" y="784" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="586.5" y="800" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
+  <text x="586.5" y="816" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="599" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="609.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="609.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <text x="300" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Sun – Thu: Sundays in, Fridays missing</text>
+  <path d="M300,888 H620" stroke="#D5DBE3"/>
+  <text x="300" y="910" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
+  <text x="300" y="932" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
+  <text x="706" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Slicer kept after the shift</text>
+  <text x="706" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
+  <rect x="706" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="716.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">2</text>
+  <text x="716.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="729" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="739.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
+  <text x="739.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="752" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="762.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
+  <text x="762.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="775" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="785.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
+  <text x="785.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="798" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="808.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
+  <text x="808.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="821" y="784" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="831.5" y="800" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">7</text>
+  <text x="831.5" y="816" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="844" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="854.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="854.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="867" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="877.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">9</text>
+  <text x="877.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="890" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="900.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
+  <text x="900.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="913" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="923.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
+  <text x="923.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="936" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="946.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
+  <text x="946.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="959" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="969.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
+  <text x="969.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="982" y="784" width="21" height="40" rx="4" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="992.5" y="800" font-size="11" font-weight="700" fill="#C0392B" text-anchor="middle">14</text>
+  <text x="992.5" y="816" font-size="10" font-weight="400" fill="#C0392B" text-anchor="middle">F</text>
+  <rect x="1005" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1015.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="1015.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <text x="706" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Thu: the Sundays drop out, Fridays</text>
+  <text x="706" y="870" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">still missing (no Sunday sales in this data)</text>
+  <path d="M706,888 H1026" stroke="#D5DBE3"/>
+  <text x="706" y="910" font-size="14" font-weight="700" fill="#8A5A00" text-anchor="start">Sales Amount (sply): 1,951,054</text>
+  <text x="706" y="932" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Expected (working days 2022): 2,413,207</text>
+  <text x="1112" y="756" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Shift the period, then apply the slicer</text>
+  <text x="1112" y="774" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">2 – 15 Jan 2022</text>
+  <rect x="1112" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1122.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">2</text>
+  <text x="1122.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1135" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1145.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">3</text>
+  <text x="1145.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="1158" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1168.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">4</text>
+  <text x="1168.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1181" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1191.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">5</text>
+  <text x="1191.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="1204" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1214.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">6</text>
+  <text x="1214.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1227" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1237.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">7</text>
+  <text x="1237.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">F</text>
+  <rect x="1250" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1260.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">8</text>
+  <text x="1260.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1273" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1283.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">9</text>
+  <text x="1283.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <rect x="1296" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1306.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">10</text>
+  <text x="1306.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">M</text>
+  <rect x="1319" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1329.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">11</text>
+  <text x="1329.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1342" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1352.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">12</text>
+  <text x="1352.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">W</text>
+  <rect x="1365" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1375.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">13</text>
+  <text x="1375.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">T</text>
+  <rect x="1388" y="784" width="21" height="40" rx="4" fill="#E3F4E8"/>
+  <text x="1398.5" y="800" font-size="11" font-weight="700" fill="#1D5E3A" text-anchor="middle">14</text>
+  <text x="1398.5" y="816" font-size="10" font-weight="400" fill="#1D5E3A" text-anchor="middle">F</text>
+  <rect x="1411" y="784" width="21" height="40" rx="4" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="1421.5" y="800" font-size="11" font-weight="700" fill="#A7B0BD" text-anchor="middle">15</text>
+  <text x="1421.5" y="816" font-size="10" font-weight="400" fill="#A7B0BD" text-anchor="middle">S</text>
+  <text x="1112" y="852" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Mon – Fri: all working days of 2022,</text>
+  <text x="1112" y="870" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Fri 7 Jan included</text>
+  <path d="M1112,888 H1432" stroke="#D5DBE3"/>
+  <text x="1112" y="910" font-size="14" font-weight="700" fill="#1D5E3A" text-anchor="start">Sales Amount (sply): 2,413,207  = expected</text>
+  <text x="1112" y="936" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="start">= calendar-based time intelligence, IsWorkingDay not tagged</text>
+  <text x="60" y="992" font-size="16" font-weight="700" fill="#1F3A5F" text-anchor="start">Inside CALCULATE: the order of evaluation</text>
+  <rect x="60" y="1006" width="420" height="146" rx="8" fill="#1F2A3A"/>
+  <text x="76" y="1032" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
+  <text x="76" y="1051" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
+  <text x="76" y="1070" font-family="Consolas, Menlo, monospace" font-size="13" fill="#9CC3F0" xml:space="preserve">    SAMEPERIODLASTYEAR ( 'Date'[Date] ),</text>
+  <circle cx="456" cy="1066" r="9" fill="#9CC3F0"/>
+  <text x="456" y="1070" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">1</text>
+  <text x="76" y="1089" font-family="Consolas, Menlo, monospace" font-size="13" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date' )</text>
+  <circle cx="456" cy="1085" r="9" fill="#F5C96B"/>
+  <text x="456" y="1089" font-size="11.5" font-weight="700" fill="#1F2A3A" text-anchor="middle">3</text>
+  <text x="76" y="1108" font-family="Consolas, Menlo, monospace" font-size="13" fill="#E6EDF5" xml:space="preserve">)</text>
+  <text x="76" y="1142" font-size="11.5" font-weight="400" fill="#AEBBCB" text-anchor="start">REMOVEFILTERS is added automatically on a marked date table</text>
+  <rect x="500.0" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="500.0" y="1006" width="6" height="146" rx="3" fill="#2F6DB5"/>
+  <circle cx="528.0" cy="1030" r="11" fill="#2F6DB5"/>
+  <text x="528.0" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="546.0" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Evaluate the filters</text>
+  <text x="518.0" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">the filter arguments, in the</text>
+  <text x="518.0" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">original context: SPLY still sees</text>
+  <text x="518.0" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer and shifts the</text>
+  <text x="518.0" y="1118" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">2023 working days</text>
+  <rect x="666.5" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="692.5" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 1</text>
+  <rect x="742.5" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="742.5" y="1006" width="6" height="146" rx="3" fill="#9AA8BA"/>
+  <circle cx="770.5" cy="1030" r="11" fill="#9AA8BA"/>
+  <text x="770.5" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="788.5" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Copy the original context</text>
+  <text x="760.5" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">still holding the slicer:</text>
+  <text x="760.5" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Year = 2023</text>
+  <text x="760.5" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">IsWorkingDay = TRUE</text>
+  <rect x="985.0" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="985.0" y="1006" width="6" height="146" rx="3" fill="#D9A21B"/>
+  <circle cx="1013.0" cy="1030" r="11" fill="#D9A21B"/>
+  <text x="1013.0" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="1031.0" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the modifiers</text>
+  <text x="1003.0" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">REMOVEFILTERS ( 'Date' )</text>
+  <text x="1003.0" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">removes all filters on Date,</text>
+  <text x="1003.0" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">the slicer included</text>
+  <rect x="1151.5" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1177.5" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="1227.5" y="1006" width="228.5" height="146" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="1227.5" y="1006" width="6" height="146" rx="3" fill="#3C9D63"/>
+  <circle cx="1255.5" cy="1030" r="11" fill="#3C9D63"/>
+  <text x="1255.5" y="1034.5" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="1273.5" y="1035" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Apply the shifted dates</text>
+  <text x="1245.5" y="1062" font-size="12.5" font-weight="600" fill="#2E3B4E" text-anchor="start">then evaluate [Sales Amount]</text>
+  <text x="1245.5" y="1082" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the new context:</text>
+  <text x="1245.5" y="1100" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">no slicer any more</text>
+  <rect x="1394.0" y="1126" width="52" height="18" rx="9" fill="#1F3A5F"/>
+  <text x="1420.0" y="1139" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Step 2</text>
+  <rect x="60" y="1176" width="16" height="16" rx="3" fill="#2F6DB5"/>
+  <text x="84" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">visible in the filter context</text>
+  <rect x="305.4" y="1176" width="16" height="16" rx="3" fill="#F1F3F6" stroke="#D5DBE3"/>
+  <text x="329.4" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">filtered out</text>
+  <rect x="438.59999999999997" y="1176" width="16" height="16" rx="3" fill="#E3F4E8"/>
+  <text x="462.59999999999997" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result</text>
+  <rect x="578.4" y="1176" width="16" height="16" rx="3" fill="#FFF1D6"/>
+  <text x="602.4" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">in the result, although the slicer excluded it</text>
+  <rect x="936.0" y="1176" width="16" height="16" rx="3" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.6" stroke-dasharray="3 2"/>
+  <text x="960.0" y="1189" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">working day not in the result</text>
+  <text x="60" y="1222" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">Values: Date Demo marked as a date table, slicer on Date Demo[IsWorkingDay], year 2023: Sales Amount for the whole year, the day strips show two weeks only. A slicer on another table is not removed in step 2.</text>
 </svg>
