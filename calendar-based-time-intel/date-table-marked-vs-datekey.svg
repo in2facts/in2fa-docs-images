@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="922" viewBox="0 0 1400 922" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Marked date table versus unmarked date table with an integer key</title>
+  <desc>Left: a Date table marked as a date table on its Date column, which is of Date type, unique and complete, related to Sales[Order Date]. Classic time intelligence adds REMOVEFILTERS ( 'Date' ) implicitly. Right: an unmarked Date Demo table related to Sales[Order DateKey] on an integer DateKey. No REMOVEFILTERS is added, so every time-intelligence measure needs REMOVEFILTERS ( 'Date Demo' ) on the whole table. Both return the same values, for example a year to date of 1,559,647 for June 2022.</desc>
+  <rect width="1400" height="922" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F" text-anchor="start">Two ways to make classic time intelligence work</text>
+  <text x="60" y="74" font-size="15" font-weight="400" fill="#5B6B7F" text-anchor="start">Marking the date table adds REMOVEFILTERS ( 'Date' ) implicitly; on an unmarked table with an integer key you add it yourself.</text>
+  <rect x="60" y="100" width="630" height="768" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <path d="M70,100 H680 A10,10 0 0 1 690,110 V154 H60 V110 A10,10 0 0 1 70,100 Z" fill="#1F3A5F"/>
+  <text x="80" y="124" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Marked as a date table</text>
+  <text x="80" y="144" font-size="13" font-weight="400" fill="#C9D6E8" text-anchor="start">relationship on the Date column</text>
+  <rect x="730" y="100" width="630" height="768" rx="10" fill="#F7F9FB" stroke="#E1E6ED"/>
+  <path d="M740,100 H1350 A10,10 0 0 1 1360,110 V154 H730 V110 A10,10 0 0 1 740,100 Z" fill="#1F3A5F"/>
+  <text x="750" y="124" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Not marked</text>
+  <text x="750" y="144" font-size="13" font-weight="400" fill="#C9D6E8" text-anchor="start">relationship on an integer DateKey column</text>
+  <rect x="1098" y="113" width="246" height="28" rx="14" fill="#3C9D63"/>
+  <path d="M1118,119 l3.2,6.5 7.1,1 -5.15,5 1.2,7.1 -6.35,-3.35 -6.35,3.35 1.2,-7.1 -5.15,-5 7.1,-1 z" fill="#FFFFFF"/>
+  <text x="1134" y="132" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="start">Best practice: integer key</text>
+  <rect x="86" y="187" width="236" height="148" rx="8" fill="#DDE3EA"/>
+  <rect x="84" y="184" width="236" height="148" rx="8" fill="#FFFFFF" stroke="#9AA8BA" stroke-width="1.3"/>
+  <path d="M92,184 H312 A8,8 0 0 1 320,192 V220 H84 V192 A8,8 0 0 1 92,184 Z" fill="#1F3A5F"/>
+  <rect x="96" y="198" width="13" height="12" rx="2" fill="none" stroke="#FFFFFF" stroke-width="1.4"/><path d="M96,202 h13 M99.5,196 v3 M105.5,196 v3" stroke="#FFFFFF" stroke-width="1.4"/>
+  <text x="116" y="207" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Date</text>
+  <rect x="88" y="223" width="228" height="22" rx="4" fill="#DCE8F7"/>
+  <circle cx="100" cy="235" r="3.6" fill="none" stroke="#2F6DB5" stroke-width="1.6"/><path d="M103.5,235 h7 m-2,0 v3 m-3,-3 v2" stroke="#2F6DB5" stroke-width="1.6" fill="none"/>
+  <text x="116" y="239" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Date</text>
+  <text x="308" y="239" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Date</text>
+  <text x="116" y="267" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Year</text>
+  <text x="308" y="267" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="116" y="295" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Month</text>
+  <text x="308" y="295" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Text</text>
+  <text x="116" y="323" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">IsWorkingDay</text>
+  <text x="308" y="323" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">True/false</text>
+  <rect x="432" y="187" width="236" height="120" rx="8" fill="#DDE3EA"/>
+  <rect x="430" y="184" width="236" height="120" rx="8" fill="#FFFFFF" stroke="#9AA8BA" stroke-width="1.3"/>
+  <path d="M438,184 H658 A8,8 0 0 1 666,192 V220 H430 V192 A8,8 0 0 1 438,184 Z" fill="#1F3A5F"/>
+  <text x="444" y="207" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Sales</text>
+  <rect x="434" y="223" width="228" height="22" rx="4" fill="#DCE8F7"/>
+  <text x="462" y="239" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Order Date</text>
+  <text x="654" y="239" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Date</text>
+  <text x="462" y="267" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Quantity</text>
+  <text x="654" y="267" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="462" y="295" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Net Price</text>
+  <text x="654" y="295" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Decimal</text>
+  <rect x="756" y="187" width="236" height="176" rx="8" fill="#DDE3EA"/>
+  <rect x="754" y="184" width="236" height="176" rx="8" fill="#FFFFFF" stroke="#9AA8BA" stroke-width="1.3"/>
+  <path d="M762,184 H982 A8,8 0 0 1 990,192 V220 H754 V192 A8,8 0 0 1 762,184 Z" fill="#1F3A5F"/>
+  <text x="768" y="207" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Date Demo</text>
+  <rect x="758" y="223" width="228" height="22" rx="4" fill="#DCE8F7"/>
+  <circle cx="770" cy="235" r="3.6" fill="none" stroke="#2F6DB5" stroke-width="1.6"/><path d="M773.5,235 h7 m-2,0 v3 m-3,-3 v2" stroke="#2F6DB5" stroke-width="1.6" fill="none"/>
+  <text x="786" y="239" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">DateKey</text>
+  <text x="978" y="239" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="786" y="267" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Date</text>
+  <text x="978" y="267" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Date</text>
+  <text x="786" y="295" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Year</text>
+  <text x="978" y="295" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="786" y="323" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Month</text>
+  <text x="978" y="323" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Text</text>
+  <text x="786" y="351" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">IsWorkingDay</text>
+  <text x="978" y="351" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">True/false</text>
+  <rect x="1102" y="187" width="236" height="148" rx="8" fill="#DDE3EA"/>
+  <rect x="1100" y="184" width="236" height="148" rx="8" fill="#FFFFFF" stroke="#9AA8BA" stroke-width="1.3"/>
+  <path d="M1108,184 H1328 A8,8 0 0 1 1336,192 V220 H1100 V192 A8,8 0 0 1 1108,184 Z" fill="#1F3A5F"/>
+  <text x="1114" y="207" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Sales</text>
+  <text x="1132" y="239" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Order Date</text>
+  <text x="1324" y="239" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Date</text>
+  <rect x="1104" y="251" width="228" height="22" rx="4" fill="#DCE8F7"/>
+  <text x="1132" y="267" font-size="13" font-weight="700" fill="#1F3A5F" text-anchor="start">Order DateKey</text>
+  <text x="1324" y="267" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="1132" y="295" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Quantity</text>
+  <text x="1324" y="295" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Whole number</text>
+  <text x="1132" y="323" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Net Price</text>
+  <text x="1324" y="323" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="end">Decimal</text>
+  <path d="M320,234.0 H375.0 V234.0 H430" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+  <text x="328" y="228.0" font-size="13" font-weight="700" fill="#2F6DB5" text-anchor="start">1</text>
+  <text x="418" y="228.0" font-size="15" font-weight="700" fill="#2F6DB5" text-anchor="start">*</text>
+  <path d="M990,234.0 H1045.0 V262.0 H1100" fill="none" stroke="#2F6DB5" stroke-width="2"/>
+  <text x="998" y="228.0" font-size="13" font-weight="700" fill="#2F6DB5" text-anchor="start">1</text>
+  <text x="1088" y="256.0" font-size="15" font-weight="700" fill="#2F6DB5" text-anchor="start">*</text>
+  <text x="375" y="260.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle">one-to-many</text>
+  <text x="1045" y="288.0" font-size="11.5" font-weight="400" fill="#5B6B7F" text-anchor="middle">one-to-many</text>
+  <text x="84" y="400" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">Properties</text>
+  <text x="754" y="400" font-size="14" font-weight="700" fill="#1F3A5F" text-anchor="start">Properties</text>
+  <circle cx="92" cy="426" r="8" fill="#E3F4E8"/><path d="M88,426 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="108" y="430" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Marked as date table, date column: Date</text>
+  <circle cx="92" cy="452" r="8" fill="#E3F4E8"/><path d="M88,452 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="108" y="456" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Date: Date type, unique, the key of the table</text>
+  <circle cx="92" cy="478" r="8" fill="#E3F4E8"/><path d="M88,478 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="108" y="482" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Every day of complete years, no gaps</text>
+  <circle cx="92" cy="504" r="8" fill="#E3F4E8"/><path d="M88,504 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="108" y="508" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Relationship on Date, a column of Date type</text>
+  <path d="M85,530 h11 m-4,-4 l4,4 l-4,4" stroke="#8A5A00" stroke-width="2" fill="none"/>
+  <text x="108" y="534" font-size="13" font-weight="700" fill="#8A5A00" text-anchor="start">REMOVEFILTERS ( 'Date' ) is added implicitly</text>
+  <circle cx="762" cy="426" r="8" fill="#FDE8E7"/><path d="M759,423 l6,6 m0,-6 l-6,6" stroke="#8A1F1B" stroke-width="2" fill="none"/>
+  <text x="778" y="430" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Not marked as date table</text>
+  <circle cx="762" cy="452" r="8" fill="#E3F4E8"/><path d="M758,452 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="778" y="456" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Date: Date type, unique, every day of complete years</text>
+  <circle cx="762" cy="478" r="8" fill="#E3F4E8"/><path d="M758,478 l3,3 l5,-6" stroke="#1D5E3A" stroke-width="2" fill="none"/>
+  <text x="778" y="482" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">DateKey: Whole number, unique, the key of the table</text>
+  <circle cx="762" cy="504" r="8" fill="#FDE8E7"/><path d="M759,501 l6,6 m0,-6 l-6,6" stroke="#8A1F1B" stroke-width="2" fill="none"/>
+  <text x="778" y="508" font-size="13" font-weight="400" fill="#2E3B4E" text-anchor="start">Relationship on DateKey: no implicit REMOVEFILTERS</text>
+  <path d="M755,530 h11 m-4,-4 l4,4 l-4,4" stroke="#8A5A00" stroke-width="2" fill="none"/>
+  <text x="778" y="534" font-size="13" font-weight="700" fill="#8A5A00" text-anchor="start">Add REMOVEFILTERS ( 'Date Demo' ) yourself</text>
+  <rect x="84" y="570" width="582" height="138" rx="8" fill="#1F2A3A"/>
+  <text x="100" y="594" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">Sales Amount (ytd) =</text>
+  <text x="100" y="613" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
+  <text x="100" y="632" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
+  <text x="100" y="651" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#9CC3F0" xml:space="preserve">    DATESYTD ( 'Date'[Date] )</text>
+  <text x="100" y="670" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">)</text>
+  <rect x="754" y="570" width="582" height="138" rx="8" fill="#1F2A3A"/>
+  <text x="770" y="594" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">Sales Amount (ytd) =</text>
+  <text x="770" y="613" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">CALCULATE (</text>
+  <text x="770" y="632" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">    [Sales Amount],</text>
+  <text x="770" y="651" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#9CC3F0" xml:space="preserve">    DATESYTD ( 'Date Demo'[Date] ),</text>
+  <text x="770" y="670" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#F5C96B" xml:space="preserve">    REMOVEFILTERS ( 'Date Demo' )</text>
+  <text x="770" y="689" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#E6EDF5" xml:space="preserve">)</text>
+  <rect x="84" y="728" width="582" height="40" rx="8" fill="#E3F4E8"/>
+  <text x="100" y="753" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Year 2022, June: Sales Amount (ytd) = 1,559,647</text>
+  <rect x="754" y="728" width="582" height="40" rx="8" fill="#E3F4E8"/>
+  <text x="770" y="753" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="start">Year 2022, June: Sales Amount (ytd) = 1,559,647</text>
+  <rect x="754" y="780" width="582" height="64" rx="8" fill="#FDE8E7" stroke="#D9534F" stroke-width="1.5"/>
+  <path d="M776,794 l11,20 h-22 z" fill="#D9534F"/>
+  <text x="776" y="811" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
+  <text x="798" y="806" font-size="14.5" font-weight="700" fill="#8A1F1B" text-anchor="start">Without REMOVEFILTERS: no time intelligence!</text>
+  <text x="798" y="828" font-size="13" font-weight="400" fill="#8A1F1B" text-anchor="start">Year and Month survive: (ytd) June 2022 = 294,883, June only</text>
+  <circle cx="710" cy="748" r="15" fill="#1D5E3A"/>
+  <text x="710" y="753" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">=</text>
+  <text x="60" y="898" font-size="12.5" font-weight="400" fill="#5B6B7F" text-anchor="start">A third set-up also adds REMOVEFILTERS implicitly: not marked, but the relationship is on a unique column of Date type, e.g. Date[Date] to Sales[Order Date].</text>
+</svg>
