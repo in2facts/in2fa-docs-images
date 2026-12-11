@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="582" viewBox="0 0 1120 582" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Without REMOVEFILTERS, the filters on Year and Month survive the time shift</title>
+  <desc>Matrix on the unmarked Date Demo table for 2022. The year-to-date without REMOVEFILTERS equals the month itself (Feb 412,482 instead of 662,710; Jun 294,883 instead of 1,559,647) and the same period last year without REMOVEFILTERS is blank (Jun: blank instead of 93,672). With REMOVEFILTERS on the whole Date Demo table the values are correct. The difference measure is not 0. After marking Date Demo as a date table, both versions match and the difference is 0.</desc>
+  <rect width="1120" height="582" fill="#FFFFFF"/>
+  <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Without REMOVEFILTERS, Year and Month survive the shift</text>
+  <text x="60" y="74" font-size="15" fill="#5B6B7F">Matrix on the unmarked Date Demo table, related to Sales on an integer key. Wrong values in red.</text>
+  <path d="M68,100 H1032 A8,8 0 0 1 1040,108 V150 H60 V108 A8,8 0 0 1 68,100 Z" fill="#1F3A5F"/>
+  <text x="72" y="130" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">Year</text>
+  <text x="142" y="130" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start">Month</text>
+  <text x="318" y="130" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">Sales Amount</text>
+  <text x="458" y="122" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">(ytd)</text>
+  <text x="458" y="140" font-size="12" fill="#C9D6E8" text-anchor="end">no removefilters</text>
+  <text x="598" y="122" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">(ytd)</text>
+  <text x="598" y="140" font-size="12" fill="#C9D6E8" text-anchor="end">removefilters</text>
+  <text x="738" y="122" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">(sply)</text>
+  <text x="738" y="140" font-size="12" fill="#C9D6E8" text-anchor="end">no removefilters</text>
+  <text x="878" y="122" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">(sply)</text>
+  <text x="878" y="140" font-size="12" fill="#C9D6E8" text-anchor="end">removefilters</text>
+  <text x="1028" y="122" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end">Δ No RF vs RF</text>
+  <text x="1028" y="140" font-size="12" fill="#C9D6E8" text-anchor="end">(ytd)</text>
+  <rect x="60" y="150" width="980" height="36" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="72" y="173" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">2022</text>
+  <text x="142" y="173" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Jan</text>
+  <text x="318" y="173" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">250,228</text>
+  <text x="458" y="173" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">250,228</text>
+  <text x="598" y="173" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">250,228</text>
+  <rect x="894" y="155" width="142" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="1028" y="173" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">0</text>
+  <rect x="60" y="186" width="980" height="36" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <text x="72" y="209" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">2022</text>
+  <text x="142" y="209" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Feb</text>
+  <text x="318" y="209" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">412,482</text>
+  <rect x="334" y="191" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="458" y="209" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">412,482</text>
+  <rect x="474" y="191" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="598" y="209" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">662,710</text>
+  <rect x="894" y="191" width="142" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="1028" y="209" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">−250,228</text>
+  <rect x="60" y="222" width="980" height="36" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="72" y="245" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">2022</text>
+  <text x="142" y="245" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Mar</text>
+  <text x="318" y="245" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">161,095</text>
+  <rect x="334" y="227" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="458" y="245" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">161,095</text>
+  <rect x="474" y="227" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="598" y="245" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">823,805</text>
+  <rect x="894" y="227" width="142" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="1028" y="245" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">−662,710</text>
+  <rect x="60" y="258" width="980" height="36" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <text x="142" y="281" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">⋮</text>
+  <rect x="60" y="294" width="980" height="36" fill="#FFFFFF" stroke="#E1E6ED"/>
+  <text x="72" y="317" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">2022</text>
+  <text x="142" y="317" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Jun</text>
+  <text x="318" y="317" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">294,883</text>
+  <rect x="334" y="299" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="458" y="317" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">294,883</text>
+  <rect x="474" y="299" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="598" y="317" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,559,647</text>
+  <rect x="614" y="299" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="738" y="317" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end" font-style="italic">(blank)</text>
+  <rect x="754" y="299" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="878" y="317" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">93,672</text>
+  <rect x="894" y="299" width="142" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="1028" y="317" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">−1,264,764</text>
+  <rect x="60" y="330" width="980" height="36" fill="#F9FAFB" stroke="#E1E6ED"/>
+  <text x="72" y="353" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">2022</text>
+  <text x="142" y="353" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Jul</text>
+  <text x="318" y="353" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="end">225,427</text>
+  <rect x="334" y="335" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="458" y="353" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">225,427</text>
+  <rect x="474" y="335" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="598" y="353" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">1,785,074</text>
+  <rect x="614" y="335" width="132" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="738" y="353" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end" font-style="italic">(blank)</text>
+  <rect x="754" y="335" width="132" height="26" rx="5" fill="#E3F4E8"/>
+  <text x="878" y="353" font-size="13.5" font-weight="700" fill="#1D5E3A" text-anchor="end">95,689</text>
+  <rect x="894" y="335" width="142" height="26" rx="5" fill="#FDE8E7"/>
+  <text x="1028" y="353" font-size="13.5" font-weight="700" fill="#8A1F1B" text-anchor="end">−1,559,647</text>
+  <rect x="60" y="100" width="980" height="266" rx="8" fill="none" stroke="#C5CDD8"/>
+  <rect x="60.0" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="60.0" y="394" width="6" height="128" rx="3" fill="#D9534F"/>
+  <text x="82.0" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">(ytd) no removefilters: the month</text>
+  <text x="82.0" y="452" font-size="13" fill="#5B6B7F">Month = Feb survives and meets</text>
+  <text x="82.0" y="472" font-size="13" fill="#5B6B7F">1 Jan – 28 Feb: only Feb is left.</text>
+  <text x="82.0" y="492" font-size="13" fill="#5B6B7F">Plausible, so the most dangerous.</text>
+  <rect x="393.3333333333333" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="393.3333333333333" y="394" width="6" height="128" rx="3" fill="#D9534F"/>
+  <text x="415.3333333333333" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">(sply) no removefilters: blank</text>
+  <text x="415.3333333333333" y="452" font-size="13" fill="#5B6B7F">Year = 2022 survives and meets</text>
+  <text x="415.3333333333333" y="472" font-size="13" fill="#5B6B7F">the dates of 2021: nothing is left.</text>
+  <text x="415.3333333333333" y="492" font-size="13" fill="#5B6B7F">Jan – Mar are blank in both: no 2021 sales.</text>
+  <rect x="726.6666666666666" y="394" width="313.3333333333333" height="128" rx="8" fill="#F4F6F9" stroke="#C5CDD8"/>
+  <rect x="726.6666666666666" y="394" width="6" height="128" rx="3" fill="#3C9D63"/>
+  <text x="748.6666666666666" y="424" font-size="14.5" font-weight="700" fill="#1F3A5F">Mark Date Demo as a date table</text>
+  <text x="748.6666666666666" y="452" font-size="13" fill="#5B6B7F">Power BI adds REMOVEFILTERS itself:</text>
+  <text x="748.6666666666666" y="472" font-size="13" fill="#5B6B7F">both versions match, Δ = 0.</text>
+  <text x="748.6666666666666" y="492" font-size="13" fill="#5B6B7F">Unmark it to see the errors again.</text>
+  <text x="60" y="556" font-size="13" fill="#5B6B7F">Measures with REMOVEFILTERS use REMOVEFILTERS ( 'Date Demo' ) on the whole table. Year 2022; April and May left out.</text>
+</svg>
