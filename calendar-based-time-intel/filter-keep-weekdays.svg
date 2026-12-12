@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" font-family="Segoe UI, Helvetica, Arial, sans-serif">
   <title>Filter keep: a weekday slicer and year-to-date</title>
-  <desc>A Day of Week slicer selects Monday to Friday. When no calendar on the Date table tags Day of Week, it is a filter-keep column: Sales Amount YTD-G for February 2022 is 168,123 plus 321,676, which is 489,799, weekdays only. When the Weekly calendar tags Day of Week, year-to-date clears the slicer in both calendars, because context clearing runs on every calendar of the Date table: YTD-G for February 2022 returns 662,710 instead of 489,799, and YTD-W for WY 2022 W2 returns 190,642 instead of 169,373. The previous-year measures, which shift laterally, keep the slicer. Adding VALUES ( 'Date'[Day of Week] ) to CALCULATE keeps the slicer and returns 489,799 and 169,373.</desc>
+  <desc>A Day of Week slicer selects Monday to Friday. When no calendar on the Date table tags Day of Week, it is a filter-keep column: Sales Amount YTD-G for February 2022 is 168,123 plus 321,676, which is 489,799, weekdays only. When the Weekly calendar tags Day of Week, year-to-date clears the slicer in both calendars, because context clearing runs on every calendar of the Date table: YTD-G for February 2022 returns 662,710 instead of 489,799, and YTD-W for WY 2022 W2 returns 208,681 instead of 169,373. The previous-year measures, which shift laterally, keep the slicer. Adding VALUES ( 'Date'[Day of Week] ) to CALCULATE keeps the slicer and returns 489,799 and 169,373.</desc>
   <rect width="1120" height="650" fill="#FFFFFF"/>
   <text x="60" y="46" font-size="26" font-weight="700" fill="#1F3A5F">Filter keep: a weekday slicer and year-to-date</text>
   <text x="60" y="74" font-size="15" fill="#5B6B7F">Whether YTD keeps the Day of Week slicer depends on whether any calendar on the Date table tags Day of Week.</text>
@@ -63,7 +63,7 @@
   <text x="600" y="302" font-size="12.5" fill="#2E3B4E" text-anchor="start">YTD-W  WY 2022 W2</text>
   <text x="880" y="302" font-size="12.5" fill="#2E3B4E" text-anchor="end">169,373</text>
   <rect x="892" y="288" width="146" height="20" fill="#FBE3E0" stroke="#C8473A"/>
-  <text x="1030" y="302" font-size="12.5" font-weight="700" fill="#A0392E" text-anchor="end">190,642  ✗</text>
+  <text x="1030" y="302" font-size="12.5" font-weight="700" fill="#A0392E" text-anchor="end">208,681  ✗</text>
   <rect x="590" y="310" width="450" height="24" fill="#FFFFFF" stroke="#E1E6ED"/>
   <text x="600" y="326" font-size="12.5" fill="#2E3B4E" text-anchor="start">PY-G  2023</text>
   <text x="880" y="326" font-size="12.5" fill="#2E3B4E" text-anchor="end">2,413,207</text>
