@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="616" viewBox="0 0 1000 616" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <title>Calendar Gregorian: categories with their primary and associated columns</title>
+  <desc>Calendar Gregorian on the Date table of the exercise file. Year: primary Year; Quarter: primary Year Quarter; Quarter of Year: primary Quarter Number, associated Quarter; Month: primary Year Month; Month of Year: primary Month; Date: primary Date; Day of Month: primary Day.</desc>
+  <rect width="1000" height="616" fill="#FFFFFF"/>
+  <text x="40" y="42" font-size="24" font-weight="700" fill="#1F3A5F" text-anchor="start">Calendar Gregorian: categories and their columns</text>
+  <text x="40" y="68" font-size="14" font-weight="400" fill="#5B6B7F" text-anchor="start">Exercise file pbi-adv-calendar-based-time-intel-final, table Date. Example values for 15 January 2025.</text>
+  <text x="44" y="128" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="start">CATEGORY</text>
+  <text x="284" y="128" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="start">PRIMARY COLUMN</text>
+  <text x="634" y="128" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="start">ASSOCIATED COLUMN</text>
+  <line x1="40" y1="138" x2="960" y2="138" stroke="#C9D2DE"/>
+  <rect x="40" y="144" width="920" height="44" fill="#F7F9FB"/>
+  <rect x="40" y="152.0" width="220" height="28" rx="14" fill="#FFF4D6" stroke="#E0C27A"/>
+  <text x="54" y="171.0" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Year</text>
+  <text x="248" y="170.0" font-size="10.5" font-weight="400" fill="#8A5A00" text-anchor="end">complete</text>
+  <path d="M264,166.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="152.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="171.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Year</text>
+  <text x="598" y="170.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">2025</text>
+  <text x="642" y="171.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <rect x="40" y="196.0" width="220" height="28" rx="14" fill="#FFF4D6" stroke="#E0C27A"/>
+  <text x="54" y="215.0" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Quarter</text>
+  <text x="248" y="214.0" font-size="10.5" font-weight="400" fill="#8A5A00" text-anchor="end">complete</text>
+  <path d="M264,210.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="196.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="215.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Year Quarter</text>
+  <text x="598" y="214.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">2025 Q1</text>
+  <text x="642" y="215.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <rect x="40" y="232" width="920" height="44" fill="#F7F9FB"/>
+  <rect x="40" y="240.0" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#C9D2DE"/>
+  <text x="54" y="259.0" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Quarter of Year</text>
+  <text x="248" y="258.0" font-size="10.5" font-weight="400" fill="#5B6B7F" text-anchor="end">partial</text>
+  <path d="M264,254.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="240.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="259.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Quarter Number</text>
+  <text x="598" y="258.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">1</text>
+  <path d="M614,254.0 H624" stroke="#9AA8BA" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="630" y="240.0" width="330" height="28" rx="5" fill="#FFFFFF" stroke="#C9D2DE"/>
+  <text x="642" y="259.0" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Quarter</text>
+  <text x="948" y="258.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#5B6B7F" text-anchor="end">Q1</text>
+  <rect x="40" y="284.0" width="220" height="28" rx="14" fill="#FFF4D6" stroke="#E0C27A"/>
+  <text x="54" y="303.0" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Month</text>
+  <text x="248" y="302.0" font-size="10.5" font-weight="400" fill="#8A5A00" text-anchor="end">complete</text>
+  <path d="M264,298.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="284.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="303.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Year Month</text>
+  <text x="598" y="302.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">Jan 2025</text>
+  <text x="642" y="303.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <rect x="40" y="320" width="920" height="44" fill="#F7F9FB"/>
+  <rect x="40" y="328.0" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#C9D2DE"/>
+  <text x="54" y="347.0" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Month of Year</text>
+  <text x="248" y="346.0" font-size="10.5" font-weight="400" fill="#5B6B7F" text-anchor="end">partial</text>
+  <path d="M264,342.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="328.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="347.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Month</text>
+  <text x="598" y="346.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">Jan</text>
+  <text x="642" y="347.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <rect x="40" y="372.0" width="220" height="28" rx="14" fill="#FFF4D6" stroke="#E0C27A"/>
+  <text x="54" y="391.0" font-size="13.5" font-weight="700" fill="#8A5A00" text-anchor="start">Date</text>
+  <text x="248" y="390.0" font-size="10.5" font-weight="400" fill="#8A5A00" text-anchor="end">complete</text>
+  <path d="M264,386.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="372.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="391.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Date</text>
+  <text x="598" y="390.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">15/01/2025</text>
+  <text x="642" y="391.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <rect x="40" y="408" width="920" height="44" fill="#F7F9FB"/>
+  <rect x="40" y="416.0" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#C9D2DE"/>
+  <text x="54" y="435.0" font-size="13.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Day of Month</text>
+  <text x="248" y="434.0" font-size="10.5" font-weight="400" fill="#5B6B7F" text-anchor="end">partial</text>
+  <path d="M264,430.0 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="416.0" width="330" height="28" rx="5" fill="#DCE8F7" stroke="#A9C3E6"/>
+  <text x="292" y="435.0" font-size="13.5" font-weight="700" fill="#1F3A5F" text-anchor="start">Day</text>
+  <text x="598" y="434.0" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#1F3A5F" text-anchor="end">15</text>
+  <text x="642" y="435.0" font-size="13.5" font-weight="400" fill="#B0BAC6" text-anchor="start">–</text>
+  <text x="44" y="486" font-size="11" font-weight="700" fill="#5B6B7F" text-anchor="start">TIME-RELATED COLUMN (NO CATEGORY)</text>
+  <line x1="40" y1="494" x2="960" y2="494" stroke="#C9D2DE"/>
+  <rect x="40" y="508" width="220" height="28" rx="14" fill="#FFFFFF" stroke="#9AA8BA" stroke-dasharray="4 3"/>
+  <text x="54" y="527" font-size="13.5" font-weight="700" fill="#5B6B7F" text-anchor="start">Time-related</text>
+  <text x="248" y="526" font-size="10.5" font-weight="400" fill="#5B6B7F" text-anchor="end">no category</text>
+  <path d="M264,522 H274" stroke="#9AA8BA" stroke-width="1.5"/>
+  <rect x="280" y="508" width="330" height="28" rx="5" fill="#FFFFFF" stroke="#9AA8BA" stroke-dasharray="4 3"/>
+  <text x="292" y="527" font-size="13.5" font-weight="700" fill="#2E3B4E" text-anchor="start">Day of Week</text>
+  <text x="598" y="526" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#2E3B4E" text-anchor="end">Wed</text>
+  <text x="634" y="520" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">No primary or associated column.</text>
+  <text x="634" y="536" font-size="12" font-weight="400" fill="#5B6B7F" text-anchor="start">Most time intelligence functions clear its filter.</text>
+  <rect x="40" y="560" width="920" height="52" rx="8" fill="#F4F6F9"/>
+  <text x="56" y="581" font-size="12.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Day of Week is time-related in both calendars: a column must be categorized consistently across calendars.</text>
+  <text x="56" y="600" font-size="12.5" font-weight="400" fill="#2E3B4E" text-anchor="start">Time intelligence always calculates with the primary column; a filter on an associated column leads to the primary column too.</text>
+</svg>
