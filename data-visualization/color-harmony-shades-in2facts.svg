@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony: Shades</title>
+  <desc>Color wheel with one hue selected, dark blue. Six swatches from dark to light: #0D1F59, #1838A0, #214EDE, #6483E8, #A6B8F2, #DBE3FA.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="380" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Shades<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">One hue and saturation, only the brightness changes</text>
+  <rect x="40" y="112" width="720" height="240" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M177.2,134.8 A98,98 0 0 1 202.8,134.8 L198.4,168.5 A64,64 0 0 0 181.6,168.5 Z" fill="#DB2424" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M202.8,134.8 A98,98 0 0 1 227.5,141.5 L214.5,172.9 A64,64 0 0 0 198.4,168.5 Z" fill="#DB5224" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M227.5,141.5 A98,98 0 0 1 249.7,154.3 L229.0,181.2 A64,64 0 0 0 214.5,172.9 Z" fill="#DB8024" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M249.7,154.3 A98,98 0 0 1 267.7,172.3 L240.8,193.0 A64,64 0 0 0 229.0,181.2 Z" fill="#DBAD24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M267.7,172.3 A98,98 0 0 1 280.5,194.5 L249.1,207.5 A64,64 0 0 0 240.8,193.0 Z" fill="#DBDB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M280.5,194.5 A98,98 0 0 1 287.2,219.2 L253.5,223.6 A64,64 0 0 0 249.1,207.5 Z" fill="#ADDB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M287.2,219.2 A98,98 0 0 1 287.2,244.8 L253.5,240.4 A64,64 0 0 0 253.5,223.6 Z" fill="#80DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M287.2,244.8 A98,98 0 0 1 280.5,269.5 L249.1,256.5 A64,64 0 0 0 253.5,240.4 Z" fill="#52DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M280.5,269.5 A98,98 0 0 1 267.7,291.7 L240.8,271.0 A64,64 0 0 0 249.1,256.5 Z" fill="#24DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M267.7,291.7 A98,98 0 0 1 249.7,309.7 L229.0,282.8 A64,64 0 0 0 240.8,271.0 Z" fill="#24DB52" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M249.7,309.7 A98,98 0 0 1 227.5,322.5 L214.5,291.1 A64,64 0 0 0 229.0,282.8 Z" fill="#24DB80" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M227.5,322.5 A98,98 0 0 1 202.8,329.2 L198.4,295.5 A64,64 0 0 0 214.5,291.1 Z" fill="#24DBAD" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M202.8,329.2 A98,98 0 0 1 177.2,329.2 L181.6,295.5 A64,64 0 0 0 198.4,295.5 Z" fill="#24DBDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M177.2,329.2 A98,98 0 0 1 152.5,322.5 L165.5,291.1 A64,64 0 0 0 181.6,295.5 Z" fill="#24ADDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M152.5,322.5 A98,98 0 0 1 130.3,309.7 L151.0,282.8 A64,64 0 0 0 165.5,291.1 Z" fill="#247FDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M130.3,309.7 A98,98 0 0 1 112.3,291.7 L139.2,271.0 A64,64 0 0 0 151.0,282.8 Z" fill="#2452DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M112.3,291.7 A98,98 0 0 1 99.5,269.5 L130.9,256.5 A64,64 0 0 0 139.2,271.0 Z" fill="#2424DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M99.5,269.5 A98,98 0 0 1 92.8,244.8 L126.5,240.4 A64,64 0 0 0 130.9,256.5 Z" fill="#5224DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M92.8,244.8 A98,98 0 0 1 92.8,219.2 L126.5,223.6 A64,64 0 0 0 126.5,240.4 Z" fill="#7F24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M92.8,219.2 A98,98 0 0 1 99.5,194.5 L130.9,207.5 A64,64 0 0 0 126.5,223.6 Z" fill="#AD24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M99.5,194.5 A98,98 0 0 1 112.3,172.3 L139.2,193.0 A64,64 0 0 0 130.9,207.5 Z" fill="#DB24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M112.3,172.3 A98,98 0 0 1 130.3,154.3 L151.0,181.2 A64,64 0 0 0 139.2,193.0 Z" fill="#DB24AD" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M130.3,154.3 A98,98 0 0 1 152.5,141.5 L165.5,172.9 A64,64 0 0 0 151.0,181.2 Z" fill="#DB2480" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M152.5,141.5 A98,98 0 0 1 177.2,134.8 L181.6,168.5 A64,64 0 0 0 165.5,172.9 Z" fill="#DB2452" stroke="#FFFFFF" stroke-width="1.5"/>
+  <line x1="190" y1="232" x2="131.7" y2="288.3" stroke="#141421" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="184.2" cy="237.6" r="6" fill="#0D1F59" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="178.2" cy="243.4" r="6" fill="#1838A0" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="172.2" cy="249.2" r="6" fill="#214EDE" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="166.1" cy="255.1" r="6" fill="#6483E8" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="160.1" cy="260.9" r="6" fill="#A6B8F2" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="154.0" cy="266.7" r="6" fill="#DBE3FA" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="131.7" cy="288.3" r="12" fill="#FFFFFF" stroke="#141421" stroke-width="2.5"/>
+  <circle cx="131.7" cy="288.3" r="7" fill="#1838A0"/>
+  <rect x="350" y="150" width="56" height="56" rx="8" fill="#0D1F59"/>
+  <text x="378.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#0D1F59</text>
+  <rect x="418" y="150" width="56" height="56" rx="8" fill="#1838A0"/>
+  <text x="446.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#1838A0</text>
+  <rect x="486" y="150" width="56" height="56" rx="8" fill="#214EDE"/>
+  <text x="514.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#214EDE</text>
+  <rect x="554" y="150" width="56" height="56" rx="8" fill="#6483E8"/>
+  <text x="582.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#6483E8</text>
+  <rect x="622" y="150" width="56" height="56" rx="8" fill="#A6B8F2"/>
+  <text x="650.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#A6B8F2</text>
+  <rect x="690" y="150" width="56" height="56" rx="8" fill="#DBE3FA"/>
+  <text x="718.0" y="228" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#DBE3FA</text>
+  <text x="350" y="290" font-size="14" fill="#141421">Use it for the minimum to maximum gradient</text>
+  <text x="350" y="312" font-size="14" fill="#141421">and for hierarchy levels.</text>
+</svg>

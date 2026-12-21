@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony: Analogous</title>
+  <desc>Color wheel with four neighboring hues selected around dark blue. Swatches: #1839A2, #187EA2, #3C18A2, #18A281.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="380" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Analogous<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Neighbors on the color wheel, within about 60 to 90 degrees</text>
+  <rect x="40" y="112" width="720" height="240" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <path d="M177.2,134.8 A98,98 0 0 1 202.8,134.8 L198.4,168.5 A64,64 0 0 0 181.6,168.5 Z" fill="#DB2424" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M202.8,134.8 A98,98 0 0 1 227.5,141.5 L214.5,172.9 A64,64 0 0 0 198.4,168.5 Z" fill="#DB5224" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M227.5,141.5 A98,98 0 0 1 249.7,154.3 L229.0,181.2 A64,64 0 0 0 214.5,172.9 Z" fill="#DB8024" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M249.7,154.3 A98,98 0 0 1 267.7,172.3 L240.8,193.0 A64,64 0 0 0 229.0,181.2 Z" fill="#DBAD24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M267.7,172.3 A98,98 0 0 1 280.5,194.5 L249.1,207.5 A64,64 0 0 0 240.8,193.0 Z" fill="#DBDB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M280.5,194.5 A98,98 0 0 1 287.2,219.2 L253.5,223.6 A64,64 0 0 0 249.1,207.5 Z" fill="#ADDB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M287.2,219.2 A98,98 0 0 1 287.2,244.8 L253.5,240.4 A64,64 0 0 0 253.5,223.6 Z" fill="#80DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M287.2,244.8 A98,98 0 0 1 280.5,269.5 L249.1,256.5 A64,64 0 0 0 253.5,240.4 Z" fill="#52DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M280.5,269.5 A98,98 0 0 1 267.7,291.7 L240.8,271.0 A64,64 0 0 0 249.1,256.5 Z" fill="#24DB24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M267.7,291.7 A98,98 0 0 1 249.7,309.7 L229.0,282.8 A64,64 0 0 0 240.8,271.0 Z" fill="#24DB52" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M249.7,309.7 A98,98 0 0 1 227.5,322.5 L214.5,291.1 A64,64 0 0 0 229.0,282.8 Z" fill="#24DB80" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M227.5,322.5 A98,98 0 0 1 202.8,329.2 L198.4,295.5 A64,64 0 0 0 214.5,291.1 Z" fill="#24DBAD" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M202.8,329.2 A98,98 0 0 1 177.2,329.2 L181.6,295.5 A64,64 0 0 0 198.4,295.5 Z" fill="#24DBDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M177.2,329.2 A98,98 0 0 1 152.5,322.5 L165.5,291.1 A64,64 0 0 0 181.6,295.5 Z" fill="#24ADDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M152.5,322.5 A98,98 0 0 1 130.3,309.7 L151.0,282.8 A64,64 0 0 0 165.5,291.1 Z" fill="#247FDB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M130.3,309.7 A98,98 0 0 1 112.3,291.7 L139.2,271.0 A64,64 0 0 0 151.0,282.8 Z" fill="#2452DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M112.3,291.7 A98,98 0 0 1 99.5,269.5 L130.9,256.5 A64,64 0 0 0 139.2,271.0 Z" fill="#2424DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M99.5,269.5 A98,98 0 0 1 92.8,244.8 L126.5,240.4 A64,64 0 0 0 130.9,256.5 Z" fill="#5224DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M92.8,244.8 A98,98 0 0 1 92.8,219.2 L126.5,223.6 A64,64 0 0 0 126.5,240.4 Z" fill="#7F24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M92.8,219.2 A98,98 0 0 1 99.5,194.5 L130.9,207.5 A64,64 0 0 0 126.5,223.6 Z" fill="#AD24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M99.5,194.5 A98,98 0 0 1 112.3,172.3 L139.2,193.0 A64,64 0 0 0 130.9,207.5 Z" fill="#DB24DB" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M112.3,172.3 A98,98 0 0 1 130.3,154.3 L151.0,181.2 A64,64 0 0 0 139.2,193.0 Z" fill="#DB24AD" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M130.3,154.3 A98,98 0 0 1 152.5,141.5 L165.5,172.9 A64,64 0 0 0 151.0,181.2 Z" fill="#DB2480" stroke="#FFFFFF" stroke-width="1.5"/>
+  <path d="M152.5,141.5 A98,98 0 0 1 177.2,134.8 L181.6,168.5 A64,64 0 0 0 165.5,172.9 Z" fill="#DB2452" stroke="#FFFFFF" stroke-width="1.5"/>
+  <polygon points="131.7,288.3 167.7,309.9 111.4,251.6 209.6,310.6" fill="#141421" fill-opacity="0.06" stroke="#141421" stroke-width="2.5" stroke-dasharray="6 4" stroke-linejoin="round"/>
+  <circle cx="131.7" cy="288.3" r="12" fill="#FFFFFF" stroke="#141421" stroke-width="2.5"/>
+  <circle cx="131.7" cy="288.3" r="7" fill="#1839A2"/>
+  <circle cx="167.7" cy="309.9" r="12" fill="#FFFFFF" stroke="#141421" stroke-width="2.5"/>
+  <circle cx="167.7" cy="309.9" r="7" fill="#187EA2"/>
+  <circle cx="111.4" cy="251.6" r="12" fill="#FFFFFF" stroke="#141421" stroke-width="2.5"/>
+  <circle cx="111.4" cy="251.6" r="7" fill="#3C18A2"/>
+  <circle cx="209.6" cy="310.6" r="12" fill="#FFFFFF" stroke="#141421" stroke-width="2.5"/>
+  <circle cx="209.6" cy="310.6" r="7" fill="#18A281"/>
+  <rect x="350" y="150" width="70" height="70" rx="8" fill="#1839A2"/>
+  <text x="385.0" y="242" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#1839A2</text>
+  <rect x="434" y="150" width="70" height="70" rx="8" fill="#187EA2"/>
+  <text x="469.0" y="242" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#187EA2</text>
+  <rect x="518" y="150" width="70" height="70" rx="8" fill="#3C18A2"/>
+  <text x="553.0" y="242" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#3C18A2</text>
+  <rect x="602" y="150" width="70" height="70" rx="8" fill="#18A281"/>
+  <text x="637.0" y="242" font-size="12" fill="#70706F" font-family="Consolas, Menlo, monospace" text-anchor="middle">#18A281</text>
+  <text x="350" y="290" font-size="14" fill="#141421">Use it for a calm, coherent look and for a few</text>
+  <text x="350" y="312" font-size="14" fill="#141421">series of the same family.</text>
+</svg>
