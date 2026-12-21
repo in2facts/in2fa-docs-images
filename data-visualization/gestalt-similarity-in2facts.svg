@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Similarity</title>
+  <desc>An evenly spaced grid of dots. Alternating the colour per row makes it read as rows; alternating the shape per column makes it read as columns.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Similarity<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Elements that look alike (colour, shape, size) are seen as one group</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="215.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Same colour</text>
+  <text x="215.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">rows, although the spacing is even</text>
+  <circle cx="130.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="164.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="198.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="232.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="266.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="300.0" cy="184.0" r="11" fill="#F39454"/>
+  <circle cx="130.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="164.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="198.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="232.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="266.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="300.0" cy="218.0" r="11" fill="#141421"/>
+  <circle cx="130.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="164.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="198.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="232.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="266.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="300.0" cy="252.0" r="11" fill="#F39454"/>
+  <circle cx="130.0" cy="286.0" r="11" fill="#141421"/>
+  <circle cx="164.0" cy="286.0" r="11" fill="#141421"/>
+  <circle cx="198.0" cy="286.0" r="11" fill="#141421"/>
+  <circle cx="232.0" cy="286.0" r="11" fill="#141421"/>
+  <circle cx="266.0" cy="286.0" r="11" fill="#141421"/>
+  <circle cx="300.0" cy="286.0" r="11" fill="#141421"/>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="585.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Same shape</text>
+  <text x="585.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">columns, although the spacing is even</text>
+  <rect x="489.0" y="173.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="534.0" cy="184.0" r="11" fill="#141421"/>
+  <rect x="557.0" y="173.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="602.0" cy="184.0" r="11" fill="#141421"/>
+  <rect x="625.0" y="173.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="670.0" cy="184.0" r="11" fill="#141421"/>
+  <rect x="489.0" y="207.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="534.0" cy="218.0" r="11" fill="#141421"/>
+  <rect x="557.0" y="207.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="602.0" cy="218.0" r="11" fill="#141421"/>
+  <rect x="625.0" y="207.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="670.0" cy="218.0" r="11" fill="#141421"/>
+  <rect x="489.0" y="241.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="534.0" cy="252.0" r="11" fill="#141421"/>
+  <rect x="557.0" y="241.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="602.0" cy="252.0" r="11" fill="#141421"/>
+  <rect x="625.0" y="241.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="670.0" cy="252.0" r="11" fill="#141421"/>
+  <rect x="489.0" y="275.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="534.0" cy="286.0" r="11" fill="#141421"/>
+  <rect x="557.0" y="275.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="602.0" cy="286.0" r="11" fill="#141421"/>
+  <rect x="625.0" y="275.0" width="22" height="22" rx="2" fill="#141421"/>
+  <circle cx="670.0" cy="286.0" r="11" fill="#141421"/>
+</svg>

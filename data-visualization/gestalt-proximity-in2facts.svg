@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Proximity</title>
+  <desc>Eighteen identical dots. Evenly spaced they read as one block; with wider gaps after every second column they read as three groups.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Proximity<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Elements close to each other are seen as one group</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="215.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Even spacing</text>
+  <text x="215.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">one block of 18 dots</text>
+  <circle cx="130.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="164.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="198.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="232.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="266.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="300.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="130.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="164.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="198.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="232.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="266.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="300.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="130.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="164.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="198.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="232.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="266.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="300.0" cy="277.0" r="11" fill="#141421"/>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="585.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Spacing with gaps</text>
+  <text x="585.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">three groups of six dots</text>
+  <circle cx="476.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="510.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="568.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="602.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="660.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="694.0" cy="197.0" r="11" fill="#141421"/>
+  <circle cx="476.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="510.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="568.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="602.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="660.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="694.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="476.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="510.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="568.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="602.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="660.0" cy="277.0" r="11" fill="#141421"/>
+  <circle cx="694.0" cy="277.0" r="11" fill="#141421"/>
+</svg>

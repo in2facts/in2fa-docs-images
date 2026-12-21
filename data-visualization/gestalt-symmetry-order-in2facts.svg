@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Symmetry and order</title>
+  <desc>The same rectangles twice. Scattered at random angles they look restless; mirrored around a vertical axis they form one balanced figure.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Symmetry and order<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Symmetric, orderly layouts read as one calm, stable whole</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="215.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Scattered</text>
+  <text x="215.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">the eye keeps searching</text>
+  <rect x="105.0" y="157" width="30" height="22" rx="4" fill="#141421" transform="rotate(6 120.0 168.0)"/>
+  <rect x="255.0" y="147" width="46" height="30" rx="4" fill="#141421" transform="rotate(-9 278.0 162.0)"/>
+  <rect x="155.0" y="237" width="54" height="34" rx="4" fill="#F39454" transform="rotate(12 182.0 254.0)"/>
+  <rect x="300.0" y="227" width="30" height="46" rx="4" fill="#141421" transform="rotate(-15 315.0 250.0)"/>
+  <rect x="95.0" y="287" width="40" height="26" rx="4" fill="#141421" transform="rotate(18 115.0 300.0)"/>
+  <rect x="235.0" y="282" width="60" height="22" rx="4" fill="#141421" transform="rotate(-21 265.0 293.0)"/>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="585.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Mirrored on an axis</text>
+  <text x="585.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">balanced, read as one whole</text>
+  <line x1="585.0" y1="140" x2="585.0" y2="324" stroke="#D7D8D8" stroke-width="2" stroke-dasharray="6 6"/>
+  <rect x="525.0" y="145.0" width="46" height="30" rx="4" fill="#141421"/>
+  <rect x="599.0" y="145.0" width="46" height="30" rx="4" fill="#141421"/>
+  <rect x="501.0" y="193.0" width="70" height="34" rx="4" fill="#F39454"/>
+  <rect x="599.0" y="193.0" width="70" height="34" rx="4" fill="#F39454"/>
+  <rect x="525.0" y="247.0" width="46" height="30" rx="4" fill="#141421"/>
+  <rect x="599.0" y="247.0" width="46" height="30" rx="4" fill="#141421"/>
+  <rect x="541.0" y="299.0" width="30" height="22" rx="4" fill="#141421"/>
+  <rect x="599.0" y="299.0" width="30" height="22" rx="4" fill="#141421"/>
+</svg>

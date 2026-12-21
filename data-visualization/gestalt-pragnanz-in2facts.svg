@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Prägnanz (simplicity)</title>
+  <desc>An overlapping square and circle drawn as outlines. Instead of one complex shape we see the simplest explanation: a square and a circle.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Prägnanz (simplicity)<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">We read a figure in the simplest way possible</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="215.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">What is drawn</text>
+  <text x="215.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">one complex outline?</text>
+  <rect x="120.0" y="167" width="110" height="110" fill="none" stroke="#141421" stroke-width="5"/>
+  <circle cx="250.0" cy="237" r="60" fill="none" stroke="#141421" stroke-width="5"/>
+  <text x="400.0" y="235" font-size="34" font-weight="700" fill="#F39454" text-anchor="middle">→</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="585.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">What we see</text>
+  <text x="585.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">the simplest reading: a square and a circle</text>
+  <rect x="450.0" y="172" width="110" height="110" fill="none" stroke="#141421" stroke-width="5"/>
+  <circle cx="660.0" cy="227" r="60" fill="none" stroke="#F39454" stroke-width="5"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Uniform connectedness</title>
+  <desc>A row of eight evenly spaced dots. With light blue backgrounds behind dots one and two, three to five, and six to eight, the same row reads as three groups.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Uniform connectedness<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">A shared background or border turns elements into one group</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="215.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Evenly spaced</text>
+  <text x="215.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">one row of eight</text>
+  <circle cx="75.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="115.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="155.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="195.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="235.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="275.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="315.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="355.0" cy="227.0" r="11" fill="#141421"/>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <text x="585.0" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Shared background</text>
+  <text x="585.0" y="392" font-size="13" fill="#70706F" text-anchor="middle">three groups</text>
+  <rect x="430" y="199" width="70" height="56" rx="14" fill="#C9DCE7"/>
+  <rect x="510" y="199" width="110" height="56" rx="14" fill="#C9DCE7"/>
+  <rect x="630" y="199" width="110" height="56" rx="14" fill="#C9DCE7"/>
+  <circle cx="445.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="485.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="525.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="565.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="605.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="645.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="685.0" cy="227.0" r="11" fill="#141421"/>
+  <circle cx="725.0" cy="227.0" r="11" fill="#141421"/>
+</svg>

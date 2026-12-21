@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Common fate</title>
+  <desc>A grid of 24 dots. Six scattered dots move up and to the right, shown with motion trails and arrows, and read as one group.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Common fate<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Elements that move or change together are seen as one group</text>
+  <rect x="40" y="112" width="720" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="190.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="239.0" cy="193.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="228.0" cy="204.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M262,170 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="250.0" cy="182.0" r="11" fill="#F39454"/>
+  <circle cx="310.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="370.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="430.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="490.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="539.0" cy="193.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="528.0" cy="204.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M562,170 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="550.0" cy="182.0" r="11" fill="#F39454"/>
+  <circle cx="610.0" cy="182.0" r="11" fill="#141421"/>
+  <circle cx="190.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="250.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="310.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="359.0" cy="248.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="348.0" cy="259.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M382,225 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="370.0" cy="237.0" r="11" fill="#F39454"/>
+  <circle cx="430.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="479.0" cy="248.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="468.0" cy="259.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M502,225 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="490.0" cy="237.0" r="11" fill="#F39454"/>
+  <circle cx="550.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="610.0" cy="237.0" r="11" fill="#141421"/>
+  <circle cx="179.0" cy="303.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="168.0" cy="314.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M202,280 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="190.0" cy="292.0" r="11" fill="#F39454"/>
+  <circle cx="250.0" cy="292.0" r="11" fill="#141421"/>
+  <circle cx="310.0" cy="292.0" r="11" fill="#141421"/>
+  <circle cx="370.0" cy="292.0" r="11" fill="#141421"/>
+  <circle cx="419.0" cy="303.0" r="11" fill="#F39454" opacity="0.35"/>
+  <circle cx="408.0" cy="314.0" r="11" fill="#F39454" opacity="0.15"/>
+  <path d="M442,280 l14,-14 m-12,0 h12 v12" fill="none" stroke="#F39454" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="430.0" cy="292.0" r="11" fill="#F39454"/>
+  <circle cx="490.0" cy="292.0" r="11" fill="#141421"/>
+  <circle cx="550.0" cy="292.0" r="11" fill="#141421"/>
+  <circle cx="610.0" cy="292.0" r="11" fill="#141421"/>
+  <text x="400" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Six dots move the same way</text>
+  <text x="400" y="392" font-size="13" fill="#70706F" text-anchor="middle">and are seen as one group, wherever they sit in the grid</text>
+</svg>

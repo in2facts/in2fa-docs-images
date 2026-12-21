@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Gestalt principle: Closure</title>
+  <desc>A circle drawn only as dashes, a rectangle drawn only as four corners, and a triangle that is not drawn at all but implied by three discs with a wedge cut out. Each reads as a complete shape.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Closure<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">The mind fills in the gaps to see a complete shape</text>
+  <rect x="40" y="112" width="720" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="160" cy="227" r="70" fill="none" stroke="#141421" stroke-width="6" stroke-dasharray="40 16"/>
+  <path d="M315,196 V162 H349 M451,162 H485 V196 M485,258 V292 H451 M349,292 H315 V258" fill="none" stroke="#141421" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M640.0,163.0 L623.0,192.4 A34,34 0 1 1 657.0,192.4 Z" fill="#F39454"/>
+  <path d="M702.4,271.0 L685.4,241.6 A34,34 0 1 1 668.4,271.0 Z" fill="#F39454"/>
+  <path d="M577.6,271.0 L611.6,271.0 A34,34 0 1 1 594.6,241.6 Z" fill="#F39454"/>
+  <text x="160" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Circle</text>
+  <text x="160" y="392" font-size="13" fill="#70706F" text-anchor="middle">made of dashes</text>
+  <text x="400" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Rectangle</text>
+  <text x="400" y="392" font-size="13" fill="#70706F" text-anchor="middle">made of four corners</text>
+  <text x="640" y="370" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Triangle</text>
+  <text x="640" y="392" font-size="13" fill="#70706F" text-anchor="middle">made of three cut-out discs</text>
+</svg>
