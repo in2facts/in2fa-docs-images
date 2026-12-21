@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Sequential values</title>
+  <desc>Two heat maps with the same values. Colored with a rainbow, the order of the values cannot be read from the colors. Colored with shades of one blue, darker clearly means a higher value.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Sequential values<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Low to high needs one hue from light to dark, not a rainbow</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Rainbow</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">which color is higher? the order is lost</text>
+  <rect x="89" y="138" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="131" y="138" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="173" y="138" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="215" y="138" width="40" height="34" rx="3" fill="#D9B300"/>
+  <rect x="257" y="138" width="40" height="34" rx="3" fill="#E07A1F"/>
+  <rect x="299" y="138" width="40" height="34" rx="3" fill="#C0392B"/>
+  <rect x="89" y="174" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="131" y="174" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="173" y="174" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="215" y="174" width="40" height="34" rx="3" fill="#D9B300"/>
+  <rect x="257" y="174" width="40" height="34" rx="3" fill="#D9B300"/>
+  <rect x="299" y="174" width="40" height="34" rx="3" fill="#E07A1F"/>
+  <rect x="89" y="210" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="131" y="210" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="173" y="210" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="215" y="210" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="257" y="210" width="40" height="34" rx="3" fill="#D9B300"/>
+  <rect x="299" y="210" width="40" height="34" rx="3" fill="#E07A1F"/>
+  <rect x="89" y="246" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="131" y="246" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="173" y="246" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="215" y="246" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="257" y="246" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="299" y="246" width="40" height="34" rx="3" fill="#D9B300"/>
+  <rect x="89" y="282" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="131" y="282" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="173" y="282" width="40" height="34" rx="3" fill="#2E86DE"/>
+  <rect x="215" y="282" width="40" height="34" rx="3" fill="#18A281"/>
+  <rect x="257" y="282" width="40" height="34" rx="3" fill="#7EA218"/>
+  <rect x="299" y="282" width="40" height="34" rx="3" fill="#7EA218"/>
+  <text x="89" y="338" font-size="11" fill="#70706F">low</text>
+  <rect x="117" y="328" width="30" height="12" fill="#2E86DE"/>
+  <rect x="147" y="328" width="30" height="12" fill="#18A281"/>
+  <rect x="177" y="328" width="30" height="12" fill="#7EA218"/>
+  <rect x="207" y="328" width="30" height="12" fill="#D9B300"/>
+  <rect x="237" y="328" width="30" height="12" fill="#E07A1F"/>
+  <rect x="267" y="328" width="30" height="12" fill="#C0392B"/>
+  <text x="303" y="338" font-size="11" fill="#70706F">high</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Shades of one hue</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">darker means more, at a glance</text>
+  <rect x="459" y="138" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="501" y="138" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="543" y="138" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="585" y="138" width="40" height="34" rx="3" fill="#214EDE"/>
+  <rect x="627" y="138" width="40" height="34" rx="3" fill="#1838A0"/>
+  <rect x="669" y="138" width="40" height="34" rx="3" fill="#0D1F59"/>
+  <rect x="459" y="174" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="501" y="174" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="543" y="174" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="585" y="174" width="40" height="34" rx="3" fill="#214EDE"/>
+  <rect x="627" y="174" width="40" height="34" rx="3" fill="#214EDE"/>
+  <rect x="669" y="174" width="40" height="34" rx="3" fill="#1838A0"/>
+  <rect x="459" y="210" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="501" y="210" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="543" y="210" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="585" y="210" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="627" y="210" width="40" height="34" rx="3" fill="#214EDE"/>
+  <rect x="669" y="210" width="40" height="34" rx="3" fill="#1838A0"/>
+  <rect x="459" y="246" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="501" y="246" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="543" y="246" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="585" y="246" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="627" y="246" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="669" y="246" width="40" height="34" rx="3" fill="#214EDE"/>
+  <rect x="459" y="282" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="501" y="282" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="543" y="282" width="40" height="34" rx="3" fill="#DBE3FA"/>
+  <rect x="585" y="282" width="40" height="34" rx="3" fill="#A6B8F2"/>
+  <rect x="627" y="282" width="40" height="34" rx="3" fill="#6483E8"/>
+  <rect x="669" y="282" width="40" height="34" rx="3" fill="#6483E8"/>
+  <text x="459" y="338" font-size="11" fill="#70706F">low</text>
+  <rect x="487" y="328" width="30" height="12" fill="#DBE3FA"/>
+  <rect x="517" y="328" width="30" height="12" fill="#A6B8F2"/>
+  <rect x="547" y="328" width="30" height="12" fill="#6483E8"/>
+  <rect x="577" y="328" width="30" height="12" fill="#214EDE"/>
+  <rect x="607" y="328" width="30" height="12" fill="#1838A0"/>
+  <rect x="637" y="328" width="30" height="12" fill="#0D1F59"/>
+  <text x="673" y="338" font-size="11" fill="#70706F">high</text>
+</svg>

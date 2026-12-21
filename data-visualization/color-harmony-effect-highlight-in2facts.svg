@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Highlighting</title>
+  <desc>Two bar charts with sales for eight products. With a different color per bar, nothing stands out. With all bars in a light blue and product P3 in the complementary gold, P3 is noticed immediately.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Highlighting<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">One complementary accent on muted colors directs the eye</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Every bar its own color</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">the eye does not know where to look</text>
+  <text x="96" y="155" font-size="11" fill="#70706F" text-anchor="end">P1</text>
+  <rect x="104" y="142" width="239" height="18" rx="2" fill="#1839A2"/>
+  <text x="96" y="180" font-size="11" fill="#70706F" text-anchor="end">P2</text>
+  <rect x="104" y="167" width="218" height="18" rx="2" fill="#A23C18"/>
+  <text x="96" y="205" font-size="11" fill="#70706F" text-anchor="end">P3</text>
+  <rect x="104" y="192" width="200" height="18" rx="2" fill="#7EA218"/>
+  <text x="96" y="230" font-size="11" fill="#70706F" text-anchor="end">P4</text>
+  <rect x="104" y="217" width="182" height="18" rx="2" fill="#A2187E"/>
+  <text x="96" y="255" font-size="11" fill="#70706F" text-anchor="end">P5</text>
+  <rect x="104" y="242" width="159" height="18" rx="2" fill="#A28118"/>
+  <text x="96" y="280" font-size="11" fill="#70706F" text-anchor="end">P6</text>
+  <rect x="104" y="267" width="135" height="18" rx="2" fill="#18A281"/>
+  <text x="96" y="305" font-size="11" fill="#70706F" text-anchor="end">P7</text>
+  <rect x="104" y="292" width="114" height="18" rx="2" fill="#3C18A2"/>
+  <text x="96" y="330" font-size="11" fill="#70706F" text-anchor="end">P8</text>
+  <rect x="104" y="317" width="91" height="18" rx="2" fill="#187EA2"/>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">One accent on muted bars</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">the message jumps out</text>
+  <text x="466" y="155" font-size="11" fill="#70706F" text-anchor="end">P1</text>
+  <rect x="474" y="142" width="239" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="180" font-size="11" fill="#70706F" text-anchor="end">P2</text>
+  <rect x="474" y="167" width="218" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="205" font-size="11" fill="#70706F" text-anchor="end">P3</text>
+  <rect x="474" y="192" width="200" height="18" rx="2" fill="#A28118"/>
+  <text x="466" y="230" font-size="11" fill="#70706F" text-anchor="end">P4</text>
+  <rect x="474" y="217" width="182" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="255" font-size="11" fill="#70706F" text-anchor="end">P5</text>
+  <rect x="474" y="242" width="159" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="280" font-size="11" fill="#70706F" text-anchor="end">P6</text>
+  <rect x="474" y="267" width="135" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="305" font-size="11" fill="#70706F" text-anchor="end">P7</text>
+  <rect x="474" y="292" width="114" height="18" rx="2" fill="#A6B8F2"/>
+  <text x="466" y="330" font-size="11" fill="#70706F" text-anchor="end">P8</text>
+  <rect x="474" y="317" width="91" height="18" rx="2" fill="#A6B8F2"/>
+</svg>

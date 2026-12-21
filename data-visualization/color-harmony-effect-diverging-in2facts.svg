@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Diverging values</title>
+  <desc>Two matrices with the variance to plan per quarter. With one blue gradient, negative and positive values look alike. With gold for below plan, blue for above plan and a light grey center, the two sides stand apart.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Diverging values<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Below and above a midpoint need two opposite hues with a neutral center</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">One hue for everything</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">where does negative start?</text>
+  <text x="102.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q1</text>
+  <text x="170.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q2</text>
+  <text x="238.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q3</text>
+  <text x="306.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q4</text>
+  <rect x="69" y="146" width="66" height="40" rx="3" fill="#0D1F59"/>
+  <text x="102.0" y="171" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+12 %</text>
+  <rect x="137" y="146" width="66" height="40" rx="3" fill="#1838A0"/>
+  <text x="170.0" y="171" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+6 %</text>
+  <rect x="205" y="146" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="238.0" y="171" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-3 %</text>
+  <rect x="273" y="146" width="66" height="40" rx="3" fill="#A6B8F2"/>
+  <text x="306.0" y="171" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-9 %</text>
+  <rect x="69" y="188" width="66" height="40" rx="3" fill="#214EDE"/>
+  <text x="102.0" y="213" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+4 %</text>
+  <rect x="137" y="188" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="170.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">0 %</text>
+  <rect x="205" y="188" width="66" height="40" rx="3" fill="#A6B8F2"/>
+  <text x="238.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-6 %</text>
+  <rect x="273" y="188" width="66" height="40" rx="3" fill="#DBE3FA"/>
+  <text x="306.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-14 %</text>
+  <rect x="69" y="230" width="66" height="40" rx="3" fill="#1838A0"/>
+  <text x="102.0" y="255" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+9 %</text>
+  <rect x="137" y="230" width="66" height="40" rx="3" fill="#214EDE"/>
+  <text x="170.0" y="255" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+3 %</text>
+  <rect x="205" y="230" width="66" height="40" rx="3" fill="#214EDE"/>
+  <text x="238.0" y="255" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+1 %</text>
+  <rect x="273" y="230" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="306.0" y="255" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-4 %</text>
+  <rect x="69" y="272" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="102.0" y="297" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-2 %</text>
+  <rect x="137" y="272" width="66" height="40" rx="3" fill="#A6B8F2"/>
+  <text x="170.0" y="297" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-8 %</text>
+  <rect x="205" y="272" width="66" height="40" rx="3" fill="#1838A0"/>
+  <text x="238.0" y="297" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+5 %</text>
+  <rect x="273" y="272" width="66" height="40" rx="3" fill="#0D1F59"/>
+  <text x="306.0" y="297" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+11 %</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Complementary, neutral center</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">below and above target stand apart</text>
+  <text x="472.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q1</text>
+  <text x="540.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q2</text>
+  <text x="608.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q3</text>
+  <text x="676.0" y="138" font-size="11" fill="#70706F" text-anchor="middle">Q4</text>
+  <rect x="439" y="146" width="66" height="40" rx="3" fill="#1839A2"/>
+  <text x="472.0" y="171" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+12 %</text>
+  <rect x="507" y="146" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="540.0" y="171" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+6 %</text>
+  <rect x="575" y="146" width="66" height="40" rx="3" fill="#F6EBC8"/>
+  <text x="608.0" y="171" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-3 %</text>
+  <rect x="643" y="146" width="66" height="40" rx="3" fill="#E3C66A"/>
+  <text x="676.0" y="171" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-9 %</text>
+  <rect x="439" y="188" width="66" height="40" rx="3" fill="#DBE3FA"/>
+  <text x="472.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+4 %</text>
+  <rect x="507" y="188" width="66" height="40" rx="3" fill="#EEEEEE"/>
+  <text x="540.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">0 %</text>
+  <rect x="575" y="188" width="66" height="40" rx="3" fill="#E3C66A"/>
+  <text x="608.0" y="213" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-6 %</text>
+  <rect x="643" y="188" width="66" height="40" rx="3" fill="#A28118"/>
+  <text x="676.0" y="213" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">-14 %</text>
+  <rect x="439" y="230" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="472.0" y="255" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+9 %</text>
+  <rect x="507" y="230" width="66" height="40" rx="3" fill="#DBE3FA"/>
+  <text x="540.0" y="255" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+3 %</text>
+  <rect x="575" y="230" width="66" height="40" rx="3" fill="#EEEEEE"/>
+  <text x="608.0" y="255" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+1 %</text>
+  <rect x="643" y="230" width="66" height="40" rx="3" fill="#F6EBC8"/>
+  <text x="676.0" y="255" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-4 %</text>
+  <rect x="439" y="272" width="66" height="40" rx="3" fill="#F6EBC8"/>
+  <text x="472.0" y="297" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-2 %</text>
+  <rect x="507" y="272" width="66" height="40" rx="3" fill="#E3C66A"/>
+  <text x="540.0" y="297" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">-8 %</text>
+  <rect x="575" y="272" width="66" height="40" rx="3" fill="#6483E8"/>
+  <text x="608.0" y="297" font-size="13" font-weight="600" fill="#141421" text-anchor="middle">+5 %</text>
+  <rect x="643" y="272" width="66" height="40" rx="3" fill="#1839A2"/>
+  <text x="676.0" y="297" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">+11 %</text>
+</svg>

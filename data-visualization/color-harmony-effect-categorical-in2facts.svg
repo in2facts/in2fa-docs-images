@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Categories</title>
+  <desc>Two clustered column charts with revenue per quarter for three regions. With analogous blues the regions are hard to tell apart. With split complementary colors (blue, rust, olive) each region is easy to follow.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Categories<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Unrelated categories need hues that are far apart on the wheel</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Analogous blues</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">the three regions blur together</text>
+  <rect x="74" y="133" width="10" height="10" rx="2" fill="#1839A2"/>
+  <text x="89" y="142" font-size="12" fill="#70706F">North</text>
+  <rect x="131" y="133" width="10" height="10" rx="2" fill="#3C18A2"/>
+  <text x="146" y="142" font-size="12" fill="#70706F">South</text>
+  <rect x="188" y="133" width="10" height="10" rx="2" fill="#187EA2"/>
+  <text x="203" y="142" font-size="12" fill="#70706F">West</text>
+  <line x1="74" y1="312" x2="344" y2="312" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="86" y="204" width="14" height="108" fill="#1839A2"/>
+  <rect x="102" y="228" width="14" height="84" fill="#3C18A2"/>
+  <rect x="118" y="251" width="14" height="61" fill="#187EA2"/>
+  <text x="109" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q1</text>
+  <rect x="152" y="190" width="14" height="122" fill="#1839A2"/>
+  <rect x="168" y="216" width="14" height="96" fill="#3C18A2"/>
+  <rect x="184" y="238" width="14" height="74" fill="#187EA2"/>
+  <text x="175" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q2</text>
+  <rect x="218" y="196" width="14" height="116" fill="#1839A2"/>
+  <rect x="234" y="207" width="14" height="105" fill="#3C18A2"/>
+  <rect x="250" y="224" width="14" height="88" fill="#187EA2"/>
+  <text x="241" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q3</text>
+  <rect x="284" y="172" width="14" height="140" fill="#1839A2"/>
+  <rect x="300" y="200" width="14" height="112" fill="#3C18A2"/>
+  <rect x="316" y="210" width="14" height="102" fill="#187EA2"/>
+  <text x="307" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q4</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Split complementary</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">each region is easy to follow</text>
+  <rect x="444" y="133" width="10" height="10" rx="2" fill="#1839A2"/>
+  <text x="459" y="142" font-size="12" fill="#70706F">North</text>
+  <rect x="501" y="133" width="10" height="10" rx="2" fill="#A23C18"/>
+  <text x="516" y="142" font-size="12" fill="#70706F">South</text>
+  <rect x="558" y="133" width="10" height="10" rx="2" fill="#7EA218"/>
+  <text x="573" y="142" font-size="12" fill="#70706F">West</text>
+  <line x1="444" y1="312" x2="714" y2="312" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="456" y="204" width="14" height="108" fill="#1839A2"/>
+  <rect x="472" y="228" width="14" height="84" fill="#A23C18"/>
+  <rect x="488" y="251" width="14" height="61" fill="#7EA218"/>
+  <text x="479" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q1</text>
+  <rect x="522" y="190" width="14" height="122" fill="#1839A2"/>
+  <rect x="538" y="216" width="14" height="96" fill="#A23C18"/>
+  <rect x="554" y="238" width="14" height="74" fill="#7EA218"/>
+  <text x="545" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q2</text>
+  <rect x="588" y="196" width="14" height="116" fill="#1839A2"/>
+  <rect x="604" y="207" width="14" height="105" fill="#A23C18"/>
+  <rect x="620" y="224" width="14" height="88" fill="#7EA218"/>
+  <text x="611" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q3</text>
+  <rect x="654" y="172" width="14" height="140" fill="#1839A2"/>
+  <rect x="670" y="200" width="14" height="112" fill="#A23C18"/>
+  <rect x="686" y="210" width="14" height="102" fill="#7EA218"/>
+  <text x="677" y="328" font-size="11" fill="#70706F" text-anchor="middle">Q4</text>
+</svg>
