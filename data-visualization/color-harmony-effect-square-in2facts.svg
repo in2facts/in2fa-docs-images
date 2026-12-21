@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Four categories</title>
+  <desc>Two stacked column charts with sales per region and year. In shades of one blue the regions seem to have an order. In square colors (blue, magenta, gold, green) the four regions are distinct and equally important.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Four categories<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Four unrelated categories need four hues spread around the wheel</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Shades of one hue</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">suggests an order the regions do not have</text>
+  <rect x="74" y="133" width="10" height="10" rx="2" fill="#0D1F59"/>
+  <text x="89" y="142" font-size="12" fill="#70706F">North</text>
+  <rect x="131" y="133" width="10" height="10" rx="2" fill="#1838A0"/>
+  <text x="146" y="142" font-size="12" fill="#70706F">South</text>
+  <rect x="188" y="133" width="10" height="10" rx="2" fill="#6483E8"/>
+  <text x="203" y="142" font-size="12" fill="#70706F">East</text>
+  <rect x="238" y="133" width="10" height="10" rx="2" fill="#A6B8F2"/>
+  <text x="253" y="142" font-size="12" fill="#70706F">West</text>
+  <line x1="74" y1="322" x2="344" y2="322" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="96" y="274" width="40" height="48" fill="#0D1F59" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="234" width="40" height="40" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="202" width="40" height="32" fill="#6483E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="178" width="40" height="24" fill="#A6B8F2" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="116" y="338" font-size="11" fill="#70706F" text-anchor="middle">2023</text>
+  <rect x="162" y="277" width="40" height="45" fill="#0D1F59" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="234" width="40" height="43" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="199" width="40" height="35" fill="#6483E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="173" width="40" height="26" fill="#A6B8F2" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="182" y="338" font-size="11" fill="#70706F" text-anchor="middle">2024</text>
+  <rect x="228" y="280" width="40" height="42" fill="#0D1F59" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="236" width="40" height="45" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="197" width="40" height="38" fill="#6483E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="168" width="40" height="29" fill="#A6B8F2" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="248" y="338" font-size="11" fill="#70706F" text-anchor="middle">2025</text>
+  <rect x="294" y="279" width="40" height="43" fill="#0D1F59" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="232" width="40" height="46" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="192" width="40" height="40" fill="#6483E8" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="160" width="40" height="32" fill="#A6B8F2" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="314" y="338" font-size="11" fill="#70706F" text-anchor="middle">2026</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Square</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">four distinct regions, equal weight</text>
+  <rect x="444" y="133" width="10" height="10" rx="2" fill="#1839A2"/>
+  <text x="459" y="142" font-size="12" fill="#70706F">North</text>
+  <rect x="501" y="133" width="10" height="10" rx="2" fill="#A2187E"/>
+  <text x="516" y="142" font-size="12" fill="#70706F">South</text>
+  <rect x="558" y="133" width="10" height="10" rx="2" fill="#A28118"/>
+  <text x="573" y="142" font-size="12" fill="#70706F">East</text>
+  <rect x="608" y="133" width="10" height="10" rx="2" fill="#18A23C"/>
+  <text x="623" y="142" font-size="12" fill="#70706F">West</text>
+  <line x1="444" y1="322" x2="714" y2="322" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="466" y="274" width="40" height="48" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="234" width="40" height="40" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="202" width="40" height="32" fill="#A28118" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="178" width="40" height="24" fill="#18A23C" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="486" y="338" font-size="11" fill="#70706F" text-anchor="middle">2023</text>
+  <rect x="532" y="277" width="40" height="45" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="234" width="40" height="43" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="199" width="40" height="35" fill="#A28118" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="173" width="40" height="26" fill="#18A23C" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="552" y="338" font-size="11" fill="#70706F" text-anchor="middle">2024</text>
+  <rect x="598" y="280" width="40" height="42" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="236" width="40" height="45" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="197" width="40" height="38" fill="#A28118" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="168" width="40" height="29" fill="#18A23C" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="618" y="338" font-size="11" fill="#70706F" text-anchor="middle">2025</text>
+  <rect x="664" y="279" width="40" height="43" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="232" width="40" height="46" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="192" width="40" height="40" fill="#A28118" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="160" width="40" height="32" fill="#18A23C" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="684" y="338" font-size="11" fill="#70706F" text-anchor="middle">2026</text>
+</svg>

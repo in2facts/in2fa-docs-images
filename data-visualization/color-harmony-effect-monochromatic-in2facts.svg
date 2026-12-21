@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>Color harmony in a chart: Ordered categories</title>
+  <desc>Two stacked column charts with customers per age band and year. With four unrelated hues the order of the age bands is lost. With monochromatic tints of blue, young to old reads from light to dark.</desc>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="800" height="440" fill="#F6F6F6"/>
+  <text x="40" y="58" font-size="30" font-weight="700" fill="#141421">Ordered categories<tspan fill="#F39454">_</tspan></text>
+  <text x="40" y="88" font-size="16" fill="#70706F">Categories with a natural order read best in tints of one hue</text>
+  <rect x="40" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+  <circle cx="366" cy="136" r="12" fill="#D7D8D8"/>
+  <text x="366" y="141.5" font-size="15" font-weight="700" fill="#141421" text-anchor="middle">✕</text>
+  <text x="215.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Four unrelated hues</text>
+  <text x="215.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">the order of the age bands is lost</text>
+  <rect x="74" y="133" width="10" height="10" rx="2" fill="#1839A2"/>
+  <text x="89" y="142" font-size="12" fill="#70706F">18-34</text>
+  <rect x="131" y="133" width="10" height="10" rx="2" fill="#A23C18"/>
+  <text x="146" y="142" font-size="12" fill="#70706F">35-49</text>
+  <rect x="188" y="133" width="10" height="10" rx="2" fill="#7EA218"/>
+  <text x="203" y="142" font-size="12" fill="#70706F">50-64</text>
+  <rect x="245" y="133" width="10" height="10" rx="2" fill="#A2187E"/>
+  <text x="260" y="142" font-size="12" fill="#70706F">65+</text>
+  <line x1="74" y1="322" x2="344" y2="322" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="96" y="278" width="40" height="44" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="241" width="40" height="38" fill="#A23C18" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="209" width="40" height="32" fill="#7EA218" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="96" y="192" width="40" height="17" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="116" y="338" font-size="11" fill="#70706F" text-anchor="middle">2023</text>
+  <rect x="162" y="276" width="40" height="46" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="236" width="40" height="39" fill="#A23C18" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="205" width="40" height="32" fill="#7EA218" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="162" y="184" width="40" height="20" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="182" y="338" font-size="11" fill="#70706F" text-anchor="middle">2024</text>
+  <rect x="228" y="271" width="40" height="51" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="231" width="40" height="41" fill="#A23C18" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="197" width="40" height="33" fill="#7EA218" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="228" y="176" width="40" height="22" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="248" y="338" font-size="11" fill="#70706F" text-anchor="middle">2025</text>
+  <rect x="294" y="267" width="40" height="55" fill="#1839A2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="223" width="40" height="44" fill="#A23C18" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="189" width="40" height="35" fill="#7EA218" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="294" y="165" width="40" height="23" fill="#A2187E" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="314" y="338" font-size="11" fill="#70706F" text-anchor="middle">2026</text>
+  <rect x="410" y="112" width="350" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <circle cx="736" cy="136" r="12" fill="#F39454"/>
+  <text x="736" y="141.5" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">✓</text>
+  <text x="585.0" y="374" font-size="16" font-weight="700" fill="#141421" text-anchor="middle">Monochromatic</text>
+  <text x="585.0" y="396" font-size="13" fill="#70706F" text-anchor="middle">young to old reads light to dark</text>
+  <rect x="444" y="133" width="10" height="10" rx="2" fill="#A3ABC2"/>
+  <text x="459" y="142" font-size="12" fill="#70706F">18-34</text>
+  <rect x="501" y="133" width="10" height="10" rx="2" fill="#6477B4"/>
+  <text x="516" y="142" font-size="12" fill="#70706F">35-49</text>
+  <rect x="558" y="133" width="10" height="10" rx="2" fill="#3955AC"/>
+  <text x="573" y="142" font-size="12" fill="#70706F">50-64</text>
+  <rect x="615" y="133" width="10" height="10" rx="2" fill="#1838A0"/>
+  <text x="630" y="142" font-size="12" fill="#70706F">65+</text>
+  <line x1="444" y1="322" x2="714" y2="322" stroke="#D7D8D8" stroke-width="2"/>
+  <rect x="466" y="278" width="40" height="44" fill="#A3ABC2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="241" width="40" height="38" fill="#6477B4" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="209" width="40" height="32" fill="#3955AC" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="466" y="192" width="40" height="17" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="486" y="338" font-size="11" fill="#70706F" text-anchor="middle">2023</text>
+  <rect x="532" y="276" width="40" height="46" fill="#A3ABC2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="236" width="40" height="39" fill="#6477B4" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="205" width="40" height="32" fill="#3955AC" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="532" y="184" width="40" height="20" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="552" y="338" font-size="11" fill="#70706F" text-anchor="middle">2024</text>
+  <rect x="598" y="271" width="40" height="51" fill="#A3ABC2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="231" width="40" height="41" fill="#6477B4" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="197" width="40" height="33" fill="#3955AC" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="598" y="176" width="40" height="22" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="618" y="338" font-size="11" fill="#70706F" text-anchor="middle">2025</text>
+  <rect x="664" y="267" width="40" height="55" fill="#A3ABC2" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="223" width="40" height="44" fill="#6477B4" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="189" width="40" height="35" fill="#3955AC" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="664" y="165" width="40" height="23" fill="#1838A0" stroke="#FFFFFF" stroke-width="1"/>
+  <text x="684" y="338" font-size="11" fill="#70706F" text-anchor="middle">2026</text>
+</svg>
