@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" role="img" aria-label="udf_YTD with relative references compared with udf_YTD_Lambda">
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#217346"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#2f5f9e"/></marker>
+  </defs>
+  <rect width="900" height="540" fill="#ffffff"/>
+  <rect x="20" y="16" width="420" height="470" rx="8" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="20" y="16" width="420" height="6" rx="3" fill="#217346"/>
+  <text x="40" y="50" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="18" fill="#217346" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">Relative references</text>
+  <text x="40" y="70" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="13" fill="#5f5f5f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">udf_YTD — the legacy way</text>
+  <text x="40" y="98" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">NAME MANAGER · REFERS TO</text>
+  <text x="40" y="172" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">TYPED IN THE CELL</text>
+  <rect x="460" y="16" width="420" height="470" rx="8" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="460" y="16" width="420" height="6" rx="3" fill="#2f5f9e"/>
+  <text x="480" y="50" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="18" fill="#2f5f9e" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">LAMBDA</text>
+  <text x="480" y="70" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="13" fill="#5f5f5f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">udf_YTD_Lambda — the modern way</text>
+  <text x="480" y="98" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">NAME MANAGER · REFERS TO</text>
+  <text x="480" y="172" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">TYPED IN THE CELL</text>
+  <rect x="40" y="106" width="380" height="40" rx="4" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="52" y="131" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">= IF( MTD!C$2, MTD!C10, MTD!C10 + YTD!B10 )</text>
+  <rect x="40" y="180" width="380" height="32" rx="4" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="52" y="201" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12.5" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">= udf_YTD</text>
+  <text x="408" y="201" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#217346" text-anchor="end" font-weight="normal" font-style="italic" xml:space="preserve">no arguments</text>
+  <text x="44" y="246" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">MTD</text>
+  <rect x="68" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="94.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">B</text>
+  <rect x="120" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="146.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">C</text>
+  <rect x="172" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="198.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">D</text>
+  <rect x="44" y="272" width="24" height="28" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="56.0" y="290" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">2</text>
+  <rect x="68" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="120" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="172" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="44" y="316" width="24" height="28" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="56.0" y="334" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">10</text>
+  <rect x="68" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="120" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="172" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="146.0" y="311" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">⋮</text>
+  <rect x="120" y="272" width="52" height="28" rx="0" fill="#fff6d5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="146.0" y="290" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">flag</text>
+  <rect x="120" y="316" width="52" height="28" rx="0" fill="#e9f3ec" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="146.0" y="334" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">actual</text>
+  <text x="244" y="246" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">YTD</text>
+  <rect x="268" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="294.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">B</text>
+  <rect x="320" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="346.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">C</text>
+  <rect x="372" y="252" width="52" height="20" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="398.0" y="266" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">D</text>
+  <rect x="244" y="272" width="24" height="28" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="256.0" y="290" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">2</text>
+  <rect x="268" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="320" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="372" y="272" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="244" y="316" width="24" height="28" rx="0" fill="#f0f0f0" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="256.0" y="334" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">10</text>
+  <rect x="268" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="320" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <rect x="372" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="346.0" y="311" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#5f5f5f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">⋮</text>
+  <rect x="268" y="316" width="52" height="28" rx="0" fill="#e9f3ec" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="294.0" y="334" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">prior</text>
+  <rect x="320" y="316" width="52" height="28" rx="0" fill="#ffffff" stroke="#217346" stroke-width="2"/>
+  <text x="346.0" y="334" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">result</text>
+  <path d="M330.0 344 Q 312.0 364 298.0 346" fill="none" stroke="#217346" stroke-width="1.6" marker-end="url(#ag)"/>
+  <path d="M354.0 344 C 354.0 410, 146.0 410, 146.0 346" fill="none" stroke="#217346" stroke-width="1.6" marker-end="url(#ag)"/>
+  <path d="M346.0 316 C 346.0 236, 236.0 286, 174.0 286" fill="none" stroke="#217346" stroke-width="1.6" marker-end="url(#ag)"/>
+  <text x="230" y="412" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">Inputs found from the position of the cell the name is typed in:</text>
+  <text x="230" y="429" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">the same offsets, reapplied wherever = udf_YTD is used.</text>
+  <rect x="480" y="106" width="380" height="56" rx="4" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="492" y="129" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">= LAMBDA( is_jan, mtd_actual, prior_ytd,</text>
+  <text x="492" y="149" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">    IF( is_jan, mtd_actual, mtd_actual + prior_ytd ) )</text>
+  <rect x="480" y="180" width="380" height="32" rx="4" fill="#f5f5f5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="492" y="201" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">= udf_YTD_Lambda( MTD!O$2, MTD!O10, YTD!N10 )</text>
+  <text x="484" y="246" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">ARGUMENTS</text>
+  <text x="628" y="246" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="10.5" fill="#5f5f5f" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">PARAMETERS</text>
+  <rect x="484" y="258" width="96" height="28" rx="4" fill="#fff6d5" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="532" y="276" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">MTD!O$2</text>
+  <line x1="582" y1="272" x2="624" y2="272" stroke="#2f5f9e" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="628" y="258" width="100" height="28" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1"/>
+  <text x="678" y="276" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#2f5f9e" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">is_jan</text>
+  <path d="M730 272 C 748 272, 748 300, 764 300" fill="none" stroke="#2f5f9e" stroke-width="1.6"/>
+  <rect x="484" y="300" width="96" height="28" rx="4" fill="#eaf0f8" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="532" y="318" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">MTD!O10</text>
+  <line x1="582" y1="314" x2="624" y2="314" stroke="#2f5f9e" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="628" y="300" width="100" height="28" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1"/>
+  <text x="678" y="318" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#2f5f9e" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">mtd_actual</text>
+  <path d="M730 314 C 748 314, 748 300, 764 300" fill="none" stroke="#2f5f9e" stroke-width="1.6"/>
+  <rect x="484" y="342" width="96" height="28" rx="4" fill="#eaf0f8" stroke="#d0d0d0" stroke-width="1"/>
+  <text x="532" y="360" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">YTD!N10</text>
+  <line x1="582" y1="356" x2="624" y2="356" stroke="#2f5f9e" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="628" y="342" width="100" height="28" rx="4" fill="#ffffff" stroke="#2f5f9e" stroke-width="1"/>
+  <text x="678" y="360" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="11.5" fill="#2f5f9e" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">prior_ytd</text>
+  <path d="M730 356 C 748 356, 748 300, 764 300" fill="none" stroke="#2f5f9e" stroke-width="1.6"/>
+  <rect x="764" y="280" width="80" height="40" rx="6" fill="#2f5f9e" stroke="#2f5f9e" stroke-width="1"/>
+  <text x="804" y="305" font-family="Consolas, 'Cascadia Mono', 'Courier New', monospace" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">IF( … )</text>
+  <line x1="804" y1="322" x2="804" y2="352" stroke="#2f5f9e" stroke-width="1.6" marker-end="url(#ab)"/>
+  <text x="804" y="370" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11.5" fill="#2f5f9e" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">result</text>
+  <text x="670" y="412" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">Inputs passed in explicitly as parameters:</text>
+  <text x="670" y="429" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="11.5" fill="#1f1f1f" text-anchor="middle" font-weight="normal" font-style="normal" xml:space="preserve">every call site types all three references by hand.</text>
+  <text x="40" y="458" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="14" fill="#217346" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">✓</text>
+  <text x="60" y="458" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">No arguments: can't be pointed at the wrong cell</text>
+  <text x="40" y="476" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="14" fill="#c0392b" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">✗</text>
+  <text x="60" y="476" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">Hidden: depends on the cell active at definition</text>
+  <text x="480" y="458" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="14" fill="#217346" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">✓</text>
+  <text x="500" y="458" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">Explicit, self-documenting signature</text>
+  <text x="480" y="476" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="14" fill="#c0392b" text-anchor="start" font-weight="bold" font-style="normal" xml:space="preserve">✗</text>
+  <text x="500" y="476" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="12" fill="#1f1f1f" text-anchor="start" font-weight="normal" font-style="normal" xml:space="preserve">One mistyped argument breaks it silently</text>
+  <text x="450.0" y="516" font-family="'Segoe UI', Calibri, Arial, sans-serif" font-size="13" fill="#1f1f1f" text-anchor="middle" font-weight="bold" font-style="normal" xml:space="preserve">Same result. The difference is how the input arrives: by position (implicit) or by parameter (explicit).</text>
+</svg>
