@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="LAMBDA anatomy and lifecycle: test it in a cell, name it in the Name Manager, use it like a built-in function">
+  <title>LAMBDA anatomy and lifecycle: test it in a cell, name it in the Name Manager, use it like a built-in function</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Custom functions &amp; reporting</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">LAMBDA: your own Excel function<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Parameters plus a calculation, given a name: no VBA needed.</text>
+  <text x="60" y="206" font-size="24" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= LAMBDA( revenue, revenue * 0.05 )</text>
+  <path d="M192.0 216 v6 H284.4 v-6" fill="none" stroke="#F39454" stroke-width="2"/>
+  <text x="238.2" y="242" font-size="13" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">parameter</text>
+  <text x="238.2" y="260" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">a name for the input</text>
+  <path d="M310.79999999999995 216 v6 H495.59999999999997 v-6" fill="none" stroke="#4A86C5" stroke-width="2"/>
+  <text x="403.19999999999993" y="242" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" xml:space="preserve">calculation</text>
+  <text x="403.19999999999993" y="260" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">what it returns, always last</text>
+  <text x="640" y="192" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Any number of parameters, each one a name you</text>
+  <text x="640" y="212" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">use inside the calculation like a cell reference.</text>
+  <text x="640" y="242" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The last argument is always the calculation.</text>
+  <rect x="60" y="292" width="340" height="262" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="84" cy="320" r="12" fill="#F39454"/>
+  <text x="84" y="325" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="106" y="325" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Test it in a cell</text>
+  <text x="84" y="368" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= LAMBDA( x, x * 2 )( 5 )</text>
+  <text x="84" y="392" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the extra ( 5 ) calls it straight away</text>
+  <path d="M84 442 H180" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="190" y="428" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="270" y="447" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">10</text>
+  <rect x="190" y="428" width="90" height="28" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="84" y="498" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Handy to check the logic,</text>
+  <text x="84" y="516" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">but not reusable yet.</text>
+  <rect x="430" y="292" width="340" height="262" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="454" cy="320" r="12" fill="#F39454"/>
+  <text x="454" y="325" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="476" y="325" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Name it in the Name Manager</text>
+  <rect x="454" y="350" width="292" height="150" rx="0" fill="#F6F6F6" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="454" y="350" width="292" height="26" rx="0" fill="#217346"/>
+  <text x="466" y="368" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">New Name</text>
+  <text x="466" y="404" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Name:</text>
+  <rect x="540" y="388" width="194" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="548" y="405" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Bonus</text>
+  <text x="466" y="444" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Refers to:</text>
+  <rect x="466" y="454" width="268" height="30" rx="0" fill="#FFFFFF" stroke="#F39454" stroke-width="1.4"/>
+  <text x="474" y="474" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=LAMBDA( revenue, revenue * 0.05 )</text>
+  <text x="454" y="524" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Formulas → Name Manager → New</text>
+  <rect x="800" y="292" width="340" height="262" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="824" cy="320" r="12" fill="#F39454"/>
+  <text x="824" y="325" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="846" y="325" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Use it like a built-in function</text>
+  <text x="824" y="368" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Bonus( 2850 )</text>
+  <path d="M980 363 H1026" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="1034" y="349" width="82" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1106" y="368" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <rect x="1034" y="349" width="82" height="28" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="824" y="414" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Bonus( CHOOSECOLS( B5#, 3 ) )</text>
+  <text x="824" y="436" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">array-aware: one result per row</text>
+  <rect x="824" y="448" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="904" y="467" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">285.00</text>
+  <rect x="824" y="476" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="904" y="495" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">237.50</text>
+  <rect x="824" y="504" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="904" y="523" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">190.00</text>
+  <rect x="824" y="448" width="90" height="84" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="930" y="478" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">anywhere in the workbook,</text>
+  <text x="930" y="496" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">just like SUM or FILTER</text>
+  <path d="M406 423.0 H424" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M776 423.0 H794" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="60" y="572" width="1080" height="40" rx="0" fill="#FDE9DC"/>
+  <text x="84" y="597" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">A named LAMBDA can even call itself: recursive functions without a single line of VBA.</text>
+  <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Write the logic once, give it a name, and call it like any Excel function.</text>
+</svg>
