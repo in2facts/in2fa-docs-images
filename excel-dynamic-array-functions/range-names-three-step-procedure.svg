@@ -10,8 +10,7 @@
   <rect x="0" y="0" width="1200" height="630" rx="0" fill="#F6F6F6"/>
   <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Range names</text>
   <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
-  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="640" lengthAdjust="spacingAndGlyphs">Create a defined name in three steps</text>
-  <rect x="708" y="106" width="22" height="6" rx="0" fill="#F39454"/>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Create a defined name in three steps<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
   <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Build and test the formula in a cell first, then move it into the Name Manager.</text>
   <rect x="60" y="170" width="350" height="370" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
   <circle cx="90" cy="204" r="13" fill="#F39454"/>

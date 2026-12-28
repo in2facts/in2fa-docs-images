@@ -10,8 +10,7 @@
   <rect x="0" y="0" width="1200" height="600" rx="0" fill="#F6F6F6"/>
   <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Dynamic arrays</text>
   <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
-  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="560" lengthAdjust="spacingAndGlyphs">One formula, many cells: spilling</text>
-  <rect x="628" y="106" width="22" height="6" rx="0" fill="#F39454"/>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">One formula, many cells: spilling<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
   <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Type the formula in one cell. Excel spills the result into as many cells as it needs.</text>
   <text x="60" y="184" font-size="14" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">tblSales</text>
   <rect x="60" y="196" width="200" height="30" rx="0" fill="#141421"/>
