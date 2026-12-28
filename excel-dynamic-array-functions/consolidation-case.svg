@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Consolidation pipeline: four sources stacked into the named formula Data, which feeds three reports">
+  <title>Consolidation pipeline: four sources stacked into the named formula Data, which feeds three reports</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Reshaping &amp; combining</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Case study: one dataset from four sources<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Stack the sources once in a named formula, then build every report on top of Data.</text>
+  <text x="60" y="182" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Sources</text>
+  <rect x="60" y="196" width="220" height="54" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="196" width="5" height="54" rx="0" fill="#141421"/>
+  <text x="78" y="219" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblNorth</text>
+  <text x="78" y="238" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">North sheet · 8 rows</text>
+  <rect x="60" y="266" width="220" height="54" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="266" width="5" height="54" rx="0" fill="#F39454"/>
+  <text x="78" y="289" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSouth</text>
+  <text x="78" y="308" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">South sheet · 7 rows</text>
+  <rect x="60" y="336" width="220" height="54" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="336" width="5" height="54" rx="0" fill="#70706F"/>
+  <text x="78" y="359" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblEast</text>
+  <text x="78" y="378" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">East sheet · 6 rows</text>
+  <rect x="60" y="436" width="220" height="54" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="436" width="5" height="54" rx="0" fill="#A9AAAA"/>
+  <text x="78" y="459" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">PasteZone!B3:H1000</text>
+  <text x="78" y="478" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">pasted by hand · 998 rows</text>
+  <rect x="310" y="436" width="150" height="54" rx="6" fill="#FFFFFF" stroke="#F39454" stroke-width="1.4"/>
+  <circle cx="330" cy="463" r="11" fill="#F39454"/>
+  <text x="330" y="468" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="348" y="459" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">TRIMRANGE</text>
+  <text x="348" y="478" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">keeps 3 rows</text>
+  <path d="M284 463 H304" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="500" y="236" width="110" height="264" rx="6" fill="#FFFFFF" stroke="#F39454" stroke-width="1.4"/>
+  <circle cx="555.0" cy="266" r="12" fill="#F39454"/>
+  <text x="555.0" y="271" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="555.0" y="373.0" font-size="15" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">VSTACK</text>
+  <text x="555.0" y="393.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">8 + 7 + 6 + 3</text>
+  <path d="M284 223.0 C 380 223.0, 420 296.0, 494 296.0" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M284 293.0 C 380 293.0, 420 359.0, 494 359.0" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M284 363.0 C 380 363.0, 420 422.0, 494 422.0" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M464 463 C 484 463, 470 460, 494 460" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="640" y="300" width="170" height="136" rx="6" fill="#FFFFFF" stroke="#4A86C5" stroke-width="2"/>
+  <circle cx="662" cy="324" r="12" fill="#F39454"/>
+  <text x="662" y="329" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="725.0" y="368" font-size="24" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Data</text>
+  <text x="725.0" y="392" font-size="13" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">named formula</text>
+  <text x="725.0" y="414" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">24 rows × 7 columns</text>
+  <path d="M614 368.0 H634" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="852" y="182" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Reports</text>
+  <rect x="852" y="196" width="288" height="92" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="874" cy="220" r="11" fill="#F39454"/>
+  <text x="874" y="225" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <text x="894" y="225" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Compact overview</text>
+  <text x="870" y="250" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSECOLS( Data, 1, 2, 3, 7 )</text>
+  <text x="870" y="272" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Date · Region · Salesperson · Revenue</text>
+  <path d="M814 368.0 C 840 368.0, 822 242.0, 846 242.0" fill="none" stroke="#4A86C5" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="852" y="304" width="288" height="92" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="874" cy="328" r="11" fill="#F39454"/>
+  <text x="874" y="333" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <text x="894" y="333" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">First or last rows</text>
+  <text x="870" y="358" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSEROWS( Data, -3, -2, -1 )</text>
+  <text x="870" y="380" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the last 3 rows, however long Data is</text>
+  <path d="M814 368.0 C 840 368.0, 822 350.0, 846 350.0" fill="none" stroke="#4A86C5" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="852" y="412" width="288" height="112" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="874" cy="436" r="11" fill="#F39454"/>
+  <text x="874" y="441" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="894" y="441" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Products sold</text>
+  <text x="870" y="466" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORT( UNIQUE( CHOOSECOLS( Data, 4 ) ) )</text>
+  <text x="870" y="488" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Docking Station · Keyboard · Laptop</text>
+  <text x="870" y="506" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Monitor · Mouse · Webcam</text>
+  <path d="M814 368.0 C 840 368.0, 822 468.0, 846 468.0" fill="none" stroke="#4A86C5" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="60" y="548" width="1080" height="56" rx="0" fill="#FDE9DC"/>
+  <text x="84" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Add a row to any regional table or paste one into the PasteZone: Data and every report grow at once, no formula to edit.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">One place assembles the data; every report reads from Data.</text>
+</svg>
