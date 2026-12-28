@@ -170,4 +170,6 @@
   <text x="814" y="624" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">    "No sales" )</text>
   <text x="1026" y="624" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">→ No sales</text>
   <text x="60" y="700" font-size="18" font-weight="700" fill="#141421">Use × and <tspan font-family="Consolas, 'Courier New', monospace">+</tspan>, not <tspan font-family="Consolas, 'Courier New', monospace">AND( )</tspan> or <tspan font-family="Consolas, 'Courier New', monospace">OR( )</tspan>: those collapse the whole array into one TRUE or FALSE.</text>
+  <rect x="986.5" y="150" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
 </svg>

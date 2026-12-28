@@ -19,9 +19,9 @@
   <path d="M310.79999999999995 216 v6 H495.59999999999997 v-6" fill="none" stroke="#4A86C5" stroke-width="2"/>
   <text x="403.19999999999993" y="242" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" xml:space="preserve">calculation</text>
   <text x="403.19999999999993" y="260" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">what it returns, always last</text>
-  <text x="640" y="192" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Any number of parameters, each one a name you</text>
-  <text x="640" y="212" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">use inside the calculation like a cell reference.</text>
-  <text x="640" y="242" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The last argument is always the calculation.</text>
+  <text x="640" y="206" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Any number of parameters, each one a name you</text>
+  <text x="640" y="226" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">use inside the calculation like a cell reference.</text>
+  <text x="640" y="252" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The last argument is always the calculation.</text>
   <rect x="60" y="292" width="340" height="262" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
   <circle cx="84" cy="320" r="12" fill="#F39454"/>
   <text x="84" y="325" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
@@ -73,4 +73,6 @@
   <rect x="60" y="572" width="1080" height="40" rx="0" fill="#FDE9DC"/>
   <text x="84" y="597" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">A named LAMBDA can even call itself: recursive functions without a single line of VBA.</text>
   <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Write the logic once, give it a name, and call it like any Excel function.</text>
+  <rect x="802.5" y="140" width="337.5" height="34" rx="17" fill="#F39454"/>
+  <text x="971.25" y="163" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE or SCALAR VALUE</tspan></text>
 </svg>

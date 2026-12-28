@@ -138,4 +138,6 @@
   <rect x="180" y="582" width="350" height="24" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
   <text x="560" y="590" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The LAMBDA decides what is carried over: a sum, a maximum, a count…</text>
   <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">SCAN = MAP with a memory: every step sees the result of the step before.</text>
+  <rect x="986.5" y="150" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
 </svg>

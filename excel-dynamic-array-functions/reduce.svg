@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="REDUCE runs the same accumulator steps as SCAN but returns only the final value, 1,957.75">
+  <title>REDUCE runs the same accumulator steps as SCAN but returns only the final value, 1,957.75</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Custom functions &amp; reporting</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">REDUCE: many values in, one value out<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">REDUCE carries an accumulator through the array like SCAN, but returns only the final value.</text>
+  <rect x="60" y="160" width="602.1999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="179" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= REDUCE( 0, Bonus( tblData[Revenue] ), LAMBDA( acc, val, acc + val ) )</text>
+  <text x="60" y="222" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Bonus( tblData[Revenue] )</text>
+  <rect x="60" y="236" width="130" height="30" rx="0" fill="#141421"/>
+  <text x="180" y="256" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Bonus</text>
+  <rect x="60" y="266" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="286" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">285.00</text>
+  <rect x="60" y="296" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="316" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">237.50</text>
+  <rect x="60" y="326" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="346" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">190.00</text>
+  <rect x="60" y="356" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="376" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <rect x="60" y="386" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="406" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <rect x="60" y="416" width="130" height="20" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="125.0" y="430" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="60" y="436" width="130" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="180" y="456" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">44.00</text>
+  <rect x="60" y="236" width="130" height="230" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="250" y="222" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LAMBDA( acc, val, acc + val )</text>
+  <rect x="250" y="236" width="380" height="230" rx="6" fill="#FFFFFF" stroke="#F39454" stroke-width="1.6"/>
+  <text x="270" y="256" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">start:</text>
+  <text x="312" y="256" font-size="12" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">acc = 0</text>
+  <text x="270" y="285.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="285.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">285.00</text>
+  <text x="390" y="285.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="285.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">0</text>
+  <text x="494" y="285.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="285.0" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="end" xml:space="preserve">285.00</text>
+  <path d="M576 288.0 C 550 296.0, 512 294.0, 466 299.0" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M196 281.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="270" y="315.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="315.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">237.50</text>
+  <text x="390" y="315.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="315.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">285.00</text>
+  <text x="494" y="315.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="315.0" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="end" xml:space="preserve">522.50</text>
+  <path d="M576 318.0 C 550 326.0, 512 324.0, 466 329.0" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M196 311.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="270" y="345.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="345.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">190.00</text>
+  <text x="390" y="345.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="345.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">522.50</text>
+  <text x="494" y="345.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="345.0" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="end" xml:space="preserve">712.50</text>
+  <path d="M576 348.0 C 550 356.0, 512 354.0, 466 359.0" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M196 341.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="270" y="375.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="375.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <text x="390" y="375.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="375.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">712.50</text>
+  <text x="494" y="375.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="375.0" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="end" xml:space="preserve">855.00</text>
+  <path d="M576 378.0 C 550 386.0, 512 384.0, 466 389.0" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M196 371.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="270" y="405.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="405.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <text x="390" y="405.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="405.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">855.00</text>
+  <text x="494" y="405.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="405.0" font-size="12" font-weight="700" fill="#A9AAAA" text-anchor="end" xml:space="preserve">997.50</text>
+  <path d="M196 401.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="440.0" y="430" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <text x="270" y="455.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">val =</text>
+  <text x="378" y="455.0" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">44.00</text>
+  <text x="390" y="455.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">+</text>
+  <text x="482" y="455.0" font-size="12" font-weight="400" fill="#F39454" text-anchor="end" xml:space="preserve">1,913.75</text>
+  <text x="494" y="455.0" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">=</text>
+  <text x="600" y="455.0" font-size="12" font-weight="700" fill="#F39454" text-anchor="end" xml:space="preserve">1,957.75</text>
+  <path d="M196 451.0 H244" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="528" y="439" width="80" height="24" rx="3" fill="none" stroke="#F39454" stroke-width="1.6"/>
+  <text x="630" y="486" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">the intermediate steps are not returned</text>
+  <path d="M636 451.0 H684" fill="none" stroke="#4A86C5" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="690" y="414" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">result: one value</text>
+  <rect x="690" y="424" width="150" height="54" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="2"/>
+  <text x="825" y="460" font-size="22" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">1,957.75</text>
+  <text x="690" y="500" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">= SUM( Bonus( … ) ) here</text>
+  <rect x="900" y="236" width="240" height="226" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="920" y="268" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">SCAN or REDUCE?</text>
+  <text x="920" y="296" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SCAN</text>
+  <text x="976" y="296" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">every step → an array</text>
+  <text x="920" y="322" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">REDUCE</text>
+  <text x="976" y="322" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">last step → a scalar</text>
+  <text x="920" y="348" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">array = a table in DAX terms,</text>
+  <text x="920" y="364" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">scalar = a single value.</text>
+  <text x="920" y="390" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Same LAMBDA( acc, val, … ),</text>
+  <text x="920" y="410" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">only the output differs.</text>
+  <text x="920" y="440" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Use it when SUM is not enough.</text>
+  <rect x="60" y="520" width="1080" height="118" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="548" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Other rule, other aggregate: the highest revenue</text>
+  <text x="84" y="570" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">REDUCE( 0, tblData[Revenue], LAMBDA( acc, val, MAX( acc, val ) ) )</text>
+  <text x="84" y="598" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">values</text>
+  <text x="84" y="622" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">acc</text>
+  <rect x="160" y="582" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="218" y="598" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <rect x="160" y="606" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="218" y="622" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">2,850</text>
+  <rect x="226" y="582" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="284" y="598" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">5,700</text>
+  <rect x="226" y="606" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="284" y="622" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">5,700</text>
+  <rect x="292" y="582" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="350" y="598" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">880</text>
+  <rect x="292" y="606" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="350" y="622" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">5,700</text>
+  <rect x="358" y="582" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="598" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4,750</text>
+  <rect x="358" y="606" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="622" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">5,700</text>
+  <rect x="424" y="582" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="482" y="598" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">…</text>
+  <rect x="424" y="606" width="66" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="482" y="622" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">…</text>
+  <path d="M500 618 H560" fill="none" stroke="#4A86C5" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="570" y="600" width="90" height="36" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="2"/>
+  <text x="650" y="624" font-size="16" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">5,700</text>
+  <text x="720" y="608" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Any custom aggregate: a maximum, a</text>
+  <text x="720" y="626" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">concatenation, a weighted average…</text>
+  <text x="60" y="668" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">REDUCE folds a whole array into one result, step by step.</text>
+  <rect x="906.0" y="150" width="234.0" height="34" rx="17" fill="#F39454"/>
+  <text x="1023.0" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">SCALAR VALUE</tspan></text>
+</svg>

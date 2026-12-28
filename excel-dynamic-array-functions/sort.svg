@@ -162,4 +162,6 @@
   <circle cx="65" cy="517" r="4" fill="#F39454"/>
   <text x="78" y="522" font-size="15" fill="#141421"><tspan font-weight="700">Counted from the array:</tspan> sort_index is the column number within tblSales, not the sheet column letter</text>
   <text x="60" y="576" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Add a transaction to tblSales and the sorted list grows with it.</text>
+  <rect x="986.5" y="138" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="161" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
 </svg>

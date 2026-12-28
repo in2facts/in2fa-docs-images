@@ -347,4 +347,6 @@
   <rect x="1066" y="592" width="22" height="12" rx="0" fill="none" stroke="#4A86C5" stroke-width="2"/>
   <text x="1096" y="602" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">kept</text>
   <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Select generously: TRIMRANGE passes on only the block that holds data.</text>
+  <rect x="986.5" y="150" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
 </svg>
