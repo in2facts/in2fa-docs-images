@@ -79,9 +79,9 @@
   <text x="355" y="575" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">exists</text>
   <text x="355" y="622" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fix: Re-create the source formula</text>
   <rect x="610" y="490" width="255" height="152" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
-  <text x="630" y="526" font-size="22" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#VALUE!</text>
+  <text x="630" y="526" font-size="22" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#N/A</text>
   <text x="630" y="556" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Two arrays with incompatible</text>
-  <text x="630" y="575" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">shapes</text>
+  <text x="630" y="575" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">shapes: missing cells padded</text>
   <text x="630" y="622" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fix: Match the rows and columns</text>
   <rect x="885" y="490" width="255" height="152" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
   <text x="905" y="526" font-size="22" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#CALC!</text>
