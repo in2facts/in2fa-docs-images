@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="GROUPBY sums revenue and bonus per region and sorts the regions by revenue, descending">
+  <title>GROUPBY sums revenue and bonus per region and sorts the regions by revenue, descending</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Custom functions &amp; reporting</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">GROUPBY: one row per group, in one formula<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">GROUPBY groups the rows by a field and aggregates the values: a PivotTable as a formula.</text>
+  <rect x="60" y="160" width="651.4" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="179" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= GROUPBY( CHOOSECOLS( B29#, 1 ), CHOOSECOLS( B29#, {3, 4} ), SUM, 0, 0, -2 )</text>
+  <text x="60" y="222" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B29#</text>
+  <rect x="60" y="238" width="72" height="22" rx="11" fill="#C9DCE7"/>
+  <text x="96.0" y="253" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">row_fields</text>
+  <rect x="210" y="238" width="146" height="22" rx="11" fill="#C9DCE7"/>
+  <text x="283.0" y="253" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">values</text>
+  <rect x="60" y="268" width="72" height="30" rx="0" fill="#141421"/>
+  <text x="68" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="132" y="268" width="78" height="30" rx="0" fill="#141421"/>
+  <text x="140" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Product</text>
+  <rect x="210" y="268" width="74" height="30" rx="0" fill="#141421"/>
+  <text x="276" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="284" y="268" width="72" height="30" rx="0" fill="#141421"/>
+  <text x="348" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Bonus</text>
+  <rect x="60" y="298" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="298" width="5" height="30" rx="0" fill="#141421"/>
+  <text x="70" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <text x="142" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="276" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">5,700</text>
+  <text x="348" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">285.00</text>
+  <rect x="60" y="328" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="328" width="5" height="30" rx="0" fill="#F39454"/>
+  <text x="70" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <text x="142" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="276" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4,750</text>
+  <text x="348" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">237.50</text>
+  <rect x="60" y="358" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="358" width="5" height="30" rx="0" fill="#4A86C5"/>
+  <text x="70" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <text x="142" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="276" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">3,800</text>
+  <text x="348" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">190.00</text>
+  <rect x="60" y="388" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="388" width="5" height="30" rx="0" fill="#141421"/>
+  <text x="70" y="408" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <text x="142" y="408" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="276" y="408" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <text x="348" y="408" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <rect x="60" y="418" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="418" width="5" height="30" rx="0" fill="#70706F"/>
+  <text x="70" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <text x="142" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="276" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <text x="348" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">142.50</text>
+  <rect x="60" y="448" width="296" height="20" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="96.0" y="462" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <text x="171.0" y="462" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <text x="247.0" y="462" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <text x="320.0" y="462" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="60" y="468" width="296" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="468" width="5" height="30" rx="0" fill="#F39454"/>
+  <text x="70" y="488" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <text x="142" y="488" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <text x="276" y="488" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">880</text>
+  <text x="348" y="488" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">44.00</text>
+  <rect x="60" y="268" width="296" height="230" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="268" width="72" height="230" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <rect x="210" y="268" width="146" height="230" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <circle cx="730.0" cy="250" r="10" fill="#D7D8D8"/>
+  <text x="730.0" y="254" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="680" y="268" width="100" height="30" rx="0" fill="#141421"/>
+  <text x="688" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <circle cx="845.0" cy="250" r="10" fill="#F39454"/>
+  <text x="845.0" y="254" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="780" y="268" width="130" height="30" rx="0" fill="#141421"/>
+  <text x="902" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Total revenue ▼</text>
+  <circle cx="970.0" cy="250" r="10" fill="#D7D8D8"/>
+  <text x="970.0" y="254" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="910" y="268" width="120" height="30" rx="0" fill="#141421"/>
+  <text x="1022" y="288" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Total bonus</text>
+  <rect x="680" y="298" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="692" y="318" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="780" y="298" width="130" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="318" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">14,910</text>
+  <rect x="910" y="298" width="120" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1022" y="318" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">745.50</text>
+  <rect x="680" y="298" width="5" height="30" rx="0" fill="#141421"/>
+  <rect x="680" y="328" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="692" y="348" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <rect x="780" y="328" width="130" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="348" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">9,660</text>
+  <rect x="910" y="328" width="120" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1022" y="348" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">483.00</text>
+  <rect x="680" y="328" width="5" height="30" rx="0" fill="#F39454"/>
+  <rect x="680" y="358" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="692" y="378" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="780" y="358" width="130" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="378" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">8,515</text>
+  <rect x="910" y="358" width="120" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1022" y="378" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">425.75</text>
+  <rect x="680" y="358" width="5" height="30" rx="0" fill="#70706F"/>
+  <rect x="680" y="388" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="692" y="408" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <rect x="780" y="388" width="130" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="408" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">6,070</text>
+  <rect x="910" y="388" width="120" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1022" y="408" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">303.50</text>
+  <rect x="680" y="388" width="5" height="30" rx="0" fill="#4A86C5"/>
+  <rect x="680" y="268" width="350" height="150" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="666" y="254" font-size="12" font-weight="700" fill="#70706F" text-anchor="end" xml:space="preserve">field number (for sort_order)</text>
+  <text x="1030" y="228" font-size="12" font-weight="700" fill="#F39454" text-anchor="end" xml:space="preserve">sort_order = −2: field 2, descending</text>
+  <path d="M362 313.0 C 486 313.0, 550 313.0, 672 313.0" fill="none" stroke="#141421" stroke-width="1.6" opacity="0.85"/>
+  <path d="M362 343.0 C 486 343.0, 550 343.0, 672 343.0" fill="none" stroke="#F39454" stroke-width="1.6" opacity="0.85"/>
+  <path d="M362 373.0 C 486 373.0, 550 403.0, 672 403.0" fill="none" stroke="#4A86C5" stroke-width="1.6" opacity="0.85"/>
+  <path d="M362 403.0 C 486 403.0, 550 313.0, 672 313.0" fill="none" stroke="#141421" stroke-width="1.6" opacity="0.85"/>
+  <path d="M362 433.0 C 486 433.0, 550 373.0, 672 373.0" fill="none" stroke="#70706F" stroke-width="1.6" opacity="0.85"/>
+  <path d="M362 483.0 C 486 483.0, 550 343.0, 672 343.0" fill="none" stroke="#F39454" stroke-width="1.6" opacity="0.85"/>
+  <rect x="462" y="328" width="116" height="50" rx="6" fill="#FFFFFF" stroke="#F39454" stroke-width="1.4"/>
+  <text x="520" y="350" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SUM</text>
+  <text x="520" y="368" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">per region</text>
+  <text x="680" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">function = SUM</text>
+  <text x="830" y="448" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">applies to both value columns</text>
+  <text x="680" y="470" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">total_depth = 0</text>
+  <text x="830" y="470" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">no grand-total row</text>
+  <text x="680" y="492" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">field_headers = 0</text>
+  <text x="830" y="492" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the header row is typed by hand</text>
+  <rect x="60" y="552" width="1080" height="44" rx="0" fill="#FDE9DC"/>
+  <text x="84" y="579" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">This formula is the report: change a transaction and the totals recalculate. No Refresh button, unlike a PivotTable.</text>
+  <rect x="986.5" y="150" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
+  <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Group by Region, sum Revenue and Bonus, sort by revenue: one formula.</text>
+</svg>
