@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="UNIQUE returns each distinct value once, in order of first appearance">
+  <title>UNIQUE returns each distinct value once, in order of first appearance</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="620" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">UNIQUE: each value once<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">UNIQUE scans a column and spills every distinct value, in the order it first appears.</text>
+  <text x="60" y="184" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales[Region]</text>
+  <rect x="60" y="196" width="220" height="30" rx="0" fill="#141421"/>
+  <text x="74" y="216" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="60" y="226" width="220" height="30" rx="0" fill="#FFFFFF"/>
+  <line x1="60" y1="256" x2="280" y2="256" stroke="#D7D8D8"/>
+  <circle cx="76" cy="241" r="4" fill="#F39454"/>
+  <text x="90" y="246" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <text x="268" y="246" font-size="13" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">×3</text>
+  <rect x="60" y="256" width="220" height="30" rx="0" fill="#F6F6F6"/>
+  <line x1="60" y1="286" x2="280" y2="286" stroke="#D7D8D8"/>
+  <circle cx="76" cy="271" r="4" fill="#F39454"/>
+  <text x="90" y="276" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <text x="268" y="276" font-size="13" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">×3</text>
+  <rect x="60" y="286" width="220" height="30" rx="0" fill="#FFFFFF"/>
+  <line x1="60" y1="316" x2="280" y2="316" stroke="#D7D8D8"/>
+  <circle cx="76" cy="301" r="4" fill="#F39454"/>
+  <text x="90" y="306" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <text x="268" y="306" font-size="13" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">×1</text>
+  <rect x="60" y="316" width="220" height="30" rx="0" fill="#F6F6F6"/>
+  <line x1="60" y1="346" x2="280" y2="346" stroke="#D7D8D8"/>
+  <text x="90" y="336" font-size="15" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="60" y="346" width="220" height="30" rx="0" fill="#FFFFFF"/>
+  <line x1="60" y1="376" x2="280" y2="376" stroke="#D7D8D8"/>
+  <circle cx="76" cy="361" r="4" fill="#F39454"/>
+  <text x="90" y="366" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <text x="268" y="366" font-size="13" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">×1</text>
+  <rect x="60" y="376" width="220" height="30" rx="0" fill="#F6F6F6"/>
+  <line x1="60" y1="406" x2="280" y2="406" stroke="#D7D8D8"/>
+  <text x="90" y="396" font-size="15" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="60" y="406" width="220" height="30" rx="0" fill="#FFFFFF"/>
+  <line x1="60" y1="436" x2="280" y2="436" stroke="#D7D8D8"/>
+  <text x="90" y="426" font-size="15" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="60" y="436" width="220" height="30" rx="0" fill="#F6F6F6"/>
+  <line x1="60" y1="466" x2="280" y2="466" stroke="#D7D8D8"/>
+  <text x="90" y="456" font-size="15" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="60" y="196" width="220" height="270" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="66" cy="488" r="4" fill="#F39454"/>
+  <text x="76" y="493" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">first appearance</text>
+  <text x="470" y="204" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Every distinct value</text>
+  <rect x="470" y="216" width="249.59999999999997" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="480" y="235" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= UNIQUE( tblSales[Region] )</text>
+  <rect x="470" y="262" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="484" y="282" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="470" y="292" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="484" y="312" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="470" y="322" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="484" y="342" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <rect x="470" y="352" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="484" y="372" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <rect x="470" y="262" width="150" height="120" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="470" y="408" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">in order of first appearance, not sorted</text>
+  <path d="M284 241.0 C 370 241.0, 380 277.0, 466 277.0" fill="none" stroke="#F39454" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M284 271.0 C 370 271.0, 380 307.0, 466 307.0" fill="none" stroke="#F39454" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M284 301.0 C 370 301.0, 380 337.0, 466 337.0" fill="none" stroke="#F39454" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M284 361.0 C 370 361.0, 380 367.0, 466 367.0" fill="none" stroke="#F39454" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="815" y="204" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Only the values that occur once</text>
+  <rect x="815" y="216" width="315.2" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="825" y="235" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= UNIQUE( tblSales[Region], , TRUE )</text>
+  <rect x="815" y="262" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="829" y="282" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <rect x="815" y="292" width="150" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="829" y="312" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <rect x="815" y="262" width="150" height="60" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="815" y="348" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">third argument exactly_once = TRUE</text>
+  <rect x="470" y="460" width="670" height="84" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="490" y="490" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">UNIQUE does not sort. Wrap it in SORT for an A→Z list:</text>
+  <rect x="490" y="504" width="356.2" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="500" y="523" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORT( UNIQUE( tblSales[Salesperson] ) )</text>
+  <text x="860.2" y="523" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">→ Anke, Bram, Carla, Dirk, Els, Femke</text>
+  <text x="60" y="592" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">New values in the source extend the spilled list automatically.</text>
+</svg>
