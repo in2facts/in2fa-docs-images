@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 670" width="1200" height="670" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Three reasons to use a defined name">
+  <title>Three reasons to use a defined name</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="670" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Range names</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="610" lengthAdjust="spacingAndGlyphs">Three reasons to use a defined name</text>
+  <rect x="678" y="106" width="22" height="6" rx="0" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">All three are created the same way in the Name Manager. What differs is the job the name does.</text>
+  <rect x="60" y="170" width="350" height="238" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="90" cy="204" r="13" fill="#F39454"/>
+  <text x="90" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <g transform="translate(360 189)"><path d="M9 2 H30 V26 H9 L2 14 Z" fill="#FFFFFF" stroke="#141421" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9" cy="14" r="2" fill="none" stroke="#141421" stroke-width="1.4"/><path d="M14 10 H26 M14 14 H26 M14 18 H22" stroke="#F39454" stroke-width="2"/></g>
+  <text x="114" y="211" font-size="22" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Alias</text>
+  <text x="84" y="244" font-size="15" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Stands in for a fixed address</text>
+  <rect x="84" y="262" width="134.79999999999998" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="94" y="281" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TaxRate = $B$2</text>
+  <circle cx="90" cy="325" r="3.5" fill="#F39454"/>
+  <text x="104" y="330" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Readable formulas</text>
+  <circle cx="90" cy="355" r="3.5" fill="#F39454"/>
+  <text x="104" y="360" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Change the address in one place</text>
+  <rect x="425" y="170" width="350" height="238" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="455" cy="204" r="13" fill="#F39454"/>
+  <text x="455" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <g transform="translate(725 189)"><rect x="0" y="0" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><text x="15" y="20" font-family="Cambria, 'Times New Roman', serif" font-style="italic" font-size="17" fill="#141421" text-anchor="middle">fx</text></g>
+  <text x="479" y="211" font-size="22" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Function</text>
+  <text x="449" y="244" font-size="15" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Returns values</text>
+  <rect x="449" y="262" width="93.8" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="459" y="281" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= udf_YTD</text>
+  <circle cx="455" cy="325" r="3.5" fill="#F39454"/>
+  <text x="469" y="330" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Central maintenance</text>
+  <circle cx="455" cy="355" r="3.5" fill="#F39454"/>
+  <text x="469" y="360" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Automatic documentation</text>
+  <circle cx="455" cy="385" r="3.5" fill="#F39454"/>
+  <text x="469" y="390" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Backup of the logic</text>
+  <rect x="790" y="170" width="350" height="238" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="820" cy="204" r="13" fill="#F39454"/>
+  <text x="820" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <g transform="translate(1090 189)"><rect x="0" y="0" width="30" height="28" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.8"/><g transform="translate(6 5)"><use href="#brand-arrow"/></g></g>
+  <text x="844" y="211" font-size="22" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Function</text>
+  <text x="814" y="244" font-size="15" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Performs actions</text>
+  <rect x="814" y="262" width="118.39999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="824" y="281" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">cse_bu_sales</text>
+  <circle cx="820" cy="325" r="3.5" fill="#F39454"/>
+  <text x="834" y="330" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Dynamic feed for charts</text>
+  <circle cx="820" cy="355" r="3.5" fill="#F39454"/>
+  <text x="834" y="360" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Dynamic feed for the camera tool</text>
+  <circle cx="820" cy="385" r="3.5" fill="#F39454"/>
+  <text x="834" y="390" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Dynamic functions</text>
+  <text x="60" y="446" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Values or actions?</text>
+  <text x="250" y="446" font-size="15" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Every function can be sorted three ways</text>
+  <text x="130" y="508" font-size="38" font-weight="400" fill="#141421" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" xml:space="preserve">fx</text>
+  <rect x="74" y="582" width="112" height="9" rx="1.5" fill="#F39454" stroke="#D9783A" stroke-width="1" transform="rotate(-1.5 130 586.5)"/>
+  <rect x="77" y="573" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(1 130 577.5)"/>
+  <rect x="72" y="564" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(-0.5 130 568.5)"/>
+  <rect x="76" y="555" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(1.5 130 559.5)"/>
+  <rect x="71" y="546" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(-1 130 550.5)"/>
+  <rect x="75" y="537" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(0.5 130 541.5)"/>
+  <rect x="73" y="528" width="112" height="9" rx="1.5" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1" transform="rotate(-1 130 532.5)"/>
+  <rect x="76" y="519" width="112" height="9" rx="1.5" fill="#F39454" stroke="#D9783A" stroke-width="1" transform="rotate(1 130 523.5)"/>
+  <line x1="200" y1="534" x2="240" y2="534" stroke="#70706F" stroke-width="1.8" marker-end="url(#ah)"/>
+  <rect x="250" y="462" width="890" height="36" rx="0" fill="#141421"/>
+  <text x="270" y="486" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Function returns values</text>
+  <text x="715" y="486" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Function performs actions</text>
+  <rect x="250" y="498" width="890" height="36" rx="0" fill="#FFFFFF"/>
+  <text x="270" y="522" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Volatile</text>
+  <text x="715" y="522" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Non-volatile</text>
+  <line x1="250" y1="534" x2="1140" y2="534" stroke="#D7D8D8"/>
+  <rect x="250" y="534" width="890" height="36" rx="0" fill="#F6F6F6"/>
+  <text x="270" y="558" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Aggregate functions</text>
+  <text x="715" y="558" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Iterate functions</text>
+  <line x1="250" y1="570" x2="1140" y2="570" stroke="#D7D8D8"/>
+  <rect x="250" y="570" width="890" height="36" rx="0" fill="#FFFFFF"/>
+  <text x="270" y="594" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Non-array</text>
+  <text x="715" y="594" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Array</text>
+  <line x1="250" y1="606" x2="1140" y2="606" stroke="#D7D8D8"/>
+  <line x1="695" y1="462" x2="695" y2="606" stroke="#D7D8D8"/>
+  <rect x="250" y="462" width="890" height="144" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="60" y="646" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">One dialog, three jobs: know which one you are building.</text>
+</svg>

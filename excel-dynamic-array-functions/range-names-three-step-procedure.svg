@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Create a defined name in three steps">
+  <title>Create a defined name in three steps</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="630" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Range names</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421" textLength="640" lengthAdjust="spacingAndGlyphs">Create a defined name in three steps</text>
+  <rect x="708" y="106" width="22" height="6" rx="0" fill="#F39454"/>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Build and test the formula in a cell first, then move it into the Name Manager.</text>
+  <rect x="60" y="170" width="350" height="370" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="90" cy="204" r="13" fill="#F39454"/>
+  <text x="90" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="114" y="211" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Write the formula</text>
+  <rect x="425" y="170" width="350" height="370" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="455" cy="204" r="13" fill="#F39454"/>
+  <text x="455" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="479" y="211" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Place it in the Name Manager</text>
+  <rect x="790" y="170" width="350" height="370" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="820" cy="204" r="13" fill="#F39454"/>
+  <text x="820" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="844" y="211" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Use the name in an object</text>
+  <text x="84" y="244" font-size="15" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Type it in a cell, as usual</text>
+  <rect x="84" y="262" width="302" height="34" rx="0" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <line x1="122" y1="262" x2="122" y2="296" stroke="#D7D8D8"/>
+  <text x="103" y="285" font-size="16" font-weight="400" fill="#141421" text-anchor="middle" font-family="Cambria, 'Times New Roman', serif" font-style="italic" xml:space="preserve">fx</text>
+  <text x="134" y="285" font-size="15" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SUM( IF( …</text>
+  <rect x="250" y="268" width="1.6" height="22" fill="#141421"/>
+  <circle cx="94" cy="445" r="10" fill="#141421"/>
+  <text x="94" y="450" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">?</text>
+  <text x="114" y="450" font-size="16" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Returns a value?</text>
+  <g transform="translate(84 464)"><path d="M10 1 L19.5 18 H0.5 Z" fill="none" stroke="#141421" stroke-width="1.6" stroke-linejoin="round"/><rect x="9.2" y="7" width="1.6" height="6" fill="#141421"/><rect x="9.2" y="14.5" width="1.6" height="1.6" fill="#141421"/></g>
+  <text x="114" y="480" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Validate it yourself</text>
+  <text x="114" y="500" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">check the result in the cell</text>
+  <text x="449" y="250" font-size="15" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">a.</text>
+  <text x="469" y="250" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Copy it from the formula bar</text>
+  <rect x="731" y="233" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="732" y="253" width="22" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="743.0" y="249" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="677" y="233" width="48" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="678" y="253" width="46" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="701.0" y="249" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Ctrl</text>
+  <text x="449" y="284" font-size="15" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">b.</text>
+  <text x="469" y="284" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Leave the cell unchanged</text>
+  <rect x="715" y="267" width="40" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="716" y="287" width="38" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="735.0" y="283" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Esc</text>
+  <text x="449" y="318" font-size="15" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">c.</text>
+  <text x="469" y="318" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Open the Name Manager</text>
+  <rect x="723" y="301" width="32" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="724" y="321" width="30" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="739.0" y="317" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">F3</text>
+  <rect x="669" y="301" width="48" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="670" y="321" width="46" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="693.0" y="317" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Ctrl</text>
+  <text x="449" y="352" font-size="15" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">d.</text>
+  <text x="469" y="352" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Create a new name</text>
+  <rect x="707" y="335" width="48" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="708" y="355" width="46" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="731.0" y="351" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">New…</text>
+  <text x="449" y="386" font-size="15" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">e.</text>
+  <text x="469" y="386" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Paste it into Refers to</text>
+  <rect x="731" y="369" width="24" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="732" y="389" width="22" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="743.0" y="385" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">V</text>
+  <rect x="677" y="369" width="48" height="24" rx="4" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="678" y="389" width="46" height="3" rx="1" fill="#D7D8D8"/>
+  <text x="701.0" y="385" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Ctrl</text>
+  <circle cx="459" cy="445" r="10" fill="#141421"/>
+  <text x="459" y="450" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">?</text>
+  <text x="479" y="450" font-size="16" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Performs an action?</text>
+  <g transform="translate(449 464)"><path d="M10 1 L19.5 18 H0.5 Z" fill="none" stroke="#141421" stroke-width="1.6" stroke-linejoin="round"/><rect x="9.2" y="7" width="1.6" height="6" fill="#141421"/><rect x="9.2" y="14.5" width="1.6" height="1.6" fill="#141421"/></g>
+  <text x="479" y="480" font-size="15" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Let the Name Manager validate it</text>
+  <text x="479" y="500" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">click in Refers to: Excel outlines the range</text>
+  <text x="814" y="244" font-size="15" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Anywhere a reference is accepted</text>
+  <text x="814" y="290" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">A formula</text>
+  <rect x="814" y="298" width="93.8" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="824" y="317" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= udf_YTD</text>
+  <text x="814" y="356" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">A chart series</text>
+  <rect x="814" y="364" width="118.39999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="824" y="383" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">cse_bu_sales</text>
+  <text x="814" y="422" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">A PivotTable source</text>
+  <rect x="814" y="430" width="118.39999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="824" y="449" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">cse_bu_sales</text>
+  <text x="60" y="596" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Validate values in the cell, actions in the Name Manager.</text>
+</svg>
