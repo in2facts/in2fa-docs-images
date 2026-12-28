@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="TOROW and TOCOL flatten a 2 by 3 array into one row or one column, read row by row or column by column">
+  <title>TOROW and TOCOL flatten a 2 by 3 array into one row or one column, read row by row or column by column</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Reshaping &amp; combining</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">TOROW &amp; TOCOL: flatten an array<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">TOROW turns an array into one row, TOCOL into one column; you choose the reading order.</text>
+  <text x="60" y="210" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">array</text>
+  <rect x="60" y="222" width="56" height="44" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88.0" y="249.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="116" y="222" width="56" height="44" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="144.0" y="249.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="172" y="222" width="56" height="44" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="200.0" y="249.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="60" y="266" width="56" height="44" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88.0" y="293.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="116" y="266" width="56" height="44" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="144.0" y="293.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="172" y="266" width="56" height="44" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="200.0" y="293.0" font-size="16" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <rect x="60" y="222" width="168" height="88" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <rect x="60" y="328" width="14" height="10" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="80" y="337" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">row 1</text>
+  <rect x="130" y="328" width="14" height="10" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="150" y="337" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">row 2</text>
+  <path d="M244 266 H330" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="350" y="210" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= TOROW( array )</text>
+  <rect x="350" y="222" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="372.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="394" y="222" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="438" y="222" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="460.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="482" y="222" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="504.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="526" y="222" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="548.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="570" y="222" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="592.0" y="245.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="350" y="278" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">row by row (default)</text>
+  <text x="350" y="320" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= TOROW( array, , TRUE )</text>
+  <rect x="350" y="332" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="372.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="394" y="332" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="438" y="332" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="460.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="482" y="332" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="504.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="526" y="332" width="44" height="36" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="548.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="570" y="332" width="44" height="36" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="592.0" y="355.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="350" y="388" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">column by column: scan_by_column = TRUE</text>
+  <text x="720" y="210" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= TOCOL( array )</text>
+  <rect x="720" y="222" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="242.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="720" y="252" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="272.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="720" y="282" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="302.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="720" y="312" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="332.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="720" y="342" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="362.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="720" y="372" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="748.0" y="392.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="720" y="418" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">row by row</text>
+  <text x="940" y="210" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= TOCOL( array, , TRUE )</text>
+  <rect x="940" y="222" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="242.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="940" y="252" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="272.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="940" y="282" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="302.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="940" y="312" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="332.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="940" y="342" width="56" height="30" rx="0" fill="#FCDCC6" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="362.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="940" y="372" width="56" height="30" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="968.0" y="392.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="940" y="418" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">column by column</text>
+  <rect x="60" y="440" width="1080" height="164" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="472" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">ignore: skip blanks and errors</text>
+  <circle cx="94" cy="498" r="9" fill="#F39454"/>
+  <text x="94" y="503" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">0</text>
+  <text x="110" y="503" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">keep everything (default)</text>
+  <circle cx="94" cy="523" r="9" fill="#F39454"/>
+  <text x="94" y="528" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="110" y="528" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">skip blanks</text>
+  <circle cx="94" cy="548" r="9" fill="#F39454"/>
+  <text x="94" y="553" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="110" y="553" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">skip errors</text>
+  <circle cx="94" cy="573" r="9" fill="#F39454"/>
+  <text x="94" y="578" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="110" y="578" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">skip blanks and errors</text>
+  <text x="400" y="470" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">array</text>
+  <rect x="400" y="480" width="76" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="438.0" y="500" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Laptop</text>
+  <rect x="476" y="480" width="76" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="514.0" y="500" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Mouse</text>
+  <rect x="552" y="480" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="590.0" y="500" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">#N/A</text>
+  <rect x="400" y="510" width="76" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="438.0" y="530" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Monitor</text>
+  <rect x="476" y="510" width="76" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="514.0" y="530" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve"></text>
+  <rect x="552" y="510" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="590.0" y="530" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">#N/A</text>
+  <text x="400" y="562" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the blank cell and both #N/A are skipped</text>
+  <path d="M644 510 H788" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="716" y="500" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TOCOL( array, 3 )</text>
+  <rect x="808" y="480" width="90" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="818" y="500" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <rect x="808" y="510" width="90" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="818" y="530" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Mouse</text>
+  <rect x="808" y="540" width="90" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="818" y="560" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <rect x="808" y="480" width="90" height="90" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="918" y="516" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Only real values are left,</text>
+  <text x="918" y="536" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">ready for UNIQUE and SORT.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Flatten first, then clean: ignore = 3 removes the #N/A that HSTACK pads with.</text>
+</svg>
