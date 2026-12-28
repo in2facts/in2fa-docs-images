@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Appendix: a cheat sheet with every function of the training grouped by part and marked TABLE or SCALAR VALUE, and a practice template with Data, PasteZone and Practice sheets plus a checklist">
+  <title>Appendix: a cheat sheet with every function of the training grouped by part and marked TABLE or SCALAR VALUE, and a practice template with Data, PasteZone and Practice sheets plus a checklist</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Appendix</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Take-home references<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Two things to keep after the training: a one-page cheat sheet and a practice template for your own data.</text>
+  <rect x="60" y="172" width="680" height="420" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="86" cy="202" r="12" fill="#F39454"/>
+  <text x="86" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="108" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Cheat sheet</text>
+  <text x="220" y="208" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">every function: syntax and a worked example, on one page</text>
+  <rect x="80" y="226" width="640" height="30" rx="4" fill="#F6F6F6"/>
+  <text x="94" y="246" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B9#</text>
+  <text x="132" y="246" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">the spill operator: the full, current spill range of the formula in B9</text>
+  <rect x="80" y="272" width="150" height="62" rx="4" fill="#141421"/>
+  <text x="92" y="290" font-size="11" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Part 1</text>
+  <text x="92" y="308" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Filtering</text>
+  <text x="92" y="325" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">&amp; sorting</text>
+  <rect x="80" y="346" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="90" y="364" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">UNIQUE</text>
+  <rect x="200" y="350" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="211.0" y="364" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="90" y="392" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORT</text>
+  <rect x="200" y="378" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="211.0" y="392" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="80" y="402" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="90" y="420" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORTBY</text>
+  <rect x="200" y="406" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="211.0" y="420" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="90" y="448" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">FILTER</text>
+  <rect x="200" y="434" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="211.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="240" y="272" width="150" height="62" rx="4" fill="#141421"/>
+  <text x="252" y="290" font-size="11" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Part 2</text>
+  <text x="252" y="308" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Reshaping</text>
+  <text x="252" y="325" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">&amp; combining</text>
+  <rect x="240" y="346" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="250" y="364" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">VSTACK</text>
+  <rect x="360" y="350" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="364" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="250" y="392" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">HSTACK</text>
+  <rect x="360" y="378" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="392" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="240" y="402" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="250" y="420" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TRIMRANGE</text>
+  <rect x="360" y="406" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="420" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="250" y="448" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSECOLS</text>
+  <rect x="360" y="434" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="240" y="458" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="250" y="476" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSEROWS</text>
+  <rect x="360" y="462" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="476" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="250" y="504" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TOROW</text>
+  <rect x="360" y="490" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="504" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="240" y="514" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="250" y="532" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TOCOL</text>
+  <rect x="360" y="518" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="371.0" y="532" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="400" y="272" width="150" height="62" rx="4" fill="#141421"/>
+  <text x="412" y="290" font-size="11" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Part 3</text>
+  <text x="412" y="308" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Text processing</text>
+  <text x="412" y="325" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">&amp; iteration</text>
+  <rect x="400" y="346" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="410" y="364" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTSPLIT</text>
+  <rect x="520" y="350" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="531.0" y="364" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="410" y="392" font-size="13" font-weight="400" fill="#A9AAAA" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTJOIN</text>
+  <text x="474.4" y="392" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="start" font-style="italic" xml:space="preserve">companion</text>
+  <rect x="400" y="402" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="410" y="420" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAP</text>
+  <rect x="520" y="406" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="531.0" y="420" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="410" y="448" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SCAN</text>
+  <rect x="520" y="434" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="531.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="400" y="458" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="410" y="476" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAKEARRAY</text>
+  <rect x="520" y="462" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="531.0" y="476" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="560" y="272" width="150" height="62" rx="4" fill="#141421"/>
+  <text x="572" y="290" font-size="11" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">Part 4</text>
+  <text x="572" y="308" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Custom functions</text>
+  <text x="572" y="325" font-size="13" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">&amp; reporting</text>
+  <rect x="560" y="346" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="570" y="364" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LAMBDA</text>
+  <rect x="668" y="350" width="34" height="19" rx="9.5" fill="#E3E3E3"/>
+  <text x="685.0" y="364" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T/S</text>
+  <text x="570" y="392" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">REDUCE</text>
+  <rect x="680" y="378" width="22" height="19" rx="9.5" fill="#FDE9DC"/>
+  <text x="691.0" y="392" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">S</text>
+  <rect x="560" y="402" width="150" height="26" rx="0" fill="#FAFAFA"/>
+  <text x="570" y="420" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">GROUPBY</text>
+  <rect x="680" y="406" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="691.0" y="420" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="570" y="448" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">PIVOTBY</text>
+  <rect x="680" y="434" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="691.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="80" y="556" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="91.0" y="570" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="108" y="570" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">returns a TABLE (spills)</text>
+  <rect x="270" y="556" width="22" height="19" rx="9.5" fill="#FDE9DC"/>
+  <text x="281.0" y="570" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">S</text>
+  <text x="298" y="570" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">returns a SCALAR VALUE</text>
+  <rect x="458" y="556" width="34" height="19" rx="9.5" fill="#E3E3E3"/>
+  <text x="475.0" y="570" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T/S</text>
+  <text x="498" y="570" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">LAMBDA: either, by its calculation</text>
+  <rect x="770" y="172" width="370" height="420" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="796" cy="202" r="12" fill="#F39454"/>
+  <text x="796" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="818" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Practice template</text>
+  <text x="790" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the case-study workbook, on your own data</text>
+  <rect x="790" y="252" width="104" height="92" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="262" width="21" height="12" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="821" y="262" width="21" height="12" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="842" y="262" width="21" height="12" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="863" y="262" width="21" height="12" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="821" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="842" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="863" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="821" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="842" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="863" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="298" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="821" y="298" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="842" y="298" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="863" y="298" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="310" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="821" y="310" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="842" y="310" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="863" y="310" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="262" width="84" height="60" rx="0" fill="none" stroke="#217346" stroke-width="1.4"/>
+  <text x="842.0" y="338" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblData</text>
+  <rect x="798" y="344" width="88" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="798" y="362" width="88" height="4" rx="0" fill="#217346"/>
+  <text x="842.0" y="360" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Data</text>
+  <rect x="903" y="252" width="104" height="92" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="913" y="262" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="934" y="262" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="955" y="262" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="976" y="262" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="913" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="934" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="955" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="976" y="274" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="913" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="934" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="955" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="976" y="286" width="21" height="12" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="913" y="298" width="84" height="26" fill="none" stroke="#A9AAAA" stroke-dasharray="3 3"/>
+  <text x="955" y="315" font-size="10" font-weight="400" fill="#A9AAAA" text-anchor="middle" font-style="italic" xml:space="preserve">blank rows</text>
+  <text x="955.0" y="338" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B3:H1000</text>
+  <rect x="911" y="344" width="88" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="955.0" y="360" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">PasteZone</text>
+  <rect x="1016" y="252" width="104" height="92" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1026" y="276" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">fx</text>
+  <rect x="1044" y="267" width="66" height="12" rx="2" fill="#C9DCE7"/>
+  <text x="1026" y="296" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">fx</text>
+  <rect x="1044" y="287" width="66" height="12" rx="2" fill="#C9DCE7"/>
+  <text x="1026" y="316" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">fx</text>
+  <rect x="1044" y="307" width="66" height="12" rx="2" fill="#C9DCE7"/>
+  <text x="1068.0" y="338" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">1 formula / prompt</text>
+  <rect x="1024" y="344" width="88" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1068.0" y="360" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">Practice</text>
+  <text x="790" y="404" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Practice checklist</text>
+  <text x="1048" y="404" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">spills</text>
+  <text x="1100" y="404" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">+ 1 row</text>
+  <text x="790" y="432" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Part 1</text>
+  <text x="846" y="432" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">7 prompts</text>
+  <rect x="1040" y="420" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <path d="M1043 428 l4 4 l7 -9" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <rect x="1092" y="420" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <path d="M1095 428 l4 4 l7 -9" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="790" y="458" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Part 2</text>
+  <text x="846" y="458" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">5 prompts</text>
+  <rect x="1040" y="446" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <path d="M1043 454 l4 4 l7 -9" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <rect x="1092" y="446" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <path d="M1095 454 l4 4 l7 -9" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <text x="790" y="484" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Part 3</text>
+  <text x="846" y="484" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">4 prompts</text>
+  <rect x="1040" y="472" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <path d="M1043 480 l4 4 l7 -9" fill="none" stroke="#F39454" stroke-width="2.2"/>
+  <rect x="1092" y="472" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <text x="790" y="510" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Part 4</text>
+  <text x="846" y="510" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">5 prompts</text>
+  <rect x="1040" y="498" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="1092" y="498" width="16" height="16" rx="2" fill="#FFFFFF" stroke="#70706F" stroke-width="1"/>
+  <rect x="790" y="530" width="330" height="46" rx="4" fill="#FDE9DC"/>
+  <text x="804" y="550" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The pass test for every prompt:</text>
+  <text x="804" y="568" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">add a row to tblData, does the spill grow?</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Look a function up on the cheat sheet, then practice it until the spill grows on its own.</text>
+</svg>
