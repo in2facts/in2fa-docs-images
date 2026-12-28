@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="SORTBY returns one array, ordered by another array paired row by row">
+  <title>SORTBY returns one array, ordered by another array paired row by row</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="640" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">SORTBY: show one column, sort by another<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The array you return and the array you sort by are different; SORTBY pairs them row by row.</text>
+  <rect x="60" y="170" width="510" height="400" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="90" cy="204" r="13" fill="#F39454"/>
+  <text x="90" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="112" y="211" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">One table</text>
+  <text x="84" y="236" font-size="14" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">return Product, order by Revenue</text>
+  <rect x="630" y="170" width="510" height="400" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="660" cy="204" r="13" fill="#F39454"/>
+  <text x="660" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="682" y="211" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Two tables</text>
+  <text x="654" y="236" font-size="14" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">return Region, order by a priority kept elsewhere</text>
+  <rect x="84" y="250" width="410.0" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="94" y="269" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORTBY( tblSales[Product], tblSales[Revenue], -1 )</text>
+  <text x="84" y="292" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">array</text>
+  <text x="84" y="308" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">returned</text>
+  <rect x="84" y="318" width="104" height="28" rx="0" fill="#141421"/>
+  <text x="94" y="337" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Product</text>
+  <rect x="84" y="346" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="94" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <rect x="84" y="374" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="94" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <rect x="84" y="402" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="94" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Mouse</text>
+  <rect x="84" y="430" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="94" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <rect x="84" y="458" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="94" y="477" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Webcam</text>
+  <rect x="84" y="318" width="104" height="168" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="188" y="292" font-size="12" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">by_array1</text>
+  <text x="188" y="308" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">sorted on, -1</text>
+  <rect x="188" y="318" width="78" height="28" rx="0" fill="#141421"/>
+  <text x="256" y="337" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="188" y="346" width="78" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="256" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,100</text>
+  <rect x="188" y="374" width="78" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="256" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <rect x="188" y="402" width="78" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="256" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">500</text>
+  <rect x="188" y="430" width="78" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="256" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">5,700</text>
+  <rect x="188" y="458" width="78" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="256" y="477" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">240</text>
+  <rect x="188" y="318" width="78" height="168" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <line x1="274" y1="416.0" x2="322" y2="416.0" stroke="#70706F" stroke-width="1.8" marker-end="url(#ah)"/>
+  <text x="382" y="336" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">spilled result</text>
+  <rect x="330" y="346" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="444" y="365" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">5,700</text>
+  <rect x="330" y="374" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <text x="444" y="393" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">2,850</text>
+  <rect x="330" y="402" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <text x="444" y="421" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">1,100</text>
+  <rect x="330" y="430" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Mouse</text>
+  <text x="444" y="449" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">500</text>
+  <rect x="330" y="458" width="104" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="477" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Webcam</text>
+  <text x="444" y="477" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">240</text>
+  <rect x="330" y="346" width="104" height="140" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="84" y="524" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Only Product is returned; Revenue just decides the order.</text>
+  <text x="84" y="544" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORT( tblSales[Product], 1, -1 ) would sort alphabetically instead</text>
+  <rect x="654" y="250" width="444.8" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="664" y="269" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORTBY( tblRegions[Region], tblRegionPriority[Priority] )</text>
+  <text x="654" y="292" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">tblRegions</text>
+  <text x="654" y="308" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Overview sheet</text>
+  <rect x="654" y="318" width="92" height="28" rx="0" fill="#141421"/>
+  <text x="664" y="337" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="654" y="346" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="664" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="654" y="374" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="664" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="654" y="402" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="664" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <rect x="654" y="430" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="664" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <rect x="654" y="318" width="92" height="140" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="806" y="292" font-size="12" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">tblRegionPriority</text>
+  <text x="806" y="308" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Strategy sheet</text>
+  <rect x="806" y="318" width="76" height="28" rx="0" fill="#141421"/>
+  <text x="872" y="337" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Priority</text>
+  <rect x="806" y="346" width="76" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="872" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2</text>
+  <rect x="806" y="374" width="76" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="872" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4</text>
+  <rect x="806" y="402" width="76" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="872" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1</text>
+  <rect x="806" y="430" width="76" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="872" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">3</text>
+  <rect x="806" y="318" width="76" height="140" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <line x1="750" y1="360.0" x2="802" y2="360.0" stroke="#F39454" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="750" y1="388.0" x2="802" y2="388.0" stroke="#F39454" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="750" y1="416.0" x2="802" y2="416.0" stroke="#F39454" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <line x1="750" y1="444.0" x2="802" y2="444.0" stroke="#F39454" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <text x="776" y="476" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">row = row</text>
+  <line x1="888" y1="402" x2="930" y2="402" stroke="#70706F" stroke-width="1.8" marker-end="url(#ah)"/>
+  <text x="984" y="336" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">spilled result</text>
+  <rect x="938" y="346" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="948" y="365" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <text x="1040" y="365" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="938" y="374" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="948" y="393" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <text x="1040" y="393" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">2</text>
+  <rect x="938" y="402" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="948" y="421" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <text x="1040" y="421" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">3</text>
+  <rect x="938" y="430" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="948" y="449" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <text x="1040" y="449" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">4</text>
+  <rect x="938" y="346" width="92" height="112" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <g transform="translate(654 510)"><path d="M10 1 L19.5 18 H0.5 Z" fill="none" stroke="#141421" stroke-width="1.6" stroke-linejoin="round"/><rect x="9.2" y="7" width="1.6" height="6" fill="#141421"/><rect x="9.2" y="14.5" width="1.6" height="1.6" fill="#141421"/></g>
+  <text x="684" y="524" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Paired by position, never by name.</text>
+  <text x="684" y="544" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Keep both tables in the same row order.</text>
+  <text x="60" y="612" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Show one column, sort by another, even when it lives in a different table.</text>
+</svg>
