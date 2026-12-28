@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1140" width="1400" height="1140" font-family="Circe, 'Segoe UI', Arial, sans-serif">
+  <title>When a spill can't happen: a value in the landing zone or an Excel table around the formula returns #SPILL! instead of the result</title>
+  <!-- in2Facts palette: Mirage #141421, Sandstone #70706F, Iron #D7D8D8, Smoke #F6F6F6, Nebula #C9DCE7, Mango #F39454 -->
+  <rect width="1400" height="1140" fill="#F6F6F6"/>
+
+  <!-- Title -->
+  <text x="60" y="80" font-size="40" font-weight="700" fill="#141421">When a spill can't happen<tspan fill="#F39454">_</tspan></text>
+  <text x="60" y="118" font-size="20" fill="#70706F">#SPILL! isn't a bad formula. The logic is fine; the room isn't.</text>
+
+  <!-- ============ Five rules ============ -->
+  <g font-size="16" fill="#141421">
+    <rect x="60" y="150" width="244" height="220" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+    <circle cx="182" cy="200" r="28" fill="#F39454"/>
+    <circle cx="182" cy="200" r="14" fill="none" stroke="#141421" stroke-width="3.5"/>
+    <path d="M172 190 L192 210" stroke="#141421" stroke-width="3.5"/>
+    <text x="182" y="256" font-size="18" font-weight="700" text-anchor="middle">Spill needs space</text>
+    <text x="182" y="288" text-anchor="middle">Anything in the landing</text>
+    <text x="182" y="310" text-anchor="middle">zone returns <tspan font-weight="700" fill="#F39454">#SPILL!</tspan></text>
+    <text x="182" y="332" text-anchor="middle">and nothing else.</text>
+
+    <rect x="319" y="150" width="244" height="220" rx="12" fill="#FFFFFF" stroke="#141421" stroke-width="2"/>
+    <circle cx="441" cy="200" r="28" fill="#141421"/>
+    <path d="M428 200 L437 209 L455 191" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="441" y="256" font-size="18" font-weight="700" text-anchor="middle">The logic is fine</text>
+    <text x="441" y="288" text-anchor="middle">The room is blocked,</text>
+    <text x="441" y="310" text-anchor="middle">not the formula. Clear it</text>
+    <text x="441" y="332" text-anchor="middle">and the answer appears.</text>
+
+    <rect x="578" y="150" width="244" height="220" rx="12" fill="#FFFFFF" stroke="#70706F" stroke-width="2"/>
+    <circle cx="700" cy="200" r="28" fill="#70706F"/>
+    <rect x="686" y="188" width="28" height="24" fill="none" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M686 196 H714 M686 204 H714 M700 188 V212" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="700" y="256" font-size="18" font-weight="700" text-anchor="middle">Tables can't hold spills</text>
+    <text x="700" y="288" text-anchor="middle">A table column holds</text>
+    <text x="700" y="310" text-anchor="middle">one value per row,</text>
+    <text x="700" y="332" text-anchor="middle">by design.</text>
+
+    <rect x="837" y="150" width="244" height="220" rx="12" fill="#FFFFFF" stroke="#70706F" stroke-width="2"/>
+    <circle cx="959" cy="200" r="28" fill="#141421"/>
+    <path d="M959 186 V214 M945 192 H973 M945 192 L939 204 H951 Z M973 192 L967 204 H979 Z M951 214 H967" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+    <text x="959" y="256" font-size="18" font-weight="700" text-anchor="middle">Tables vs. open grid</text>
+    <text x="959" y="288" text-anchor="middle">Tables for the records</text>
+    <text x="959" y="310" text-anchor="middle">you maintain; open grid</text>
+    <text x="959" y="332" text-anchor="middle">for calculated results.</text>
+
+    <rect x="1096" y="150" width="244" height="220" rx="12" fill="#C9DCE7"/>
+    <circle cx="1218" cy="200" r="28" fill="#141421"/>
+    <path d="M1206 212 L1230 188 M1230 188 H1218 M1230 188 V200 M1206 212 H1218 M1206 212 V200" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="1230" cy="188" r="4" fill="#F39454"/>
+    <text x="1218" y="256" font-size="18" font-weight="700" text-anchor="middle">Give it its own space</text>
+    <text x="1218" y="288" text-anchor="middle">An empty area or its</text>
+    <text x="1218" y="310" text-anchor="middle">own sheet. Keep the</text>
+    <text x="1218" y="332" text-anchor="middle">landing zone clear.</text>
+  </g>
+
+  <!-- ============ Panel A: blocked spill ============ -->
+  <rect x="60" y="400" width="1280" height="300" rx="12" fill="#FFFFFF" stroke="#F39454" stroke-width="2.5"/>
+  <rect x="80" y="384" width="220" height="36" rx="18" fill="#F39454"/>
+  <text x="190" y="409" font-size="19" font-weight="700" fill="#141421" text-anchor="middle">Blocked spill</text>
+
+  <g font-size="17" fill="#141421">
+    <rect x="90" y="446" width="710" height="226" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+    <rect x="90" y="446" width="710" height="36" fill="#F6F6F6"/>
+    <rect x="100" y="452" width="34" height="24" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+    <text x="117" y="470" font-style="italic" fill="#70706F" text-anchor="middle">fx</text>
+    <text x="146" y="471" font-weight="700">=FILTER(Table1, Table1[Amount]&gt;0)</text>
+    <rect x="90" y="482" width="710" height="30" fill="#F6F6F6"/>
+    <path d="M90 482 H800 M90 512 H800 M90 544 H800 M90 576 H800 M90 608 H800 M90 640 H800 M130 482 V672 M300 482 V672 M470 482 V672 M640 482 V672" stroke="#D7D8D8" stroke-width="1.5"/>
+    <g text-anchor="middle" fill="#70706F">
+      <text x="215" y="503">A</text><text x="385" y="503">B</text><text x="555" y="503">C</text><text x="720" y="503">D</text>
+      <text x="110" y="534">1</text><text x="110" y="566">2</text><text x="110" y="598">3</text><text x="110" y="630">4</text><text x="110" y="662">5</text>
+    </g>
+    <rect x="301" y="577" width="168" height="30" fill="#F39454" fill-opacity="0.35"/>
+    <text x="385" y="598" font-weight="700" text-anchor="middle">125</text>
+    <rect x="130" y="512" width="510" height="160" fill="none" stroke="#F39454" stroke-width="3" stroke-dasharray="9 6"/>
+    <rect x="131" y="513" width="168" height="30" fill="#FFFFFF" stroke="#141421" stroke-width="3"/>
+    <text x="215" y="534" font-weight="700" fill="#F39454" text-anchor="middle">#SPILL!</text>
+  </g>
+
+  <path d="M830 560 H880 M866 546 L882 560 L866 574" fill="none" stroke="#F39454" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="910" y="500" font-size="30" font-weight="700" fill="#F39454">#SPILL!</text>
+  <text x="910" y="540" font-size="18" fill="#141421">One value in B3 blocks the whole</text>
+  <text x="910" y="566" font-size="18" fill="#141421">result. Excel shows the landing</text>
+  <text x="910" y="592" font-size="18" fill="#141421">zone with a dashed border.</text>
+  <text x="910" y="636" font-size="18" font-weight="700" fill="#141421">Fix: <tspan font-weight="400">clear B3 or move the formula.</tspan></text>
+
+  <!-- ============ Panel B: table blocks spill ============ -->
+  <rect x="60" y="730" width="1280" height="300" rx="12" fill="#FFFFFF" stroke="#70706F" stroke-width="2.5"/>
+  <rect x="80" y="714" width="260" height="36" rx="18" fill="#70706F"/>
+  <text x="210" y="739" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="middle">Table blocks spill</text>
+
+  <g font-size="17" fill="#141421">
+    <rect x="90" y="776" width="710" height="226" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="2"/>
+    <rect x="90" y="776" width="710" height="36" fill="#F6F6F6"/>
+    <rect x="100" y="782" width="34" height="24" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1.5"/>
+    <text x="117" y="800" font-style="italic" fill="#70706F" text-anchor="middle">fx</text>
+    <text x="146" y="801" font-weight="700">=UNIQUE(Table1[Category])</text>
+    <rect x="90" y="812" width="710" height="30" fill="#F6F6F6"/>
+    <rect x="130" y="842" width="510" height="32" fill="#141421"/>
+    <rect x="130" y="874" width="510" height="128" fill="#C9DCE7" fill-opacity="0.5"/>
+    <path d="M90 842 H800 M90 874 H800 M90 906 H800 M90 938 H800 M90 970 H800 M130 812 V1002 M300 812 V1002 M470 812 V1002 M640 812 V1002" stroke="#D7D8D8" stroke-width="1.5"/>
+    <g text-anchor="middle" fill="#70706F">
+      <text x="215" y="833">A</text><text x="385" y="833">B</text><text x="555" y="833">C</text><text x="720" y="833">D</text>
+      <text x="110" y="864">1</text><text x="110" y="896">2</text><text x="110" y="928">3</text><text x="110" y="960">4</text><text x="110" y="992">5</text>
+    </g>
+    <g font-weight="700" fill="#FFFFFF"><text x="142" y="864">Client</text><text x="312" y="864">Category</text><text x="482" y="864">Unique list</text></g>
+    <text x="142" y="896">Acme</text><text x="312" y="896">Hardware</text>
+    <text x="142" y="928">Bravo</text><text x="312" y="928">Software</text>
+    <text x="142" y="960">Cedar</text><text x="312" y="960">Hardware</text>
+    <text x="142" y="992">Delta</text><text x="312" y="992">Services</text>
+    <g font-weight="700" fill="#F39454"><text x="482" y="896">#SPILL!</text><text x="482" y="928">#SPILL!</text><text x="482" y="960">#SPILL!</text><text x="482" y="992">#SPILL!</text></g>
+  </g>
+
+  <path d="M830 890 H880 M866 876 L882 890 L866 904" fill="none" stroke="#70706F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="910" y="830" font-size="30" font-weight="700" fill="#F39454">#SPILL!</text>
+  <text x="910" y="870" font-size="18" fill="#141421">Tables are built for one value per</text>
+  <text x="910" y="896" font-size="18" fill="#141421">row. A spilled array doesn't fit</text>
+  <text x="910" y="922" font-size="18" fill="#141421">inside a table column.</text>
+  <text x="910" y="966" font-size="18" font-weight="700" fill="#141421">Fix: <tspan font-weight="400">put the formula outside the table.</tspan></text>
+
+  <!-- ============ Footer ============ -->
+  <rect x="60" y="1056" width="1280" height="64" rx="32" fill="#141421"/>
+  <circle cx="106" cy="1088" r="22" fill="#FFFFFF"/>
+  <path d="M106 1073 L110 1082 L120 1083 L113 1089 L115 1099 L106 1094 L97 1099 L99 1089 L92 1083 L102 1082 Z" fill="#F39454"/>
+  <text x="700" y="1096" font-size="23" font-weight="700" fill="#FFFFFF" text-anchor="middle">One formula. One complete answer<tspan fill="#F39454">.</tspan> <tspan font-weight="400">Give it space and it will deliver.</tspan></text>
+</svg>
