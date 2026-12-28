@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="TEXTJOIN merges the staff column into one text; TEXTSPLIT splits it into Name, Department and Location">
+  <title>TEXTJOIN merges the staff column into one text; TEXTSPLIT splits it into Name, Department and Location</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Text processing &amp; iteration</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">TEXTSPLIT: one text into rows and columns<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Join the column into one text, then split it on two delimiters: one for columns, one for rows.</text>
+  <rect x="60" y="160" width="692.4" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="179" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= TEXTSPLIT( TEXTJOIN( CHAR( 10 ), TRUE, tblStaff[Raw text] ), " - ", CHAR( 10 ) )</text>
+  <circle cx="71" cy="224" r="11" fill="#F39454"/>
+  <text x="71" y="229" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="88" y="229" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblStaff[Raw text]</text>
+  <text x="60" y="256" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">18 rows of raw text</text>
+  <rect x="60" y="270" width="250" height="30" rx="0" fill="#141421"/>
+  <text x="70" y="290" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Raw text</text>
+  <rect x="60" y="300" width="250" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="70" y="320" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Jan Peeters - Marketing - Antwerp</text>
+  <rect x="60" y="330" width="250" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="70" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Sofie Willems - Sales - Ghent</text>
+  <rect x="60" y="360" width="250" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="70" y="380" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Bram Van Damme - IT - Brussels</text>
+  <rect x="60" y="390" width="250" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="185.0" y="410" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="60" y="420" width="250" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="70" y="440" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Kristof Lemmens - IT - Ghent</text>
+  <path d="M318 360 H372" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <circle cx="395" cy="224" r="11" fill="#F39454"/>
+  <text x="395" y="229" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="412" y="229" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTJOIN( CHAR( 10 ), TRUE, … )</text>
+  <text x="384" y="256" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one single text value</text>
+  <rect x="384" y="270" width="300" height="180" rx="0" fill="#FFFFFF" stroke="#141421" stroke-width="1.4"/>
+  <text x="398" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Jan Peeters</text>
+  <rect x="471.6" y="305" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="470.6" y="318" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="490.40000000000003" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Marketing</text>
+  <rect x="550.8000000000001" y="305" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="549.8000000000001" y="318" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="569.6" y="318" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Antwerp</text>
+  <rect x="618.8000000000001" y="305" width="16" height="18" rx="3" fill="#F39454"/>
+  <text x="626.8000000000001" y="318" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">↵</text>
+  <text x="398" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Sofie Willems</text>
+  <rect x="484.8" y="335" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="483.8" y="348" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="503.6" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Sales</text>
+  <rect x="537.6" y="335" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="536.6" y="348" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="556.4" y="348" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Ghent</text>
+  <rect x="592.4" y="335" width="16" height="18" rx="3" fill="#F39454"/>
+  <text x="600.4" y="348" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">↵</text>
+  <text x="398" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Bram Van Damme</text>
+  <rect x="491.4" y="365" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="490.4" y="378" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="510.2" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">IT</text>
+  <rect x="524.4" y="365" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="523.4" y="378" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="543.1999999999999" y="378" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Brussels</text>
+  <rect x="598.9999999999999" y="365" width="16" height="18" rx="3" fill="#F39454"/>
+  <text x="606.9999999999999" y="378" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">↵</text>
+  <text x="534.0" y="408" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <text x="398" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Kristof Lemmens</text>
+  <rect x="498.0" y="425" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="497.0" y="438" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="516.8" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">IT</text>
+  <rect x="531.0" y="425" width="17.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="530.0" y="438" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="549.8" y="438" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Ghent</text>
+  <path d="M692 360 H746" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <circle cx="771" cy="224" r="11" fill="#F39454"/>
+  <text x="771" y="229" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="788" y="229" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTSPLIT( …, " - ", CHAR( 10 ) )</text>
+  <text x="760" y="256" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">3 columns × 18 rows, spilled</text>
+  <rect x="760" y="270" width="132" height="30" rx="0" fill="#141421"/>
+  <text x="770" y="290" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Name</text>
+  <rect x="892" y="270" width="100" height="30" rx="0" fill="#141421"/>
+  <text x="902" y="290" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Department</text>
+  <rect x="992" y="270" width="92" height="30" rx="0" fill="#141421"/>
+  <text x="1002" y="290" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Location</text>
+  <rect x="760" y="300" width="132" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="770" y="320" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Jan Peeters</text>
+  <rect x="892" y="300" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="320" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Marketing</text>
+  <rect x="992" y="300" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1002" y="320" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Antwerp</text>
+  <rect x="760" y="330" width="132" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="770" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Sofie Willems</text>
+  <rect x="892" y="330" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Sales</text>
+  <rect x="992" y="330" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1002" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Ghent</text>
+  <rect x="760" y="360" width="132" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="770" y="380" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Bram Van Damme</text>
+  <rect x="892" y="360" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="380" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">IT</text>
+  <rect x="992" y="360" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1002" y="380" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Brussels</text>
+  <rect x="760" y="390" width="132" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826.0" y="410" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="892" y="390" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="942.0" y="410" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="992" y="390" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1038.0" y="410" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <rect x="760" y="420" width="132" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="770" y="440" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Kristof Lemmens</text>
+  <rect x="892" y="420" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="902" y="440" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">IT</text>
+  <rect x="992" y="420" width="92" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1002" y="440" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Ghent</text>
+  <rect x="760" y="270" width="324" height="180" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <rect x="384" y="466" width="25.799999999999997" height="18" rx="3" fill="#C9DCE7"/>
+  <text x="387" y="480" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="414" y="480" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">col_delimiter: starts a new column</text>
+  <rect x="674" y="466" width="16" height="18" rx="3" fill="#F39454"/>
+  <text x="682" y="479" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">↵</text>
+  <text x="698" y="480" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">row_delimiter CHAR( 10 ): starts a new row</text>
+  <rect x="60" y="500" width="1080" height="118" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="530" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">ignore_empty</text>
+  <text x="84" y="552" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTSPLIT( "Jan,,Ghent", "," )</text>
+  <text x="84" y="580" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">FALSE (default)</text>
+  <rect x="200" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="232.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Jan</text>
+  <rect x="264" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="296.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve"></text>
+  <rect x="328" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="360.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Ghent</text>
+  <text x="84" y="606" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="200" y="590" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="232.0" y="606" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Jan</text>
+  <rect x="264" y="590" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="296.0" y="606" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Ghent</text>
+  <line x1="600" y1="518" x2="600" y2="600" stroke="#D7D8D8"/>
+  <text x="624" y="530" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">pad_with</text>
+  <text x="624" y="552" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">rows with fewer parts are padded</text>
+  <rect x="624" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="656.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Jan</text>
+  <rect x="688" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="720.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">IT</text>
+  <rect x="752" y="564" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784.0" y="580" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Ghent</text>
+  <rect x="624" y="588" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="656.0" y="604" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Sofie</text>
+  <rect x="688" y="588" width="64" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="720.0" y="604" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">Sales</text>
+  <rect x="752" y="588" width="64" height="24" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784.0" y="604" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">#N/A</text>
+  <text x="840" y="580" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">default: #N/A</text>
+  <text x="840" y="604" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">pad_with "": an empty cell instead</text>
+  <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Join the column first, then split it once: one formula that grows with the table.</text>
+</svg>
