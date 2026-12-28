@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="PIVOTBY builds a region by product cross-table of revenue, with a Total row and a Total column">
+  <title>PIVOTBY builds a region by product cross-table of revenue, with a Total row and a Total column</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Custom functions &amp; reporting</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">PIVOTBY: a cross-table in one formula<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">PIVOTBY puts one field in the rows, another in the columns, and aggregates the values at each crossing.</text>
+  <rect x="60" y="160" width="807.1999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="179" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= PIVOTBY( CHOOSECOLS( B29#, 1 ), CHOOSECOLS( B29#, 2 ), CHOOSECOLS( B29#, 3 ), SUM, 0, 1, , 1 )</text>
+  <text x="60" y="234" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Like a PivotTable's areas</text>
+  <text x="60" y="264" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Rows</text>
+  <rect x="60" y="270" width="220" height="34" rx="4" fill="#FDE9DC" stroke="#F39454" stroke-width="1.4"/>
+  <text x="72" y="292" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Region</text>
+  <text x="268" y="292" font-size="11" font-weight="400" fill="#141421" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">row_fields</text>
+  <text x="60" y="330" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Columns</text>
+  <rect x="60" y="336" width="220" height="34" rx="4" fill="#D6E4F2" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="72" y="358" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Product</text>
+  <text x="268" y="358" font-size="11" font-weight="400" fill="#141421" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">col_fields</text>
+  <text x="60" y="396" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Values</text>
+  <rect x="60" y="402" width="220" height="34" rx="4" fill="#FFFFFF" stroke="#141421" stroke-width="1.4"/>
+  <text x="72" y="424" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sum of Revenue</text>
+  <text x="268" y="424" font-size="11" font-weight="400" fill="#141421" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">values + SUM</text>
+  <rect x="330" y="230" width="76" height="32" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="406" y="230" width="108" height="32" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="506" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Docking Station</text>
+  <rect x="514" y="230" width="80" height="32" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Laptop</text>
+  <rect x="594" y="230" width="80" height="32" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Monitor</text>
+  <rect x="674" y="230" width="80" height="32" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="746" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Keyboard</text>
+  <rect x="754" y="230" width="80" height="32" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Webcam</text>
+  <rect x="834" y="230" width="84" height="32" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="251" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">Total</text>
+  <rect x="330" y="262" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="282" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <rect x="406" y="262" width="108" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="506" y="282" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">900</text>
+  <rect x="514" y="262" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="282" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">10,450</text>
+  <rect x="594" y="262" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="282" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,760</text>
+  <rect x="674" y="262" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="746" y="282" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">900</text>
+  <rect x="754" y="262" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826" y="282" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">900</text>
+  <rect x="834" y="262" width="84" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="282" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">14,910</text>
+  <rect x="330" y="292" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="312" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <rect x="406" y="292" width="108" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="506" y="312" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,080</text>
+  <rect x="514" y="292" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="312" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">6,650</text>
+  <rect x="594" y="292" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="312" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">880</text>
+  <rect x="674" y="292" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="677" y="295" width="74" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="754" y="292" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826" y="312" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,050</text>
+  <rect x="834" y="292" width="84" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="312" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">9,660</text>
+  <rect x="330" y="322" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="342" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <rect x="406" y="322" width="108" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="409" y="325" width="102" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="514" y="322" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="342" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4,750</text>
+  <rect x="594" y="322" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="342" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <rect x="674" y="322" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="677" y="325" width="74" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="754" y="322" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="757" y="325" width="74" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="834" y="322" width="84" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="342" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">6,070</text>
+  <rect x="330" y="352" width="76" height="30" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="372" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <rect x="406" y="352" width="108" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="409" y="355" width="102" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="514" y="352" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="372" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4,750</text>
+  <rect x="594" y="352" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="372" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,640</text>
+  <rect x="674" y="352" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="746" y="372" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,125</text>
+  <rect x="754" y="352" width="80" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="757" y="355" width="74" height="24" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="834" y="352" width="84" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="372" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">8,515</text>
+  <rect x="330" y="382" width="76" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="340" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Total</text>
+  <rect x="406" y="382" width="108" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="506" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">1,980</text>
+  <rect x="514" y="382" width="80" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="586" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">26,600</text>
+  <rect x="594" y="382" width="80" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="666" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">6,600</text>
+  <rect x="674" y="382" width="80" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="746" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">2,025</text>
+  <rect x="754" y="382" width="80" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">1,950</text>
+  <rect x="834" y="382" width="84" height="30" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="402" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">39,155</text>
+  <rect x="330" y="230" width="588" height="182" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="932" y="278" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">col_total_depth = 1</text>
+  <text x="932" y="296" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">adds the Total column</text>
+  <text x="330" y="434" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">row_total_depth = 1</text>
+  <text x="480" y="434" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">adds the Total row</text>
+  <rect x="330" y="448" width="28" height="14" fill="none" stroke="#F39454" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="368" y="460" font-size="12" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">blank cell: that combination never occurred, so PIVOTBY does not force a 0</text>
+  <rect x="60" y="500" width="1080" height="118" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="530" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">GROUPBY or PIVOTBY?</text>
+  <rect x="84" y="548" width="22" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="106" y="548" width="22" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="128" y="548" width="22" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="562" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="106" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="128" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="576" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="106" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="128" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="590" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="106" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="128" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="604" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="106" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="128" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="170" y="562" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">GROUPBY</text>
+  <text x="170" y="582" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one row per group</text>
+  <text x="170" y="600" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">= a field in Rows only</text>
+  <rect x="560" y="548" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="582" y="548" width="22" height="14" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="604" y="548" width="22" height="14" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="626" y="548" width="22" height="14" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="648" y="548" width="22" height="14" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="670" y="548" width="22" height="14" rx="0" fill="#D6E4F2" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="560" y="562" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="582" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="604" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="626" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="648" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="670" y="562" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="560" y="576" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="582" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="604" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="626" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="648" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="670" y="576" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="560" y="590" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="582" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="604" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="626" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="648" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="670" y="590" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="560" y="604" width="22" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="582" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="604" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="626" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="648" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="670" y="604" width="22" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="710" y="562" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">PIVOTBY</text>
+  <text x="710" y="582" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">rows × columns cross-table</text>
+  <text x="710" y="600" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">= fields in Rows and Columns</text>
+  <rect x="986.5" y="150" width="153.5" height="34" rx="17" fill="#F39454"/>
+  <text x="1063.25" y="173" font-family="Circe, 'Segoe UI', Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle"><tspan>Returns: </tspan><tspan font-weight="700">TABLE</tspan></text>
+  <text x="60" y="656" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Rows, columns and values in one formula: a PivotTable that never needs a Refresh.</text>
+</svg>
