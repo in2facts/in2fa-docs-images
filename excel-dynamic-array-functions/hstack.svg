@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="HSTACK pastes three single columns side by side into one 3-column array">
+  <title>HSTACK pastes three single columns side by side into one 3-column array</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Reshaping &amp; combining</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">HSTACK: paste columns side by side<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">HSTACK places each array to the right of the previous one, in the order you list them.</text>
+  <rect x="60" y="174" width="561.1999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="193" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= HSTACK( tblSales[Region], tblSales[Product], tblSales[Revenue] )</text>
+  <text x="60" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales[Region]</text>
+  <rect x="60" y="256" width="120" height="5" rx="0" fill="#141421"/>
+  <rect x="60" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="70" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="60" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="70" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="60" y1="309" x2="180" y2="309" stroke="#D7D8D8"/>
+  <rect x="60" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="70" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="60" y1="333" x2="180" y2="333" stroke="#D7D8D8"/>
+  <rect x="60" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="70" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <line x1="60" y1="357" x2="180" y2="357" stroke="#D7D8D8"/>
+  <rect x="60" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="70" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <line x1="60" y1="381" x2="180" y2="381" stroke="#D7D8D8"/>
+  <rect x="60" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="120.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="60" y1="399" x2="180" y2="399" stroke="#D7D8D8"/>
+  <rect x="60" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="70" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <line x1="60" y1="423" x2="180" y2="423" stroke="#D7D8D8"/>
+  <rect x="60" y="256" width="120" height="167" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="204" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales[Product]</text>
+  <rect x="204" y="256" width="120" height="5" rx="0" fill="#F39454"/>
+  <rect x="204" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="214" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Product</text>
+  <rect x="204" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="214" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="204" y1="309" x2="324" y2="309" stroke="#D7D8D8"/>
+  <rect x="204" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="214" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <line x1="204" y1="333" x2="324" y2="333" stroke="#D7D8D8"/>
+  <rect x="204" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="214" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <line x1="204" y1="357" x2="324" y2="357" stroke="#D7D8D8"/>
+  <rect x="204" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="214" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="204" y1="381" x2="324" y2="381" stroke="#D7D8D8"/>
+  <rect x="204" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="264.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="204" y1="399" x2="324" y2="399" stroke="#D7D8D8"/>
+  <rect x="204" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="214" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="204" y1="423" x2="324" y2="423" stroke="#D7D8D8"/>
+  <rect x="204" y="256" width="120" height="167" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="348" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales[Revenue]</text>
+  <rect x="348" y="256" width="120" height="5" rx="0" fill="#70706F"/>
+  <rect x="348" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="458" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="348" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="458" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="348" y1="309" x2="468" y2="309" stroke="#D7D8D8"/>
+  <rect x="348" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="458" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <line x1="348" y1="333" x2="468" y2="333" stroke="#D7D8D8"/>
+  <rect x="348" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="458" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">880</text>
+  <line x1="348" y1="357" x2="468" y2="357" stroke="#D7D8D8"/>
+  <rect x="348" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="458" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">3,800</text>
+  <line x1="348" y1="381" x2="468" y2="381" stroke="#D7D8D8"/>
+  <rect x="348" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="408.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="348" y1="399" x2="468" y2="399" stroke="#D7D8D8"/>
+  <rect x="348" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="458" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="348" y1="423" x2="468" y2="423" stroke="#D7D8D8"/>
+  <rect x="348" y="256" width="120" height="167" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <path d="M488 339.5 H586" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="537" y="329.5" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">HSTACK</text>
+  <text x="610" y="246" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">spilled result: 1 + 1 + 1 = 3 columns, 21 rows</text>
+  <rect x="610" y="256" width="120" height="5" rx="0" fill="#141421"/>
+  <rect x="610" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="620" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="610" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="620" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="610" y1="309" x2="730" y2="309" stroke="#D7D8D8"/>
+  <rect x="610" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="620" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="610" y1="333" x2="730" y2="333" stroke="#D7D8D8"/>
+  <rect x="610" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="620" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">South</text>
+  <line x1="610" y1="357" x2="730" y2="357" stroke="#D7D8D8"/>
+  <rect x="610" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="620" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <line x1="610" y1="381" x2="730" y2="381" stroke="#D7D8D8"/>
+  <rect x="610" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="670.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="610" y1="399" x2="730" y2="399" stroke="#D7D8D8"/>
+  <rect x="610" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="620" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">East</text>
+  <line x1="610" y1="423" x2="730" y2="423" stroke="#D7D8D8"/>
+  <rect x="730" y="256" width="120" height="5" rx="0" fill="#F39454"/>
+  <rect x="730" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="740" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Product</text>
+  <rect x="730" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="740" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="730" y1="309" x2="850" y2="309" stroke="#D7D8D8"/>
+  <rect x="730" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="740" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <line x1="730" y1="333" x2="850" y2="333" stroke="#D7D8D8"/>
+  <rect x="730" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="740" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Monitor</text>
+  <line x1="730" y1="357" x2="850" y2="357" stroke="#D7D8D8"/>
+  <rect x="730" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="740" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="730" y1="381" x2="850" y2="381" stroke="#D7D8D8"/>
+  <rect x="730" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="790.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="730" y1="399" x2="850" y2="399" stroke="#D7D8D8"/>
+  <rect x="730" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="740" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="730" y1="423" x2="850" y2="423" stroke="#D7D8D8"/>
+  <rect x="850" y="256" width="120" height="5" rx="0" fill="#70706F"/>
+  <rect x="850" y="261" width="120" height="24" rx="0" fill="#141421"/>
+  <text x="960" y="278" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="850" y="285" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="960" y="302" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="850" y1="309" x2="970" y2="309" stroke="#D7D8D8"/>
+  <rect x="850" y="309" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="960" y="326" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <line x1="850" y1="333" x2="970" y2="333" stroke="#D7D8D8"/>
+  <rect x="850" y="333" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="960" y="350" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">880</text>
+  <line x1="850" y1="357" x2="970" y2="357" stroke="#D7D8D8"/>
+  <rect x="850" y="357" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="960" y="374" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">3,800</text>
+  <line x1="850" y1="381" x2="970" y2="381" stroke="#D7D8D8"/>
+  <rect x="850" y="381" width="120" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="910.0" y="394" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="850" y1="399" x2="970" y2="399" stroke="#D7D8D8"/>
+  <rect x="850" y="399" width="120" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="960" y="416" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="850" y1="423" x2="970" y2="423" stroke="#D7D8D8"/>
+  <rect x="610" y="256" width="360" height="167" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="670.0" y="443" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">argument 1</text>
+  <text x="790.0" y="443" font-size="12" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">argument 2</text>
+  <text x="910.0" y="443" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">argument 3</text>
+  <rect x="60" y="458" width="1080" height="150" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="492" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Different heights?</text>
+  <text x="84" y="514" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">missing cells become #N/A</text>
+  <rect x="400" y="498" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="421.0" y="514" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="400" y="522" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="421.0" y="538" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="400" y="546" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="421.0" y="562" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="400" y="494" width="42" height="4" rx="0" fill="#141421"/>
+  <text x="421.0" y="590" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">3 rows</text>
+  <rect x="500" y="498" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="521.0" y="514" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="500" y="522" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="521.0" y="538" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="500" y="494" width="42" height="4" rx="0" fill="#F39454"/>
+  <text x="521.0" y="590" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">2 rows</text>
+  <path d="M586 534 H676" fill="none" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="630" y="524" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">HSTACK</text>
+  <rect x="700" y="498" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="721.0" y="514" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="742" y="498" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="763.0" y="514" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="700" y="522" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="721.0" y="538" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="742" y="522" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="763.0" y="538" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="700" y="546" width="42" height="24" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="721.0" y="562" font-size="11" font-weight="400" fill="#141421" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="742" y="546" width="42" height="24" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="763.0" y="562" font-size="11" font-weight="700" fill="#F39454" text-anchor="middle" xml:space="preserve">#N/A</text>
+  <rect x="700" y="494" width="42" height="4" rx="0" fill="#141421"/>
+  <rect x="742" y="494" width="42" height="4" rx="0" fill="#F39454"/>
+  <rect x="700" y="498" width="84" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="820" y="526" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The result is as tall as the tallest argument;</text>
+  <text x="820" y="546" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">shorter arguments are padded with #N/A.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Rows pair by position: give every argument the same number of rows, in the same order.</text>
+</svg>
