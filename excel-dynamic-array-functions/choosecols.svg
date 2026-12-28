@@ -1,0 +1,247 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="CHOOSECOLS keeps columns 1, 2, 3 and 7 of Data and drops the other three">
+  <title>CHOOSECOLS keeps columns 1, 2, 3 and 7 of Data and drops the other three</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Reshaping &amp; combining</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">CHOOSECOLS: keep only the columns you need<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">CHOOSECOLS returns the columns you list by number, in the order you list them.</text>
+  <rect x="60" y="174" width="282.4" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="193" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= CHOOSECOLS( Data, 1, 2, 3, 7 )</text>
+  <text x="60" y="228" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Data</text>
+  <rect x="60" y="262" width="92" height="24" rx="0" fill="#141421"/>
+  <text x="68" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Date</text>
+  <rect x="60" y="286" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="303" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">02-Mar-2026</text>
+  <line x1="60" y1="310" x2="152" y2="310" stroke="#D7D8D8"/>
+  <rect x="60" y="310" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">05-Mar-2026</text>
+  <line x1="60" y1="334" x2="152" y2="334" stroke="#D7D8D8"/>
+  <rect x="60" y="334" width="92" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="106.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="60" y1="352" x2="152" y2="352" stroke="#D7D8D8"/>
+  <rect x="60" y="352" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="369" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">22-Mar-2026</text>
+  <line x1="60" y1="376" x2="152" y2="376" stroke="#D7D8D8"/>
+  <rect x="152" y="262" width="64" height="24" rx="0" fill="#141421"/>
+  <text x="160" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="152" y="286" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="303" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="152" y1="310" x2="216" y2="310" stroke="#D7D8D8"/>
+  <rect x="152" y="310" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="152" y1="334" x2="216" y2="334" stroke="#D7D8D8"/>
+  <rect x="152" y="334" width="64" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="184.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="152" y1="352" x2="216" y2="352" stroke="#D7D8D8"/>
+  <rect x="152" y="352" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="369" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <line x1="152" y1="376" x2="216" y2="376" stroke="#D7D8D8"/>
+  <rect x="216" y="262" width="88" height="24" rx="0" fill="#141421"/>
+  <text x="224" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Salesperson</text>
+  <rect x="216" y="286" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="303" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <line x1="216" y1="310" x2="304" y2="310" stroke="#D7D8D8"/>
+  <rect x="216" y="310" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <line x1="216" y1="334" x2="304" y2="334" stroke="#D7D8D8"/>
+  <rect x="216" y="334" width="88" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="260.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="216" y1="352" x2="304" y2="352" stroke="#D7D8D8"/>
+  <rect x="216" y="352" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="369" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Dirk</text>
+  <line x1="216" y1="376" x2="304" y2="376" stroke="#D7D8D8"/>
+  <rect x="304" y="262" width="110" height="24" rx="0" fill="#A9AAAA"/>
+  <text x="312" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Product</text>
+  <rect x="304" y="286" width="110" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="312" y="303" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">Laptop</text>
+  <line x1="304" y1="310" x2="414" y2="310" stroke="#D7D8D8"/>
+  <rect x="304" y="310" width="110" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="312" y="327" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">Monitor</text>
+  <line x1="304" y1="334" x2="414" y2="334" stroke="#D7D8D8"/>
+  <rect x="304" y="334" width="110" height="18" rx="0" fill="#EFEFEF"/>
+  <text x="359.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="304" y1="352" x2="414" y2="352" stroke="#D7D8D8"/>
+  <rect x="304" y="352" width="110" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="312" y="369" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">Docking Station</text>
+  <line x1="304" y1="376" x2="414" y2="376" stroke="#D7D8D8"/>
+  <rect x="414" y="262" width="64" height="24" rx="0" fill="#A9AAAA"/>
+  <text x="470" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Quantity</text>
+  <rect x="414" y="286" width="64" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="470" y="303" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">3</text>
+  <line x1="414" y1="310" x2="478" y2="310" stroke="#D7D8D8"/>
+  <rect x="414" y="310" width="64" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="470" y="327" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">6</text>
+  <line x1="414" y1="334" x2="478" y2="334" stroke="#D7D8D8"/>
+  <rect x="414" y="334" width="64" height="18" rx="0" fill="#EFEFEF"/>
+  <text x="446.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="414" y1="352" x2="478" y2="352" stroke="#D7D8D8"/>
+  <rect x="414" y="352" width="64" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="470" y="369" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">5</text>
+  <line x1="414" y1="376" x2="478" y2="376" stroke="#D7D8D8"/>
+  <rect x="478" y="262" width="72" height="24" rx="0" fill="#A9AAAA"/>
+  <text x="542" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Unit Price</text>
+  <rect x="478" y="286" width="72" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="542" y="303" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">950</text>
+  <line x1="478" y1="310" x2="550" y2="310" stroke="#D7D8D8"/>
+  <rect x="478" y="310" width="72" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="542" y="327" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">220</text>
+  <line x1="478" y1="334" x2="550" y2="334" stroke="#D7D8D8"/>
+  <rect x="478" y="334" width="72" height="18" rx="0" fill="#EFEFEF"/>
+  <text x="514.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="478" y1="352" x2="550" y2="352" stroke="#D7D8D8"/>
+  <rect x="478" y="352" width="72" height="24" rx="0" fill="#EFEFEF"/>
+  <text x="542" y="369" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">180</text>
+  <line x1="478" y1="376" x2="550" y2="376" stroke="#D7D8D8"/>
+  <rect x="550" y="262" width="70" height="24" rx="0" fill="#141421"/>
+  <text x="612" y="279" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="550" y="286" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="612" y="303" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="550" y1="310" x2="620" y2="310" stroke="#D7D8D8"/>
+  <rect x="550" y="310" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="612" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <line x1="550" y1="334" x2="620" y2="334" stroke="#D7D8D8"/>
+  <rect x="550" y="334" width="70" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="585.0" y="347" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="550" y1="352" x2="620" y2="352" stroke="#D7D8D8"/>
+  <rect x="550" y="352" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="612" y="369" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">900</text>
+  <line x1="550" y1="376" x2="620" y2="376" stroke="#D7D8D8"/>
+  <rect x="60" y="262" width="560" height="114" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="106.0" cy="248" r="10" fill="#F39454"/>
+  <text x="106.0" y="253" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+  <circle cx="184.0" cy="248" r="10" fill="#F39454"/>
+  <text x="184.0" y="253" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <circle cx="260.0" cy="248" r="10" fill="#F39454"/>
+  <text x="260.0" y="253" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <circle cx="359.0" cy="248" r="10" fill="#D7D8D8"/>
+  <text x="359.0" y="253" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">4</text>
+  <circle cx="446.0" cy="248" r="10" fill="#D7D8D8"/>
+  <text x="446.0" y="253" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">5</text>
+  <circle cx="514.0" cy="248" r="10" fill="#D7D8D8"/>
+  <text x="514.0" y="253" font-size="12" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">6</text>
+  <circle cx="585.0" cy="248" r="10" fill="#F39454"/>
+  <text x="585.0" y="253" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">7</text>
+  <path d="M308 382 v6 H546 v-6" fill="none" stroke="#A9AAAA" stroke-width="1.4"/>
+  <text x="427.0" y="406" font-size="13" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">dropped</text>
+  <text x="60" y="458" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">result: 4 columns, same rows in the same order</text>
+  <rect x="60" y="470" width="92" height="24" rx="0" fill="#141421"/>
+  <text x="68" y="487" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Date</text>
+  <rect x="60" y="494" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="511" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">02-Mar-2026</text>
+  <line x1="60" y1="518" x2="152" y2="518" stroke="#D7D8D8"/>
+  <rect x="60" y="518" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="535" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">05-Mar-2026</text>
+  <line x1="60" y1="542" x2="152" y2="542" stroke="#D7D8D8"/>
+  <rect x="60" y="542" width="92" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="106.0" y="555" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="60" y1="560" x2="152" y2="560" stroke="#D7D8D8"/>
+  <rect x="60" y="560" width="92" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="68" y="577" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">22-Mar-2026</text>
+  <line x1="60" y1="584" x2="152" y2="584" stroke="#D7D8D8"/>
+  <rect x="152" y="470" width="64" height="24" rx="0" fill="#141421"/>
+  <text x="160" y="487" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
+  <rect x="152" y="494" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="511" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="152" y1="518" x2="216" y2="518" stroke="#D7D8D8"/>
+  <rect x="152" y="518" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="535" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">North</text>
+  <line x1="152" y1="542" x2="216" y2="542" stroke="#D7D8D8"/>
+  <rect x="152" y="542" width="64" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="184.0" y="555" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="152" y1="560" x2="216" y2="560" stroke="#D7D8D8"/>
+  <rect x="152" y="560" width="64" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="160" y="577" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">West</text>
+  <line x1="152" y1="584" x2="216" y2="584" stroke="#D7D8D8"/>
+  <rect x="216" y="470" width="88" height="24" rx="0" fill="#141421"/>
+  <text x="224" y="487" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Salesperson</text>
+  <rect x="216" y="494" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="511" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <line x1="216" y1="518" x2="304" y2="518" stroke="#D7D8D8"/>
+  <rect x="216" y="518" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="535" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <line x1="216" y1="542" x2="304" y2="542" stroke="#D7D8D8"/>
+  <rect x="216" y="542" width="88" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="260.0" y="555" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="216" y1="560" x2="304" y2="560" stroke="#D7D8D8"/>
+  <rect x="216" y="560" width="88" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="224" y="577" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Dirk</text>
+  <line x1="216" y1="584" x2="304" y2="584" stroke="#D7D8D8"/>
+  <rect x="304" y="470" width="70" height="24" rx="0" fill="#141421"/>
+  <text x="366" y="487" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="304" y="494" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="366" y="511" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <line x1="304" y1="518" x2="374" y2="518" stroke="#D7D8D8"/>
+  <rect x="304" y="518" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="366" y="535" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <line x1="304" y1="542" x2="374" y2="542" stroke="#D7D8D8"/>
+  <rect x="304" y="542" width="70" height="18" rx="0" fill="#FFFFFF"/>
+  <text x="339.0" y="555" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">⋮</text>
+  <line x1="304" y1="560" x2="374" y2="560" stroke="#D7D8D8"/>
+  <rect x="304" y="560" width="70" height="24" rx="0" fill="#FFFFFF"/>
+  <text x="366" y="577" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">900</text>
+  <line x1="304" y1="584" x2="374" y2="584" stroke="#D7D8D8"/>
+  <rect x="60" y="470" width="314" height="114" rx="0" fill="none" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="470" width="314" height="114" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <path d="M106.0 382 C 106.0 416, 106.0 400, 106.0 440" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M184.0 382 C 184.0 416, 184.0 400, 184.0 440" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M260.0 382 C 260.0 416, 260.0 400, 260.0 440" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M585.0 382 C 585.0 446, 339.0 400, 339.0 440" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="740" y="214" width="400" height="398" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="760" y="244" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Counting columns</text>
+  <text x="760" y="264" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">positive from the left, negative from the right</text>
+  <rect x="760" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="782.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="782.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−7</text>
+  <rect x="804" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="826.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="826.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−6</text>
+  <rect x="848" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="870.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="870.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−5</text>
+  <rect x="892" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="914.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4</text>
+  <text x="914.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−4</text>
+  <rect x="936" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="958.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5</text>
+  <text x="958.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−3</text>
+  <rect x="980" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1002.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="1002.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−2</text>
+  <rect x="1024" y="276" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1046.0" y="294" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">7</text>
+  <text x="1046.0" y="320" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">−1</text>
+  <text x="1078" y="294" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Data</text>
+  <text x="760" y="360" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Any order, repeats allowed</text>
+  <text x="760" y="382" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSECOLS( Data, 7, 1 )</text>
+  <rect x="960" y="346" width="66" height="22" rx="0" fill="#141421"/>
+  <text x="1018" y="361" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="960" y="368" width="66" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1018" y="383" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <rect x="960" y="390" width="66" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1018" y="405" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <rect x="1026" y="346" width="90" height="22" rx="0" fill="#141421"/>
+  <text x="1034" y="361" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Date</text>
+  <rect x="1026" y="368" width="90" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1034" y="383" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">02-Mar-2026</text>
+  <rect x="1026" y="390" width="90" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1034" y="405" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">05-Mar-2026</text>
+  <rect x="960" y="346" width="156" height="66" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="760" y="476" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The last column, whatever the width</text>
+  <text x="760" y="498" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">CHOOSECOLS( Data, -1 )</text>
+  <text x="760" y="520" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">−1 is always the right-most column.</text>
+  <rect x="760" y="536" width="66" height="22" rx="0" fill="#141421"/>
+  <text x="818" y="551" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="760" y="558" width="66" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="818" y="573" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">2,850</text>
+  <rect x="760" y="580" width="66" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="818" y="595" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1,320</text>
+  <rect x="760" y="536" width="66" height="66" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">CHOOSECOLS picks columns only: the rows stay exactly as they are in Data.</text>
+</svg>
