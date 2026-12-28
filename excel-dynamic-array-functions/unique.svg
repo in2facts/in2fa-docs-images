@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="UNIQUE returns each distinct value once, in order of first appearance">
-  <title>UNIQUE returns each distinct value once, in order of first appearance</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="UNIQUE returns the distinct values, or with exactly_once only the values that occur once">
+  <title>UNIQUE returns the distinct values, or with exactly_once only the values that occur once</title>
   <defs>
     <g id="brand-arrow">
       <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
@@ -10,8 +10,8 @@
   <rect x="0" y="0" width="1200" height="620" rx="0" fill="#F6F6F6"/>
   <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
   <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
-  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">UNIQUE: each value once<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
-  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">UNIQUE scans a column and spills every distinct value, in the order it first appears.</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">UNIQUE: distinct or unique<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">By default UNIQUE spills every distinct value; with exactly_once it keeps only the values that occur once.</text>
   <text x="60" y="184" font-size="13" font-weight="700" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales[Region]</text>
   <rect x="60" y="196" width="220" height="30" rx="0" fill="#141421"/>
   <text x="74" y="216" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Region</text>
