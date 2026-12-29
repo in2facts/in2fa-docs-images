@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Step A3: one MAKEARRAY recipe builds two 25 by 5 block-diagonal matrices, Average in B32 and Selected in G32, with ABS turning negative cost values into positive magnitudes">
+  <title>Step A3: one MAKEARRAY recipe builds two 25 by 5 block-diagonal matrices, Average in B32 and Selected in G32, with ABS turning negative cost values into positive magnitudes</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Step A3: two block-diagonal matrices<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">One MAKEARRAY recipe, run twice: once on Avg All into B32, once on Selected Comp into G32.</text>
+  <rect x="60" y="166" width="1080" height="104" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="76" y="196" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#141421" xml:space="preserve">= MAKEARRAY( H20, F20, LAMBDA( r, c, IF( INT( ( r - 1 ) / D20 ) + 1 = c, ABS( INDEX( tblKPI[Avg All], c ) ), 0 ) ) )</text>
+  <path d="M185.2 206 v5 H206.0 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="195.6" y="230" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">25 rows</text>
+  <path d="M226.5 206 v5 H247.2 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="236.9" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5 columns</text>
+  <line x1="236.9" y1="212" x2="236.9" y2="234" stroke="#F39454" stroke-width="1"/>
+  <path d="M267.8 206 v5 H371.0 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="319.4" y="230" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">each cell: r, c</text>
+  <path d="M383.2 206 v5 H668.0 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="525.6" y="230" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">in its own block?</text>
+  <path d="M680.2 206 v5 H956.8 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="818.5" y="230" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">KPI c's value, made positive</text>
+  <path d="M977.2 206 v5 H981.5 v-5" fill="none" stroke="#F39454" stroke-width="1.5"/>
+  <text x="979.4" y="230" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">else 0</text>
+  <text x="76" y="264" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">For the Selected matrix in G32, only the source column changes: tblKPI[Selected Comp].</text>
+  <rect x="60" y="286" width="660" height="318" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="312" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B32#</text>
+  <text x="130" y="312" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Average ← tblKPI[Avg All]</text>
+  <rect x="84" y="330" width="50" height="18" rx="0" fill="#F39454"/>
+  <text x="109.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%VA</text>
+  <text x="109.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="84" y="352" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="361" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="370" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="379" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="388" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="84" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="109.0" y="378.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">13.21%</text>
+  <rect x="134" y="330" width="50" height="18" rx="0" fill="#4A86C5"/>
+  <text x="159.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%CSW</text>
+  <text x="159.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="134" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="397" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="406" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="415" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="424" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="433" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="134" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="159.0" y="423.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">0.28%</text>
+  <rect x="184" y="330" width="50" height="18" rx="0" fill="#217346"/>
+  <text x="209.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%C2S</text>
+  <text x="209.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">D</text>
+  <rect x="184" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="442" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="451" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="460" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="469" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="478" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="184" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="209.0" y="468.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">8.34%</text>
+  <rect x="234" y="330" width="50" height="18" rx="0" fill="#8C6BB1"/>
+  <text x="259.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%NDM</text>
+  <text x="259.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">E</text>
+  <rect x="234" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="487" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="496" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="505" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="514" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="523" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="234" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="259.0" y="513.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4.91%</text>
+  <rect x="284" y="330" width="50" height="18" rx="0" fill="#70706F"/>
+  <text x="309.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%OH</text>
+  <text x="309.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">F</text>
+  <rect x="284" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="532" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="541" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="550" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="559" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="284" y="568" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="309.0" y="558.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2.26%</text>
+  <rect x="84" y="352" width="250" height="225" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="84" y="595" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">every other cell = 0</text>
+  <text x="424" y="312" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">G32#</text>
+  <text x="470" y="312" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Selected ← tblKPI[Selected Comp]</text>
+  <rect x="424" y="330" width="50" height="18" rx="0" fill="#F39454"/>
+  <text x="449.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%VA</text>
+  <text x="449.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">G</text>
+  <rect x="424" y="352" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="361" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="370" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="379" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="388" width="50" height="9" fill="#F39454" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="424" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="449.0" y="378.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">13.58%</text>
+  <rect x="474" y="330" width="50" height="18" rx="0" fill="#4A86C5"/>
+  <text x="499.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%CSW</text>
+  <text x="499.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">H</text>
+  <rect x="474" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="397" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="406" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="415" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="424" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="433" width="50" height="9" fill="#4A86C5" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="474" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="499.0" y="423.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">0.83%</text>
+  <rect x="524" y="330" width="50" height="18" rx="0" fill="#217346"/>
+  <text x="549.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%C2S</text>
+  <text x="549.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">I</text>
+  <rect x="524" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="442" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="451" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="460" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="469" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="478" width="50" height="9" fill="#217346" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="524" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="549.0" y="468.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1.44%</text>
+  <rect x="574" y="330" width="50" height="18" rx="0" fill="#8C6BB1"/>
+  <text x="599.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%NDM</text>
+  <text x="599.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">J</text>
+  <rect x="574" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="487" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="496" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="505" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="514" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="523" width="50" height="9" fill="#8C6BB1" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="532" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="541" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="550" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="559" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="574" y="568" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="599.0" y="513.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">12.19%</text>
+  <rect x="624" y="330" width="50" height="18" rx="0" fill="#70706F"/>
+  <text x="649.0" y="343" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">%OH</text>
+  <text x="649.0" y="326" font-size="9.5" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">K</text>
+  <rect x="624" y="352" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="361" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="370" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="379" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="388" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="397" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="406" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="415" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="424" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="433" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="442" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="451" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="460" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="469" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="478" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="487" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="496" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="505" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="514" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="523" width="50" height="9" fill="#FFFFFF" fill-opacity="1" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="532" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="541" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="550" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="559" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <rect x="624" y="568" width="50" height="9" fill="#70706F" fill-opacity="0.3" stroke="#D7D8D8" stroke-width="0.4"/>
+  <text x="649.0" y="558.5" font-size="10" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">4.04%</text>
+  <rect x="424" y="352" width="250" height="225" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="424" y="595" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">every other cell = 0</text>
+  <rect x="740" y="286" width="400" height="318" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="760" y="314" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Why ABS( … )</text>
+  <text x="760" y="336" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Costs are stored negative; a radar plots distance</text>
+  <text x="760" y="352" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">from the centre, so ABS keeps every wedge outward.</text>
+  <rect x="760" y="368" width="300" height="24" rx="0" fill="#141421"/>
+  <text x="768" y="384" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">KPI</text>
+  <text x="838" y="384" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Avg All</text>
+  <text x="938" y="384" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve"></text>
+  <text x="968" y="384" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">ABS</text>
+  <rect x="760" y="392" width="300" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="768" y="411" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%VA</text>
+  <text x="920" y="411" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">13.21%</text>
+  <text x="945" y="411" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">→</text>
+  <text x="1050" y="411" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">13.21%</text>
+  <rect x="760" y="420" width="300" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="768" y="439" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%CSW</text>
+  <text x="920" y="439" font-size="12" font-weight="400" fill="#C0392B" text-anchor="end" xml:space="preserve">-0.28%</text>
+  <text x="945" y="439" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">→</text>
+  <text x="1050" y="439" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">0.28%</text>
+  <rect x="760" y="448" width="300" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="768" y="467" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%C2S</text>
+  <text x="920" y="467" font-size="12" font-weight="400" fill="#C0392B" text-anchor="end" xml:space="preserve">-8.34%</text>
+  <text x="945" y="467" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">→</text>
+  <text x="1050" y="467" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">8.34%</text>
+  <rect x="760" y="476" width="300" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="768" y="495" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%NDM</text>
+  <text x="920" y="495" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4.91%</text>
+  <text x="945" y="495" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">→</text>
+  <text x="1050" y="495" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">4.91%</text>
+  <rect x="760" y="504" width="300" height="28" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="768" y="523" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%OH</text>
+  <text x="920" y="523" font-size="12" font-weight="400" fill="#C0392B" text-anchor="end" xml:space="preserve">-2.26%</text>
+  <text x="945" y="523" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">→</text>
+  <text x="1050" y="523" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">2.26%</text>
+  <text x="760" y="554" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Without ABS, a cost wedge folds inward</text>
+  <text x="760" y="570" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">and reads as "better".</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Checkpoint A3: B32# and G32# are 25 × 5; each KPI's value fills only its own 5-row block.</text>
+</svg>
