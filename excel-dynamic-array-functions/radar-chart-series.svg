@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Step A6: the radar chart gets 10 radar series from the B63 to K63 spills plus one doughnut series, giving 10 wedges inside a ring of delta pp labels; a typed spill reference is frozen to a static range">
+  <title>Step A6: the radar chart gets 10 radar series from the B63 to K63 spills plus one doughnut series, giving 10 wedges inside a ring of delta pp labels; a typed spill reference is frozen to a static range</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Step A6: the radar chart<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Insert → Radar → Filled Radar, then add 10 radar series and one doughnut series in Select Data.</text>
+  <rect x="60" y="166" width="560" height="352" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="80" y="194" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Select Data: 11 series</text>
+  <rect x="80" y="210" width="520" height="22" rx="0" fill="#EDEDED"/>
+  <text x="88" y="225" font-size="11" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Series name</text>
+  <text x="230" y="225" font-size="11" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Series values</text>
+  <text x="480" y="225" font-size="11" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Chart type</text>
+  <rect x="86" y="238" width="9" height="9" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <text x="102" y="247" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %VA</text>
+  <text x="230" y="247" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$B$63#</text>
+  <text x="480" y="247" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="80" y="253" width="520" height="21" rx="0" fill="#FAFAFA"/>
+  <rect x="86" y="259" width="9" height="9" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <text x="102" y="268" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %CSW</text>
+  <text x="230" y="268" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$C$63#</text>
+  <text x="480" y="268" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="86" y="280" width="9" height="9" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <text x="102" y="289" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %C2S</text>
+  <text x="230" y="289" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$D$63#</text>
+  <text x="480" y="289" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="80" y="295" width="520" height="21" rx="0" fill="#FAFAFA"/>
+  <rect x="86" y="301" width="9" height="9" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <text x="102" y="310" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %NDM</text>
+  <text x="230" y="310" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$E$63#</text>
+  <text x="480" y="310" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="86" y="322" width="9" height="9" rx="0" fill="none" stroke="#141421" stroke-width="1.4"/>
+  <text x="102" y="331" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %OH</text>
+  <text x="230" y="331" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$F$63#</text>
+  <text x="480" y="331" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="80" y="337" width="520" height="21" rx="0" fill="#FAFAFA"/>
+  <rect x="86" y="343" width="9" height="9" rx="0" fill="#217346"/>
+  <text x="102" y="352" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %VA</text>
+  <text x="230" y="352" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$G$63#</text>
+  <text x="480" y="352" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="86" y="364" width="9" height="9" rx="0" fill="#C0392B"/>
+  <text x="102" y="373" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %CSW</text>
+  <text x="230" y="373" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$H$63#</text>
+  <text x="480" y="373" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="80" y="379" width="520" height="21" rx="0" fill="#FAFAFA"/>
+  <rect x="86" y="385" width="9" height="9" rx="0" fill="#C0392B"/>
+  <text x="102" y="394" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %C2S</text>
+  <text x="230" y="394" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$I$63#</text>
+  <text x="480" y="394" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="86" y="406" width="9" height="9" rx="0" fill="#217346"/>
+  <text x="102" y="415" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %NDM</text>
+  <text x="230" y="415" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$J$63#</text>
+  <text x="480" y="415" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="80" y="421" width="520" height="21" rx="0" fill="#FAFAFA"/>
+  <rect x="86" y="427" width="9" height="9" rx="0" fill="#C0392B"/>
+  <text x="102" y="436" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %OH</text>
+  <text x="230" y="436" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$K$63#</text>
+  <text x="480" y="436" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Filled radar</text>
+  <rect x="86" y="448" width="9" height="9" rx="0" fill="#C9DCE7"/>
+  <text x="102" y="457" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Donut</text>
+  <text x="230" y="457" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$M$63#</text>
+  <text x="480" y="457" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Doughnut</text>
+  <text x="80" y="489" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Category labels:</text>
+  <text x="190" y="489" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$B$20#</text>
+  <text x="340" y="489" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the 5 KPI names</text>
+  <rect x="640" y="166" width="500" height="352" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="660" y="194" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Result: 10 wedges and the ∆pp ring</text>
+  <circle cx="850" cy="356" r="28.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="850" cy="356" r="56.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="850" cy="356" r="84.0" fill="none" stroke="#D7D8D8"/>
+  <polygon points="850.0,356.0 850.0,274.4 870.3,277.0 889.3,284.5 905.9,296.5 918.9,312.3" fill="#217346" fill-opacity="0.55" stroke="#217346" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 854.7,354.5 855.0,355.7 854.9,356.9 854.5,358.1 853.8,359.2" fill="#C0392B" fill-opacity="0.55" stroke="#C0392B" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 855.1,363.0 853.2,364.0 851.1,364.6 848.9,364.6 846.8,364.0" fill="#C0392B" fill-opacity="0.55" stroke="#C0392B" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 807.0,415.2 793.6,402.7 783.8,387.2 778.1,369.7 776.9,351.4" fill="#217346" fill-opacity="0.55" stroke="#217346" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 827.2,348.6 829.7,343.1 833.6,338.5 838.4,335.0 844.0,332.8" fill="#C0392B" fill-opacity="0.55" stroke="#C0392B" stroke-width="1" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 850.0,276.8 869.7,279.3 888.2,286.6 904.2,298.3 916.9,313.6" fill="none" fill-opacity="0" stroke="#141421" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 852.9,355.1 853.0,355.8 852.9,356.6 852.7,357.3 852.3,357.9" fill="none" fill-opacity="0" stroke="#141421" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 879.3,396.3 868.3,402.3 856.2,405.4 843.8,405.4 831.7,402.3" fill="none" fill-opacity="0" stroke="#141421" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 832.7,379.8 827.3,374.7 823.4,368.5 821.1,361.5 820.7,354.2" fill="none" fill-opacity="0" stroke="#141421" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="850.0,356.0 837.1,351.8 838.6,348.7 840.7,346.1 843.5,344.1 846.6,342.9" fill="none" fill-opacity="0" stroke="#141421" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M852.0 242.0 A114 114 0 0 1 957.8 318.9 L938.9 325.4 A94 94 0 0 0 851.6 262.0 Z" fill="#C9DCE7"/>
+  <text x="925.2" y="256.4" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%VA 0.4pp ↗</text>
+  <path d="M959.0 322.7 A114 114 0 0 1 918.6 447.0 L906.6 431.1 A94 94 0 0 0 939.9 328.5 Z" fill="#C9DCE7"/>
+  <text x="971.7" y="399.6" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%CSW 0.5pp ↗</text>
+  <path d="M915.4 449.4 A114 114 0 0 1 784.6 449.4 L796.1 433.0 A94 94 0 0 0 903.9 433.0 Z" fill="#C9DCE7"/>
+  <text x="850.0" y="496.0" font-size="12" font-weight="700" fill="#C0392B" text-anchor="middle" xml:space="preserve">%C2S 6.9pp ↘</text>
+  <path d="M781.4 447.0 A114 114 0 0 1 741.0 322.7 L760.1 328.5 A94 94 0 0 0 793.4 431.1 Z" fill="#C9DCE7"/>
+  <text x="728.3" y="399.6" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">%NDM 7.3pp ↗</text>
+  <path d="M742.2 318.9 A114 114 0 0 1 848.0 242.0 L848.4 262.0 A94 94 0 0 0 761.1 325.4 Z" fill="#C9DCE7"/>
+  <text x="774.8" y="256.4" font-size="12" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">%OH 1.8pp ↗</text>
+  <rect x="1013" y="227" width="12" height="12" fill="none" stroke="#141421" stroke-width="2"/>
+  <text x="1032" y="238" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Avg (5 series)</text>
+  <rect x="1012" y="248" width="14" height="14" fill="#217346" fill-opacity=".55"/>
+  <text x="1032" y="260" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Sel: margin</text>
+  <rect x="1012" y="270" width="14" height="14" fill="#C0392B" fill-opacity=".55"/>
+  <text x="1032" y="282" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Sel: cost</text>
+  <rect x="1012" y="292" width="14" height="14" fill="#C9DCE7"/>
+  <text x="1032" y="304" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Donut (KPI ring)</text>
+  <rect x="60" y="532" width="1080" height="66" rx="4" fill="#FDE9DC"/>
+  <text x="80" y="556" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Gotcha: a typed spill reference is frozen</text>
+  <text x="80" y="580" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">You type</text>
+  <text x="146" y="580" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$B$63#</text>
+  <path d="M306 576 H350" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="358" y="580" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Excel stores</text>
+  <text x="440" y="580" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!$B$63:$B$87</text>
+  <text x="640" y="580" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a static range: new rows are not followed. Stage B fixes this with names.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Ten radar series and one doughnut series: the chart of Figure 1, still bound to cells.</text>
+</svg>
