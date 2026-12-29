@@ -40,7 +40,7 @@ for i in range(5):
 # legend
 gx = LX+396; gy = LY+96
 s.add(f'<rect x="{gx+1}" y="{gy+1}" width="12" height="12" fill="none" stroke="{NAVY}" stroke-width="2"/>'); s.t(gx+22, gy+12, "Average of all", 12, GREY)
-s.add(f'<rect x="{gx}" y="{gy+24}" width="14" height="14" fill="{GREEN}" fill-opacity=".55"/>'); s.t(gx+22, gy+36, "Selected: margin", 12, GREY)
+s.add(f'<rect x="{gx}" y="{gy+24}" width="14" height="14" fill="{GREEN}" fill-opacity=".55"/>'); s.t(gx+22, gy+36, "Selected: income", 12, GREY)
 s.add(f'<rect x="{gx}" y="{gy+48}" width="14" height="14" fill="#C0392B" fill-opacity=".55"/>'); s.t(gx+22, gy+60, "Selected: cost", 12, GREY)
 s.add(f'<rect x="{gx}" y="{gy+72}" width="14" height="14" fill="{BLUE}"/>'); s.t(gx+22, gy+84, "KPI ring", 12, GREY)
 

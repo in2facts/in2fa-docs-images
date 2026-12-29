@@ -98,7 +98,7 @@
   <rect x="1013" y="227" width="12" height="12" fill="none" stroke="#141421" stroke-width="2"/>
   <text x="1032" y="238" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Avg (5 series)</text>
   <rect x="1012" y="248" width="14" height="14" fill="#217346" fill-opacity=".55"/>
-  <text x="1032" y="260" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Sel: margin</text>
+  <text x="1032" y="260" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Sel: income</text>
   <rect x="1012" y="270" width="14" height="14" fill="#C0392B" fill-opacity=".55"/>
   <text x="1032" y="282" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Sel: cost</text>
   <rect x="1012" y="292" width="14" height="14" fill="#C9DCE7"/>

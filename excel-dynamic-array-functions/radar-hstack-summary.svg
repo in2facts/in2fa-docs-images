@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Step A1: HSTACK combines the KPI names, the selected and average values, the absolute variance and a delta pp label with an arrow into one 5 by 5 spill in B5">
+  <title>Step A1: HSTACK combines the KPI names, the selected and average values, the absolute variance and a delta pp label with an arrow into one 5 by 5 spill in B5</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Step A1: one HSTACK summary<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Five columns side by side, spilled from B5 into B5:F9: the base for every later step.</text>
+  <rect x="60" y="156" width="741.5999999999999" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="175" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= HSTACK( tblKPI[KPI], tblKPI[Selected Comp], tblKPI[Avg All], ABS( Sel - Avg ), label )</text>
+  <rect x="60" y="204" width="380" height="228" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="76" y="230" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblKPI</text>
+  <text x="140" y="230" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the source table</text>
+  <rect x="76" y="246" width="62" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="263" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">KPI</text>
+  <rect x="76" y="272" width="62" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="289" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%VA</text>
+  <rect x="76" y="298" width="62" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="315" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%CSW</text>
+  <rect x="76" y="324" width="62" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="341" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%C2S</text>
+  <rect x="76" y="350" width="62" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="367" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%NDM</text>
+  <rect x="76" y="376" width="62" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="393" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%OH</text>
+  <rect x="138" y="246" width="86" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="146" y="263" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Behaviour</text>
+  <rect x="138" y="272" width="86" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="216" y="289" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1</text>
+  <rect x="138" y="298" width="86" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="216" y="315" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-1</text>
+  <rect x="138" y="324" width="86" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="216" y="341" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-1</text>
+  <rect x="138" y="350" width="86" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="216" y="367" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1</text>
+  <rect x="138" y="376" width="86" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="216" y="393" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-1</text>
+  <rect x="224" y="246" width="110" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="232" y="263" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Selected Comp</text>
+  <rect x="224" y="272" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="326" y="289" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">13.58%</text>
+  <rect x="224" y="298" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="326" y="315" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-0.83%</text>
+  <rect x="224" y="324" width="110" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="326" y="341" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-1.44%</text>
+  <rect x="224" y="350" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="326" y="367" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">12.19%</text>
+  <rect x="224" y="376" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="326" y="393" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-4.04%</text>
+  <rect x="334" y="246" width="90" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="342" y="263" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Avg All</text>
+  <rect x="334" y="272" width="90" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="289" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">13.21%</text>
+  <rect x="334" y="298" width="90" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="315" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-0.28%</text>
+  <rect x="334" y="324" width="90" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="341" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-8.34%</text>
+  <rect x="334" y="350" width="90" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="367" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4.91%</text>
+  <rect x="334" y="376" width="90" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="393" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-2.26%</text>
+  <rect x="76" y="246" width="348" height="156" rx="0" fill="none" stroke="#217346" stroke-width="1.6"/>
+  <path d="M446 330 H470" stroke="#70706F" stroke-width="1.8" marker-end="url(#ah)"/>
+  <rect x="480" y="204" width="660" height="228" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="496" y="230" font-size="15" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B5#</text>
+  <text x="536" y="230" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">5 rows × 5 columns</text>
+  <text x="562.0" y="252" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="520" y="258" width="84" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="275" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">KPI</text>
+  <rect x="520" y="284" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="301" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%VA</text>
+  <rect x="520" y="310" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%CSW</text>
+  <rect x="520" y="336" width="84" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="353" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%C2S</text>
+  <rect x="520" y="362" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="379" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%NDM</text>
+  <rect x="520" y="388" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="528" y="405" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%OH</text>
+  <text x="562.0" y="430" font-size="10.5" font-weight="400" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblKPI[KPI]</text>
+  <text x="656.0" y="252" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="604" y="258" width="104" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="612" y="275" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Selected</text>
+  <rect x="604" y="284" width="104" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="700" y="301" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">13.6%</text>
+  <rect x="604" y="310" width="104" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="700" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-0.8%</text>
+  <rect x="604" y="336" width="104" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="700" y="353" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-1.4%</text>
+  <rect x="604" y="362" width="104" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="700" y="379" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">12.2%</text>
+  <rect x="604" y="388" width="104" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="700" y="405" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-4.0%</text>
+  <text x="656.0" y="430" font-size="10.5" font-weight="400" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">[Selected Comp]</text>
+  <text x="750.0" y="252" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">D</text>
+  <rect x="708" y="258" width="84" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="716" y="275" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Avg</text>
+  <rect x="708" y="284" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784" y="301" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">13.2%</text>
+  <rect x="708" y="310" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-0.3%</text>
+  <rect x="708" y="336" width="84" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784" y="353" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-8.3%</text>
+  <rect x="708" y="362" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784" y="379" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">4.9%</text>
+  <rect x="708" y="388" width="84" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="784" y="405" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">-2.3%</text>
+  <text x="750.0" y="430" font-size="10.5" font-weight="400" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">[Avg All]</text>
+  <text x="847.0" y="252" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">E</text>
+  <rect x="792" y="258" width="110" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="800" y="275" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Variance%</text>
+  <rect x="792" y="284" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="894" y="301" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">0.4%</text>
+  <rect x="792" y="310" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="894" y="327" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">0.5%</text>
+  <rect x="792" y="336" width="110" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="894" y="353" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">6.9%</text>
+  <rect x="792" y="362" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="894" y="379" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">7.3%</text>
+  <rect x="792" y="388" width="110" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="894" y="405" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">1.8%</text>
+  <text x="847.0" y="430" font-size="10.5" font-weight="400" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">ABS( Sel - Avg )</text>
+  <text x="981.0" y="252" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="middle" xml:space="preserve">F</text>
+  <rect x="902" y="258" width="158" height="26" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="275" font-size="11.5" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">∆pp label</text>
+  <rect x="902" y="284" width="158" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="301" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%VA 0.4pp ↗</text>
+  <rect x="902" y="310" width="158" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="327" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%CSW 0.5pp ↗</text>
+  <rect x="902" y="336" width="158" height="26" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="353" font-size="12" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">%C2S 6.9pp ↘</text>
+  <rect x="902" y="362" width="158" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="379" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%NDM 7.3pp ↗</text>
+  <rect x="902" y="388" width="158" height="26" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910" y="405" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%OH 1.8pp ↗</text>
+  <text x="981.0" y="430" font-size="10.5" font-weight="400" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">KPI &amp; pp &amp; arrow</text>
+  <text x="510" y="275" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve"></text>
+  <text x="510" y="301" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">5</text>
+  <text x="510" y="327" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">6</text>
+  <text x="510" y="353" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">7</text>
+  <text x="510" y="379" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">8</text>
+  <text x="510" y="405" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">9</text>
+  <rect x="520" y="284" width="540" height="130" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.8"/>
+  <rect x="60" y="448" width="640" height="156" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="80" y="476" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The arrow: ↗ is always favourable versus peers</text>
+  <text x="80" y="504" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Behaviour = 1</text>
+  <text x="200" y="504" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">higher is better (income):</text>
+  <text x="380" y="504" font-size="13" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">↗ when Selected > Avg</text>
+  <text x="80" y="530" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Behaviour = -1</text>
+  <text x="200" y="530" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">lower is better (cost):</text>
+  <text x="380" y="530" font-size="13" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">↗ when Selected &lt; Avg</text>
+  <rect x="80" y="548" width="600" height="40" rx="4" fill="#FDE9DC"/>
+  <text x="94" y="573" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%C2S is a cost, and Selected (-1.44%) is above Avg (-8.34%): worse, so</text>
+  <text x="494" y="573" font-size="15" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">↘</text>
+  <rect x="720" y="448" width="420" height="156" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="740" y="476" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">pp, not %</text>
+  <text x="740" y="504" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">13.58% - 13.21% = 0.37 pp</text>
+  <text x="740" y="526" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the gap between two percentages is in</text>
+  <text x="740" y="544" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">percentage points, not 0.37 %</text>
+  <text x="740" y="574" font-size="12" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXT( 100 * ABS( … ), "0.0pp" )  →  0.4pp</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Checkpoint A1: the first row reads %VA | 13.6% | 13.2% | 0.4% | %VA 0.4pp ↗.</text>
+</svg>

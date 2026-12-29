@@ -51,7 +51,7 @@ for i in range(5):
     s.t(f"{lx:.1f}", f"{ly + (12 if i == 2 else 4):.1f}", LAB[i], 12, RED if "↘" in LAB[i] else NAVY, anc, "700")
 gx, gy = RX+372, RY+60
 s.add(f'<rect x="{gx+1}" y="{gy+1}" width="12" height="12" fill="none" stroke="{NAVY}" stroke-width="2"/>'); s.t(gx+20, gy+12, "Avg (5 series)", 11, GREY)
-s.add(f'<rect x="{gx}" y="{gy+22}" width="14" height="14" fill="{GREEN}" fill-opacity=".55"/>'); s.t(gx+20, gy+34, "Sel: margin", 11, GREY)
+s.add(f'<rect x="{gx}" y="{gy+22}" width="14" height="14" fill="{GREEN}" fill-opacity=".55"/>'); s.t(gx+20, gy+34, "Sel: income", 11, GREY)
 s.add(f'<rect x="{gx}" y="{gy+44}" width="14" height="14" fill="{RED}" fill-opacity=".55"/>'); s.t(gx+20, gy+56, "Sel: cost", 11, GREY)
 s.add(f'<rect x="{gx}" y="{gy+66}" width="14" height="14" fill="{BLUE}"/>'); s.t(gx+20, gy+78, "Donut (KPI ring)", 11, GREY)
 # ---------- gotcha band ----------
