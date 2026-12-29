@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Step A2: B20 lists the five KPI names, D20 is the typed points-per-axis input, F20 counts the KPIs and H20 multiplies them into 25 plotted points">
+  <title>Step A2: B20 lists the five KPI names, D20 is the typed points-per-axis input, F20 counts the KPIs and H20 multiplies them into 25 plotted points</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Step A2: KPI list and axis count<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Four cells on row 20 set the size of everything that follows.</text>
+  <rect x="60" y="166" width="1080" height="270" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="140" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="210.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="280" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="350.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="420" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="490.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">D</text>
+  <rect x="560" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="630.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">E</text>
+  <rect x="700" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="770.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">F</text>
+  <rect x="840" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="910.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">G</text>
+  <rect x="980" y="230" width="140" height="22" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="1050.0" y="245" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">H</text>
+  <rect x="100" y="252" width="40" height="26" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="120" y="271" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">20</text>
+  <rect x="140" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="280" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="420" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="560" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="700" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="840" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="980" y="252" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="100" y="278" width="40" height="26" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="120" y="297" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">21</text>
+  <rect x="140" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="280" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="420" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="560" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="700" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="840" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="980" y="278" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="100" y="304" width="40" height="26" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="120" y="323" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">22</text>
+  <rect x="140" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="280" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="420" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="560" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="700" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="840" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="980" y="304" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="100" y="330" width="40" height="26" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="120" y="349" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">23</text>
+  <rect x="140" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="280" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="420" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="560" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="700" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="840" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="980" y="330" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="100" y="356" width="40" height="26" rx="0" fill="#EDEDED" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="120" y="375" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">24</text>
+  <rect x="140" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="280" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="420" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="560" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="700" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="840" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <rect x="980" y="356" width="140" height="26" rx="0" fill="#FFFFFF" stroke="#EEEEEE" stroke-width="1"/>
+  <text x="150" y="272" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%VA</text>
+  <text x="150" y="298" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%CSW</text>
+  <text x="150" y="324" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%C2S</text>
+  <text x="150" y="350" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%NDM</text>
+  <text x="150" y="376" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%OH</text>
+  <rect x="140" y="252" width="140" height="130" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.8"/>
+  <rect x="420" y="252" width="140" height="26" rx="0" fill="#FDE9DC" stroke="#F39454" stroke-width="1.8"/>
+  <text x="550" y="270" font-size="14" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">5</text>
+  <rect x="700" y="252" width="140" height="26" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.8"/>
+  <text x="830" y="272" font-size="14" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">5</text>
+  <rect x="980" y="252" width="140" height="26" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.8"/>
+  <text x="1110" y="272" font-size="14" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">25</text>
+  <text x="144" y="196" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B20</text>
+  <text x="144" y="220" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= CHOOSECOLS( B5#, 1 )</text>
+  <text x="144" y="402" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">5 KPI names</text>
+  <text x="424" y="196" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">D20</text>
+  <text x="424" y="220" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5   (typed input)</text>
+  <text x="424" y="402" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">points per axis</text>
+  <text x="704" y="196" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">F20</text>
+  <text x="704" y="220" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= ROWS( B5# )</text>
+  <text x="704" y="402" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">number of KPIs</text>
+  <text x="984" y="196" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">H20</text>
+  <text x="984" y="220" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= D20 * F20</text>
+  <text x="984" y="402" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">total plotted points</text>
+  <text x="424" y="418" font-size="11" font-weight="400" fill="#F39454" text-anchor="start" font-style="italic" xml:space="preserve">colour it as an input</text>
+  <path d="M490.0 278 C 490.0 330, 1050.0 330, 1050.0 284" fill="none" stroke="#F39454" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M770.0 278 C 770.0 308, 1050.0 308, 1050.0 284" fill="none" stroke="#4A86C5" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="1050.0" y="358" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">5 × 5 = 25</text>
+  <rect x="60" y="452" width="660" height="152" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="80" y="478" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Points per axis (D20): from spike to wedge</text>
+  <circle cx="140" cy="550" r="46" fill="none" stroke="#D7D8D8"/>
+  <line x1="140" y1="550" x2="140.0" y2="504.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="140" y1="550" x2="183.7" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="140" y1="550" x2="167.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="140" y1="550" x2="113.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="140" y1="550" x2="96.3" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="140" y1="550" x2="140.0" y2="510.0" stroke="#F39454" stroke-width="3"/>
+  <circle cx="140.0" cy="510.0" r="2.6" fill="#F39454"/>
+  <text x="200" y="540" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">D20 = 1</text>
+  <text x="200" y="558" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a spike</text>
+  <circle cx="340" cy="550" r="46" fill="none" stroke="#D7D8D8"/>
+  <line x1="340" y1="550" x2="340.0" y2="504.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="358.7" y2="508.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="374.2" y2="519.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="383.7" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="385.7" y2="554.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="379.8" y2="573.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="367.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="349.6" y2="595.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="330.4" y2="595.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="313.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="300.2" y2="573.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="294.3" y2="554.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="296.3" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="305.8" y2="519.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="340" y1="550" x2="321.3" y2="508.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <polygon points="340.0,550.0 340.0,510.0 356.3,513.5 369.7,523.2" fill="#F39454" fill-opacity=".4" stroke="#F39454" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="340.0" cy="510.0" r="2.6" fill="#F39454"/>
+  <circle cx="356.3" cy="513.5" r="2.6" fill="#F39454"/>
+  <circle cx="369.7" cy="523.2" r="2.6" fill="#F39454"/>
+  <text x="400" y="540" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">D20 = 3</text>
+  <text x="400" y="558" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a narrow wedge</text>
+  <circle cx="540" cy="550" r="46" fill="none" stroke="#D7D8D8"/>
+  <line x1="540" y1="550" x2="540.0" y2="504.0" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="551.4" y2="505.4" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="562.2" y2="509.7" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="571.5" y2="516.5" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="578.8" y2="525.4" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="583.7" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="585.9" y2="547.1" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="585.2" y2="558.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="581.6" y2="569.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="575.4" y2="579.3" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="567.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="556.9" y2="592.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="545.8" y2="595.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="534.2" y2="595.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="523.1" y2="592.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="513.0" y2="587.2" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="504.6" y2="579.3" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="498.4" y2="569.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="494.8" y2="558.6" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="494.1" y2="547.1" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="496.3" y2="535.8" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="501.2" y2="525.4" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="508.5" y2="516.5" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="517.8" y2="509.7" stroke="#D7D8D8" stroke-width="0.6"/>
+  <line x1="540" y1="550" x2="528.6" y2="505.4" stroke="#D7D8D8" stroke-width="0.6"/>
+  <polygon points="540.0,550.0 540.0,510.0 549.9,511.3 559.3,514.9 567.4,520.8 573.8,528.6" fill="#F39454" fill-opacity=".4" stroke="#F39454" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="540.0" cy="510.0" r="2.6" fill="#F39454"/>
+  <circle cx="549.9" cy="511.3" r="2.6" fill="#F39454"/>
+  <circle cx="559.3" cy="514.9" r="2.6" fill="#F39454"/>
+  <circle cx="567.4" cy="520.8" r="2.6" fill="#F39454"/>
+  <circle cx="573.8" cy="528.6" r="2.6" fill="#F39454"/>
+  <text x="600" y="540" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">D20 = 5</text>
+  <text x="600" y="558" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a smooth wedge</text>
+  <rect x="740" y="452" width="400" height="152" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="760" y="478" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">H20 = 25 radar categories</text>
+  <path d="M821.2 506.0 A44 44 0 0 1 829.8 507.1 L826.7 520.8 A30 30 0 0 0 820.8 520.0 Z" fill="#F39454" fill-opacity=".7"/>
+  <path d="M832.1 507.7 A44 44 0 0 1 840.2 510.9 L833.8 523.3 A30 30 0 0 0 828.2 521.1 Z" fill="#F39454" fill-opacity=".7"/>
+  <path d="M842.2 512.0 A44 44 0 0 1 849.3 517.1 L840.0 527.6 A30 30 0 0 0 835.1 524.1 Z" fill="#F39454" fill-opacity=".7"/>
+  <path d="M850.9 518.7 A44 44 0 0 1 856.5 525.5 L844.9 533.3 A30 30 0 0 0 841.1 528.7 Z" fill="#F39454" fill-opacity=".7"/>
+  <path d="M857.8 527.4 A44 44 0 0 1 861.5 535.3 L848.3 540.0 A30 30 0 0 0 845.7 534.6 Z" fill="#F39454" fill-opacity=".7"/>
+  <path d="M862.2 537.5 A44 44 0 0 1 863.8 546.1 L849.9 547.3 A30 30 0 0 0 848.8 541.5 Z" fill="#4A86C5" fill-opacity=".7"/>
+  <path d="M864.0 548.4 A44 44 0 0 1 863.4 557.1 L849.6 554.8 A30 30 0 0 0 850.0 548.9 Z" fill="#4A86C5" fill-opacity=".7"/>
+  <path d="M863.0 559.4 A44 44 0 0 1 860.3 567.7 L847.5 562.1 A30 30 0 0 0 849.3 556.4 Z" fill="#4A86C5" fill-opacity=".7"/>
+  <path d="M859.3 569.8 A44 44 0 0 1 854.6 577.1 L843.6 568.5 A30 30 0 0 0 846.8 563.5 Z" fill="#4A86C5" fill-opacity=".7"/>
+  <path d="M853.2 578.9 A44 44 0 0 1 846.8 584.9 L838.3 573.8 A30 30 0 0 0 842.6 569.7 Z" fill="#4A86C5" fill-opacity=".7"/>
+  <path d="M844.9 586.3 A44 44 0 0 1 837.3 590.5 L831.8 577.6 A30 30 0 0 0 837.0 574.7 Z" fill="#217346" fill-opacity=".7"/>
+  <path d="M835.1 591.3 A44 44 0 0 1 826.7 593.5 L824.5 579.7 A30 30 0 0 0 830.3 578.2 Z" fill="#217346" fill-opacity=".7"/>
+  <path d="M824.4 593.8 A44 44 0 0 1 815.6 593.8 L817.0 579.9 A30 30 0 0 0 823.0 579.9 Z" fill="#217346" fill-opacity=".7"/>
+  <path d="M813.3 593.5 A44 44 0 0 1 804.9 591.3 L809.7 578.2 A30 30 0 0 0 815.5 579.7 Z" fill="#217346" fill-opacity=".7"/>
+  <path d="M802.7 590.5 A44 44 0 0 1 795.1 586.3 L803.0 574.7 A30 30 0 0 0 808.2 577.6 Z" fill="#217346" fill-opacity=".7"/>
+  <path d="M793.2 584.9 A44 44 0 0 1 786.8 578.9 L797.4 569.7 A30 30 0 0 0 801.7 573.8 Z" fill="#8C6BB1" fill-opacity=".7"/>
+  <path d="M785.4 577.1 A44 44 0 0 1 780.7 569.8 L793.2 563.5 A30 30 0 0 0 796.4 568.5 Z" fill="#8C6BB1" fill-opacity=".7"/>
+  <path d="M779.7 567.7 A44 44 0 0 1 777.0 559.4 L790.7 556.4 A30 30 0 0 0 792.5 562.1 Z" fill="#8C6BB1" fill-opacity=".7"/>
+  <path d="M776.6 557.1 A44 44 0 0 1 776.0 548.4 L790.0 548.9 A30 30 0 0 0 790.4 554.8 Z" fill="#8C6BB1" fill-opacity=".7"/>
+  <path d="M776.2 546.1 A44 44 0 0 1 777.8 537.5 L791.2 541.5 A30 30 0 0 0 790.1 547.3 Z" fill="#8C6BB1" fill-opacity=".7"/>
+  <path d="M778.5 535.3 A44 44 0 0 1 782.2 527.4 L794.3 534.6 A30 30 0 0 0 791.7 540.0 Z" fill="#70706F" fill-opacity=".7"/>
+  <path d="M783.5 525.5 A44 44 0 0 1 789.1 518.7 L798.9 528.7 A30 30 0 0 0 795.1 533.3 Z" fill="#70706F" fill-opacity=".7"/>
+  <path d="M790.7 517.1 A44 44 0 0 1 797.8 512.0 L804.9 524.1 A30 30 0 0 0 800.0 527.6 Z" fill="#70706F" fill-opacity=".7"/>
+  <path d="M799.8 510.9 A44 44 0 0 1 807.9 507.7 L811.8 521.1 A30 30 0 0 0 806.2 523.3 Z" fill="#70706F" fill-opacity=".7"/>
+  <path d="M810.2 507.1 A44 44 0 0 1 818.8 506.0 L819.2 520.0 A30 30 0 0 0 813.3 520.8 Z" fill="#70706F" fill-opacity=".7"/>
+  <text x="890" y="534" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">5 KPIs × 5 points</text>
+  <text x="890" y="554" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one block of 5 categories</text>
+  <text x="890" y="572" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">per KPI, starting at 12 o'clock</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Checkpoint: B20# lists the 5 KPIs, D20 = 5, F20 = 5 and H20 = 25.</text>
+</svg>
