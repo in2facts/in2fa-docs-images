@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Step A5: --( B20# = B20# ) turns the five KPI names into five 1s, giving five equal doughnut segments whose data labels are the delta pp texts from CHOOSECOLS( B5#, 5 )">
+  <title>Step A5: --( B20# = B20# ) turns the five KPI names into five 1s, giving five equal doughnut segments whose data labels are the delta pp texts from CHOOSECOLS( B5#, 5 )</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Step A5: the doughnut ring<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Five equal values make five equal segments; the ∆pp texts become their data labels.</text>
+  <rect x="60" y="156" width="224.99999999999997" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="70" y="175" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">M63:  = --( B20# = B20# )</text>
+  <rect x="330" y="156" width="274.2" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="340" y="175" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">labels:  = CHOOSECOLS( B5#, 5 )</text>
+  <rect x="60" y="204" width="560" height="400" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="80" y="234" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">1  Segment values: one 1 per KPI</text>
+  <text x="80" y="266" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B20#</text>
+  <text x="80" y="284" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">KPI names</text>
+  <rect x="80" y="296" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="315" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%VA</text>
+  <rect x="80" y="324" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="343" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%CSW</text>
+  <rect x="80" y="352" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="371" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%C2S</text>
+  <rect x="80" y="380" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="399" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%NDM</text>
+  <rect x="80" y="408" width="90" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="427" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">%OH</text>
+  <rect x="80" y="296" width="90" height="140" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <path d="M178 366 H230" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="204.0" y="358" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">compare</text>
+  <text x="238" y="266" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B20# = B20#</text>
+  <text x="238" y="284" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">each name = itself</text>
+  <rect x="238" y="296" width="110" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="246" y="315" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="238" y="324" width="110" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="246" y="343" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="238" y="352" width="110" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="246" y="371" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="238" y="380" width="110" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="246" y="399" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="238" y="408" width="110" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="246" y="427" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">TRUE</text>
+  <rect x="238" y="296" width="110" height="140" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <path d="M356 366 H408" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="382.0" y="358" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">-- ( )</text>
+  <text x="416" y="266" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">M63#</text>
+  <text x="416" y="284" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">TRUE → 1</text>
+  <rect x="416" y="296" width="80" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="424" y="315" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="416" y="324" width="80" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="424" y="343" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="416" y="352" width="80" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="424" y="371" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="416" y="380" width="80" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="424" y="399" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="416" y="408" width="80" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="424" y="427" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">1</text>
+  <rect x="416" y="296" width="80" height="140" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="506" y="356" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">always one 1</text>
+  <text x="506" y="372" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">per KPI, and it</text>
+  <text x="506" y="388" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">grows with the list</text>
+  <text x="80" y="476" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">2  Segment labels: the 5th column of B5#</text>
+  <text x="80" y="502" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= CHOOSECOLS( B5#, 5 )</text>
+  <rect x="80" y="516" width="102" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="131" y="536" font-size="11.5" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">%VA 0.4pp ↗</text>
+  <rect x="186" y="516" width="102" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="237" y="536" font-size="11.5" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">%CSW 0.5pp ↗</text>
+  <rect x="292" y="516" width="102" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="343" y="536" font-size="11.5" font-weight="700" fill="#C0392B" text-anchor="middle" xml:space="preserve">%C2S 6.9pp ↘</text>
+  <rect x="398" y="516" width="102" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="449" y="536" font-size="11.5" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">%NDM 7.3pp ↗</text>
+  <rect x="504" y="516" width="102" height="30" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="555" y="536" font-size="11.5" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">%OH 1.8pp ↗</text>
+  <text x="80" y="570" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">↗ favourable versus peers, ↘ unfavourable</text>
+  <rect x="640" y="204" width="500" height="400" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="660" y="234" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">3  Five equal segments of 72°</text>
+  <circle cx="890" cy="408" r="26.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="890" cy="408" r="52.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="890" cy="408" r="78.0" fill="none" stroke="#D7D8D8"/>
+  <polygon points="890.0,408.0 890.0,332.2 908.8,334.6 926.5,341.6 941.9,352.8 954.0,367.4" fill="#217346" fill-opacity=".18" stroke="#217346" stroke-opacity=".35"/>
+  <polygon points="890.0,408.0 894.4,406.6 894.6,407.7 894.5,408.9 894.2,410.0 893.6,410.9" fill="#C0392B" fill-opacity=".18" stroke="#C0392B" stroke-opacity=".35"/>
+  <polygon points="890.0,408.0 894.7,414.5 893.0,415.5 891.0,416.0 889.0,416.0 887.0,415.5" fill="#C0392B" fill-opacity=".18" stroke="#C0392B" stroke-opacity=".35"/>
+  <polygon points="890.0,408.0 850.0,463.0 837.6,451.3 828.5,436.9 823.2,420.7 822.2,403.7" fill="#217346" fill-opacity=".18" stroke="#217346" stroke-opacity=".35"/>
+  <polygon points="890.0,408.0 868.8,401.1 871.2,396.1 874.7,391.8 879.3,388.5 884.5,386.4" fill="#C0392B" fill-opacity=".18" stroke="#C0392B" stroke-opacity=".35"/>
+  <path d="M890.0 294.0 A114 114 0 0 1 998.4 372.8 L971.8 381.4 A86 86 0 0 0 890.0 322.0 Z" fill="#C9DCE7" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="948.8" y="332.1" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="966.4" y="306.8" font-size="12.5" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%VA 0.4pp ↗</text>
+  <path d="M998.4 372.8 A114 114 0 0 1 957.0 500.2 L940.5 477.6 A86 86 0 0 0 971.8 381.4 Z" fill="#C9DCE7" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="985.1" y="443.9" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="1013.6" y="452.2" font-size="12.5" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">%CSW 0.5pp ↗</text>
+  <path d="M957.0 500.2 A114 114 0 0 1 823.0 500.2 L839.5 477.6 A86 86 0 0 0 940.5 477.6 Z" fill="#C9DCE7" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="890.0" y="513.0" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="890.0" y="552.0" font-size="12.5" font-weight="700" fill="#C0392B" text-anchor="middle" xml:space="preserve">%C2S 6.9pp ↘</text>
+  <path d="M823.0 500.2 A114 114 0 0 1 781.6 372.8 L808.2 381.4 A86 86 0 0 0 839.5 477.6 Z" fill="#C9DCE7" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="794.9" y="443.9" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="766.4" y="452.2" font-size="12.5" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">%NDM 7.3pp ↗</text>
+  <path d="M781.6 372.8 A114 114 0 0 1 890.0 294.0 L890.0 322.0 A86 86 0 0 0 808.2 381.4 Z" fill="#C9DCE7" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="831.2" y="332.1" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="813.6" y="306.8" font-size="12.5" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">%OH 1.8pp ↗</text>
+  <text x="660" y="588" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Doughnut series = M63#, data labels = the ∆pp texts, around the radar.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Five equal 1s give five equal segments, one per KPI, each labelled with its ∆pp text.</text>
+</svg>
