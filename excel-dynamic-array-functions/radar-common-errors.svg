@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Common errors and fixes in the radar lab: NAME error, frozen chart range, blank radar, inward wedges, wrong-sheet names and off-by-one blocks, each with its cause and fix">
+  <title>Common errors and fixes in the radar lab: NAME error, frozen chart range, blank radar, inward wedges, wrong-sheet names and off-by-one blocks, each with its cause and fix</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Common errors &amp; fixes<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Six things that go wrong in the radar lab: what you see, why it happens, and how to fix it.</text>
+  <rect x="60" y="166" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="82" cy="192" r="12" fill="#C0392B"/>
+  <text x="82" y="197" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="102" y="197" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">#NAME? on MAKEARRAY or HSTACK</text>
+  <text x="76" y="314" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="122" y="314" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Excel version too old</text>
+  <text x="76" y="352" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="122" y="352" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Use Microsoft 365 or Excel 2024+</text>
+  <text x="76" y="246" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= MAKEARRAY( 2, 2, … )</text>
+  <path d="M250 242 H282" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="290" y="228" width="92" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="336.0" y="247" font-size="13" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#NAME?</text>
+  <text x="76" y="278" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">the function is unknown to this Excel</text>
+  <rect x="427" y="166" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="449" cy="192" r="12" fill="#C0392B"/>
+  <text x="449" y="197" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="469" y="197" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Chart freezes to a static range</text>
+  <text x="443" y="314" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="489" y="314" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">You typed A1# into a</text>
+  <text x="489" y="330" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">SERIES box</text>
+  <text x="443" y="352" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="489" y="352" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Wrap the spill in a named range</text>
+  <text x="489" y="368" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">and reference the name</text>
+  <text x="443" y="240" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">typed</text>
+  <text x="443" y="258" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">$B$63#</text>
+  <path d="M507 254 H539" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="547" y="240" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">stored</text>
+  <text x="547" y="258" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">$B$63:$B$87</text>
+  <text x="443" y="284" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">new rows are not followed</text>
+  <rect x="794" y="166" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="816" cy="192" r="12" fill="#C0392B"/>
+  <text x="816" y="197" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="836" y="197" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Radar blank after going in-memory</text>
+  <text x="810" y="314" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="856" y="314" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Stale series binding</text>
+  <text x="810" y="352" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="856" y="352" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Re-enter the SERIES formula</text>
+  <text x="856" y="368" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">(see the C4 gotcha)</text>
+  <circle cx="854" cy="256" r="15.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="854" cy="256" r="30" fill="none" stroke="#D7D8D8"/>
+  <line x1="854" y1="256" x2="854.0" y2="226.0" stroke="#D7D8D8"/>
+  <line x1="854" y1="256" x2="882.5" y2="246.7" stroke="#D7D8D8"/>
+  <line x1="854" y1="256" x2="871.6" y2="280.3" stroke="#D7D8D8"/>
+  <line x1="854" y1="256" x2="836.4" y2="280.3" stroke="#D7D8D8"/>
+  <line x1="854" y1="256" x2="825.5" y2="246.7" stroke="#D7D8D8"/>
+  <text x="904" y="252" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">an empty grid, although</text>
+  <text x="904" y="268" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">every name is correct</text>
+  <rect x="60" y="392" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="82" cy="418" r="12" fill="#C0392B"/>
+  <text x="82" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">4</text>
+  <text x="102" y="423" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Wedges point inward or look wrong</text>
+  <text x="76" y="540" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="122" y="540" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Missing ABS on negative KPIs</text>
+  <text x="76" y="578" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="122" y="578" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Wrap KPI values in ABS( … )</text>
+  <rect x="76" y="454" width="96" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="124.0" y="473" font-size="13" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">-8.34%</text>
+  <path d="M180 468 H210" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="218" y="472" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">ABS</text>
+  <path d="M248 468 H278" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="286" y="454" width="96" height="28" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="334.0" y="473" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8.34%</text>
+  <text x="76" y="510" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">a radar plots distance from the centre</text>
+  <rect x="427" y="392" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="449" cy="418" r="12" fill="#C0392B"/>
+  <text x="449" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">5</text>
+  <text x="469" y="423" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Names reference the wrong sheet</text>
+  <text x="443" y="540" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="489" y="540" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">A bare name is resolved against</text>
+  <text x="489" y="556" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">the active sheet</text>
+  <text x="443" y="578" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="489" y="578" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fully qualify every reference:</text>
+  <text x="489" y="594" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">'Solution'!name</text>
+  <text x="443" y="466" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">bare</text>
+  <text x="443" y="484" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=t_kpis</text>
+  <path d="M527 480 H559" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="567" y="466" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">qualified</text>
+  <text x="567" y="484" font-size="13" font-weight="700" fill="#217346" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">='Solution'!t_kpis</text>
+  <rect x="794" y="392" width="346" height="212" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="816" cy="418" r="12" fill="#C0392B"/>
+  <text x="816" y="423" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">6</text>
+  <text x="836" y="423" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Off-by-one in the blocks</text>
+  <text x="810" y="540" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">Cause</text>
+  <text x="856" y="540" font-size="12" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Wrong divisor in the INT test</text>
+  <text x="810" y="578" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fix</text>
+  <text x="856" y="578" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Divide by v_n_pts:</text>
+  <text x="856" y="594" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">INT( ( r - 1 ) / v_n_pts ) + 1</text>
+  <text x="810" y="469" font-size="11" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">÷ 4</text>
+  <rect x="854" y="456" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="871" y="456" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="888" y="456" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="905" y="456" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="922" y="456" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="939" y="456" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="956" y="456" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="973" y="456" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="990" y="456" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1007" y="456" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1024" y="456" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1041" y="456" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1058" y="456" width="15" height="18" rx="2" fill="#8C6BB1" fill-opacity=".55"/>
+  <rect x="1075" y="456" width="15" height="18" rx="2" fill="#8C6BB1" fill-opacity=".55"/>
+  <rect x="1092" y="456" width="15" height="18" rx="2" fill="#8C6BB1" fill-opacity=".55"/>
+  <text x="810" y="499" font-size="11" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">÷ 5</text>
+  <rect x="854" y="486" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="871" y="486" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="888" y="486" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="905" y="486" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="922" y="486" width="15" height="18" rx="2" fill="#F39454" fill-opacity=".55"/>
+  <rect x="939" y="486" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="956" y="486" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="973" y="486" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="990" y="486" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="1007" y="486" width="15" height="18" rx="2" fill="#4A86C5" fill-opacity=".55"/>
+  <rect x="1024" y="486" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1041" y="486" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1058" y="486" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1075" y="486" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <rect x="1092" y="486" width="15" height="18" rx="2" fill="#217346" fill-opacity=".55"/>
+  <text x="810" y="518" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-style="italic" xml:space="preserve">with v_n_pts = 5, each block must hold exactly 5 rows</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Most of these fail silently: check each checkpoint before moving on to the next step.</text>
+</svg>
