@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Stage B: every spill anchor gets a name in the Name Manager, and every chart series reads a name instead of a cell, so the helper columns can be deleted">
+  <title>Stage B: every spill anchor gets a name in the Name Manager, and every chart series reads a name instead of a cell, so the helper columns can be deleted</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Labs</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Stage B: a name in front of every array<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The chart reads names, never cells; at this stage each name simply points at a spill anchor.</text>
+  <rect x="60" y="166" width="300" height="354" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="76" y="194" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sheet: spill anchors</text>
+  <rect x="400" y="166" width="410" height="354" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="416" y="194" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Name Manager</text>
+  <rect x="870" y="166" width="270" height="354" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="886" y="194" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Chart series</text>
+  <rect x="76" y="232" width="268" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="253" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B5#</text>
+  <text x="150" y="253" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">summary, 5 × 5</text>
+  <rect x="76" y="272" width="268" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="293" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B20#</text>
+  <text x="150" y="293" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">KPI names</text>
+  <rect x="76" y="312" width="268" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="333" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B32#</text>
+  <text x="150" y="333" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Average matrix</text>
+  <rect x="76" y="352" width="268" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="373" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">G32#</text>
+  <text x="150" y="373" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Selected matrix</text>
+  <rect x="76" y="392" width="268" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="88" y="413" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">M63#</text>
+  <text x="150" y="413" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">doughnut 1s</text>
+  <rect x="76" y="432" width="268" height="72" rx="3" fill="none" stroke="#C0392B" stroke-dasharray="4 3"/>
+  <text x="88" y="454" font-size="14" font-weight="700" fill="#A9AAAA" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B63:K87</text>
+  <text x="160" y="454" font-size="12" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">helper columns</text>
+  <text x="88" y="478" font-size="12" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">deleted at Checkpoint B:</text>
+  <text x="88" y="494" font-size="12" font-weight="400" fill="#C0392B" text-anchor="start" xml:space="preserve">the chart keeps rendering</text>
+  <rect x="416" y="232" width="378" height="32" rx="3" fill="#C9DCE7"/>
+  <text x="426" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_donut_labels</text>
+  <text x="426" y="260" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= CHOOSECOLS( Solution!$B$5#, 5 )</text>
+  <rect x="416" y="272" width="378" height="32" rx="3" fill="#C9DCE7"/>
+  <text x="426" y="286" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_kpis</text>
+  <text x="426" y="300" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Solution!$B$20#</text>
+  <rect x="416" y="312" width="378" height="32" rx="3" fill="#C9DCE7"/>
+  <text x="426" y="326" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_srs_avg</text>
+  <text x="426" y="340" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Solution!$B$32#</text>
+  <rect x="416" y="352" width="378" height="32" rx="3" fill="#C9DCE7"/>
+  <text x="426" y="366" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_srs_sel</text>
+  <text x="426" y="380" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Solution!$G$32#</text>
+  <rect x="416" y="392" width="378" height="32" rx="3" fill="#C9DCE7"/>
+  <text x="426" y="406" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_srs_donut</text>
+  <text x="426" y="420" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Solution!$M$63#</text>
+  <rect x="416" y="432" width="378" height="32" rx="3" fill="#E8F0F6"/>
+  <text x="426" y="446" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_avg_VA … t_avg_OH</text>
+  <text x="426" y="460" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= INDEX( t_srs_avg, , 1 … 5 )</text>
+  <rect x="416" y="472" width="378" height="32" rx="3" fill="#E8F0F6"/>
+  <text x="426" y="486" font-size="12" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">t_sel_VA … t_sel_OH</text>
+  <text x="426" y="500" font-size="11.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= INDEX( t_srs_sel, , 1 … 5 )</text>
+  <path d="M346 248.0 H410" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M346 288.0 H410" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M346 328.0 H410" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M346 368.0 H410" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M346 408.0 H410" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M794 328.0 h14 V448.0 h-12" fill="none" stroke="#4A86C5" stroke-width="1.4" marker-end="url(#ah)"/>
+  <path d="M794 368.0 h26 V488.0 h-24" fill="none" stroke="#4A86C5" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="886" y="232" width="238" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="896" y="246" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Donut labels</text>
+  <text x="896" y="260" font-size="11.5" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Solution!t_donut_labels</text>
+  <path d="M796 248.0 H880" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="886" y="272" width="238" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="896" y="286" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Categories</text>
+  <text x="896" y="300" font-size="11.5" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Solution!t_kpis</text>
+  <path d="M796 288.0 H880" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="886" y="392" width="238" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="896" y="406" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Donut values</text>
+  <text x="896" y="420" font-size="11.5" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Solution!t_srs_donut</text>
+  <path d="M796 408.0 H880" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="886" y="432" width="238" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="896" y="446" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Avg %VA … Avg %OH</text>
+  <text x="896" y="460" font-size="11.5" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Solution!t_avg_VA …</text>
+  <path d="M796 448.0 H880" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="886" y="472" width="238" height="32" rx="3" fill="#FAFAFA" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="896" y="486" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sel %VA … Sel %OH</text>
+  <text x="896" y="500" font-size="11.5" font-weight="400" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Solution!t_sel_VA …</text>
+  <path d="M796 488.0 H880" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <circle cx="1005" cy="348" r="15.0" fill="none" stroke="#D7D8D8"/>
+  <circle cx="1005" cy="348" r="30" fill="none" stroke="#D7D8D8"/>
+  <polygon points="1005.0,348.0 1005.0,319.5 1012.1,320.4 1018.7,323.0 1024.5,327.2 1029.1,332.7" fill="#217346" fill-opacity=".5"/>
+  <polygon points="1005.0,348.0 1007.9,347.1 1008.0,347.8 1007.9,348.6 1007.7,349.3 1007.3,349.9" fill="#C0392B" fill-opacity=".5"/>
+  <polygon points="1005.0,348.0 1007.6,351.6 1006.7,352.2 1005.6,352.5 1004.4,352.5 1003.3,352.2" fill="#C0392B" fill-opacity=".5"/>
+  <polygon points="1005.0,348.0 990.0,368.6 985.4,364.3 981.9,358.9 980.0,352.8 979.6,346.4" fill="#217346" fill-opacity=".5"/>
+  <polygon points="1005.0,348.0 996.4,345.2 997.4,343.2 998.8,341.4 1000.7,340.1 1002.8,339.3" fill="#C0392B" fill-opacity=".5"/>
+  <circle cx="1005" cy="348" r="38" fill="none" stroke="#C9DCE7" stroke-width="7"/>
+  <rect x="60" y="532" width="1080" height="66" rx="4" fill="#FDE9DC"/>
+  <text x="80" y="558" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Why a name works where a spill reference fails</text>
+  <text x="80" y="582" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Excel will not keep B32# in a SERIES formula, but it keeps a name, and re-evaluates it at every calculation: the chart follows the spill.</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The chart is now decoupled from the display cells: Stage C can replace what each name computes.</text>
+</svg>
