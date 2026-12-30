@@ -50,6 +50,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | makearray.py | makearray.svg |
 | map.py | map.svg |
 | part1.py | part1.svg |
+| part2.py | part2.svg |
 | personnel.py | personnel-case.svg |
 | pivotby.py | pivotby.svg |
 | practice.py | practice-template.svg |
