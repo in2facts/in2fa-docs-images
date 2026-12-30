@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Who is this for: not beginners; advanced Excel users who know VLOOKUP or XLOOKUP, SUMPRODUCT and PivotTables, ready to take the step to dynamic array functions; analysts, controllers, reporting specialists and other professionals">
+  <title>Who is this for: not beginners; advanced Excel users who know VLOOKUP or XLOOKUP, SUMPRODUCT and PivotTables, ready to take the step to dynamic array functions; analysts, controllers, reporting specialists and other professionals</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Introduction</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Who is this for?<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Advanced Excel users who know the classic functions, and are ready for the next step.</text>
+  <rect x="60" y="392" width="320" height="44" rx="4" fill="#E3E3E3"/>
+  <text x="80" y="421" font-size="14" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">formula basics</text>
+  <text x="80" y="296" font-size="20" font-weight="700" fill="#A9AAAA" text-anchor="start" xml:space="preserve">Beginner</text>
+  <rect x="180" y="280" width="96" height="22" rx="11" fill="#FFFFFF" stroke="#A9AAAA" stroke-width="1"/>
+  <text x="228" y="295" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">not targeted</text>
+  <text x="80" y="322" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a working knowledge of Excel</text>
+  <text x="80" y="340" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">formulas and formula logic</text>
+  <text x="80" y="358" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">is assumed</text>
+  <rect x="400" y="346" width="360" height="90" rx="4" fill="#141421"/>
+  <text x="420" y="376" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">advanced</text>
+  <text x="420" y="396" font-size="12" font-weight="400" fill="#C9CACA" text-anchor="start" xml:space="preserve">formulas, PivotTables and</text>
+  <text x="420" y="412" font-size="12" font-weight="400" fill="#C9CACA" text-anchor="start" xml:space="preserve">large datasets, every day</text>
+  <text x="420" y="246" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Advanced Excel user</text>
+  <rect x="630" y="230" width="104" height="24" rx="12" fill="#F39454"/>
+  <text x="682" y="247" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">you are here</text>
+  <text x="420" y="272" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">comfortable with the classics:</text>
+  <rect x="420" y="286" width="143.8" height="24" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="491.9" y="302" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">VLOOKUP / XLOOKUP</text>
+  <rect x="571.8" y="286" width="92.0" height="24" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="617.8" y="302" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SUMPRODUCT</text>
+  <rect x="420" y="316" width="99.4" height="24" rx="12" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="469.7" y="332" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">PivotTables</text>
+  <rect x="780" y="300" width="360" height="136" rx="4" fill="#4A86C5"/>
+  <text x="800" y="330" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">dynamic arrays</text>
+  <text x="800" y="350" font-size="12" font-weight="400" fill="#E1ECF6" text-anchor="start" xml:space="preserve">this training</text>
+  <text x="800" y="376" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">one formula that spills,</text>
+  <text x="800" y="392" font-size="12" font-weight="400" fill="#FFFFFF" text-anchor="start" xml:space="preserve">no helper columns</text>
+  <text x="800" y="226" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Dynamic array functions</text>
+  <text x="800" y="250" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the new generation:</text>
+  <rect x="800" y="264" width="62.400000000000006" height="24" rx="12" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="831.2" y="280" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">FILTER</text>
+  <rect x="870.4" y="264" width="40.2" height="24" rx="12" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="890.5" y="280" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LET</text>
+  <rect x="918.6" y="264" width="62.400000000000006" height="24" rx="12" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="949.8000000000001" y="280" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LAMBDA</text>
+  <rect x="989.0" y="264" width="69.80000000000001" height="24" rx="12" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="1023.9" y="280" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">GROUPBY</text>
+  <path d="M700 338 C750 316 740 340 774 340" fill="none" stroke="#F39454" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="690" y="334" font-size="12" font-weight="700" fill="#F39454" text-anchor="end" xml:space="preserve">ready to take the step</text>
+  <rect x="60" y="452" width="1080" height="144" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="484" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Typical participants</text>
+  <text x="84" y="504" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">professionals who work daily with formulas, PivotTables and large datasets</text>
+  <rect x="76" y="524" width="250" height="56" rx="4" fill="#FAFAFA"/>
+  <rect x="88" y="553" width="6" height="14" rx="0" fill="#C9DCE7"/>
+  <rect x="97" y="543" width="6" height="24" rx="0" fill="#C9DCE7"/>
+  <rect x="106" y="549" width="6" height="18" rx="0" fill="#C9DCE7"/>
+  <rect x="115" y="537" width="6" height="30" rx="0" fill="#4A86C5"/>
+  <rect x="84" y="568" width="42" height="1.6" rx="0" fill="#141421"/>
+  <text x="138" y="548" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Analysts</text>
+  <text x="138" y="566" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">turn data into insight</text>
+  <rect x="338" y="524" width="250" height="56" rx="4" fill="#FAFAFA"/>
+  <rect x="350" y="533" width="32" height="36" rx="2" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <rect x="356" y="541" width="12" height="2.5" rx="0" fill="#70706F"/>
+  <rect x="356" y="549" width="12" height="2.5" rx="0" fill="#70706F"/>
+  <rect x="356" y="557" width="12" height="2.5" rx="0" fill="#70706F"/>
+  <path d="M370 557 l4 4 l8 -10" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <text x="400" y="548" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Controllers</text>
+  <text x="400" y="566" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">close, check and explain the numbers</text>
+  <rect x="600" y="524" width="250" height="56" rx="4" fill="#FAFAFA"/>
+  <rect x="612" y="533" width="32" height="36" rx="2" fill="#FFFFFF" stroke="#141421" stroke-width="1.6"/>
+  <path d="M617 561 L624 553 L630 557 L639 544" fill="none" stroke="#4A86C5" stroke-width="2"/>
+  <rect x="617" y="539" width="14" height="2.5" rx="0" fill="#F39454"/>
+  <text x="662" y="548" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Reporting specialists</text>
+  <text x="662" y="566" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">build recurring reports</text>
+  <rect x="862" y="524" width="250" height="56" rx="4" fill="#FAFAFA"/>
+  <circle cx="890" cy="543" r="8" fill="none" stroke="#141421" stroke-width="1.8"/>
+  <path d="M876 569 C876 555 904 555 904 569" fill="none" stroke="#141421" stroke-width="1.8"/>
+  <text x="924" y="548" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Other professionals</text>
+  <text x="924" y="566" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">who live in Excel every day</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">You know the classics; this training takes you to the new generation of functions.</text>
+</svg>

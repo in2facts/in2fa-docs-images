@@ -34,6 +34,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 |---|---|
 | appendix.py | appendix.svg |
 | at.py | implicit-intersection.svg |
+| audience.py | who-is-this-for.svg |
 | broadcast.py | broadcasting.svg |
 | cheatsheet.py | cheat-sheet.svg |
 | choosecols.py | choosecols.svg |
