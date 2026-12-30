@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Part 1, Fundamentals: spill basics, the four everyday functions UNIQUE, SORT, SORTBY and FILTER, closed by LET, applied in the top-list case study">
+  <title>Part 1, Fundamentals: spill basics, the four everyday functions UNIQUE, SORT, SORTBY and FILTER, closed by LET, applied in the top-list case study</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Part 1: Fundamentals<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Spill basics first, then four everyday functions to query data, closed by LET.</text>
+  <rect x="60" y="172" width="340" height="300" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="86" cy="202" r="12" fill="#F39454"/>
+  <text x="86" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="108" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The fundamentals</text>
+  <text x="84" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">how a dynamic array behaves</text>
+  <rect x="84" y="254" width="56" height="22" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="140" y="254" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="276" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="140" y="276" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="298" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="140" y="298" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="320" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="140" y="320" width="56" height="22" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="84" y="254" width="112" height="66" rx="0" fill="none" stroke="#4A86C5" stroke-width="2"/>
+  <text x="112" y="269" font-size="11" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B9</text>
+  <text x="212" y="270" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" xml:space="preserve">spill</text>
+  <text x="212" y="288" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one formula fills</text>
+  <text x="212" y="304" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">as many cells as needed</text>
+  <text x="84" y="358" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Ctrl+Shift+Enter</text>
+  <text x="212.4" y="358" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the legacy formulas it replaces</text>
+  <text x="84" y="382" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">B9#</text>
+  <text x="116.2" y="382" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the whole, current spill range</text>
+  <text x="84" y="406" font-size="13" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">@</text>
+  <text x="101.4" y="406" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">implicit intersection: one value</text>
+  <rect x="84" y="434" width="67.80000000000001" height="22" rx="11" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.2"/>
+  <text x="117.9" y="449" font-size="12" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#SPILL!</text>
+  <rect x="159.8" y="434" width="53.0" height="22" rx="11" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.2"/>
+  <text x="186.3" y="449" font-size="12" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#REF!</text>
+  <rect x="220.8" y="434" width="45.6" height="22" rx="11" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.2"/>
+  <text x="243.60000000000002" y="449" font-size="12" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#N/A</text>
+  <rect x="274.40000000000003" y="434" width="60.400000000000006" height="22" rx="11" fill="#FFFFFF" stroke="#C0392B" stroke-width="1.2"/>
+  <text x="304.6" y="449" font-size="12" font-weight="700" fill="#C0392B" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">#CALC!</text>
+  <rect x="430" y="172" width="400" height="300" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="456" cy="202" r="12" fill="#F39454"/>
+  <text x="456" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="478" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Four everyday functions</text>
+  <text x="454" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">query data without helper columns</text>
+  <rect x="450" y="252" width="360" height="38" rx="0" fill="#FAFAFA"/>
+  <text x="464" y="276" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">UNIQUE</text>
+  <text x="556" y="276" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">distinct values or rows</text>
+  <rect x="776" y="261" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="787.0" y="275" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="464" y="318" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORT</text>
+  <text x="556" y="318" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">sort on one or more columns</text>
+  <rect x="776" y="303" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="787.0" y="317" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="450" y="336" width="360" height="38" rx="0" fill="#FAFAFA"/>
+  <text x="464" y="360" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SORTBY</text>
+  <text x="556" y="360" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">sort by another, linked array</text>
+  <rect x="776" y="345" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="787.0" y="359" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="464" y="402" font-size="15" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">FILTER</text>
+  <text x="556" y="402" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">only the rows that meet conditions</text>
+  <rect x="776" y="387" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="787.0" y="401" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <rect x="784" y="434" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="795.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="766" y="448" font-size="11" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">returns a TABLE (spills)</text>
+  <rect x="860" y="172" width="280" height="300" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="886" cy="202" r="12" fill="#F39454"/>
+  <text x="886" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="908" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">LET</text>
+  <text x="884" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">closes the part</text>
+  <text x="884" y="270" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">names an intermediate result</text>
+  <text x="884" y="288" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">inside one formula</text>
+  <rect x="900" y="314" width="46" height="15" rx="0" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.2"/>
+  <rect x="900" y="329" width="46" height="15" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <rect x="900" y="344" width="46" height="15" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <path d="M946 336 C962 336 964 348 980 348" fill="none" stroke="#70706F" stroke-width="1.4"/>
+  <path d="M980 348 L992 336 H1044 V360 H992 Z" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="990" cy="348" r="2.5" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <text x="1020" y="353" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="884" y="400" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">calculated once, reused</text>
+  <text x="884" y="418" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">shorter, faster, easier to read</text>
+  <rect x="1082" y="434" width="34" height="19" rx="9.5" fill="#E3E3E3"/>
+  <text x="1099.0" y="448" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T/S</text>
+  <text x="1076" y="448" font-size="11" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">TABLE or SCALAR VALUE</text>
+  <path d="M404 322.0 H424" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M834 322.0 H854" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="60" y="492" width="1080" height="104" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="522" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Case study: the top-list</text>
+  <text x="84" y="544" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a raw transaction list becomes a dynamic,</text>
+  <text x="84" y="562" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">filtered and sorted top-list, without helper columns</text>
+  <rect x="520" y="510" width="26" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="546" y="510" width="26" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="572" y="510" width="26" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="598" y="510" width="26" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="624" y="510" width="26" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="520" y="524" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="546" y="524" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="572" y="524" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="598" y="524" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="624" y="524" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="520" y="538" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="546" y="538" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="572" y="538" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="598" y="538" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="624" y="538" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="520" y="552" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="546" y="552" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="572" y="552" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="598" y="552" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="624" y="552" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="520" y="566" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="546" y="566" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="572" y="566" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="598" y="566" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="624" y="566" width="26" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="585" y="588" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">tblSales</text>
+  <path d="M662 545 H752" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="707" y="538" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">FILTER, SORT</text>
+  <rect x="764" y="517" width="30" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="794" y="517" width="30" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="824" y="517" width="30" height="14" rx="0" fill="#141421" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="764" y="531" width="30" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="794" y="531" width="30" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="824" y="531" width="30" height="14" rx="0" fill="#FDE9DC" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="764" y="545" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="794" y="545" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="824" y="545" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="764" y="559" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="794" y="559" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="824" y="559" width="30" height="14" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="764" y="531" width="90" height="42" rx="0" fill="none" stroke="#4A86C5" stroke-width="2"/>
+  <text x="809" y="588" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">top-list (spills)</text>
+  <text x="1116" y="536" font-size="14" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">11 exercises</text>
+  <text x="1116" y="556" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">Assignment, Transactions</text>
+  <text x="1116" y="572" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">and Solution sheets</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Master the spill, query with four functions, and name what you reuse with LET.</text>
+</svg>
