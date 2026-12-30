@@ -45,6 +45,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | hstack.py | hstack.svg |
 | integration.py | integration-case.svg |
 | lambda.py | lambda.svg |
+| let.py | let.svg |
 | makearray.py | makearray.svg |
 | map.py | map.svg |
 | personnel.py | personnel-case.svg |
