@@ -17,20 +17,22 @@ Y1, Y2, H = 166, 386, 206
 # ---- 1 syntax ----
 card(X1, Y1, W, H, 1, "Syntax notation", "how arguments are written")
 sx, sy = X1+30, Y1+92
-segs = [("SORTBY(", NAVY, "700"), (" array, by_array1,", NAVY, "700"), (" [sort_order1],", GREY, "400"), (" ...", ORANGE, "700"), (" )", NAVY, "700")]
+segs = [("LET(", NAVY, "700"), (" name1, value1,", NAVY, "700"), (" [name2, value2,", GREY, "400"), (" ...", ORANGE, "700"), ("],", GREY, "400"), (" calculation", NAVY, "700"), (" )", NAVY, "700")]
+CW = 8.25
 x = sx; pos = []
 for txt, col, wt in segs:
-    s.t(x, sy, txt.replace(" ", "\u00a0") if False else txt, 18, col, weight=wt, font=MONO)
-    pos.append((x, x+len(txt)*9.9)); x += len(txt)*9.9
+    s.t(x, sy, txt, 15, col, weight=wt, font=MONO)
+    pos.append((x, x+len(txt)*CW)); x += len(txt)*CW
 def brace(a, b, label, sub, col):
     a += 6; b -= 4; y = sy+14
     s.add(f'<path d="M{a} {y} v6 H{b} v-6" fill="none" stroke="{col}" stroke-width="1.6"/>')
     m = (a+b)/2
     s.t(m, y+30, label, 13, col, "middle", "700"); s.t(m, y+48, sub, 12, GREY, "middle")
-brace(*pos[0], "function", "name + bracket", NAVY)
-brace(*pos[1], "required", "always fill in", NAVY)
+brace(pos[0][0]-4, pos[0][1]+2, "function", "with (", NAVY)
+brace(*pos[1], "required", "name + value", NAVY)
 brace(*pos[2], "[optional]", "may be skipped", GREY)
-brace(pos[3][0]-2, pos[3][1]+6, "...", "repeat", ORANGE)
+brace(pos[3][0]+2, pos[3][1]+6, "...", "repeat", ORANGE)
+brace(*pos[5], "required", "last = the result", NAVY)
 s.t(X1+30, Y1+H-20, "Skip an optional argument in the middle by leaving it empty: ( a, b, , 1 )", 12, GREY)
 # ---- 2 spill operator ----
 card(X2, Y1, W, H, 2, "The spill operator #", "the whole spill range")
