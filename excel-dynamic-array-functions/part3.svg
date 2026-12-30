@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Part 3, Text processing and iteration: TEXTSPLIT splits text into rows and columns; MAP, SCAN and MAKEARRAY run your own LAMBDA calculation for every element; applied in the personnel case study">
+  <title>Part 3, Text processing and iteration: TEXTSPLIT splits text into rows and columns; MAP, SCAN and MAKEARRAY run your own LAMBDA calculation for every element; applied in the personnel case study</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Text processing &amp; iteration</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Part 3: Text processing &amp; iteration<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Split text into clean columns, and run your own calculation over every element of an array.</text>
+  <rect x="60" y="172" width="380" height="300" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="86" cy="202" r="12" fill="#F39454"/>
+  <text x="86" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="108" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Split text</text>
+  <text x="84" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one text into rows and columns</text>
+  <text x="84" y="272" font-size="16" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTSPLIT</text>
+  <rect x="394" y="257" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="405" y="271" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="84" y="292" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">splits on delimiters, into columns and rows</text>
+  <rect x="84" y="316" width="332" height="30" rx="4" fill="#F6F6F6"/>
+  <text x="96" y="336" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Jan Peeters</text>
+  <rect x="176.65" y="322" width="23.450000000000003" height="18" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="177.65" y="336" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="202.10000000000002" y="336" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Marketing</text>
+  <rect x="268.45000000000005" y="322" width="23.450000000000003" height="18" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="269.45000000000005" y="336" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <text x="293.90000000000003" y="336" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Antwerp</text>
+  <path d="M250.0 352 L250.0 374" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="84" y="382" width="128" height="28" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="148.0" y="401.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Jan Peeters</text>
+  <rect x="212" y="382" width="104" height="28" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="264.0" y="401.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Marketing</text>
+  <rect x="316" y="382" width="100" height="28" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="366.0" y="401.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Antwerp</text>
+  <text x="84" y="444" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">each " - " starts a new column,</text>
+  <text x="84" y="460" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">each line feed a new row</text>
+  <rect x="470" y="172" width="670" height="300" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="496" cy="202" r="12" fill="#F39454"/>
+  <text x="496" y="207" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="518" y="208" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Iterate with LAMBDA</text>
+  <text x="494" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">your own calculation for every element, without helper columns</text>
+  <text x="494" y="272" font-size="16" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAP</text>
+  <rect x="662" y="257" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="673" y="271" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="494" y="292" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one result per element</text>
+  <text x="516" y="308" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">A</text>
+  <rect x="494" y="314" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="516.0" y="332.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5</text>
+  <rect x="494" y="340" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="516.0" y="358.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">3</text>
+  <rect x="494" y="366" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="516.0" y="384.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">4</text>
+  <path d="M546 353 L586 353" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="594" y="314" width="52" height="26" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="620.0" y="332.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">10</text>
+  <rect x="594" y="340" width="52" height="26" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="620.0" y="358.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">6</text>
+  <rect x="594" y="366" width="52" height="26" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="620.0" y="384.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8</text>
+  <rect x="594" y="314" width="52" height="78" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="652" y="332" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">5 × 2</text>
+  <text x="494" y="442" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAP( A,</text>
+  <text x="494" y="459" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">  LAMBDA( x, x * 2 ) )</text>
+  <path d="M694 256 V456" stroke="#D7D8D8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="708" y="272" font-size="16" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SCAN</text>
+  <rect x="876" y="257" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="887" y="271" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="708" y="292" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a running result</text>
+  <text x="730" y="308" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">A</text>
+  <rect x="708" y="314" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="730.0" y="332.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5</text>
+  <rect x="708" y="340" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="730.0" y="358.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">3</text>
+  <rect x="708" y="366" width="44" height="26" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="730.0" y="384.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">4</text>
+  <path d="M760 353 L800 353" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="808" y="314" width="52" height="26" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="834.0" y="332.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5</text>
+  <rect x="808" y="340" width="52" height="26" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="834.0" y="358.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8</text>
+  <rect x="808" y="366" width="52" height="26" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="834.0" y="384.0" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">12</text>
+  <rect x="808" y="314" width="52" height="78" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="866" y="332" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5</text>
+  <text x="866" y="358" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">5 + 3</text>
+  <text x="866" y="384" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8 + 4</text>
+  <text x="708" y="442" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">SCAN( 0, A,</text>
+  <text x="708" y="459" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">  LAMBDA( a, x, a + x ) )</text>
+  <path d="M908 256 V456" stroke="#D7D8D8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="922" y="272" font-size="16" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAKEARRAY</text>
+  <rect x="1090" y="257" width="22" height="19" rx="9.5" fill="#C9DCE7"/>
+  <text x="1101" y="271" font-size="12" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">T</text>
+  <text x="922" y="292" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a new array, cell by cell</text>
+  <rect x="942" y="314" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="962.0" y="332.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">1</text>
+  <rect x="982" y="314" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1002.0" y="332.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">2</text>
+  <rect x="1022" y="314" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1042.0" y="332.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">3</text>
+  <rect x="942" y="340" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="962.0" y="358.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">2</text>
+  <rect x="982" y="340" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1002.0" y="358.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">4</text>
+  <rect x="1022" y="340" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1042.0" y="358.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">6</text>
+  <rect x="942" y="366" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="962.0" y="384.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">3</text>
+  <rect x="982" y="366" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1002.0" y="384.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">6</text>
+  <rect x="1022" y="366" width="40" height="26" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="1042.0" y="384.0" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">9</text>
+  <rect x="942" y="314" width="120" height="78" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="962" y="308" font-size="10" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">c=1</text>
+  <text x="1002" y="308" font-size="10" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">c=2</text>
+  <text x="1042" y="308" font-size="10" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">c=3</text>
+  <text x="936" y="332" font-size="10" font-weight="400" fill="#70706F" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">r=1</text>
+  <text x="936" y="358" font-size="10" font-weight="400" fill="#70706F" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">r=2</text>
+  <text x="936" y="384" font-size="10" font-weight="400" fill="#70706F" text-anchor="end" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">r=3</text>
+  <text x="922" y="442" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">MAKEARRAY( 3, 3,</text>
+  <text x="922" y="459" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">  LAMBDA( r, c, r * c ) )</text>
+  <path d="M444 322.0 L464 322.0" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="60" y="492" width="1080" height="104" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="522" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Case study: the staff list</text>
+  <text x="84" y="544" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">one raw text column becomes Name, Department</text>
+  <text x="84" y="562" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">and Location, growing with every new employee</text>
+  <text x="84" y="582" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">2 exercises: Assignment, Staff list, Solution</text>
+  <rect x="440" y="508" width="230" height="18" rx="0" fill="#141421" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="446" y="522.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Raw text (tblStaff)</text>
+  <rect x="440" y="526" width="230" height="18" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="446" y="540.0" font-size="10.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Jan Peeters - Marketing - Antwerp</text>
+  <rect x="440" y="544" width="230" height="18" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="446" y="558.0" font-size="10.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Sofie Willems - Sales - Ghent</text>
+  <rect x="440" y="562" width="230" height="18" rx="0" fill="#FFFFFF" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="446" y="576.0" font-size="10.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Bram Van Damme - IT - Brussels</text>
+  <path d="M680 542 L740 542" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="710" y="534" font-size="10" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTJOIN</text>
+  <text x="710" y="558" font-size="10" font-weight="400" fill="#70706F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">TEXTSPLIT</text>
+  <rect x="750" y="508" width="124" height="18" rx="0" fill="#141421" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="756" y="522.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Name</text>
+  <rect x="750" y="526" width="124" height="18" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="756" y="540.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Jan Peeters</text>
+  <rect x="750" y="544" width="124" height="18" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="756" y="558.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Sofie Willems</text>
+  <rect x="750" y="562" width="124" height="18" rx="0" fill="#C9DCE7" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="756" y="576.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Bram Van Damme</text>
+  <rect x="874" y="508" width="96" height="18" rx="0" fill="#141421" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="880" y="522.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Department</text>
+  <rect x="874" y="526" width="96" height="18" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="880" y="540.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Marketing</text>
+  <rect x="874" y="544" width="96" height="18" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="880" y="558.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Sales</text>
+  <rect x="874" y="562" width="96" height="18" rx="0" fill="#FDE9DC" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="880" y="576.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">IT</text>
+  <rect x="970" y="508" width="84" height="18" rx="0" fill="#141421" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="976" y="522.0" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Location</text>
+  <rect x="970" y="526" width="84" height="18" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="976" y="540.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Antwerp</text>
+  <rect x="970" y="544" width="84" height="18" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="976" y="558.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Ghent</text>
+  <rect x="970" y="562" width="84" height="18" rx="0" fill="#E3F1E8" stroke="#B9BABA" stroke-width="0.8"/>
+  <text x="976" y="576.0" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Brussels</text>
+  <rect x="750" y="526" width="304" height="54" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Split the text once, then let LAMBDA repeat the calculation for every element.</text>
+</svg>
