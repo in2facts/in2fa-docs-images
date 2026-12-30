@@ -52,6 +52,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | part1.py | part1.svg |
 | part2.py | part2.svg |
 | part3.py | part3.svg |
+| part4.py | part4.svg |
 | personnel.py | personnel-case.svg |
 | pivotby.py | pivotby.svg |
 | practice.py | practice-template.svg |
