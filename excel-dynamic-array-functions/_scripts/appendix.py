@@ -17,7 +17,7 @@ s.t(LX+160, LY+36, "every function: syntax and a worked example, on one page", 1
 s.rect(LX+20, LY+54, LW-40, 30, "#F6F6F6", None, 4)
 s.t(LX+34, LY+74, "B9#", 14, SPILL, weight="700", font=MONO)
 s.t(LX+72, LY+74, "the spill operator: the full, current spill range of the formula in B9", 13, NAVY)
-parts = [("Filtering", "&amp; sorting", [("UNIQUE","T"),("SORT","T"),("SORTBY","T"),("FILTER","T")]),
+parts = [("Filtering", "&amp; sorting", [("UNIQUE","T"),("SORT","T"),("SORTBY","T"),("FILTER","T"),("LET","TS")]),
          ("Reshaping", "&amp; combining", [("VSTACK","T"),("HSTACK","T"),("TRIMRANGE","T"),("CHOOSECOLS","T"),("CHOOSEROWS","T"),("TOROW","T"),("TOCOL","T")]),
          ("Text processing", "&amp; iteration", [("TEXTSPLIT","T"),("TEXTJOIN","S*"),("MAP","T"),("SCAN","T"),("MAKEARRAY","T")]),
          ("Custom functions", "&amp; reporting", [("LAMBDA","TS"),("REDUCE","S"),("GROUPBY","T"),("PIVOTBY","T")])]
@@ -39,7 +39,7 @@ for i, (a, b, fns) in enumerate(parts):
 ly = LY + LH - 22
 pill(LX+42, ly, "T"); s.t(LX+48, ly, "returns a TABLE (spills)", 12, GREY)
 pill(LX+232, ly, "S"); s.t(LX+238, ly, "returns a SCALAR VALUE", 12, GREY)
-pill(LX+432, ly, "TS"); s.t(LX+438, ly, "LAMBDA: either, by its calculation", 12, GREY)
+pill(LX+432, ly, "TS"); s.t(LX+438, ly, "LAMBDA, LET: either, by the calculation", 12, GREY)
 # ---------- right: practice template ----------
 RX, RY, RW, RH = 770, 172, 370, 420
 s.rect(RX, RY, RW, RH, CARD, LIGHT)
