@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="LET versus LAMBDA: LET names values inside one formula, calculated once; LAMBDA names parameters so the same calculation can be reused with different inputs; a LAMBDA often uses LET inside">
+  <title>LET versus LAMBDA: LET names values inside one formula, calculated once; LAMBDA names parameters so the same calculation can be reused with different inputs; a LAMBDA often uses LET inside</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">LET versus LAMBDA<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Both work with names, but LET names values and LAMBDA names parameters.</text>
+  <rect x="60" y="172" width="530" height="330" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="172" width="530" height="5" rx="0" fill="#4A86C5"/>
+  <text x="84" y="212" font-size="20" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LET</text>
+  <text x="131" y="212" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">names values</text>
+  <text x="84" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">inside one formula, calculated once</text>
+  <rect x="80" y="252" width="490" height="98" rx="4" fill="#F6F6F6"/>
+  <text x="94" y="278" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= LET( </text>
+  <rect x="146.9" y="264" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="147.9" y="278" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="171.0" y="278" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, tblSales[Revenue],</text>
+  <text x="94" y="304" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">       </text>
+  <rect x="146.9" y="290" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="147.9" y="304" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">avg</text>
+  <text x="171.0" y="304" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, AVERAGE( </text>
+  <rect x="254.7" y="290" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="255.7" y="304" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="278.8" y="304" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> ),</text>
+  <text x="94" y="330" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">       FILTER( tblSales, </text>
+  <rect x="285.5" y="316" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="286.5" y="330" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="309.6" y="330" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> > </text>
+  <rect x="331.70000000000005" y="316" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="332.70000000000005" y="330" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">avg</text>
+  <text x="355.80000000000007" y="330" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> ) )</text>
+  <text x="556" y="278" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">rev = the column</text>
+  <text x="556" y="304" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">avg builds on rev</text>
+  <text x="556" y="330" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">last = the result</text>
+  <rect x="80" y="366" width="490" height="28" rx="0" fill="#FAFAFA"/>
+  <text x="92" y="386" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Names</text>
+  <text x="190" y="386" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">values and intermediate results</text>
+  <text x="92" y="416" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Calculated</text>
+  <text x="190" y="416" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">once, then reused inside the formula</text>
+  <rect x="80" y="426" width="490" height="28" rx="0" fill="#FAFAFA"/>
+  <text x="92" y="446" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Scope</text>
+  <text x="190" y="446" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">only this one formula, not in Name Manager</text>
+  <text x="92" y="476" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Inputs</text>
+  <text x="190" y="476" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">fixed: written into the formula</text>
+  <rect x="610" y="172" width="530" height="330" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="610" y="172" width="530" height="5" rx="0" fill="#F39454"/>
+  <text x="634" y="212" font-size="20" font-weight="700" fill="#F39454" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LAMBDA</text>
+  <text x="714" y="212" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">names parameters</text>
+  <text x="634" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a reusable calculation</text>
+  <rect x="630" y="252" width="490" height="98" rx="4" fill="#F6F6F6"/>
+  <text x="644" y="278" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Bonus = LAMBDA( </text>
+  <rect x="766.2" y="264" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="767.2" y="278" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="821.1" y="278" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="835.5" y="264" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="836.5" y="278" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="890.4" y="278" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> * 0.05 )</text>
+  <text x="644" y="304" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Bonus( </text>
+  <rect x="712.3" y="290" width="40.5" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="713.3" y="304" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">12000</text>
+  <text x="751.8" y="304" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> )</text>
+  <text x="790.3" y="304" font-size="14" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">→ 600</text>
+  <text x="644" y="330" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Bonus( </text>
+  <rect x="712.3" y="316" width="32.8" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="713.3" y="330" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8460</text>
+  <text x="744.0999999999999" y="330" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> )</text>
+  <text x="790.3" y="330" font-size="14" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">→ 423</text>
+  <text x="1106" y="278" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">in Name Manager</text>
+  <text x="1106" y="304" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">called in any cell,</text>
+  <text x="1106" y="330" font-size="12" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">with new inputs</text>
+  <rect x="630" y="366" width="490" height="28" rx="0" fill="#FAFAFA"/>
+  <text x="642" y="386" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Names</text>
+  <text x="740" y="386" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">parameters: placeholders for the inputs</text>
+  <text x="642" y="416" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Calculated</text>
+  <text x="740" y="416" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">each time it is called</text>
+  <rect x="630" y="426" width="490" height="28" rx="0" fill="#FAFAFA"/>
+  <text x="642" y="446" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Scope</text>
+  <text x="740" y="446" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">the whole workbook, once named</text>
+  <text x="642" y="476" font-size="12" font-weight="700" fill="#70706F" text-anchor="start" xml:space="preserve">Inputs</text>
+  <text x="740" y="476" font-size="14" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">supplied at the call: Bonus( 12000 )</text>
+  <rect x="390" y="188" width="46" height="15" rx="0" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.2"/>
+  <rect x="390" y="203" width="46" height="15" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <rect x="390" y="218" width="46" height="15" rx="0" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <path d="M436 210 C452 210 454 222 470 222" fill="none" stroke="#70706F" stroke-width="1.4"/>
+  <path d="M470 222 L482 210 H534 V234 H482 Z" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="480" cy="222" r="2.5" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <text x="510" y="227" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="413" y="246" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a tag on the values</text>
+  <path d="M1040 196 l-10 -10 M1120 196 l10 -10" stroke="#F39454" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="1040" y="196" width="80" height="32" rx="2" fill="#FDE9DC" stroke="#F39454" stroke-width="1.6"/>
+  <text x="1080" y="217" font-size="13" font-weight="700" fill="#B5601F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <rect x="940" y="186" width="52" height="20" rx="10" fill="#FFFFFF" stroke="#F39454" stroke-width="1.2"/>
+  <text x="966" y="200" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">12000</text>
+  <path d="M996 196 H1034" fill="none" stroke="#70706F" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="940" y="211" width="52" height="20" rx="10" fill="#FFFFFF" stroke="#F39454" stroke-width="1.2"/>
+  <text x="966" y="225" font-size="12" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8460</text>
+  <path d="M996 221 H1010 V220 H1034" fill="none" stroke="#70706F" stroke-width="1.4" stroke-dasharray="3 3" marker-end="url(#ah)"/>
+  <text x="940" y="246" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">an empty box, filled at each call</text>
+  <rect x="60" y="516" width="1080" height="88" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="548" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Together</text>
+  <text x="168" y="548" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a LAMBDA often uses LET inside, to name an intermediate result once</text>
+  <rect x="850" y="534" width="14" height="14" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="870" y="546" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">LAMBDA parameter</text>
+  <rect x="1000" y="534" width="14" height="14" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="1020" y="546" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">LET name</text>
+  <text x="84" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Shortfall = LAMBDA( </text>
+  <rect x="237.0" y="568" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="238.0" y="582" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="291.9" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="306.29999999999995" y="568" width="48.2" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="307.29999999999995" y="582" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="353.49999999999994" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, LET( </text>
+  <rect x="406.3999999999999" y="568" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="407.3999999999999" y="582" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="430.49999999999994" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="444.8999999999999" y="568" width="48.2" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="445.8999999999999" y="582" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="492.0999999999999" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <rect x="514.1999999999999" y="568" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="515.1999999999999" y="582" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="569.0999999999999" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, IF( </text>
+  <rect x="614.3" y="568" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="615.3" y="582" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="638.4" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> > 0, </text>
+  <rect x="683.6" y="568" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="684.6" y="582" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="707.7" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, 0 ) ) )</text>
+  <text x="811.0" y="582" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Shortfall( 7725, 12000 )</text>
+  <text x="1021.2" y="582" font-size="14" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">→ 4,275</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">LET: name a value once inside a formula. LAMBDA: name the inputs, and reuse the formula everywhere.</text>
+</svg>
