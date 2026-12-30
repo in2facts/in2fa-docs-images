@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="LAMBDA with LET inside: Shortfall = LAMBDA( revenue, target, LET( gap, target - revenue, IF( gap > 0, gap, 0 ) ) ), traced for two calls">
+  <title>LAMBDA with LET inside: Shortfall = LAMBDA( revenue, target, LET( gap, target - revenue, IF( gap > 0, gap, 0 ) ) ), traced for two calls</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Custom functions &amp; reporting</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">LAMBDA with LET inside<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Shortfall: how far revenue stays below target, as one reusable function.</text>
+  <rect x="60" y="172" width="530" height="424" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="84" y="208" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">The formula, layer by layer</text>
+  <rect x="80" y="228" width="490" height="296" rx="4" fill="#FFF8F3" stroke="#F39454" stroke-width="1.4"/>
+  <rect x="80" y="228" width="150" height="22" rx="4" fill="#F39454"/>
+  <text x="90" y="244" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">LAMBDA: the boxes</text>
+  <text x="100" y="280" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">Shortfall = LAMBDA( </text>
+  <rect x="253.0" y="266" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="254.0" y="280" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="307.9" y="280" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="322.29999999999995" y="266" width="48.2" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="323.29999999999995" y="280" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="369.49999999999994" y="280" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">,</text>
+  <circle cx="104" cy="306" r="10" fill="#F39454"/>
+  <text x="104" y="311" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="120" y="311" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">empty boxes, filled with new inputs at each call</text>
+  <rect x="104" y="332" width="442" height="156" rx="4" fill="#F2F7FC" stroke="#4A86C5" stroke-width="1.4"/>
+  <rect x="104" y="332" width="110" height="22" rx="4" fill="#4A86C5"/>
+  <text x="114" y="348" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">LET: the tag</text>
+  <text x="122" y="384" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">LET( </text>
+  <rect x="159.5" y="370" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="160.5" y="384" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="183.6" y="384" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="198.0" y="370" width="48.2" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="199.0" y="384" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="245.2" y="384" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> - </text>
+  <rect x="267.3" y="370" width="55.9" height="19" rx="3" fill="#FDE9DC" stroke="#F39454" stroke-width="1"/>
+  <text x="268.3" y="384" font-size="14" font-weight="700" fill="#B5601F" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="322.2" y="384" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">,</text>
+  <circle cx="126" cy="410" r="10" fill="#F39454"/>
+  <text x="126" y="415" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="142" y="415" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">gap is calculated once from the boxes</text>
+  <text x="122" y="448" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">     IF( </text>
+  <rect x="190.3" y="434" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="191.3" y="448" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="214.4" y="448" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> > 0, </text>
+  <rect x="259.6" y="434" width="25.1" height="19" rx="3" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1"/>
+  <text x="260.6" y="448" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="283.70000000000005" y="448" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, 0 ) )</text>
+  <circle cx="126" cy="472" r="10" fill="#F39454"/>
+  <text x="126" y="477" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="142" y="477" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the result: gap is tested, then returned</text>
+  <text x="100" y="512" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">)</text>
+  <text x="84" y="556" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Defined once in the Name Manager as Shortfall,</text>
+  <text x="84" y="576" font-size="13" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">then called in any cell like a built-in function.</text>
+  <rect x="610" y="172" width="530" height="424" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <text x="634" y="208" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Two calls, traced</text>
+  <rect x="630" y="226" width="230" height="28" rx="4" fill="#F6F6F6"/>
+  <text x="745" y="245" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Shortfall( 7725, 12000 )</text>
+  <text x="745" y="272" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">Anke: below target</text>
+  <path d="M648 294 l-8 -8 M736 294 l8 -8" stroke="#F39454" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="648" y="294" width="88" height="40" rx="2" fill="#FDE9DC" stroke="#F39454" stroke-width="1.6"/>
+  <text x="692.0" y="309" font-size="11" font-weight="700" fill="#B5601F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="692.0" y="327" font-size="15" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">7,725</text>
+  <path d="M754 294 l-8 -8 M842 294 l8 -8" stroke="#F39454" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="754" y="294" width="88" height="40" rx="2" fill="#FDE9DC" stroke="#F39454" stroke-width="1.6"/>
+  <text x="798.0" y="309" font-size="11" font-weight="700" fill="#B5601F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="798.0" y="327" font-size="15" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">12,000</text>
+  <path d="M745 340 V360" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M638 380 L650 368 H698 V392 H650 Z" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="648" cy="380" r="2.5" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <text x="674.0" y="385" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="706" y="385" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= 12000 - 7725</text>
+  <text x="706" y="408" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= 4275</text>
+  <path d="M745 420 V440" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="745" y="462" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">IF( 4275 > 0, 4275, 0 )</text>
+  <path d="M745 474 V494" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="695" y="502" width="100" height="34" rx="17" fill="#217346"/>
+  <text x="745" y="525" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">4,275</text>
+  <text x="745" y="560" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">4,275 short of target</text>
+  <rect x="880" y="226" width="230" height="28" rx="4" fill="#F6F6F6"/>
+  <text x="995" y="245" font-size="13" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= Shortfall( 8500, 8000 )</text>
+  <text x="995" y="272" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">above target</text>
+  <path d="M898 294 l-8 -8 M986 294 l8 -8" stroke="#F39454" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="898" y="294" width="88" height="40" rx="2" fill="#FDE9DC" stroke="#F39454" stroke-width="1.6"/>
+  <text x="942.0" y="309" font-size="11" font-weight="700" fill="#B5601F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">revenue</text>
+  <text x="942.0" y="327" font-size="15" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8,500</text>
+  <path d="M1004 294 l-8 -8 M1092 294 l8 -8" stroke="#F39454" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="1004" y="294" width="88" height="40" rx="2" fill="#FDE9DC" stroke="#F39454" stroke-width="1.6"/>
+  <text x="1048.0" y="309" font-size="11" font-weight="700" fill="#B5601F" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">target</text>
+  <text x="1048.0" y="327" font-size="15" font-weight="700" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">8,000</text>
+  <path d="M995 340 V360" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <path d="M888 380 L900 368 H948 V392 H900 Z" fill="#E1ECF6" stroke="#4A86C5" stroke-width="1.6" stroke-linejoin="round"/>
+  <circle cx="898" cy="380" r="2.5" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.2"/>
+  <text x="924.0" y="385" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">gap</text>
+  <text x="956" y="385" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= 8000 - 8500</text>
+  <text x="956" y="408" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= -500</text>
+  <path d="M995 420 V440" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="995" y="462" font-size="13" font-weight="400" fill="#141421" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">IF( -500 > 0, -500, 0 )</text>
+  <path d="M995 474 V494" stroke="#70706F" stroke-width="1.6" marker-end="url(#ah)"/>
+  <rect x="945" y="502" width="100" height="34" rx="17" fill="#70706F"/>
+  <text x="995" y="525" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">0</text>
+  <text x="995" y="560" font-size="12" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">no shortfall</text>
+  <path d="M875 232 V576" stroke="#D7D8D8" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">LAMBDA supplies the inputs, LET names the gap once, and IF decides the result.</text>
+</svg>

@@ -56,6 +56,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | reasons.py | range-names-three-reasons.svg |
 | reduce.py | reduce.svg |
 | scan.py | scan.svg |
+| shortfall.py | shortfall.svg |
 | sort.py | sort.svg |
 | sortby.py | sortby.svg |
 | spill.py | spill-formula.svg |
