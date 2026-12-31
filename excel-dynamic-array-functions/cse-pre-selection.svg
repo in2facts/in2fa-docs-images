@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Why the pre-selection was the whole problem: the multi-cell CSE formula {= col_1 * col_2} in a fixed selection; too few cells truncate silently, too many show #N/A, and grown source data is not picked up">
+  <title>Why the pre-selection was the whole problem: the multi-cell CSE formula {= col_1 * col_2} in a fixed selection; too few cells truncate silently, too many show #N/A, and grown source data is not picked up</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Why the pre-selection was the problem<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">A multi-cell CSE formula fills a fixed, pre-selected range: it never resizes itself.</text>
+  <rect x="60" y="172" width="340" height="306" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="172" width="340" height="5" rx="0" fill="#F39454"/>
+  <circle cx="86" cy="204" r="12" fill="#F39454"/>
+  <text x="86" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="108" y="210" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Too few cells</text>
+  <text x="84" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">C1:C2 selected for 3 results</text>
+  <text x="84" y="264" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">{= col_1 * col_2}</text>
+  <rect x="430" y="172" width="340" height="306" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="430" y="172" width="340" height="5" rx="0" fill="#F39454"/>
+  <circle cx="456" cy="204" r="12" fill="#F39454"/>
+  <text x="456" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="478" y="210" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Too many cells</text>
+  <text x="454" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">C1:C5 selected for 3 results</text>
+  <text x="454" y="264" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">{= col_1 * col_2}</text>
+  <rect x="800" y="172" width="340" height="306" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="800" y="172" width="340" height="5" rx="0" fill="#F39454"/>
+  <circle cx="826" cy="204" r="12" fill="#F39454"/>
+  <text x="826" y="209" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="848" y="210" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Source data grew</text>
+  <text x="824" y="234" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">a 4th row, the selection stays C1:C3</text>
+  <text x="824" y="264" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">{= col_1 * col_2}</text>
+  <rect x="84" y="278" width="22" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="106" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="135.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="164" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="193.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="222" y="278" width="86" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="265.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="84" y="296" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="95.0" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="106" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="156" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">10</text>
+  <rect x="164" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="214" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="222" y="296" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="300" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">200</text>
+  <rect x="84" y="320" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="95.0" y="336" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="106" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="156" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="164" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="214" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="222" y="320" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="300" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">400</text>
+  <rect x="84" y="344" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="95.0" y="360" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="106" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="156" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">30</text>
+  <rect x="164" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="214" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="222" y="344" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="300" y="360" font-size="13" font-weight="400" fill="#A9AAAA" text-anchor="end" font-style="italic" xml:space="preserve">600</text>
+  <rect x="84" y="368" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="95.0" y="384" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="106" y="368" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="164" y="368" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="222" y="368" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="84" y="392" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="95.0" y="408" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="106" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="164" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="222" y="392" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="222" y="296" width="86" height="48" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <rect x="106" y="296" width="116" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="84" y="438" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">600 is never shown,</text>
+  <text x="84" y="456" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">and no error warns you</text>
+  <rect x="454" y="278" width="22" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="476" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="505.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="534" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="563.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="592" y="278" width="86" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="635.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="454" y="296" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="465.0" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="476" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="526" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">10</text>
+  <rect x="534" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="584" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="592" y="296" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="670" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">200</text>
+  <rect x="454" y="320" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="465.0" y="336" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="476" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="526" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="534" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="584" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="592" y="320" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="670" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">400</text>
+  <rect x="454" y="344" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="465.0" y="360" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="476" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="526" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">30</text>
+  <rect x="534" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="584" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="592" y="344" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="670" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">600</text>
+  <rect x="454" y="368" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="465.0" y="384" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="476" y="368" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="534" y="368" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="592" y="368" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="670" y="384.5" font-size="13" font-weight="700" fill="#C0392B" text-anchor="end" xml:space="preserve">#N/A</text>
+  <rect x="454" y="392" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="465.0" y="408" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="476" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="534" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="592" y="392" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="670" y="408.5" font-size="13" font-weight="700" fill="#C0392B" text-anchor="end" xml:space="preserve">#N/A</text>
+  <rect x="592" y="296" width="86" height="120" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <rect x="476" y="296" width="116" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="454" y="438" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">#N/A in the extra cells:</text>
+  <text x="454" y="456" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">nothing left in the array to fill them</text>
+  <rect x="824" y="278" width="22" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="846" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="875.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">A</text>
+  <rect x="904" y="278" width="58" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="933.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">B</text>
+  <rect x="962" y="278" width="86" height="18" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1005.0" y="291" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">C</text>
+  <rect x="824" y="296" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="835.0" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">1</text>
+  <rect x="846" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="896" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">10</text>
+  <rect x="904" y="296" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="954" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="962" y="296" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1040" y="312.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">200</text>
+  <rect x="824" y="320" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="835.0" y="336" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">2</text>
+  <rect x="846" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="896" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="904" y="320" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="954" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="962" y="320" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1040" y="336.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">400</text>
+  <rect x="824" y="344" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="835.0" y="360" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">3</text>
+  <rect x="846" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="896" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">30</text>
+  <rect x="904" y="344" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="954" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="962" y="344" width="86" height="24" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1040" y="360.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">600</text>
+  <rect x="824" y="368" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="835.0" y="384" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">4</text>
+  <rect x="846" y="368" width="58" height="24" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="896" y="384.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">40</text>
+  <rect x="904" y="368" width="58" height="24" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="954" y="384.5" font-size="13" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">20</text>
+  <rect x="962" y="368" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1040" y="384" font-size="13" font-weight="400" fill="#A9AAAA" text-anchor="end" font-style="italic" xml:space="preserve">800 ?</text>
+  <rect x="824" y="392" width="22" height="24" rx="0" fill="#EDEDED" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="835.0" y="408" font-size="11" font-weight="400" fill="#70706F" text-anchor="middle" xml:space="preserve">5</text>
+  <rect x="846" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="904" y="392" width="58" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="962" y="392" width="86" height="24" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <rect x="962" y="296" width="86" height="72" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <rect x="846" y="296" width="116" height="96" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="824" y="438" font-size="13" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">row 4 is not calculated:</text>
+  <text x="824" y="456" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">reselect C1:C4 and press CSE again</text>
+  <rect x="320" y="300" width="14" height="14" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <text x="340" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">pre-</text>
+  <text x="340" y="326" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">selected</text>
+  <rect x="690" y="300" width="14" height="14" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <text x="710" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">pre-</text>
+  <text x="710" y="326" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">selected</text>
+  <rect x="1060" y="300" width="14" height="14" rx="0" fill="none" stroke="#F39454" stroke-width="2.4"/>
+  <text x="1080" y="312" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">pre-</text>
+  <text x="1080" y="326" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">selected</text>
+  <rect x="60" y="496" width="1080" height="100" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="496" width="5" height="100" rx="0" fill="#217346"/>
+  <text x="84" y="528" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">With a dynamic array</text>
+  <text x="84" y="550" font-size="14" font-weight="700" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= col_1 * col_2</text>
+  <text x="84" y="574" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">entered with Enter in C1 only: it spills to exactly the size the result needs</text>
+  <rect x="760" y="510" width="70" height="18" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="822" y="523" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">200</text>
+  <rect x="760" y="528" width="70" height="18" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="822" y="541" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">400</text>
+  <rect x="760" y="546" width="70" height="18" rx="0" fill="#FDE9DC" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="822" y="559" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">600</text>
+  <rect x="760" y="564" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="822" y="577" font-size="12" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">800</text>
+  <rect x="760" y="510" width="70" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="2"/>
+  <text x="844" y="528" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="start" xml:space="preserve">C1# grows to C4</text>
+  <text x="844" y="546" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">when the 4th row arrives,</text>
+  <text x="844" y="562" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">no reselecting, no #N/A</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">A CSE range is fixed in advance; a dynamic array spills to exactly the size it needs.</text>
+</svg>
