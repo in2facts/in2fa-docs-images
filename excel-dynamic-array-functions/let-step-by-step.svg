@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Building Assignment 11 step by step: 1 HSTACK the three output columns, 2 SORTBY revenue descending, 3 determine the global parameters names and rev with LET">
+  <title>Building Assignment 11 step by step: 1 HSTACK the three output columns, 2 SORTBY revenue descending, 3 determine the global parameters names and rev with LET</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Assignment 11, step by step<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Start from the output you want, sort it, then turn what repeats into global parameters with LET.</text>
+  <rect x="170" y="166" width="970" height="108" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="196" cy="194" r="12" fill="#F39454"/>
+  <text x="196" y="199" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="218" y="200" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Start with the output</text>
+  <text x="397.9" y="200" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the three columns you want</text>
+  <text x="194" y="232" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= HSTACK( tblTargets[Salesperson], tblTargets[Target], </text>
+  <rect x="587.25" y="216" width="72.4" height="22" rx="11" fill="#E3F1E8" stroke="#217346" stroke-width="1.4"/>
+  <text x="623.45" y="232" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-style="italic" xml:space="preserve">revenue</text>
+  <text x="659.65" y="232" font-size="13" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> )</text>
+  <text x="194" y="258" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">Salesperson and Target exist in tblTargets; the revenue is still a black box.</text>
+  <rect x="912" y="178" width="78" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="192" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Salesperson</text>
+  <rect x="912" y="198" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="211" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <rect x="912" y="216" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="229" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Bram</text>
+  <rect x="912" y="234" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="247" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Carla</text>
+  <rect x="912" y="252" width="78" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="265" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">…</text>
+  <rect x="990" y="178" width="66" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="192" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Target</text>
+  <rect x="990" y="198" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="211" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">12,000</text>
+  <rect x="990" y="216" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="229" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">8,000</text>
+  <rect x="990" y="234" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="247" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">9,500</text>
+  <rect x="990" y="252" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="265" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">…</text>
+  <rect x="1056" y="178" width="70" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="192" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="1056" y="198" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="211" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">7,725</text>
+  <rect x="1056" y="216" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="229" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">5,675</text>
+  <rect x="1056" y="234" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="247" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">8,460</text>
+  <rect x="1056" y="252" width="70" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="265" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">…</text>
+  <rect x="912" y="198" width="214" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <rect x="170" y="286" width="970" height="108" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="196" cy="314" r="12" fill="#F39454"/>
+  <text x="196" y="319" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">2</text>
+  <text x="218" y="320" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Sort it by revenue, highest first</text>
+  <text x="492.7" y="320" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">wrap the output in SORTBY</text>
+  <text x="194" y="352" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORTBY( HSTACK( tblTargets[Salesperson], tblTargets[Target], </text>
+  <rect x="628.7" y="336" width="72.4" height="22" rx="11" fill="#E3F1E8" stroke="#217346" stroke-width="1.4"/>
+  <text x="664.9000000000001" y="352" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-style="italic" xml:space="preserve">revenue</text>
+  <text x="701.1" y="352" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> ), </text>
+  <rect x="728.7" y="336" width="72.4" height="22" rx="11" fill="#E3F1E8" stroke="#217346" stroke-width="1.4"/>
+  <text x="764.9000000000001" y="352" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-style="italic" xml:space="preserve">revenue</text>
+  <text x="801.1" y="352" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, -1 )</text>
+  <text x="194" y="378" font-size="12" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">The revenue is now needed twice: as the third column and as the sort key.</text>
+  <rect x="912" y="298" width="78" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="312" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="start" xml:space="preserve">Salesperson</text>
+  <rect x="912" y="318" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="331" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Els</text>
+  <rect x="912" y="336" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="349" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Carla</text>
+  <rect x="912" y="354" width="78" height="18" rx="0" fill="#C9DCE7" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="367" font-size="11" font-weight="400" fill="#141421" text-anchor="start" xml:space="preserve">Anke</text>
+  <rect x="912" y="372" width="78" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="918" y="385" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="start" xml:space="preserve">…</text>
+  <rect x="990" y="298" width="66" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="312" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Target</text>
+  <rect x="990" y="318" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="331" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">15,000</text>
+  <rect x="990" y="336" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="349" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">9,500</text>
+  <rect x="990" y="354" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="367" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">12,000</text>
+  <rect x="990" y="372" width="66" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1050" y="385" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">…</text>
+  <rect x="1056" y="298" width="70" height="20" rx="0" fill="#141421" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="312" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="end" xml:space="preserve">Revenue</text>
+  <rect x="1056" y="318" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="331" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">10,010</text>
+  <rect x="1056" y="336" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="349" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">8,460</text>
+  <rect x="1056" y="354" width="70" height="18" rx="0" fill="#E3F1E8" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="367" font-size="11" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">7,725</text>
+  <rect x="1056" y="372" width="70" height="18" rx="0" fill="#FFFFFF" stroke="#C4C5C5" stroke-width="0.8"/>
+  <text x="1120" y="385" font-size="11" font-weight="400" fill="#A9AAAA" text-anchor="end" xml:space="preserve">…</text>
+  <rect x="912" y="318" width="214" height="72" rx="0" fill="none" stroke="#4A86C5" stroke-width="1.6"/>
+  <rect x="170" y="406" width="970" height="204" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <circle cx="196" cy="434" r="12" fill="#F39454"/>
+  <text x="196" y="439" font-size="14" font-weight="700" fill="#141421" text-anchor="middle" xml:space="preserve">3</text>
+  <text x="218" y="440" font-size="17" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Determine the global parameters</text>
+  <text x="476.9" y="440" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">name what is needed more than once, with LET</text>
+  <text x="194" y="472" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= LET( </text>
+  <path d="M240.2 467 L252.2 456 H308.7 V478 H252.2 Z" fill="#C9DCE7" stroke="#4A86C5" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="250.2" cy="467" r="2.3" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.1"/>
+  <text x="280.45" y="472" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">names</text>
+  <text x="308.7" y="472" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, tblTargets[Salesperson],</text>
+  <text x="194" y="502" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">       </text>
+  <path d="M240.2 497 L252.2 486 H293.3 V508 H252.2 Z" fill="#E3F1E8" stroke="#217346" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="250.2" cy="497" r="2.3" fill="#FFFFFF" stroke="#217346" stroke-width="1.1"/>
+  <text x="272.75" y="502" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="293.3" y="502" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, MAP( </text>
+  <path d="M339.5 497 L351.5 486 H408.0 V508 H351.5 Z" fill="#C9DCE7" stroke="#4A86C5" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="349.5" cy="497" r="2.3" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.1"/>
+  <text x="379.75" y="502" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">names</text>
+  <text x="408.0" y="502" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, LAMBDA( n, SUMPRODUCT( ( tblSales[Salesperson] = n ) * tblSales[Revenue] ) ) ),</text>
+  <text x="194" y="532" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">       SORTBY( HSTACK( </text>
+  <path d="M345.79999999999995 527 L357.79999999999995 516 H414.29999999999995 V538 H357.79999999999995 Z" fill="#C9DCE7" stroke="#4A86C5" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="355.79999999999995" cy="527" r="2.3" fill="#FFFFFF" stroke="#4A86C5" stroke-width="1.1"/>
+  <text x="386.04999999999995" y="532" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">names</text>
+  <text x="414.29999999999995" y="532" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, tblTargets[Target], </text>
+  <path d="M559.5 527 L571.5 516 H612.6 V538 H571.5 Z" fill="#E3F1E8" stroke="#217346" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="569.5" cy="527" r="2.3" fill="#FFFFFF" stroke="#217346" stroke-width="1.1"/>
+  <text x="592.05" y="532" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="612.6" y="532" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> ), </text>
+  <path d="M639.0 527 L651.0 516 H692.1 V538 H651.0 Z" fill="#E3F1E8" stroke="#217346" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="649.0" cy="527" r="2.3" fill="#FFFFFF" stroke="#217346" stroke-width="1.1"/>
+  <text x="671.55" y="532" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">rev</text>
+  <text x="692.1" y="532" font-size="12" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, -1 ) )</text>
+  <rect x="194" y="552" width="290" height="44" rx="4" fill="#FAFAFA"/>
+  <rect x="194" y="552" width="4" height="44" rx="0" fill="#4A86C5"/>
+  <text x="208" y="570" font-size="12" font-weight="700" fill="#4A86C5" text-anchor="start" xml:space="preserve">names: the salesperson column</text>
+  <text x="208" y="587" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">used by HSTACK and by MAP</text>
+  <rect x="499" y="552" width="290" height="44" rx="4" fill="#FAFAFA"/>
+  <rect x="499" y="552" width="4" height="44" rx="0" fill="#217346"/>
+  <text x="513" y="570" font-size="12" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">rev: revenue per salesperson</text>
+  <text x="513" y="587" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">calculated once, used twice</text>
+  <rect x="804" y="552" width="290" height="44" rx="4" fill="#FAFAFA"/>
+  <rect x="804" y="552" width="4" height="44" rx="0" fill="#141421"/>
+  <text x="818" y="570" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">the calculation: steps 1 and 2</text>
+  <text x="818" y="587" font-size="11" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the black box replaced by rev</text>
+  <path d="M105 206 V600" stroke="#D7D8D8" stroke-width="3"/>
+  <circle cx="105" cy="220.0" r="7" fill="#F39454" stroke="#F39454" stroke-width="2"/>
+  <text x="105" y="244.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">helicopter view</text>
+  <circle cx="105" cy="340.0" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="105" y="364.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">zoom in</text>
+  <circle cx="105" cy="466" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="105" y="490" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">ground level</text>
+  <ellipse cx="105" cy="182" rx="14" ry="8" fill="#141421"/>
+  <path d="M117 181 H135 M135 176 V186" stroke="#141421" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M83 169 H127 M105 169 V174" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M95 194 H115 M99 190 V194 M111 190 V194" stroke="#141421" stroke-width="1.6"/>
+  <path d="M75 610 H135" stroke="#70706F" stroke-width="2"/>
+  <path d="M77 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M87 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M97 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M107 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M117 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M127 610 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Output first, then the sort, then the global parameters: the formula builds itself.</text>
+</svg>
