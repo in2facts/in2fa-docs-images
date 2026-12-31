@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="Range names: private names have worksheet scope, are fully qualified like Sheet1!RangeName and can repeat on every sheet; public names have workbook scope, are unqualified and exist once">
+  <title>Range names: private names have worksheet scope, are fully qualified like Sheet1!RangeName and can repeat on every sheet; public names have workbook scope, are unqualified and exist once</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">Private versus public range names<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">The Scope of a name decides who can read it: one worksheet, or the whole workbook.</text>
+  <rect x="60" y="172" width="530" height="422" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="60" y="172" width="530" height="5" rx="0" fill="#C77DB0"/>
+  <text x="84" y="212" font-size="22" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Private</text>
+  <text x="182" y="212" font-size="15" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">worksheet scope</text>
+  <rect x="610" y="172" width="530" height="422" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="610" y="172" width="530" height="5" rx="0" fill="#8A6A1E"/>
+  <text x="634" y="212" font-size="22" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Public</text>
+  <text x="720" y="212" font-size="15" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">workbook scope</text>
+  <rect x="100" y="240" width="70" height="88" rx="6" fill="#C77DB0"/>
+  <rect x="94" y="236" width="70" height="88" rx="6" fill="#F1C6E3" stroke="#C77DB0" stroke-width="1.6"/>
+  <rect x="94" y="236" width="12" height="88" rx="3" fill="#C77DB0"/>
+  <rect x="140" y="320" width="8" height="16" rx="1" fill="#B0306E"/>
+  <rect x="156" y="270" width="16" height="20" rx="3" fill="#D9A441" stroke="#8A6A1E" stroke-width="1.2"/>
+  <circle cx="164" cy="280" r="2.5" fill="#8A6A1E"/>
+  <text x="210" y="264" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Like a diary</text>
+  <text x="210" y="286" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">only the sheet that owns the name</text>
+  <text x="210" y="304" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">can read it</text>
+  <text x="84" y="368" font-size="15" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Fully qualified</text>
+  <text x="210" y="368" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the sheet name is part of the name</text>
+  <path d="M106 416 C116 408 126 408 148 402" fill="none" stroke="#8A7A5C" stroke-width="1.6"/>
+  <path d="M140 402 L156 386 H362 V418 H156 Z" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="154" cy="402" r="3.5" fill="#F6F6F6" stroke="#8A7A5C" stroke-width="1.4"/>
+  <text x="168" y="407" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Sheet1!RangeName</text>
+  <path d="M132 456 C142 448 152 448 174 442" fill="none" stroke="#8A7A5C" stroke-width="1.6"/>
+  <path d="M166 442 L182 426 H388 V458 H182 Z" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="180" cy="442" r="3.5" fill="#F6F6F6" stroke="#8A7A5C" stroke-width="1.4"/>
+  <text x="194" y="447" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Sheet2!RangeName</text>
+  <path d="M158 496 C168 488 178 488 200 482" fill="none" stroke="#8A7A5C" stroke-width="1.6"/>
+  <path d="M192 482 L208 466 H414 V498 H208 Z" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="206" cy="482" r="3.5" fill="#F6F6F6" stroke="#8A7A5C" stroke-width="1.4"/>
+  <text x="220" y="487" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=Sheet3!RangeName</text>
+  <polyline points="202.0,542.0 201.7,544.9 200.9,547.6 199.7,550.2 198.0,552.4 195.9,554.3 193.7,555.9 191.2,557.0 188.7,557.8 186.2,558.2 183.7,558.3 181.2,558.1 178.8,557.6 176.6,557.0 174.4,556.2 172.3,555.2 170.4,554.1 168.5,553.0 166.8,551.7 165.1,550.4 163.5,549.1 161.9,547.7 160.4,546.3 158.9,544.9 157.4,543.4 156.0,542.0 154.6,540.6 153.1,539.1 151.6,537.7 150.1,536.3 148.5,534.9 146.9,533.6 145.2,532.3 143.5,531.0 141.6,529.9 139.7,528.8 137.6,527.8 135.4,527.0 133.2,526.4 130.8,525.9 128.3,525.7 125.8,525.8 123.3,526.2 120.8,527.0 118.3,528.1 116.1,529.7 114.0,531.6 112.3,533.8 111.1,536.4 110.3,539.1 110.0,542.0 110.3,544.9 111.1,547.6 112.3,550.2 114.0,552.4 116.1,554.3 118.3,555.9 120.8,557.0 123.3,557.8 125.8,558.2 128.3,558.3 130.8,558.1 133.2,557.6 135.4,557.0 137.6,556.2 139.7,555.2 141.6,554.1 143.5,553.0 145.2,551.7 146.9,550.4 148.5,549.1 150.1,547.7 151.6,546.3 153.1,544.9 154.6,543.4 156.0,542.0 157.4,540.6 158.9,539.1 160.4,537.7 161.9,536.3 163.5,534.9 165.1,533.6 166.8,532.3 168.5,531.0 170.4,529.9 172.3,528.8 174.4,527.8 176.6,527.0 178.8,526.4 181.2,525.9 183.7,525.7 186.2,525.8 188.7,526.2 191.2,527.0 193.7,528.1 195.9,529.7 198.0,531.6 199.7,533.8 200.9,536.4 201.7,539.1 202.0,542.0" fill="none" stroke="#70706F" stroke-width="9" stroke-linejoin="round"/>
+  <text x="230" y="538" font-size="18" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">similar names</text>
+  <text x="230" y="560" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the same text can exist once on every sheet</text>
+  <path d="M634 240 Q674 232 714 242 V322 Q674 312 634 320 Z" fill="#FBF3E4" stroke="#8A6A1E" stroke-width="1.6"/>
+  <path d="M794 240 Q754 232 714 242 V322 Q754 312 794 320 Z" fill="#FBF3E4" stroke="#8A6A1E" stroke-width="1.6"/>
+  <rect x="648" y="256" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="728" y="256" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="648" y="267" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="728" y="267" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="648" y="278" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="728" y="278" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="648" y="289" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="728" y="289" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="648" y="300" width="52" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="728" y="300" width="30" height="2.2" rx="0" fill="#70706F"/>
+  <rect x="756" y="236" width="10" height="40" rx="1" fill="#C0392B"/>
+  <text x="820" y="264" font-size="16" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Like a condolence register</text>
+  <text x="820" y="286" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">open on the table for everyone:</text>
+  <text x="820" y="304" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">every sheet can read it</text>
+  <text x="634" y="368" font-size="15" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">Unqualified</text>
+  <text x="760" y="368" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">just the name, no sheet in front</text>
+  <path d="M656 416 C666 408 676 408 698 402" fill="none" stroke="#8A7A5C" stroke-width="1.6"/>
+  <path d="M690 402 L706 386 H850 V418 H706 Z" fill="#FFFFFF" stroke="#141421" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="704" cy="402" r="3.5" fill="#F6F6F6" stroke="#8A7A5C" stroke-width="1.4"/>
+  <text x="718" y="407" font-size="14" font-weight="700" fill="#4A86C5" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">=RangeName</text>
+  <path d="M710 442 L730 476 H690 Z" fill="#F7D046" stroke="#C0392B" stroke-width="2.4" stroke-linejoin="round"/>
+  <text x="710" y="472" font-size="20" font-weight="700" fill="#C0392B" text-anchor="middle" xml:space="preserve">!</text>
+  <text x="744" y="456" font-size="13" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">A private name with the same text</text>
+  <text x="744" y="474" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">takes priority on its own sheet,</text>
+  <text x="744" y="492" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the public one is then shadowed</text>
+  <text x="706" y="572" font-size="84" font-weight="300" fill="#70706F" text-anchor="middle" xml:space="preserve">1</text>
+  <text x="780" y="538" font-size="18" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">unique name</text>
+  <text x="780" y="560" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the text exists once in the whole workbook</text>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Private names may repeat on every sheet; a public name is unique in the workbook.</text>
+</svg>
