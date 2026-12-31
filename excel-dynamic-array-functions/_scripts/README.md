@@ -67,6 +67,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | procedure.py | range-names-three-step-procedure.svg |
 | reasons.py | range-names-three-reasons.svg |
 | reduce.py | reduce.svg |
+| replacechars.py | replacechars.svg |
 | scan.py | scan.svg |
 | scope.py | range-names-scope.svg |
 | shortfall.py | shortfall.svg |
