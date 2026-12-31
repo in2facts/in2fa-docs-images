@@ -106,11 +106,12 @@ for i, parts in enumerate(L):
         s.t(556, y, notes[i][0], 11.5, notes[i][1], weight="700")
 # results table
 RX = 712
-s.t(RX, LY+56, "= REPLACECHARS( tblStrings[String], tblChars[Remove] ), per row", 11, GREY, font=MONO)
+s.t(RX, LY+48, "For the first row, then filled down:", 11.5, GREY)
+s.t(RX, LY+64, "= REPLACECHARS( '⮓ Wrong Chars'!B3, '⮓ Wrong Chars'!D3 )", 11, NAVY, font=MONO)
 rc = [("String", 146), ("Remove", 154), ("Output", 128)]
 res = [("Brian Jones 206", "1234567890", "Brian Jones "), ("excel85", "abcdefghijklmnopqrstuvwxyz", "85"),
        ("River!@# On The %Water", "*!@#$%", "River On The Water")]
-ry, rrh = LY+66, 25
+ry, rrh = LY+72, 25
 x = RX
 for name, w in rc:
     s.rect(x, ry, w, rrh, NAVY, "#C4C5C5", 0, 0.8)
