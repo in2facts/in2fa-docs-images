@@ -3,7 +3,7 @@ from house import *
 SPILL = "#4A86C5"; HL = "#FDE9DC"; FADE = "#A9AAAA"; GREEN = "#217346"
 C1, C2, C3 = BLUE, HL, "#E3F1E8"
 LAMC, LAMT = ORANGE, "#B5601F"
-s = Svg(1200, 680, "Part 4, Custom functions and reporting: LAMBDA and REDUCE for your own calculations, GROUPBY and PIVOTBY for reports without a PivotTable, applied in the integration case study")
+s = Svg(1200, 680, "Part 4, Custom functions and reporting: LAMBDA, recursion and REDUCE for your own calculations, GROUPBY and PIVOTBY for reports without a PivotTable, applied in the integration case study")
 s.header("Custom functions &amp; reporting", "Excel dynamic array functions", "Part 4: Custom functions &amp; reporting", 0,
          "Define your own functions, and build summaries and cross-tables with formulas only.")
 def pill(x, y, kind):
@@ -31,34 +31,49 @@ def code(x, y, lines):
 Y, H = 172, 300
 GY, CY = Y+140, Y+258
 # ---------- 1 own functions ----------
-X1, W1 = 60, 530
+X1, W1 = 60, 595
 card(X1, Y, W1, H, 1, "Your own functions", "calculations you define once and reuse")
 a = X1+24
-fn_head(a, Y+100, 220, "LAMBDA", "a named, reusable function", "TS")
-bx, by = a+92, GY+12
+fn_head(a, Y+100, 170, "LAMBDA", "a named, reusable function", "TS")
+bx, by = a+76, GY+12
 s.add(f'<path d="M{bx} {by} l-8 -8 M{bx+88} {by} l8 -8" stroke="{LAMC}" stroke-width="1.6" stroke-linecap="round"/>')
 s.rect(bx, by, 88, 30, HL, LAMC, 2, 1.6)
 s.t(bx+44, by+20, "revenue", 13, LAMT, "middle", "700", font=MONO)
-s.rect(a, by+5, 56, 20, CARD, LAMC, 10, 1.2); s.t(a+28, by+19, "12000", 12, NAVY, "middle", font=MONO)
-arrow(a+60, by+15, bx-6, by+15)
+s.rect(a, by+5, 50, 20, CARD, LAMC, 10, 1.2); s.t(a+25, by+19, "12000", 11.5, NAVY, "middle", font=MONO)
+arrow(a+53, by+15, bx-6, by+15)
 s.t(a, GY+78, "Bonus( 12000 )", 13, NAVY, weight="700", font=MONO)
 s.t(a+122, GY+78, "→ 600", 13, GREEN, weight="700")
 code(a, CY, ["Bonus = LAMBDA( revenue,", "  revenue * 0.05 )"])
-s.add(f'<path d="M{X1+265} {Y+84} V{Y+H-16}" stroke="{LIGHT}" stroke-width="1" stroke-dasharray="4 4"/>')
-b = X1+284
-fn_head(b, Y+100, 222, "REDUCE", "an array to one final value", "S")
-s.t(b+20, GY-4, "A", 11, GREY, "middle", "700", font=MONO)
-for r, v in enumerate([5, 3, 4]): cell(b, GY+2+r*24, 40, 24, str(v), size=13)
-for r, t in enumerate(["0 + 5", "5 + 3", "8 + 4"]): s.t(b+52, GY+18+r*24, t, 11, GREY, font=MONO)
-arrow(b+100, GY+38, b+138, GY+38)
-cell(b+146, GY+24, 52, 30, "12", HL, NAVY, 15, weight="700")
-s.rect(b+146, GY+24, 52, 30, "none", LAMC, 0, 1.6)
+s.add(f'<path d="M{X1+206} {Y+84} V{Y+H-16}" stroke="{LIGHT}" stroke-width="1" stroke-dasharray="4 4"/>')
+m = X1+218
+fn_head(m, Y+100, 172, "Recursion", "a LAMBDA that calls itself", "S")
+steps = [("River!@#", "!"), ("River@#", "@"), ("River#", "#"), ("River", None)]
+for r, (txt, ch) in enumerate(steps):
+    y = GY + 4 + r*20
+    x = m
+    for c_ in txt:
+        hit = c_ == ch
+        s.t(x, y, c_.replace("&", "&amp;"), 12, ORANGE if hit else (GREEN if ch is None else NAVY), weight="700" if (hit or ch is None) else "400", font=MONO)
+        x += 6.6
+    s.t(m+64, y, f"remove {ch}" if ch else 'nothing left: stop', 11, GREY if ch else GREEN, weight="400" if ch else "700")
+s.add(f'<path d="M{m+166} {GY+8} C{m+180} {GY+20} {m+180} {GY+52} {m+168} {GY+62}" fill="none" stroke="{LAMC}" stroke-width="1.6" marker-end="url(#ah)"/>')
+s.t(m+150, GY+90, "calls itself", 11, LAMT, "end", "700")
+code(m, CY, ['IF( chars = "", text,', "  REPLACECHARS( … ) )"])
+s.add(f'<path d="M{X1+402} {Y+84} V{Y+H-16}" stroke="{LIGHT}" stroke-width="1" stroke-dasharray="4 4"/>')
+b = X1+414
+fn_head(b, Y+100, 168, "REDUCE", "an array to one final value", "S")
+s.t(b+17, GY-4, "A", 11, GREY, "middle", "700", font=MONO)
+for r, v in enumerate([5, 3, 4]): cell(b, GY+2+r*24, 34, 24, str(v), size=13)
+for r, t_ in enumerate(["0 + 5", "5 + 3", "8 + 4"]): s.t(b+42, GY+18+r*24, t_, 11, GREY, font=MONO)
+arrow(b+80, GY+38, b+106, GY+38)
+cell(b+112, GY+24, 50, 30, "12", HL, NAVY, 15, weight="700")
+s.rect(b+112, GY+24, 50, 30, "none", LAMC, 0, 1.6)
 code(b, CY, ["REDUCE( 0, A,", "  LAMBDA( a, x, a + x ) )"])
 # ---------- 2 reports ----------
-X2, W2 = 610, 530
+X2, W2 = 675, 465
 card(X2, Y, W2, H, 2, "Reports without a PivotTable", "summaries and cross-tables from one formula")
 c = X2+24
-fn_head(c, Y+100, 220, "GROUPBY", "group and aggregate", "T")
+fn_head(c, Y+100, 180, "GROUPBY", "group and aggregate", "T")
 cell(c, GY, 70, 18, "Region", NAVY, "#FFFFFF", 11, False, "start", "700")
 cell(c+70, GY, 70, 18, "Revenue", NAVY, "#FFFFFF", 11, False, "end", "700")
 for r, (rg, v) in enumerate([("East", "9,660"), ("North", "14,910"), ("South", "8,515"), ("West", "6,070")]):
@@ -66,18 +81,17 @@ for r, (rg, v) in enumerate([("East", "9,660"), ("North", "14,910"), ("South", "
     cell(c+70, GY+18+r*18, 70, 18, v, CARD, NAVY, 11, True, "end")
 s.rect(c, GY+18, 140, 72, "none", SPILL, 0, 1.6)
 code(c, CY, ["GROUPBY( tblData[Region],", "  tblData[Revenue], SUM )"])
-s.add(f'<path d="M{X2+265} {Y+84} V{Y+H-16}" stroke="{LIGHT}" stroke-width="1" stroke-dasharray="4 4"/>')
-d = X2+284
-fn_head(d, Y+100, 222, "PIVOTBY", "rows × columns, with totals", "T")
+s.add(f'<path d="M{X2+222} {Y+84} V{Y+H-16}" stroke="{LIGHT}" stroke-width="1" stroke-dasharray="4 4"/>')
+d = X2+236
+fn_head(d, Y+100, 200, "PIVOTBY", "rows × columns, with totals", "T")
 for r in range(5):
     for k in range(5):
-        hdr = r == 0 or k == 0
         tot = r == 4 or k == 4
         f = NAVY if (r == 0 and k > 0) else (C1 if (k == 0 and r > 0) else ("#EDEDED" if tot else CARD))
         if r == 0 and k == 0: f = CARD
         cell(d+k*30, GY+r*18, 30, 18, "", f)
 s.rect(d, GY, 150, 90, "none", SPILL, 0, 1.6)
-s.t(d+160, GY+13, "columns", 11, GREY); s.t(d+160, GY+49, "rows", 11, GREY); s.t(d+160, GY+85, "totals", 11, GREY)
+s.t(d+158, GY+13, "columns", 11, GREY); s.t(d+158, GY+49, "rows", 11, GREY); s.t(d+158, GY+85, "totals", 11, GREY)
 code(d, CY, ["PIVOTBY( tblData[Region],", "  tblData[Product],", "  tblData[Revenue], SUM )"])
 LY = 146
 pill(1140, LY, "T"); s.t(1112, LY, "TABLE", 11, GREY, "end")
