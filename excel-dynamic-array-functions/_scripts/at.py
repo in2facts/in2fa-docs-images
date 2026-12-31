@@ -59,7 +59,7 @@ pos, ty = grid(84, 246, {2, 3, 4, 5, 6}, {2: 180, 3: 300, 4: 390, 5: 450, 6: 520
 bx, bw = pos["B"]; dx, dw = pos["D"]
 s.add(f'<path d="M{bx+bw+4} {ty+ROWH+8} V{ty+6*ROWH-8}" stroke="{ORANGE}" stroke-width="2"/>')
 s.add(f'<line x1="{bx+bw+6}" y1="{ty+3.5*ROWH}" x2="{dx-6}" y2="{ty+3.5*ROWH}" stroke="{ORANGE}" stroke-width="2" marker-end="url(#ah)"/>')
-result(84, 476, "= SORT( tblSales[Revenue] )", "5 values, spilled", True, "SORT gets the full column and spills the sorted list")
+result(84, 486, "= SORT( tblSales[Revenue] )", "5 values, spilled", True, "SORT gets the full column and spills the sorted list")
 
 # right: with @
 panel(630, "With @: one row-aligned value", "the formula in row 4 sees only row 4")
@@ -69,7 +69,16 @@ ry = ty+3*ROWH
 s.rect(pos["A"][0], ry, sum(w for _, w in cols), ROWH, "none", ORANGE, 0, 1.4)
 s.add(f'<line x1="{bx+bw+4}" y1="{ry+ROWH/2}" x2="{dx-6}" y2="{ry+ROWH/2}" stroke="{ORANGE}" stroke-width="2" marker-end="url(#ah)"/>')
 s.t(pos["D"][0]+pos["D"][1]+14, ry+20, "same row", 13, ORANGE, weight="700")
-result(654, 476, "= SORT( tblSales[@Revenue] )", "1 value: no spill, no error", False, "nothing on screen says something is wrong")
+# the [Revenue] column crossing the row: the intersection
+s.add(f'<rect x="{bx+1}" y="{ty+1}" width="{bw-2}" height="{6*ROWH-2}" fill="none" stroke="{ORANGE}" stroke-width="1.4" stroke-dasharray="5 3"/>')
+s.rect(bx+1, ry+1, bw-2, ROWH-2, "#F8C9A8")
+s.t(bx+bw-10, ry+20, "520", 14, anchor="end", weight="700")
+s.rect(bx, ry, bw, ROWH, "none", NAVY, 0, 2.4)
+px, py = bx+bw/2, ty+6*ROWH+8
+s.add(f'<line x1="{px}" y1="{py}" x2="{px}" y2="{ry+ROWH+4}" stroke="{NAVY}" stroke-width="1.4" marker-end="url(#ah)"/>')
+s.rect(px-48, py, 96, 20, NAVY, None, 10)
+s.t(px, py+14.5, "Intersection", 12, "#FFFFFF", "middle", "700")
+result(654, 486, "= SORT( tblSales[@Revenue] )", "1 value: no spill, no error", False, "nothing on screen says something is wrong")
 
 s.t(60, 618, "@ collapses, # expands: one character apart, opposite directions.", 18, weight="700")
 s.save(sys.argv[1])

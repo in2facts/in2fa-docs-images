@@ -65,11 +65,11 @@
   <rect x="377" y="301" width="108" height="28" rx="0" fill="none" stroke="#217346" stroke-width="2.2"/>
   <path d="M344 308 V442" stroke="#F39454" stroke-width="2"/>
   <line x1="346" y1="375.0" x2="370" y2="375.0" stroke="#F39454" stroke-width="2" marker-end="url(#ah)"/>
-  <rect x="84" y="476" width="241.39999999999998" height="28" rx="4" fill="#C9DCE7"/>
-  <text x="94" y="495" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORT( tblSales[Revenue] )</text>
-  <text x="84" y="528" font-size="16" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">✓</text>
-  <text x="106" y="528" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">5 values, spilled</text>
-  <text x="106" y="548" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">SORT gets the full column and spills the sorted list</text>
+  <rect x="84" y="486" width="241.39999999999998" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="94" y="505" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORT( tblSales[Revenue] )</text>
+  <text x="84" y="538" font-size="16" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">✓</text>
+  <text x="106" y="538" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">5 values, spilled</text>
+  <text x="106" y="558" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">SORT gets the full column and spills the sorted list</text>
   <rect x="630" y="170" width="510" height="410" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
   <text x="654" y="204" font-size="20" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">With @: one row-aligned value</text>
   <text x="654" y="226" font-size="14" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">the formula in row 4 sees only row 4</text>
@@ -115,10 +115,17 @@
   <rect x="690" y="360" width="366" height="30" rx="0" fill="none" stroke="#F39454" stroke-width="1.4"/>
   <line x1="914" y1="375.0" x2="940" y2="375.0" stroke="#F39454" stroke-width="2" marker-end="url(#ah)"/>
   <text x="1070" y="380" font-size="13" font-weight="700" fill="#F39454" text-anchor="start" xml:space="preserve">same row</text>
-  <rect x="654" y="476" width="249.59999999999997" height="28" rx="4" fill="#C9DCE7"/>
-  <text x="664" y="495" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORT( tblSales[@Revenue] )</text>
-  <text x="654" y="528" font-size="16" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">✗</text>
-  <text x="676" y="528" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">1 value: no spill, no error</text>
-  <text x="676" y="548" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">nothing on screen says something is wrong</text>
+  <rect x="811" y="271" width="98" height="178" fill="none" stroke="#F39454" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <rect x="811" y="361" width="98" height="28" rx="0" fill="#F8C9A8"/>
+  <text x="900" y="380" font-size="14" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">520</text>
+  <rect x="810" y="360" width="100" height="30" rx="0" fill="none" stroke="#141421" stroke-width="2.4"/>
+  <line x1="860.0" y1="458" x2="860.0" y2="394" stroke="#141421" stroke-width="1.4" marker-end="url(#ah)"/>
+  <rect x="812.0" y="458" width="96" height="20" rx="10" fill="#141421"/>
+  <text x="860.0" y="472.5" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle" xml:space="preserve">Intersection</text>
+  <rect x="654" y="486" width="249.59999999999997" height="28" rx="4" fill="#C9DCE7"/>
+  <text x="664" y="505" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORT( tblSales[@Revenue] )</text>
+  <text x="654" y="538" font-size="16" font-weight="700" fill="#C0392B" text-anchor="start" xml:space="preserve">✗</text>
+  <text x="676" y="538" font-size="15" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">1 value: no spill, no error</text>
+  <text x="676" y="558" font-size="13" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">nothing on screen says something is wrong</text>
   <text x="60" y="618" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">@ collapses, # expands: one character apart, opposite directions.</text>
 </svg>
