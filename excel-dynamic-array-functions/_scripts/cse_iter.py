@@ -40,29 +40,36 @@ s.t(nx, FY+55, "one output cell asked, and Enter means aggregation only", 11, GR
 # ---------- flow ----------
 Y = 244
 s.rect(60, Y, 1080, 228, CARD, LIGHT)
-gx, gy, rh = 110, Y+74, 34
-s.t(gx+40, gy-12, "col_1", 14, NAVY, "middle", "700", font=MONO)
-s.t(gx+120, gy-12, "col_2", 14, NAVY, "middle", "700", font=MONO)
+gx, gy, rh = 150, Y+80, 34
+def tag(x, y, txt, w=70):
+    s.add(f'<path d="M{x} {y+10} L{x+10} {y} H{x+w} V{y+20} H{x+10} Z" fill="#E1ECF6" stroke="{SPILL}" stroke-width="1.5" stroke-linejoin="round"/>')
+    s.add(f'<circle cx="{x+9}" cy="{y+10}" r="2.2" fill="{CARD}" stroke="{SPILL}" stroke-width="1.1"/>')
+    s.t(x+10+(w-10)/2, y+14.5, txt, 12, SPILL, "middle", "700", font=MONO)
+tag(gx+5, gy-43, "col_1"); tag(gx+85, gy-43, "col_2")
+cell(gx, gy-18, 80, 18, "A", "#EDEDED", GREY, 11)
+cell(gx+80, gy-18, 80, 18, "B", "#EDEDED", GREY, 11)
+for r in range(3): cell(gx-22, gy+r*rh, 22, rh, str(r+1), "#EDEDED", GREY, 11)
 for r in range(3):
     cell(gx, gy+r*rh, 80, rh, "10", BLUE if r == 0 else CARD)
     cell(gx+80, gy+r*rh, 80, rh, "20", BLUE if r == 0 else CARD)
 s.rect(gx, gy, 80, 3*rh, "none", SPILL, 0, 1.6); s.rect(gx+80, gy, 80, 3*rh, "none", SPILL, 0, 1.6)
-s.t(gx+80, Y+28, "input", 14, SPILL, "middle", "700")
+s.t(gx+80, Y+28, "input: Defined Names", 14, SPILL, "middle", "700")
 # iteration arrows
 for r in range(2):
     y1, y2 = gy+r*rh+rh/2, gy+(r+1)*rh+rh/2
-    s.add(f'<path d="M{gx-6} {y1} C{gx-26} {y1+6} {gx-26} {y2-6} {gx-6} {y2}" fill="none" stroke="{PINK}" stroke-width="1.6" marker-end="url(#ah)"/>')
-badge(gx-34, gy+rh*1.5, 2)
+    s.add(f'<path d="M{gx-28} {y1} C{gx-48} {y1+6} {gx-48} {y2-6} {gx-28} {y2}" fill="none" stroke="{PINK}" stroke-width="1.6" marker-end="url(#ah)"/>')
+badge(gx-58, gy+rh*1.5, 2)
 s.t(gx+80, gy+3*rh+28, "iterate row by row", 12, PINK, "middle", "700")
 # row context
-rx = 330
-s.t(rx+95, Y+28, "row context", 14, NAVY, "middle", "700")
-s.t(rx+95, Y+46, "the formula becomes col_1 × col_2 per row", 11, GREY, "middle")
+rx = 336
+s.t(rx+118, Y+28, "row context", 14, NAVY, "middle", "700")
+s.t(rx+118, Y+46, "the formula becomes A1 × B1, A2 × B2, A3 × B3", 11, GREY, "middle")
 for r in range(3):
     y = gy+r*rh+rh/2
     arrow(gx+166, y, rx-4, y, PINK if r == 0 else LIGHT)
     calc(rx+4, y, r+1)
-    s.t(rx+118, y+5.5, "10 × 20 = 200", 15, NAVY, "middle", "700" if r == 0 else "400")
+    s.t(rx+118, y-1, f"A{r+1} × B{r+1}", 14, NAVY, "middle", "700")
+    s.t(rx+118, y+14, "10 × 20 = 200", 11, GREY, "middle")
 # temporary array
 tx = 620
 for r in range(3):
