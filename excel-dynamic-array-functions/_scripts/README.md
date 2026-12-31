@@ -44,6 +44,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | cse_iter.py | cse-aggregation-after-iteration.svg |
 | cse_preselect.py | cse-pre-selection.svg |
 | filter.py | filter.svg |
+| filter_or.py | filter-or-conditions.svg |
 | groupby.py | groupby.svg |
 | hstack.py | hstack.svg |
 | integration.py | integration-case.svg |
