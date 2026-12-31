@@ -41,6 +41,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | chooserows.py | chooserows.svg |
 | combine.py | combining-without-errors.svg |
 | consolidation.py | consolidation-case.svg |
+| cse_iter.py | cse-aggregation-after-iteration.svg |
 | filter.py | filter.svg |
 | groupby.py | groupby.svg |
 | hstack.py | hstack.svg |
