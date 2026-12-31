@@ -54,6 +54,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 | let_vs_lambda.py | let-vs-lambda.svg |
 | makearray.py | makearray.svg |
 | map.py | map.svg |
+| outside_in.py | outside-in.svg |
 | part1.py | part1.svg |
 | part2.py | part2.svg |
 | part3.py | part3.svg |

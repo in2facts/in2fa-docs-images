@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" font-family="Circe, 'Segoe UI', Arial, sans-serif" role="img" aria-label="From the outside in: SORTBY( the list, the sort key, -1 ); the list is HSTACK of names and targets; the sort key is MAP over the names; per name is a LAMBDA; the total of n is a SUMPRODUCT">
+  <title>From the outside in: SORTBY( the list, the sort key, -1 ); the list is HSTACK of names and targets; the sort key is MAP over the names; per name is a LAMBDA; the total of n is a SUMPRODUCT</title>
+  <defs>
+    <g id="brand-arrow">
+      <path d="M1 15 L12 4 M4 4 H12 V12" fill="none" stroke="#F39454" stroke-width="2.5"/>
+      <rect x="15" y="3" width="2.5" height="13" fill="#F39454"/>
+    </g>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#70706F"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" rx="0" fill="#F6F6F6"/>
+  <text x="60" y="56" font-size="14" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Fundamentals</text>
+  <text x="1140" y="56" font-size="14" font-weight="400" fill="#141421" text-anchor="end" xml:space="preserve">Excel dynamic array functions</text>
+  <text x="60" y="112" font-size="40" font-weight="300" fill="#141421">From the outside in<tspan dx="9" dy="-9" font-size="52" font-weight="700" fill="#F39454">_</tspan></text>
+  <text x="60" y="140" font-size="16" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">A helicopter view: each level only names what the level below must deliver, as a black box.</text>
+  <rect x="190" y="168" width="950" height="86" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="190" y="270" width="950" height="104" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="190" y="390" width="950" height="86" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <rect x="190" y="492" width="950" height="96" rx="0" fill="#FFFFFF" stroke="#D7D8D8" stroke-width="1"/>
+  <path d="M120 200 V580" stroke="#D7D8D8" stroke-width="3"/>
+  <circle cx="120" cy="211.0" r="7" fill="#F39454" stroke="#F39454" stroke-width="2"/>
+  <text x="120" y="235.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">helicopter view</text>
+  <circle cx="120" cy="322.0" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="120" y="346.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">zoom in</text>
+  <circle cx="120" cy="433.0" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="120" y="457.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">zoom in</text>
+  <circle cx="120" cy="540.0" r="7" fill="#FFFFFF" stroke="#F39454" stroke-width="2"/>
+  <text x="120" y="564.0" font-size="11" font-weight="700" fill="#70706F" text-anchor="middle" xml:space="preserve">ground level</text>
+  <ellipse cx="120" cy="178" rx="14" ry="8" fill="#141421"/>
+  <path d="M132 177 H150 M150 172 V182" stroke="#141421" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M98 165 H142 M120 165 V170" stroke="#141421" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M110 190 H130 M114 186 V190 M126 186 V190" stroke="#141421" stroke-width="1.6"/>
+  <path d="M90 590 H150" stroke="#70706F" stroke-width="2"/>
+  <path d="M92 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M102 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M112 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M122 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M132 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <path d="M142 590 l-6 7" stroke="#70706F" stroke-width="1.2"/>
+  <text x="214" y="208" font-size="18" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">= SORTBY( </text>
+  <rect x="313.0" y="191" width="79.6" height="24" rx="12" fill="#C9DCE7" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="352.8" y="208" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-style="italic" xml:space="preserve">the list</text>
+  <text x="392.6" y="208" font-size="18" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, </text>
+  <rect x="412.40000000000003" y="191" width="108.4" height="24" rx="12" fill="#E3F1E8" stroke="#217346" stroke-width="1.4"/>
+  <text x="466.6" y="208" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-style="italic" xml:space="preserve">the sort key</text>
+  <text x="520.8000000000001" y="208" font-size="18" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve">, -1 )</text>
+  <text x="1116" y="202" font-size="13" font-weight="700" fill="#141421" text-anchor="end" xml:space="preserve">What do I want?</text>
+  <text x="1116" y="222" font-size="13" font-weight="400" fill="#70706F" text-anchor="end" xml:space="preserve">The list, sorted by the total tblSales[Revenue] per salesperson, highest first (-1).</text>
+  <rect x="214" y="289" width="79.6" height="24" rx="12" fill="#C9DCE7" stroke="#4A86C5" stroke-width="1.4"/>
+  <text x="253.8" y="306" font-size="13" font-weight="700" fill="#4A86C5" text-anchor="middle" font-style="italic" xml:space="preserve">the list</text>
+  <text x="293.6" y="306" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> = HSTACK( tblTargets[Salesperson], tblTargets[Target] )</text>
+  <text x="214" y="332" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">name and target, side by side</text>
+  <rect x="704" y="289" width="108.4" height="24" rx="12" fill="#E3F1E8" stroke="#217346" stroke-width="1.4"/>
+  <text x="758.2" y="306" font-size="13" font-weight="700" fill="#217346" text-anchor="middle" font-style="italic" xml:space="preserve">the sort key</text>
+  <text x="812.4" y="306" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> = MAP( tblTargets[Salesperson], </text>
+  <rect x="1040.1" y="289" width="79.6" height="24" rx="12" fill="#FDE9DC" stroke="#C76A2A" stroke-width="1.4"/>
+  <text x="1079.8999999999999" y="306" font-size="13" font-weight="700" fill="#C76A2A" text-anchor="middle" font-style="italic" xml:space="preserve">per name</text>
+  <text x="1119.6999999999998" y="306" font-size="12.5" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> )</text>
+  <text x="704" y="332" font-size="12" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">sorted on: the total tblSales[Revenue] of each salesperson</text>
+  <text x="214" y="360" font-size="12" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Two black boxes become two formulas; the list is finished, the sort key still holds a box.</text>
+  <rect x="620" y="411" width="79.6" height="24" rx="12" fill="#FDE9DC" stroke="#C76A2A" stroke-width="1.4"/>
+  <text x="659.8" y="428" font-size="13" font-weight="700" fill="#C76A2A" text-anchor="middle" font-style="italic" xml:space="preserve">per name</text>
+  <text x="699.6" y="428" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> = LAMBDA( n, </text>
+  <rect x="807.4" y="411" width="94.0" height="24" rx="12" fill="#E8E0F1" stroke="#7A5BA6" stroke-width="1.4"/>
+  <text x="854.4" y="428" font-size="13" font-weight="700" fill="#7A5BA6" text-anchor="middle" font-style="italic" xml:space="preserve">total of n</text>
+  <text x="901.4" y="428" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> )</text>
+  <text x="620" y="456" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">for each salesperson n in the list</text>
+  <rect x="480" y="513" width="94.0" height="24" rx="12" fill="#E8E0F1" stroke="#7A5BA6" stroke-width="1.4"/>
+  <text x="527.0" y="530" font-size="13" font-weight="700" fill="#7A5BA6" text-anchor="middle" font-style="italic" xml:space="preserve">total of n</text>
+  <text x="574.0" y="530" font-size="14" font-weight="400" fill="#141421" text-anchor="start" font-family="Consolas, 'Courier New', monospace" xml:space="preserve"> = SUMPRODUCT( ( tblSales[Salesperson] = n ) * tblSales[Revenue] )</text>
+  <text x="480" y="558" font-size="12" font-weight="400" fill="#70706F" text-anchor="start" xml:space="preserve">add up tblSales[Revenue] where the salesperson is n: this total is the sort key</text>
+  <text x="480" y="576" font-size="12" font-weight="700" fill="#217346" text-anchor="start" xml:space="preserve">no black box left: the formula is complete</text>
+  <path d="M352.8 215 C352.8 250.0 253.8 250.0 253.8 285" fill="none" stroke="#4A86C5" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M466.6 215 C466.6 250.0 758.2 250.0 758.2 285" fill="none" stroke="#217346" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M1079.8999999999999 317 C1079.8999999999999 362.0 659.8 362.0 659.8 407" fill="none" stroke="#C76A2A" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <path d="M854.4 439 C854.4 474.0 527.0 474.0 527.0 509" fill="none" stroke="#7A5BA6" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#ah)"/>
+  <text x="60" y="650" font-size="18" font-weight="700" fill="#141421" text-anchor="start" xml:space="preserve">Design outside in: name each argument as a black box first, then open one box at a time.</text>
+</svg>
