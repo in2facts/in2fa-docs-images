@@ -32,6 +32,7 @@ Remember to write `&` as `&amp;` in any text: an unescaped `&` makes the SVG inv
 
 | Script | Figure |
 |---|---|
+| a10_build.py | assignment10-step-by-step.svg |
 | appendix.py | appendix.svg |
 | at.py | implicit-intersection.svg |
 | audience.py | who-is-this-for.svg |
